@@ -646,8 +646,8 @@
    "bref": "",
    "prenoms": "Pierre Alexis",
    "nom": "Rullier",
-   "naissance": "1838",
-   "deces": "1914",
+   "naissance": "22 février 1838",
+   "deces": "14 décembre 1914",
    "sources": [
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
@@ -660,9 +660,19 @@
     {
      "nom": "Naissance de Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 24, acte 11",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Décès de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/14, vue 106, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
+    },
+    {
+     "nom": "Naissance de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/6, vue 25",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
     }
    ],
-   "metier": "Marchand épicier"
+   "metier": "Marchand épicier",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 39,
@@ -683,6 +693,10 @@
     {
      "nom": "Naissance de Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 24, acte 11",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Décès de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/14, vue 106, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
     }
    ],
    "nom": "Rullier"
@@ -979,6 +993,57 @@
     {
      "nom": "Arbre de Catherine Méric de Bellefon-Henry (Geneanet)",
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=romain+jules&m=A&t=N&v=15"
+    }
+   ]
+  },
+  {
+   "sosa": 76,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Rullier",
+   "naissance": "26 mars 1798",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "deces": "avant 1914",
+   "mariage": "24 juin 1825 à Salignac-de-Mirambeau, Charente-Maritime",
+   "metier": "Cultivateur, laboureur",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    },
+    {
+     "nom": "Naissance de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/6, vue 25",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Décès de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/14, vue 106, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
+    }
+   ]
+  },
+  {
+   "sosa": 77,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne Marie",
+   "nom": "Garnier",
+   "naissance": "14 mai 1801",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "deces": "avant 1914",
+   "mariage": "24 juin 1825 à Salignac-de-Mirambeau, Charente-Maritime",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    },
+    {
+     "nom": "Naissance de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/6, vue 25",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Décès de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/14, vue 106, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
     }
    ]
   },
@@ -1481,6 +1546,63 @@
     {
      "nom": "Arbre de Catherine Méric de Bellefon-Henry (Geneanet)",
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=romain+jules&m=A&t=N&v=15"
+    }
+   ]
+  },
+  {
+   "sosa": 152,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Rullier",
+   "deces": "avant 1825",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    }
+   ]
+  },
+  {
+   "sosa": 153,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Guitreau",
+   "deces": "après 1825",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    }
+   ]
+  },
+  {
+   "sosa": 154,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "François",
+   "nom": "Garnier",
+   "deces": "après 1825",
+   "metier": "Cultivateur",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    }
+   ]
+  },
+  {
+   "sosa": 155,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Cathelineau",
+   "deces": "après 1825",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
     }
    ]
   },
@@ -6125,6 +6247,11 @@
    "sosa": 66784,
    "titre": "Les de Sèze avant 1600",
    "texte": "Un arbre fait remonter les de Sèze jusqu'à un homme né en 1450, avec trop peu de générations. L'arbre s'arrête ici à Bernard de Sèze, et rien de cette branche n'est vérifié."
+  },
+  {
+   "sosa": 39,
+   "titre": "Les parents de Clémence Eugénie Rullier",
+   "texte": "Elle a 46 ans en août 1892, donc elle naît vers 1846. Les tables de Salignac-de-Mirambeau ne donnent ni sa naissance, ni son mariage avec Pierre Alexis Rullier entre 1863 et 1872. Il reste à chercher dans les communes voisines."
   }
  ],
  "parcours": [],
@@ -6256,6 +6383,27 @@
    "commune": "Salignac-de-Mirambeau",
    "dit": "Elle est née le 22 septembre 1868. Son père, Pierre Alexis Rullier, est marchand épicier et a 30 ans. Sa mère est Clémence Eugénie Rullier. En marge : décédée à Saintes le 3 mai 1948. Cote 2 E 441/9, vue 24, acte 11.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+  },
+  {
+   "date": "14 décembre 1914",
+   "titre": "Décès de Pierre Alexis Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Il est mort le 14 décembre 1914 à quatre heures du matin, chez lui, au bourg de Salignac. Il y était né le 22 février 1838, fils de Pierre Rullier et de Jeanne Marie Garnier, tous deux décédés. Il était l'époux de Clémence Eugénie Rullier. Le décès est déclaré par son fils Pierre André Rullier, 44 ans, instituteur à Courpignac. Cote 2 E 441/14, vue 106, acte 3.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
+  },
+  {
+   "date": "22 février 1838",
+   "titre": "Naissance de Pierre Alexis Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Il est né le 22 février 1838 à dix heures du matin, au bourg de Salignac. Son père, Pierre Rullier, est laboureur et a 39 ans. Sa mère, Jeanne Marie Garnier, a 36 ans. La table du registre a oublié cette naissance. Cote 2 E 441/6, vue 25.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+  },
+  {
+   "date": "24 juin 1825",
+   "titre": "Mariage de Pierre Rullier et Jeanne Marie Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Pierre, cultivateur, 27 ans, est né à Salignac le 6 germinal an VI (26 mars 1798). Il est fils de Pierre Rullier, décédé, et de Marie Guitreau, présente. Jeanne Marie, 24 ans, est née à Salignac le 24 floréal an IX (14 mai 1801). Elle est fille de François Garnier, cultivateur, et de Marie Cathelineau. Pierre signe, Jeanne Marie déclare ne pas savoir écrire. Cote 2 E 441/5, vue 51.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
   }
  ],
  "faits": [
@@ -6286,6 +6434,16 @@
      "sosa": 4096,
      "titre": "Un tailleur d'habits à Coutras",
      "texte": "Hélie Rallion naît à Porchères vers 1633 et meurt à Coutras en 1708. Il est tailleur d'habits. C'est l'un des plus anciens Rallion connus de cet arbre d'amateur."
+    },
+    {
+     "sosa": 38,
+     "titre": "Un fils instituteur",
+     "texte": "Pierre Alexis Rullier est marchand épicier et son père était laboureur. Son fils Pierre André est instituteur à Courpignac en 1914 (acte de décès de Pierre Alexis, 14 décembre 1914)."
+    },
+    {
+     "sosa": 39,
+     "titre": "Rullier par son père et par son mari",
+     "texte": "Clémence Eugénie Rullier a épousé un Rullier. L'acte de naissance de leur fille, en 1868, et celui de son mariage, en 1892, donnent le même nom aux deux époux. Aucun lien de famille entre eux n'est établi."
     }
    ]
   },
