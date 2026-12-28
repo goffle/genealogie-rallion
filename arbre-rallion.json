@@ -368,9 +368,13 @@
     {
      "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
+    },
+    {
+     "nom": "Décès d'Anne Loubet, Montendre, Cote 2 E 251/17, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     }
    ],
-   "metier": "Entrepreneur"
+   "metier": "Entrepreneur de travaux publics"
   },
   {
    "sosa": 19,
@@ -608,12 +612,12 @@
   },
   {
    "sosa": 36,
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Pierre",
    "nom": "Dubet",
-   "naissance": "1823",
-   "deces": "1884",
+   "naissance": "vers 1822",
+   "deces": "10 décembre 1884",
    "sources": [
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
@@ -626,17 +630,29 @@
     {
      "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
+    },
+    {
+     "nom": "Décès de Pierre Dubet, Mirambeau, Cote 2 E 247/17*, vue 21, acte 33",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028689"
+    },
+    {
+     "nom": "Décès d'Anne Loubet, Montendre, Cote 2 E 251/17, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     }
-   ]
+   ],
+   "lieu_naissance": "Antonne, Dordogne",
+   "lieu_deces": "Mirambeau, Charente-Maritime",
+   "metier": "Cimentier",
+   "note": "Un arbre le dit né en 1823. Son acte de décès lui donne 62 ans en décembre 1884, donc une naissance vers 1822."
   },
   {
    "sosa": 37,
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Anne",
    "nom": "Loubet",
-   "naissance": "1830",
-   "deces": "1918",
+   "naissance": "30 juillet 1830",
+   "deces": "19 avril 1918",
    "sources": [
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
@@ -649,8 +665,18 @@
     {
      "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
+    },
+    {
+     "nom": "Décès de Pierre Dubet, Mirambeau, Cote 2 E 247/17*, vue 21, acte 33",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028689"
+    },
+    {
+     "nom": "Décès d'Anne Loubet, Montendre, Cote 2 E 251/17, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     }
-   ]
+   ],
+   "lieu_naissance": "Périgueux, Dordogne",
+   "lieu_deces": "Montendre, Charente-Maritime"
   },
   {
    "sosa": 38,
@@ -6418,6 +6444,62 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
     }
    ]
+  },
+  {
+   "sosa": 72,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean Étienne",
+   "nom": "Dubet",
+   "deces": "avant 1884",
+   "sources": [
+    {
+     "nom": "Décès de Pierre Dubet, Mirambeau, Cote 2 E 247/17*, vue 21, acte 33",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028689"
+    }
+   ]
+  },
+  {
+   "sosa": 73,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Marceau",
+   "deces": "avant 1884",
+   "sources": [
+    {
+     "nom": "Décès de Pierre Dubet, Mirambeau, Cote 2 E 247/17*, vue 21, acte 33",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028689"
+    }
+   ]
+  },
+  {
+   "sosa": 74,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "François",
+   "nom": "Loubet",
+   "deces": "avant 1918",
+   "sources": [
+    {
+     "nom": "Décès d'Anne Loubet, Montendre, Cote 2 E 251/17, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    }
+   ]
+  },
+  {
+   "sosa": 75,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne",
+   "nom": "Dumoulin",
+   "deces": "avant 1918",
+   "sources": [
+    {
+     "nom": "Décès d'Anne Loubet, Montendre, Cote 2 E 251/17, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -6465,6 +6547,11 @@
    "sosa": 79,
    "titre": "Le mariage de Jean Rullier et Jeanne Eugénie Mainguenaud",
    "texte": "Ils se marient avant 1846, mais pas à Chamouillac : les tables de 1833 à 1852 ne le donnent pas. L'acte nommerait les parents de Jeanne Eugénie. Il reste à chercher dans les communes voisines."
+  },
+  {
+   "sosa": 36,
+   "titre": "Les Dubet de Dordogne",
+   "texte": "Pierre Dubet est né vers 1822 à Antonne, près de Périgueux, et Anne Loubet à Périgueux le 30 juillet 1830. Ces deux naissances et leur mariage sont à lire aux archives de la Dordogne, qui demandent d'accepter une licence."
   }
  ],
  "parcours": [],
@@ -6556,6 +6643,14 @@
   "Chamouillac": [
    45.3058,
    -0.4605
+  ],
+  "Antonne": [
+   45.2275,
+   0.8289
+  ],
+  "Mirambeau": [
+   45.3645,
+   -0.5715
   ]
  },
  "actes": [
@@ -6677,6 +6772,20 @@
    "commune": "Laruscade",
    "dit": "Il est né le 24 août 1858 à six heures et demie du soir, au lieu de Chavent, à Laruscade. Son père, Pierre Oscar Rallion, est huissier et a 28 ans. Sa mère, Marie Justine Hervé, a 16 ans. Ils demeurent à Saint-Savin. L'acte ne donne que le prénom Romain, pas Jules. Une note en marge n'a pas pu être déchiffrée. Cote 4 E 8327/8, images 9 et 10, acte 29.",
    "lien": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
+  },
+  {
+   "date": "10 décembre 1884",
+   "titre": "Décès de Pierre Dubet",
+   "commune": "Mirambeau",
+   "dit": "Il est mort le 10 décembre 1884 à dix heures du matin, chez lui, à Mirambeau, à 62 ans. Il était cimentier, né à Antonne, en Dordogne, et époux d'Anne Loubet. Il était fils de Jean Étienne Dubet et de Marie Marceau, tous deux décédés. Le décès est déclaré par un instituteur et un garde champêtre. Cote 2 E 247/17*, vue 21, acte 33.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028689"
+  },
+  {
+   "date": "19 avril 1918",
+   "titre": "Décès d'Anne Loubet",
+   "commune": "Montendre",
+   "dit": "Elle est morte le 19 avril 1918 à deux heures du soir, chez son fils Hippolyte Dubet, à Montendre. Elle était née à Périgueux le 30 juillet 1830, fille de François Loubet et de Jeanne Dumoulin, tous deux décédés, et veuve de Pierre Dubet. Hippolyte, 56 ans, entrepreneur de travaux publics, déclare le décès. Il signe aussi l'acte comme conseiller municipal délégué à l'état civil. Cote 2 E 251/17, vue 57.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
   }
  ],
  "faits": [
@@ -6732,6 +6841,16 @@
      "sosa": 16,
      "titre": "Une mère de seize ans",
      "texte": "Romain Rallion naît le 24 août 1858, neuf mois après le mariage de ses parents, que les arbres datent du 23 novembre 1857. Son père a 28 ans, sa mère Justine Hervé en a 16 (acte de naissance, Laruscade)."
+    },
+    {
+     "sosa": 18,
+     "titre": "Il écrit l'acte de décès de sa mère",
+     "texte": "En 1918, Hippolyte Dubet est conseiller municipal de Montendre, délégué à l'état civil. Le 19 avril, sa mère meurt chez lui : il déclare le décès comme fils et signe l'acte comme officier. La même année, il signe aussi des actes de soldats morts pour la France (cote 2 E 251/17, vues 57 à 64)."
+    },
+    {
+     "sosa": 36,
+     "titre": "Du cimentier à l'entrepreneur",
+     "texte": "Pierre Dubet est cimentier à Mirambeau à sa mort, en 1884. Son fils Hippolyte est entrepreneur de travaux publics à Montendre en 1918."
     }
    ]
   },
