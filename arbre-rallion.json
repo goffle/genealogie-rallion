@@ -101,19 +101,31 @@
    "sosa": 8,
    "preuve": "recoupe",
    "bref": "Sans doute le père de Paul",
-   "prenoms": "Henri Jean Albert",
+   "prenoms": "Jean Albert Henri",
    "nom": "Rallion",
    "naissance": "28 juillet 1889",
    "lieu_naissance": "La Tour-Blanche, Dordogne",
    "deces": "28 avril 1965",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "1er juin 1921 à Montendre",
-   "metier": "Employé des Ponts et Chaussées en 1909",
-   "note": "Aucun arbre ne donne ses enfants. Trois indices le désignent : il se marie à Montendre en 1921, Paul y naît en 1924, et les prénoms Jules et Hippolyte de Paul sont ceux des deux grands-pères, Romain Jules Rallion et Hippolyte Dubet. L'acte de naissance de Paul trancherait.",
+   "metier": "Employé des Ponts et Chaussées en 1909, négociant à Montendre en 1922",
+   "note": "Les actes le nomment Jean Albert Henri, un arbre Henri Jean Albert. Son lien avec Paul reste une déduction : il se marie à Montendre en 1921, il y est négociant en 1922, et Paul y naît en 1924. Les prénoms Jules et Hippolyte de Paul sont ceux des deux grands-pères, Romain Jules Rallion et Hippolyte Dubet. L'acte de naissance de Paul trancherait.",
    "sources": [
     {
      "nom": "Arbre de Guy Massias (Geneanet)",
      "url": "https://gw.geneanet.org/isnela?lang=fr&n=rallion&p=henri+jean+albert"
+    },
+    {
+     "nom": "Table des mariages de 1921 : Rallion et Dubet, Montendre, Cote 5 E 265, vue 36",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039827"
+    },
+    {
+     "nom": "Publication du mariage de Jean Albert Henri Rallion et Gabrielle Dubet, Montendre, Cote 2 E 251/17, vue 174, publication 14",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Décès d'Hippolyte Grégoire Dubet, Montendre, Cote 2 E 251/17, vue 105, acte 18",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     }
    ]
   },
@@ -128,7 +140,7 @@
    "deces": "18 janvier 1985",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "1er juin 1921 à Montendre",
-   "note": "L'arbre de Guy Massias la dit née le 12 décembre, l'INSEE le 13. Le lien avec Paul est une déduction, voir Henri Rallion.",
+   "note": "Son acte de naissance la dit née le 13 décembre 1894, un arbre le 12. Son lien avec Paul reste une déduction, voir Jean Albert Henri Rallion.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Montendre, 18 janvier 1985, acte n° 2",
@@ -137,6 +149,18 @@
     {
      "nom": "Arbre de Guy Massias (Geneanet)",
      "url": "https://gw.geneanet.org/isnela?lang=fr&n=dubet&p=gabrielle+marguerite+marie"
+    },
+    {
+     "nom": "Naissance de Gabrielle Marguerite Marie Dubet, Montendre, Cote 2 E 251/13, vue 37, acte 33",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028723"
+    },
+    {
+     "nom": "Table des mariages de 1921 : Rallion et Dubet, Montendre, Cote 5 E 265, vue 36",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039827"
+    },
+    {
+     "nom": "Publication du mariage de Jean Albert Henri Rallion et Gabrielle Dubet, Montendre, Cote 2 E 251/17, vue 174, publication 14",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     }
    ]
   },
@@ -314,27 +338,40 @@
   },
   {
    "sosa": 18,
-   "preuve": "recoupe",
-   "bref": "Sans doute le père de Gabrielle",
-   "prenoms": "Grégoire, dit Hippolyte",
+   "preuve": "acte",
+   "bref": "Entrepreneur à Montendre",
+   "prenoms": "Hippolyte Grégoire",
    "nom": "Dubet",
-   "naissance": "2 septembre 1861",
+   "naissance": "3 septembre 1861",
    "lieu_naissance": "Périgueux, Dordogne",
    "deces": "22 mai 1922",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "24 août 1892 à Salignac-de-Mirambeau",
-   "note": "Deux arbres ne lui donnent qu'une fille, Marie Andrée, née en 1896. Gabrielle, née à Montendre en 1894, deux ans après son mariage, est sans doute sa sœur. Le recensement le dit né à Périgueux et marié à Alice.",
+   "note": "Un arbre le dit né le 2 septembre 1861. Son acte de mariage et son acte de décès disent le 3. Son acte de naissance, à Périgueux, n'a pas été lu.",
    "sources": [
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
      "url": "https://gw.geneanet.org/edledogar?lang=fr&n=dubet&p=gregoire+dit+hippolyte"
+    },
+    {
+     "nom": "Naissance de Gabrielle Marguerite Marie Dubet, Montendre, Cote 2 E 251/13, vue 37, acte 33",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028723"
+    },
+    {
+     "nom": "Décès d'Hippolyte Grégoire Dubet, Montendre, Cote 2 E 251/17, vue 105, acte 18",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
     }
-   ]
+   ],
+   "metier": "Entrepreneur"
   },
   {
    "sosa": 19,
-   "preuve": "recoupe",
-   "bref": "Sans doute la mère de Gabrielle",
+   "preuve": "acte",
+   "bref": "Fille d'un marchand épicier",
    "prenoms": "Marie Alice",
    "nom": "Rullier",
    "naissance": "22 septembre 1868",
@@ -346,6 +383,22 @@
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
      "url": "https://gw.geneanet.org/edledogar?lang=fr&n=rullier&p=marie+alice"
+    },
+    {
+     "nom": "Naissance de Gabrielle Marguerite Marie Dubet, Montendre, Cote 2 E 251/13, vue 37, acte 33",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028723"
+    },
+    {
+     "nom": "Décès d'Hippolyte Grégoire Dubet, Montendre, Cote 2 E 251/17, vue 105, acte 18",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
+    },
+    {
+     "nom": "Naissance de Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 24, acte 11",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
     }
    ]
   },
@@ -553,6 +606,14 @@
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
      "url": "https://gw.geneanet.org/edledogar?lang=fr&n=dubet&p=gregoire+dit+hippolyte"
+    },
+    {
+     "nom": "Décès d'Hippolyte Grégoire Dubet, Montendre, Cote 2 E 251/17, vue 105, acte 18",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
     }
    ]
   },
@@ -568,12 +629,20 @@
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
      "url": "https://gw.geneanet.org/edledogar?lang=fr&n=dubet&p=gregoire+dit+hippolyte"
+    },
+    {
+     "nom": "Décès d'Hippolyte Grégoire Dubet, Montendre, Cote 2 E 251/17, vue 105, acte 18",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
     }
    ]
   },
   {
    "sosa": 38,
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Pierre Alexis",
    "nom": "Rullier",
@@ -583,13 +652,22 @@
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
      "url": "https://gw.geneanet.org/edledogar?lang=fr&n=rullier&p=marie+alice"
+    },
+    {
+     "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
+    },
+    {
+     "nom": "Naissance de Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 24, acte 11",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
     }
-   ]
+   ],
+   "metier": "Marchand épicier"
   },
   {
    "sosa": 39,
-   "preuve": "arbre",
-   "bref": "",
+   "preuve": "acte",
+   "bref": "Même nom de naissance que son mari",
    "prenoms": "Clémence Eugénie",
    "naissance": "1846",
    "deces": "1929",
@@ -597,9 +675,17 @@
     {
      "nom": "Arbre d’Edwin Ledogar (Geneanet)",
      "url": "https://gw.geneanet.org/edledogar?lang=fr&n=rullier&p=marie+alice"
+    },
+    {
+     "nom": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/11, vue 50, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
+    },
+    {
+     "nom": "Naissance de Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 24, acte 11",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
     }
    ],
-   "note": "Son nom de famille n’est pas connu."
+   "nom": "Rullier"
   },
   {
    "sosa": 40,
@@ -6003,12 +6089,7 @@
   {
    "sosa": 8,
    "titre": "Les parents de Paul Rallion",
-   "texte": "Henri Rallion et Gabrielle Dubet sont ses parents probables : ils se marient à Montendre en 1921 et Paul y naît en 1924. Aucun acte lu ne le dit encore. L'acte de naissance de Paul, à Montendre le 25 août 1924, trancherait. Toute la branche des Rallion en dépend."
-  },
-  {
-   "sosa": 18,
-   "titre": "Les parents de Gabrielle Dubet",
-   "texte": "Grégoire Dubet, dit Hippolyte, et Marie Alice Rullier se marient en 1892. Gabrielle naît à Montendre en 1894. L'acte de naissance ou l'acte de mariage de 1921 nommerait ses parents."
+   "texte": "Jean Albert Henri Rallion et Gabrielle Dubet sont ses parents probables. Ils se marient à Montendre le 1er juin 1921, il y est négociant en 1922, et Paul y naît en 1924. Aucun acte lu ne le dit encore. L'acte de naissance de Paul, à Montendre le 25 août 1924, trancherait : les registres en ligne s'arrêtent en 1922, il faut le demander à la mairie. Toute la branche des Rallion en dépend."
   },
   {
    "sosa": 4,
@@ -6133,7 +6214,50 @@
    -0.0003
   ]
  },
- "actes": [],
+ "actes": [
+  {
+   "date": "14 décembre 1894",
+   "titre": "Naissance de Gabrielle Marguerite Marie Dubet",
+   "commune": "Montendre",
+   "dit": "Elle est née à Montendre le 13 décembre 1894 à sept heures et quart du soir. Son père, Hippolyte Grégoire Dubet, est entrepreneur et a 33 ans. Sa mère, Marie Alice Rullier, a 26 ans. En marge : mariée à Montendre le 1er juin 1921 avec Jean Albert Henri Rallion. Témoins : Pierre Paul Guimaud, pharmacien, et Émile Faure, clerc de notaire. Cote 2 E 251/13, vue 37, acte 33.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028723"
+  },
+  {
+   "date": "1er juin 1921",
+   "titre": "Table des mariages de 1921 : Rallion et Dubet",
+   "commune": "Montendre",
+   "dit": "La table de l'année donne le mariage de Jean Albert Henri Rallion et de Gabrielle Marguerite Marie Dubet au 1er juin 1921, acte 8. L'acte lui-même n'est pas en ligne. Cote 5 E 265, vue 36.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039827"
+  },
+  {
+   "date": "Mai 1921",
+   "titre": "Publication du mariage de Jean Albert Henri Rallion et Gabrielle Dubet",
+   "commune": "Montendre",
+   "dit": "Le mariage est annoncé à la mairie. Jean Albert Henri Rallion, majeur, demeure à Bordeaux. Gabrielle Marguerite Marie Dubet demeure à Montendre. Cote 2 E 251/17, vue 174, publication 14.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+  },
+  {
+   "date": "23 mai 1922",
+   "titre": "Décès d'Hippolyte Grégoire Dubet",
+   "commune": "Montendre",
+   "dit": "Il est mort à Montendre le 22 mai 1922. Il était né à Périgueux le 3 septembre 1861, fils de Pierre et d'Anne Loubet, tous deux décédés, et époux de Marie Alice Rullier. Le décès est déclaré par son gendre, Jean Rallion, négociant de 32 ans à Montendre. Cote 2 E 251/17, vue 105, acte 18.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+  },
+  {
+   "date": "24 août 1892",
+   "titre": "Mariage d'Hippolyte Grégoire Dubet et Marie Alice Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Hippolyte, 30 ans, domicilié à Mirambeau, est né à Périgueux le 3 septembre 1861. Il est fils de Pierre Dubet, décédé, et d'Anne Loubet, 62 ans, présente. Marie Alice, 23 ans, est fille de Pierre Alexis Rullier, marchand épicier de 54 ans, et de Clémence Eugénie Rullier, 46 ans. Un contrat a été passé chez maître Morin, notaire à Mirambeau. Cote 2 E 441/11, vue 50, acte 2.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029621"
+  },
+  {
+   "date": "23 septembre 1868",
+   "titre": "Naissance de Marie Alice Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Elle est née le 22 septembre 1868. Son père, Pierre Alexis Rullier, est marchand épicier et a 30 ans. Sa mère est Clémence Eugénie Rullier. En marge : décédée à Saintes le 3 mai 1948. Cote 2 E 441/9, vue 24, acte 11.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+  }
+ ],
  "faits": [
   {
    "section": "Les Rallion et les Dubet",
