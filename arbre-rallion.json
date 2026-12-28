@@ -1,0 +1,206 @@
+{
+ "mis_a_jour": "2026-12-28",
+ "personnes": [
+  {
+   "sosa": 1,
+   "prenoms": "Paulo",
+   "nom": "Rallion",
+   "preuve": "famille",
+   "bref": "Point de départ de l'arbre"
+  },
+  {
+   "sosa": 2,
+   "prenoms": "Gilles",
+   "nom": "Rallion",
+   "preuve": "famille",
+   "bref": "Père de Paulo"
+  },
+  {
+   "sosa": 3,
+   "prenoms": "Claude",
+   "nom": "Pla",
+   "preuve": "famille",
+   "bref": "Mère de Paulo"
+  },
+  {
+   "sosa": 4,
+   "prenoms": "Paul Jules Hippolyte",
+   "nom": "Rallion",
+   "naissance": "25 août 1924",
+   "lieu_naissance": "Montendre, Charente-Maritime",
+   "deces": "4 octobre 2011",
+   "lieu_deces": "Nice, Alpes-Maritimes",
+   "preuve": "officiel",
+   "bref": "Né à Montendre, mort à Nice",
+   "note": "La famille donnait ses trois prénoms, sans date. Une seule personne porte ce nom et ces prénoms dans le fichier de l'INSEE.",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID), Nice, 4 octobre 2011, acte n° 3795",
+     "url": "https://deces.matchid.io/id/5QyHc7FYvKEC"
+    }
+   ]
+  },
+  {
+   "sosa": 5,
+   "prenoms": "Odette Marie",
+   "nom": "Panier",
+   "naissance": "1er septembre 1924",
+   "lieu_naissance": "La Grimaudière, Vienne",
+   "deces": "2 septembre 2025",
+   "lieu_deces": "Gattières, Alpes-Maritimes",
+   "preuve": "officiel",
+   "bref": "Morte à 101 ans",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID), Gattières, 2 septembre 2025, acte n° 48",
+     "url": "https://deces.matchid.io/id/6CCwGzPpDWQB"
+    }
+   ]
+  },
+  {
+   "sosa": 6,
+   "prenoms": "Paul",
+   "nom": "Pla",
+   "naissance": "8 avril 1924",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "deces": "1er mai 2016",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "preuve": "officiel",
+   "bref": "Né et mort à Duilhac",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID), Duilhac-sous-Peyrepertuse, 1er mai 2016, acte n° 2",
+     "url": "https://deces.matchid.io/id/tfNuXvb0AMG6"
+    }
+   ]
+  },
+  {
+   "sosa": 7,
+   "prenoms": "Estelle",
+   "nom": "Picard",
+   "naissance": "20 juillet 1925",
+   "lieu_naissance": "Padern, Aude",
+   "deces": "26 janvier 2016",
+   "lieu_deces": "Amélie-les-Bains-Palalda, Pyrénées-Orientales",
+   "preuve": "officiel",
+   "bref": "Née à Padern",
+   "note": "Le fichier de l'INSEE écrit son prénom « Stelle ».",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID), Amélie-les-Bains-Palalda, 26 janvier 2016, acte n° 9",
+     "url": "https://deces.matchid.io/id/nJoc9B44uGE2"
+    }
+   ]
+  },
+  {
+   "sosa": 10,
+   "prenoms": "Lucien René Alexis",
+   "nom": "Panier",
+   "naissance": "17 juillet 1893",
+   "lieu_naissance": "Marnes, Deux-Sèvres",
+   "deces": "19 mars 1974",
+   "lieu_deces": "La Grimaudière, Vienne",
+   "preuve": "officiel",
+   "bref": "Né à Marnes, mort à La Grimaudière",
+   "note": "Mêmes nom et trois prénoms que le père d'Odette, et mort dans la commune où elle est née.",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID), La Grimaudière, 19 mars 1974, acte n° 2",
+     "url": "https://deces.matchid.io/id/ls12dsw-R575"
+    }
+   ]
+  },
+  {
+   "sosa": 11,
+   "prenoms": "Gabrielle Marie",
+   "nom": "Guillot",
+   "preuve": "famille",
+   "bref": "Mère d'Odette"
+  },
+  {
+   "sosa": 14,
+   "prenoms": "Marcel Jean",
+   "nom": "Picard",
+   "preuve": "famille",
+   "bref": "Père d'Estelle"
+  },
+  {
+   "sosa": 15,
+   "prenoms": "Antoinette",
+   "nom": "Bertrand",
+   "naissance": "8 août 1900",
+   "lieu_naissance": "Padern, Aude",
+   "deces": "28 décembre 1985",
+   "lieu_deces": "Padern, Aude",
+   "preuve": "recoupe",
+   "bref": "Sans doute née et morte à Padern",
+   "note": "Son nom vient de la famille. Les dates sont celles de la seule Antoinette Bertrand née et morte à Padern dans le fichier de l'INSEE. L'âge et le village correspondent, mais aucun acte lu ne la relie encore à Estelle.",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID), Padern, 28 décembre 1985, acte n° 4",
+     "url": "https://deces.matchid.io/id/cQTdL9oXZFBn"
+    }
+   ]
+  }
+ ],
+ "pistes": [
+  {
+   "sosa": 4,
+   "titre": "Les parents de Paul Rallion",
+   "texte": "Paul naît à Montendre le 25 août 1924. Ses parents ne sont pas connus. Deux autres Rallion naissent à Montendre : Jeannine Marie Madeleine en 1922 et Monique Bernadette en 1936, peut-être ses sœurs. Son acte de naissance donnerait ses parents."
+  },
+  {
+   "sosa": 6,
+   "titre": "Les parents de Paul Pla",
+   "texte": "Paul naît à Duilhac le 8 avril 1924. Son acte de naissance donnerait ses parents. Le nom Pla est fréquent au village : l'INSEE y compte au moins dix autres Pla nés entre 1895 et 1939."
+  },
+  {
+   "sosa": 11,
+   "titre": "Gabrielle Marie Guillot",
+   "texte": "Elle n'apparaît pas dans le fichier de l'INSEE à La Grimaudière. Elle est peut-être morte avant 1970, début du fichier. Son mariage avec Lucien Panier donnerait sa naissance et ses parents."
+  },
+  {
+   "sosa": 14,
+   "titre": "Marcel Jean Picard",
+   "texte": "Il n'apparaît pas dans le fichier de l'INSEE à Padern. Il est peut-être mort avant 1970, ou ailleurs. Son mariage avec Antoinette Bertrand donnerait sa naissance et ses parents."
+  }
+ ],
+ "parcours": [],
+ "lieux": {
+  "Montendre": [
+   45.2844,
+   -0.4117
+  ],
+  "Nice": [
+   43.7102,
+   7.262
+  ],
+  "La Grimaudière": [
+   46.7667,
+   0.0333
+  ],
+  "Gattières": [
+   43.76,
+   7.1756
+  ],
+  "Duilhac-sous-Peyrepertuse": [
+   42.8617,
+   2.5661
+  ],
+  "Padern": [
+   42.8689,
+   2.6594
+  ],
+  "Amélie-les-Bains-Palalda": [
+   42.4758,
+   2.6722
+  ],
+  "Marnes": [
+   46.8506,
+   -0.0108
+  ]
+ },
+ "actes": [],
+ "faits": [],
+ "journaux": []
+}

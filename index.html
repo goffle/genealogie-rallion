@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Généalogie</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<style>
+:root { --bg: #ffffff; --ink: #0f1419; --muted: #536471; --line: #dfe5e8; --trait: #b3bfc5; --hover: #f7f9f9; --c: #8a5a2b; --soft: #faf3ea; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15181c; --ink: #e7e9ea; --muted: #8b98a5; --line: #2f3336; --trait: #566069; --hover: #1d2125; --c: #d9a066; --soft: #2a231b; color-scheme: dark; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1800px; margin: 0 auto; padding: 24px 16px 48px; display: grid; gap: 18px; }
+main > * { min-width: 0; }
+header { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+header a { color: var(--muted); text-decoration: none; }
+h1 { margin: 0; font-size: 1.6rem; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: left; }
+:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+.rail { position: fixed; z-index: 10; left: 12px; top: 12px; bottom: 12px; width: 76px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 0; background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.03); }
+.rail button { position: relative; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 14px; color: var(--muted); }
+.rail button:hover { background: var(--hover); color: var(--ink); }
+.rail button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.rail svg { width: 22px; height: 22px; }
+.rail .tip { display: none; position: absolute; left: calc(100% + 12px); top: 50%; transform: translateY(-50%); white-space: nowrap; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 500; padding: 6px 10px; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,.15); pointer-events: none; }
+.rail button:hover .tip { display: block; }
+main { padding-left: 104px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; }
+.tabs button { padding: 6px 14px; border-radius: 999px; color: var(--muted); }
+.tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.arbre { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 24px; align-items: start; }
+.cadre { position: relative; min-width: 0; }
+.vue { height: calc(100vh - 130px); min-height: 420px; overflow: auto; display: grid; align-content: safe center; border: 1px solid var(--line); border-radius: 14px; cursor: grab; }
+.vue.tire { cursor: grabbing; user-select: none; }
+.toile { position: relative; margin: 0 auto; }
+.toile svg { position: absolute; inset: 0; fill: none; stroke: var(--trait); stroke-width: 1.5; }
+.toile path.lignee { stroke: var(--c); stroke-width: 3; }
+.plus { position: absolute; width: 154px; height: 24px; font-size: 12.5px; text-align: center; color: var(--c); }
+.plus:hover { text-decoration: underline; }
+.zoom { position: absolute; right: 14px; top: 14px; display: flex; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.zoom button { padding: 6px 14px; }
+.zoom button:hover { background: var(--hover); }
+.carte { position: absolute; display: grid; align-content: center; width: 154px; height: 82px; padding: 5px 4px; line-height: 1.3; text-align: center; background: var(--bg); border: 1px solid var(--trait); border-radius: 10px; }
+.carte:hover { background: var(--hover); }
+.carte.lignee { background: var(--soft); border-color: var(--c); }
+.carte[aria-pressed="true"] { background: var(--c); color: var(--bg); }
+.carte b, .carte span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.carte b { font-size: 13px; }
+.carte i { font-size: 12px; font-style: normal; line-height: 1.25; margin-top: 3px; }
+.carte i:empty { display: none; }
+.carte span:empty { display: none; }
+.carte b:has(+ span:empty) { white-space: normal; }
+.carte span { font-size: 12.5px; color: var(--muted); }
+.carte[aria-pressed="true"] span { color: inherit; }
+.fiche { border: 1px solid var(--line); border-radius: 14px; padding: 18px; position: sticky; top: 16px; display: grid; gap: 12px; }
+.fiche h2 { margin: 0; font-size: 1.2rem; line-height: 1.3; }
+.fiche p { margin: 0; }
+.recit { color: var(--muted); }
+.lien { color: var(--muted); font-size: 13px; }
+dl { margin: 0; display: grid; gap: 8px; }
+dt { font-size: 12.5px; color: var(--muted); }
+dd { margin: 0; }
+dd button, dd a { color: var(--c); padding: 0; }
+.preuve { font-size: 13px; padding: 8px 10px; border-radius: 8px; background: var(--soft); }
+.outils { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+input { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; width: min(340px, 100%); }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 12.5px; color: var(--muted); font-weight: 500; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td button { padding: 0; font-weight: 600; }
+td button:hover { color: var(--c); }
+.carte-geo { height: calc(100vh - 130px); min-height: 420px; border: 1px solid var(--line); border-radius: 14px; z-index: 0; }
+.leaflet-popup-content button { display: block; padding: 2px 0; color: #8a5a2b; }
+.parcours { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.parcours .carte-geo { position: sticky; top: 16px; }
+
+.parcours h2 { margin: 0; font-size: 1.4rem; }
+.parcours h3 { margin: 0; font-size: 1.05rem; }
+.parcours p { margin: 4px 0; max-width: 65ch; }
+.parcours ol { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 22px; }
+.parcours li { border-left: 3px solid var(--c); padding-left: 16px; }
+.parcours a { color: var(--c); font-size: 13.5px; }
+.actes { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
+.actes h2 { margin: 0; font-size: 1.05rem; }
+.actes p { margin: 2px 0; max-width: 72ch; }
+.actes img { display: block; width: 100%; margin-top: 10px; border: 1px solid var(--trait); background: #fff; }
+.pistes { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; max-width: 72ch; }
+.pistes h2 { margin: 0; font-size: 1.05rem; }
+.pistes p { margin: 2px 0; }
+.pistes button { color: var(--c); padding: 0; }
+.faits { max-width: 68ch; display: grid; gap: 48px; }
+.faits section { display: grid; gap: 24px; }
+.faits h2 { margin: 0; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 1.5rem; }
+.faits h3 { margin: 0; font-size: 1.1rem; }
+.faits p { margin: 4px 0; }
+.journaux img { display: block; max-width: 100%; margin: 10px 0; border: 1px solid var(--line); background: #fff; }
+.faits button { color: var(--c); padding: 0; }
+@media (max-width: 760px) {
+  .rail { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 62px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
+  .rail .tip { display: none !important; }
+  main { padding-left: 10px; padding-right: 10px; padding-bottom: 94px; }
+}
+@media (max-width: 900px) { .arbre { grid-template-columns: minmax(0, 1fr); } .vue { height: 55vh; min-height: 0; } .fiche { position: static; } .parcours { grid-template-columns: minmax(0, 1fr); } .parcours .carte-geo, .carte-geo { position: static; height: 45vh; min-height: 0; } }
+@media (max-width: 640px) {
+  main { padding: 14px 10px 94px; gap: 12px; }
+  h1 { font-size: 1.25rem; }
+  header { gap: 10px; }
+  .vue { height: 62vh; align-content: safe center; }
+  .zoom { right: 10px; top: 10px; }
+  .zoom button { padding: 10px 16px; }
+  .fiche { padding: 14px; }
+  .outils { gap: 8px; }
+  input { width: 100%; }
+  table { display: block; }
+  thead { display: none; }
+  tbody, tr, td { display: block; }
+  tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  td { border: 0; padding: 1px 0; }
+  td:first-child { font-size: 1.02rem; }
+  .actes img { border: 0; }
+}
+</style>
+</head>
+<body>
+<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre" title="Arbre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-5M6 16h12M6 16v-3M18 16v-3M3 8h6M15 8h6M3 8V5M9 8V5M15 8V5M21 8V5M6 13V8M18 13V8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Arbre</span></button><button data-vue="personnes" aria-label="Personnes" title="Personnes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Personnes</span></button><button data-vue="lieux" aria-label="Carte" title="Carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Carte</span></button><button data-vue="parcours" aria-label="Soldats" title="Soldats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Soldats</span></button><button data-vue="actes" aria-label="Actes" title="Actes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7V3Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 3v4h4M10 12h6M10 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Actes</span></button><button data-vue="faits" aria-label="Faits" title="Faits"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.5 15c-1.6-1.1-2.5-2.9-2.5-5a6 6 0 1 1 12 0c0 2.1-.9 3.9-2.5 5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Faits</span></button><button data-vue="journaux" aria-label="Journaux" title="Journaux"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5ZM17 9h3v8a2 2 0 0 1-2 2h-1M7 9h7M7 12.5h7M7 16h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Journaux</span></button><button data-vue="pistes" aria-label="À trouver" title="À trouver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">À trouver</span></button></nav>
+<main>
+  <header><h1 id="titre">Généalogie</h1>
+    
+  </header>
+  <p id="erreur" hidden>L'arbre n'a pas pu être chargé. Recharge la page.</p>
+  <section id="v-arbre" class="arbre">
+    <div class="cadre">
+      <div class="vue" id="vue"><div class="toile" id="toile"></div></div>
+      <div class="zoom"><button data-zoom="0.8" aria-label="Réduire">−</button><button data-zoom="1.25" aria-label="Agrandir">+</button><button data-zoom="toi" id="racine">Toi</button><button data-zoom="tout">Tout voir</button></div>
+    </div>
+    <aside class="fiche" id="fiche" aria-live="polite"></aside>
+  </section>
+  <section id="v-personnes" hidden>
+    <div class="outils"><input id="q" type="search" placeholder="Un nom, un lieu, une année" aria-label="Chercher une personne"><span class="lien" id="compte"></span></div>
+    <div class="scroll"><table><thead><tr><th>Personne</th><th>Lien</th><th>Naissance</th><th>Décès</th></tr></thead><tbody id="lignes"></tbody></table></div>
+  </section>
+  <section id="v-lieux" hidden><div class="carte-geo" id="carte-lieux"></div></section>
+  <section id="v-parcours" class="parcours" hidden><div><nav class="tabs" id="soldats" aria-label="Soldats"></nav><article id="recit"></article></div><div class="carte-geo" id="carte-parcours"></div></section>
+  <section id="v-actes" hidden><ul class="actes" id="actes"></ul></section>
+  <section id="v-faits" hidden><div class="faits" id="faits"></div></section>
+  <section id="v-journaux" hidden><div class="faits journaux" id="journaux"></div></section>
+  <section id="v-pistes" hidden><ul class="pistes" id="pistes"></ul></section>
+</main>
+<script>
+const PREUVES = {
+  acte: "Lu dans un acte, un recensement ou une fiche militaire, aux archives départementales.",
+  famille: "Confirmé par toi et par les avis de décès de la famille.",
+  officiel: "Dates tirées du fichier des décès de l'INSEE.",
+  recoupe: "Rapprochement probable, pas encore prouvé par un acte.",
+  arbre: "Vient d'un arbre publié par un amateur. L'acte n'a pas été vérifié.",
+};
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const gens = new Map();
+const LARGEUR = 154, HAUTEUR = 82, PAS_X = 164, PAS_Y = 136, MARGE = 30;
+const ouverts = new Set();
+let choisi = 1;
+let zoom = 1;
+let lieux, parcours, carteLieux, carteParcours;
+const fichier = new URLSearchParams(location.search).get("arbre") || "rallion";
+const [ta, Ton, Ta] = fichier ? ["sa", "Son", "Sa"] : ["ta", "Ton", "Ta"];
+
+const generation = (n) => Math.floor(Math.log2(n));
+const nomComplet = (p) => [p.prenoms, p.nom].filter(Boolean).join(" ");
+const nomCourt = (p) => [p.prenoms?.split(" ")[0], p.nom].filter(Boolean).join(" ");
+const annee = (d) => (d ? d.replace(/^.*?((?:vers |avant |après )?)(?:.*\s)?(\d{4})$/, "$1$2") : "");
+const annees = (p) => {
+  if (generation(p.sosa) < 2) return annee(p.naissance);
+  return p.naissance || p.deces ? `${annee(p.naissance) || "?"} – ${annee(p.deces) || "?"}` : "dates inconnues";
+};
+const evenement = (date, lieu) => [date, lieu].filter(Boolean).join(", ");
+function lien(n) {
+  const g = generation(n);
+  if (g === 0) return $("racine").textContent;
+  const femme = n % 2 === 1;
+  const cote = n >> (g - 1) === 2 ? "côté père" : "côté mère";
+  if (g === 1) return femme ? `${Ta} mère` : `${Ton} père`;
+  if (g === 2) return `${femme ? `${Ta} grand-mère` : `${Ton} grand-père`}, ${cote}`;
+  const arriere = g === 3 ? "arrière-" : `arrière (×${g - 2}) `;
+  return `${femme ? `${arriere}grand-mère` : `${arriere}grand-père`}, ${cote}`.replace(/^a/, "A");
+}
+const dansLaLignee = (n) => {
+  const ecart = generation(choisi) - generation(n);
+  return ecart >= 0 ? choisi >> ecart === n : n >> -ecart === choisi;
+};
+const ancetres = (n) => [2 * n, 2 * n + 1].filter((k) => gens.has(k)).reduce((total, k) => total + 1 + ancetres(k), 0);
+function ouvrir(n, generations) {
+  if (!generations || !gens.has(n)) return;
+  ouverts.add(n);
+  ouvrir(2 * n, generations - 1);
+  ouvrir(2 * n + 1, generations - 1);
+}
+function placer(n) {
+  const parents = [2 * n, 2 * n + 1].filter((k) => ouverts.has(n) && gens.has(k)).map(placer);
+  if (!parents.length) return { x: new Map([[n, 0]]), bords: [[0, 0]] };
+  const [a, b] = parents;
+  if (b) {
+    const ecart = Math.max(...a.bords.slice(0, b.bords.length).map(([, droite], i) => droite - b.bords[i][0])) + 1;
+    for (const [k, x] of b.x) a.x.set(k, x + ecart);
+    b.bords.forEach(([gauche, droite], i) => { a.bords[i] = [a.bords[i]?.[0] ?? gauche + ecart, droite + ecart]; });
+  }
+  const [gauche, droite] = a.bords[0];
+  const milieu = (gauche + droite) / 2;
+  a.x.set(n, milieu);
+  return { x: a.x, bords: [[milieu, milieu], ...a.bords] };
+}
+function planter() {
+  const { x, bords } = placer(1);
+  const gauche = Math.min(...bords.map((b) => b[0]));
+  const largeur = (Math.max(...bords.map((b) => b[1])) - gauche) * PAS_X + LARGEUR + 2 * MARGE;
+  const hauteur = (bords.length - 1) * PAS_Y + HAUTEUR + 2 * MARGE;
+  const centre = (n) => (x.get(n) - gauche) * PAS_X + MARGE + LARGEUR / 2;
+  const haut = (n) => (bords.length - 1 - generation(n)) * PAS_Y + MARGE;
+  const traits = [...x.keys()].filter((n) => n > 1).map((n) => {
+    const coude = haut(n) + HAUTEUR + (PAS_Y - HAUTEUR) / 2;
+    return `<path data-trait="${n}" d="M${centre(n)} ${haut(n) + HAUTEUR}V${coude}H${centre(n >> 1)}V${haut(n >> 1)}"/>`;
+  });
+  const cartes = [...x.keys()].sort((a, b) => a - b).map((n) => {
+    const p = gens.get(n);
+    return `<button class="carte" data-voir="${n}" title="${esc(nomComplet(p))}" style="left:${centre(n) - LARGEUR / 2}px;top:${haut(n)}px"><b>${esc(nomCourt(p))}</b><span>${esc(annees(p))}</span><i>${esc(p.bref)}</i></button>`;
+  });
+  const plus = [...x.keys()].filter((n) => !ouverts.has(n) && ancetres(n)).map((n) => `<button class="plus" data-ouvre="${n}" aria-label="Voir les ancêtres ${esc(`de ${nomComplet(gens.get(n))}`)}" style="left:${centre(n) - LARGEUR / 2}px;top:${haut(n) - 25}px">▲ ${ancetres(n)} ancêtre${ancetres(n) > 1 ? "s" : ""}</button>`);
+  $("toile").style.width = `${largeur}px`;
+  $("toile").style.height = `${hauteur}px`;
+  $("toile").innerHTML = `<svg width="${largeur}" height="${hauteur}" aria-hidden="true">${traits.join("")}</svg>${cartes.join("")}${plus.join("")}`;
+}
+function zoomer(z) {
+  const v = $("vue");
+  const cx = (v.scrollLeft + v.clientWidth / 2) / zoom;
+  const cy = (v.scrollTop + v.clientHeight / 2) / zoom;
+  zoom = Math.min(1.5, Math.max(0.1, z));
+  $("toile").style.zoom = zoom;
+  v.scrollTo(cx * zoom - v.clientWidth / 2, cy * zoom - v.clientHeight / 2);
+}
+function centrer(n) {
+  const v = $("vue").getBoundingClientRect();
+  const c = document.querySelector(`[data-voir="${n}"]`).getBoundingClientRect();
+  $("vue").scrollBy(c.left + c.width / 2 - v.left - v.width / 2, c.top + c.height / 2 - v.top - v.height / 2);
+}
+function cadrer(min) {
+  const v = $("vue");
+  const t = $("toile");
+  zoomer(Math.max(min, Math.min(1, v.clientWidth / parseFloat(t.style.width), v.clientHeight / parseFloat(t.style.height))));
+}
+function depart() {
+  ouverts.clear();
+  ouvrir(1, 3);
+  choisi = 1;
+  planter();
+  dessiner();
+  cadrer(0.6);
+  centrer(1);
+}
+function toutVoir() {
+  ouvrir(1, generation(Math.max(...gens.keys())));
+  planter();
+  dessiner();
+  cadrer(0.1);
+}
+
+function dessiner() {
+  for (const c of document.querySelectorAll("[data-voir]")) {
+    const n = Number(c.dataset.voir);
+    c.classList.toggle("lignee", dansLaLignee(n));
+    c.setAttribute("aria-pressed", n === choisi);
+  }
+  for (const t of document.querySelectorAll("[data-trait]")) t.classList.toggle("lignee", choisi > 1 && dansLaLignee(Number(t.dataset.trait)));
+  const p = gens.get(choisi);
+  const proche = (n) => gens.has(n) && `<button data-aller="${n}">${esc(nomComplet(gens.get(n)))}</button>`;
+  const lignes = [
+    ["Naissance", esc(evenement(p.naissance, p.lieu_naissance))],
+    ["Décès", esc(evenement(p.deces, p.lieu_deces))],
+    ["Mariage", esc(p.mariage || gens.get(choisi ^ 1)?.mariage)],
+    ["Conjoint", choisi > 1 && proche(choisi ^ 1)],
+    ["Père", proche(2 * choisi)],
+    ["Mère", proche(2 * choisi + 1)],
+    [`Enfant dans ${ta} lignée`, choisi > 1 && proche(choisi >> 1)],
+    ["Frères et sœurs", esc(p.fratrie)],
+    ["Métier", esc(p.metier)],
+    ["À savoir", esc(p.note)],
+    ["Son histoire", parcours.filter((x) => x.sosa === choisi).map((x) => `<button data-parcours="${x.sosa}">${esc(x.titre)}</button>`).join("")],
+    ["Sources", liens(p.sources || [])],
+  ].filter(([, v]) => v);
+  $("fiche").innerHTML = `<div><p class="lien">${lien(choisi)}</p><h2>${esc(nomComplet(p))}</h2>${p.bref ? `<p>${esc(p.bref)}</p>` : ""}${p.description ? `<p class="recit">${esc(p.description)}</p>` : ""}</div><dl>${lignes.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><p class="preuve">${PREUVES[p.preuve]}</p>`;
+}
+
+function lister() {
+  const q = $("q").value.trim().toLowerCase();
+  const xs = [...gens.values()].filter((p) => [nomComplet(p), p.naissance, p.lieu_naissance, p.deces, p.lieu_deces, p.metier].join(" ").toLowerCase().includes(q));
+  $("compte").textContent = `${xs.length} personne${xs.length > 1 ? "s" : ""}`;
+  $("lignes").innerHTML = xs.map((p) => `<tr><td><button data-aller="${p.sosa}">${esc(nomComplet(p))}</button></td><td>${lien(p.sosa)}</td><td>${esc(evenement(p.naissance, p.lieu_naissance))}</td><td>${esc(evenement(p.deces, p.lieu_deces))}</td></tr>`).join("");
+}
+
+function fond(id, points) {
+  const carte = L.map(id, { zoomSnap: 0.25 });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© OpenStreetMap" }).addTo(carte);
+  carte.fitBounds(points, { padding: [40, 40] });
+  return carte;
+}
+const rond = (point, rayon) => L.circleMarker(point, { radius: rayon, color: "#8a5a2b", weight: 2, fillColor: "#8a5a2b", fillOpacity: 0.55 });
+const commune = (lieu) => lieu?.split(",")[0];
+function situer() {
+  const parLieu = Object.entries(lieux).map(([nom, point]) => ({ nom, point, xs: [...gens.values()].filter((p) => [p.lieu_naissance, p.lieu_deces].some((l) => commune(l) === nom)) })).filter((l) => l.xs.length);
+  carteLieux = fond("carte-lieux", parLieu.filter((l) => l.nom !== "Paris 14e").map((l) => l.point));
+  for (const l of parLieu) {
+    const liste = document.createElement("div");
+    liste.innerHTML = `<b>${esc(l.nom)}</b>${l.xs.map((p) => `<button data-aller="${p.sosa}">${esc(nomComplet(p))}</button>`).join("")}`;
+    liste.addEventListener("click", cliquer);
+    rond(l.point, 6 + 3 * Math.sqrt(l.xs.length)).addTo(carteLieux)
+      .bindTooltip(`${esc(l.nom)} · ${l.xs.length}`, { permanent: l.xs.length > 3, direction: "top" })
+      .bindPopup(liste, { maxHeight: 260 });
+  }
+}
+const liens = (sources) => sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a>`).join("<br>");
+function raconter(sosa) {
+  montrer("parcours");
+  const histoire = parcours.find((x) => x.sosa === sosa);
+  $("soldats").innerHTML = parcours.map((x) => `<button data-parcours="${x.sosa}" aria-pressed="${x === histoire}">${esc(nomCourt(gens.get(x.sosa)))}</button>`).join("");
+  $("recit").innerHTML = `<h2>${esc(histoire.titre)}</h2><p>${esc(histoire.intro)}</p><ol>${histoire.etapes.map((e) => `<li><p class="lien">${esc(e.date)}</p><h3>${esc(e.lieu)}</h3><p>${esc(e.texte)}</p>${liens(e.sources)}</li>`).join("")}</ol>`;
+  const etapes = histoire.etapes.filter((e) => e.point);
+  carteParcours?.remove();
+  carteParcours = fond("carte-parcours", etapes.map((e) => e.point));
+  L.polyline(etapes.map((e) => e.point), { color: "#8a5a2b", weight: 3, dashArray: "6 6" }).addTo(carteParcours);
+  for (const point of new Set(etapes.map((e) => String(e.point)))) {
+    const ici = etapes.filter((e) => String(e.point) === point);
+    rond(ici[0].point, 8).addTo(carteParcours).bindTooltip(`<b>${esc(ici[0].lieu.split(",")[0])}</b><br>${ici.map((e) => esc(e.date)).join("<br>")}`);
+  }
+}
+function montrer(vue) {
+  for (const b of document.querySelectorAll(".rail [data-vue]")) {
+    b.setAttribute("aria-pressed", b.dataset.vue === vue);
+    $(`v-${b.dataset.vue}`).hidden = b.dataset.vue !== vue;
+  }
+  if (vue === "lieux" && !carteLieux) situer();
+}
+
+function aller(n) {
+  choisi = n;
+  montrer("arbre");
+  for (let k = n >> 1; k; k >>= 1) ouverts.add(k);
+  planter();
+  dessiner();
+  zoomer(Math.max(zoom, 0.8));
+  centrer(n);
+}
+
+function cliquer(e) {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.vue === "parcours") raconter(parcours[0].sosa);
+  else if (b.dataset.vue) montrer(b.dataset.vue);
+  if (b.dataset.voir) { choisi = Number(b.dataset.voir); dessiner(); if (window.matchMedia("(max-width: 900px)").matches) $("fiche").scrollIntoView({ behavior: "smooth", block: "nearest" }); }
+  if (b.dataset.zoom === "tout") toutVoir();
+  else if (b.dataset.zoom === "toi") depart();
+  else if (b.dataset.zoom) zoomer(zoom * Number(b.dataset.zoom));
+  if (b.dataset.ouvre) {
+    ouvrir(Number(b.dataset.ouvre), 3);
+    planter();
+    dessiner();
+    centrer(Number(b.dataset.ouvre));
+  }
+  if (b.dataset.parcours) raconter(Number(b.dataset.parcours));
+  if (b.dataset.aller) aller(Number(b.dataset.aller));
+}
+document.addEventListener("click", cliquer);
+$("vue").addEventListener("pointerdown", (e) => {
+  if (e.pointerType !== "mouse" || e.button) return;
+  const v = $("vue");
+  const depart = { x: e.clientX + v.scrollLeft, y: e.clientY + v.scrollTop };
+  const bouger = (m) => {
+    if (Math.hypot(m.clientX - e.clientX, m.clientY - e.clientY) > 5) v.classList.add("tire");
+    if (v.classList.contains("tire")) v.scrollTo(depart.x - m.clientX, depart.y - m.clientY);
+  };
+  window.addEventListener("pointermove", bouger);
+  window.addEventListener("pointerup", () => {
+    window.removeEventListener("pointermove", bouger);
+    setTimeout(() => v.classList.remove("tire"));
+  }, { once: true });
+});
+$("vue").addEventListener("click", (e) => { if ($("vue").classList.contains("tire")) e.stopPropagation(); }, true);
+$("q").addEventListener("input", lister);
+
+fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
+  for (const p of data.personnes) gens.set(p.sosa, p);
+  ({ lieux, parcours } = data);
+  if (fichier) {
+    document.title = `Généalogie de ${nomComplet(gens.get(1))}`;
+    $("titre").textContent = document.title;
+    $("racine").textContent = gens.get(1).prenoms;
+    PREUVES.famille = "Confirmé par la famille.";
+  }
+  document.querySelector('[data-vue="lieux"]').hidden = !Object.keys(lieux).length;
+  document.querySelector('[data-vue="parcours"]').hidden = !parcours.length;
+  const actes = data.actes || [];
+  document.querySelector('[data-vue="actes"]').hidden = !actes.length;
+  $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives</a></p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()">` : ""}</li>`).join("");
+  const faits = data.faits || [];
+  document.querySelector('[data-vue="faits"]').hidden = !faits.length;
+  $("faits").innerHTML = faits.map((s) => `<section><h2>${esc(s.section)}</h2>${s.faits.map((f) => `<div><h3>${esc(f.titre)}</h3><p>${esc(f.texte)}</p><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button> <span class="lien">${lien(f.sosa)}</span></div>`).join("")}</section>`).join("");
+  const journaux = data.journaux || [];
+  $("journaux").innerHTML = !journaux.length ? "<p>Aucun article trouvé pour l’instant.</p>" : journaux.map((s) => `<section><h2>${esc(s.section)}</h2>${s.articles.map((a) => `<div><p class="lien">${esc(a.date)} · ${esc(a.journal)}</p><h3>${esc(a.titre)}</h3><p>${esc(a.texte)}</p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy">` : ""}<p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Lire la page</a></p><button data-aller="${a.sosa}">${esc(nomComplet(gens.get(a.sosa)))}</button> <span class="lien">${lien(a.sosa)}</span></div>`).join("")}</section>`).join("");
+  $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
+  lister();
+  montrer("arbre");
+  depart();
+}).catch(() => { $("erreur").hidden = false; });
+</script>
+</body>
+</html>
