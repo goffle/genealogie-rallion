@@ -126,6 +126,10 @@
     {
      "nom": "Décès d'Hippolyte Grégoire Dubet, Montendre, Cote 2 E 251/17, vue 105, acte 18",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Grand Mémorial, registre matricule de Jean Albert Henri Rallion, classe 1909, Libourne, cote 1 R 1425, n° 964",
+     "url": "https://donnees.culture.gouv.fr/?nom=Rallion&prenoms=Jean+Albert&op=Rechercher"
     }
    ]
   },
@@ -183,6 +187,10 @@
     {
      "nom": "Arbre de Thierry Chestier (Geneanet)",
      "url": "https://gw.geneanet.org/thierrychestier?lang=fr&n=panier&p=lucien+rene+alexis"
+    },
+    {
+     "nom": "Grand Mémorial, registre matricule de Lucien René Alexis Panier, classe 1913, Niort",
+     "url": "https://donnees.culture.gouv.fr/?nom=Panier&prenoms=Lucien+Ren%C3%A9&op=Rechercher"
     }
    ],
    "metier": "Gardien de prison",
@@ -224,12 +232,25 @@
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=paul"
+    },
+    {
+     "nom": "Grand Mémorial, registre matricule de François Sadi Félix Pla, classe 1915, Narbonne, cote RW638, n° 789",
+     "url": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Fran%C3%A7ois+Sadi&op=Rechercher"
+    },
+    {
+     "nom": "Grand Mémorial, Léopold Jean Germain Pla, mort le 11 octobre 1918",
+     "url": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=L%C3%A9opold&op=Rechercher"
+    },
+    {
+     "nom": "Grand Mémorial, Jean Joseph Adolphe Pla, mort le 29 août 1914",
+     "url": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Adolphe&op=Rechercher"
     }
    ],
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
    "lieu_deces": "Perpignan, Pyrénées-Orientales",
    "fratrie": "Jean Joseph Emmanuel (1883), Léopold (1888-1918), Adolphe (1891-1914)",
-   "note": "Deux arbres en font le père de Paul. L'un le dit mort en novembre 1971, l'INSEE en septembre."
+   "note": "Deux arbres en font le père de Paul. L'un le dit mort en novembre 1971, l'INSEE en septembre.",
+   "metier": "Conducteur d'automobile"
   },
   {
    "sosa": 13,
@@ -273,8 +294,13 @@
     {
      "nom": "Naissance de Marcel Jean Picard, Padern (relevé Geneanet, réservé aux abonnés)",
      "url": "https://www.geneanet.org/cercles/view/colgnecac11n/1977773"
+    },
+    {
+     "nom": "Grand Mémorial, registre matricule de Marcel Jean Picard, classe 1914, Narbonne, cote RW629, n° 559",
+     "url": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 15,
@@ -521,9 +547,14 @@
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=joseph"
+    },
+    {
+     "nom": "Grand Mémorial, registre matricule de Joseph Picard, classe 1888, Narbonne, cote RW366_1, n° 188",
+     "url": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher"
     }
    ],
-   "lieu_naissance": "Padern, Aude"
+   "lieu_naissance": "Padern, Aude",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 29,
@@ -6552,6 +6583,11 @@
    "sosa": 36,
    "titre": "Les Dubet de Dordogne",
    "texte": "Pierre Dubet est né vers 1822 à Antonne, près de Périgueux, et Anne Loubet à Périgueux le 30 juillet 1830. Ces deux naissances et leur mariage sont à lire aux archives de la Dordogne, qui demandent d'accepter une licence."
+  },
+  {
+   "sosa": 8,
+   "titre": "La guerre des quatre arrière-grands-pères",
+   "texte": "Les fiches militaires de Jean Rallion, Lucien Panier, François Sadi Pla et Marcel Picard existent et sont numérisées. Leurs cotes sont dans les sources de chacun. Elles donneraient leur taille, leurs régiments, leurs blessures et leurs adresses."
   }
  ],
  "parcours": [],
@@ -6851,6 +6887,11 @@
      "sosa": 36,
      "titre": "Du cimentier à l'entrepreneur",
      "texte": "Pierre Dubet est cimentier à Mirambeau à sa mort, en 1884. Son fils Hippolyte est entrepreneur de travaux publics à Montendre en 1918."
+    },
+    {
+     "sosa": 8,
+     "titre": "Jean Rallion est de la classe 1909",
+     "texte": "Né à La Tour-Blanche, il est recensé à Libourne, en Gironde. Son registre matricule porte la cote 1 R 1425, n° 964 (Grand Mémorial). La fiche, qui dirait sa guerre, n'a pas encore été lue."
     }
    ]
   },
@@ -6866,6 +6907,11 @@
      "sosa": 10,
      "titre": "Lucien Panier est gardien de prison",
      "texte": "C'est ce que dit l'arbre de Thierry Chestier. Son père Gustave est meunier, domestique puis cultivateur à Marnes."
+    },
+    {
+     "sosa": 10,
+     "titre": "Lucien Panier est de la classe 1913",
+     "texte": "Il a vingt et un ans en août 1914. Il est recensé à Niort et habite Marnes (Grand Mémorial). Sa fiche n'a pas encore été lue."
     }
    ]
   },
@@ -6875,12 +6921,17 @@
     {
      "sosa": 12,
      "titre": "Deux frères morts à la guerre",
-     "texte": "François Sadi Pla perd deux frères. Adolphe, caporal au 142e régiment d'infanterie, meurt à Gerbéviller le 29 août 1914, à vingt-deux ans. Léopold, du 167e régiment, meurt de ses blessures à Haringhe, en Belgique, le 11 octobre 1918, un mois avant l'armistice (arbre de pinkie11)."
+     "texte": "François Sadi Pla perd deux frères. Adolphe, né le 21 décembre 1891, meurt à Gerbéviller le 29 août 1914, à vingt-deux ans. Léopold, cultivateur, né le 12 janvier 1888, meurt à Haringhe, en Belgique, le 11 octobre 1918, un mois avant l'armistice. La base des Morts pour la France donne ces dates et ces lieux (Grand Mémorial). Un arbre ajoute les régiments : le 142e d'infanterie pour Adolphe, le 167e pour Léopold (arbre de pinkie11)."
     },
     {
      "sosa": 6,
      "titre": "Paul Pla naît et meurt dans le même village",
      "texte": "Il naît à Duilhac en 1924 et y meurt en 2016. Des Pla vivent au village depuis le XVIIe siècle au moins."
+    },
+    {
+     "sosa": 12,
+     "titre": "Conducteur d'automobile en 1915",
+     "texte": "François Sadi Pla est de la classe 1915. Son registre matricule le dit conducteur d'automobile à Duilhac et sachant lire (Grand Mémorial, cote RW638, n° 789)."
     }
    ]
   },
@@ -6891,6 +6942,11 @@
      "sosa": 112,
      "titre": "Une Pla chez les Picard, un siècle plus tôt",
      "texte": "Paul Picard, né en 1798, a pour femme Cécile Pla, née en 1799. Leur descendante Estelle Picard épouse à son tour un Pla. Aucun lien entre les deux familles Pla n'est établi."
+    },
+    {
+     "sosa": 14,
+     "titre": "Cultivateurs à Padern, de père en fils",
+     "texte": "Joseph Picard, né en 1868, sait lire et écrire. Marcel Jean, né en 1894, sait lire. Leurs registres matricules, classes 1888 et 1914, les disent tous deux cultivateurs à Padern (Grand Mémorial, cotes RW366_1 et RW629). C'est un arbre qui les dit père et fils."
     }
    ]
   }
