@@ -300,7 +300,7 @@
    "nom": "Rallion",
    "naissance": "24 août 1858",
    "deces": "1925",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "Mort à Montendre",
    "sources": [
     {
@@ -310,13 +310,17 @@
     {
      "nom": "Arbre de Catherine Méric de Bellefon-Henry (Geneanet)",
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=romain+jules"
+    },
+    {
+     "nom": "Naissance de Romain Rallion, Laruscade, Cote 4 E 8327/8, images 9 et 10, acte 29",
+     "url": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "17 février 1884 à Ribérac, Dordogne",
    "metier": "Employé des Ponts et Chaussées",
-   "note": "Un arbre donne sa mort au 19 avril 1925, un autre au 19 mai 1925."
+   "note": "Son acte de naissance ne le nomme que Romain. Jules vient des arbres. Un arbre donne sa mort au 19 avril 1925, un autre au 19 mai 1925."
   },
   {
    "sosa": 17,
@@ -544,6 +548,10 @@
     {
      "nom": "Arbre de Guy Massias (Geneanet)",
      "url": "https://gw.geneanet.org/isnela?lang=fr&n=rallion&p=pierre+oscar"
+    },
+    {
+     "nom": "Naissance de Romain Rallion, Laruscade, Cote 4 E 8327/8, images 9 et 10, acte 29",
+     "url": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
     }
    ],
    "lieu_naissance": "Guîtres, Gironde",
@@ -563,6 +571,10 @@
     {
      "nom": "Arbre de Catherine Méric de Bellefon-Henry (Geneanet)",
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=herve&p=marie+dite+justine"
+    },
+    {
+     "nom": "Naissance de Romain Rallion, Laruscade, Cote 4 E 8327/8, images 9 et 10, acte 29",
+     "url": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
@@ -668,18 +680,27 @@
     {
      "nom": "Naissance de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/6, vue 25",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Publication du mariage de Pierre Alexis et Clémence Eugénie Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
     }
    ],
    "metier": "Marchand épicier",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
-   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
+   "mariage": "15 juillet 1867 à Chamouillac, Charente-Maritime"
   },
   {
    "sosa": 39,
    "preuve": "acte",
    "bref": "Même nom de naissance que son mari",
    "prenoms": "Clémence Eugénie",
-   "naissance": "1846",
+   "naissance": "27 mars 1846",
    "deces": "1929",
    "sources": [
     {
@@ -697,9 +718,23 @@
     {
      "nom": "Décès de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/14, vue 106, acte 3",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
+    },
+    {
+     "nom": "Naissance de Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/7*, vue 23, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028072"
+    },
+    {
+     "nom": "Publication du mariage de Pierre Alexis et Clémence Eugénie Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
     }
    ],
-   "nom": "Rullier"
+   "nom": "Rullier",
+   "lieu_naissance": "Chamouillac, Charente-Maritime",
+   "mariage": "15 juillet 1867 à Chamouillac, Charente-Maritime"
   },
   {
    "sosa": 40,
@@ -1027,6 +1062,14 @@
     {
      "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+    },
+    {
+     "nom": "Publication du mariage de Pierre Alexis et Clémence Eugénie Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
     }
    ],
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
@@ -1057,6 +1100,14 @@
     {
      "nom": "Décès de Pierre Rullier, époux Garnier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 91, acte 9",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Publication du mariage de Pierre Alexis et Clémence Eugénie Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
     }
    ]
   },
@@ -6269,6 +6320,104 @@
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=romain+jules&m=A&t=N&v=15"
     }
    ]
+  },
+  {
+   "sosa": 78,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Rullier",
+   "naissance": "11 octobre 1812",
+   "lieu_naissance": "Chamouillac, Charente-Maritime",
+   "deces": "25 janvier 1864",
+   "lieu_deces": "Chamouillac, Charente-Maritime",
+   "metier": "Marchand épicier",
+   "sources": [
+    {
+     "nom": "Naissance de Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/7*, vue 23, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028072"
+    },
+    {
+     "nom": "Publication du mariage de Pierre Alexis et Clémence Eugénie Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Décès de Jean Rullier, époux Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 86, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Naissance de Jean Rullier, Chamouillac, Cote 2 E 85/3, vue 127",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
+    }
+   ]
+  },
+  {
+   "sosa": 79,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne Eugénie",
+   "nom": "Mainguenaud",
+   "naissance": "vers 1822",
+   "metier": "Marchande épicière",
+   "note": "Les actes écrivent aussi Mainguenau. Elle a 24 ans en 1846 et 45 ans en 1867.",
+   "sources": [
+    {
+     "nom": "Naissance de Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/7*, vue 23, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028072"
+    },
+    {
+     "nom": "Publication du mariage de Pierre Alexis et Clémence Eugénie Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Décès de Jean Rullier, époux Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 86, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    }
+   ]
+  },
+  {
+   "sosa": 156,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Rullier",
+   "deces": "avant 1864",
+   "metier": "Cultivateur",
+   "sources": [
+    {
+     "nom": "Décès de Jean Rullier, époux Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 86, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Naissance de Jean Rullier, Chamouillac, Cote 2 E 85/3, vue 127",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
+    }
+   ]
+  },
+  {
+   "sosa": 157,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne",
+   "nom": "Héraud",
+   "sources": [
+    {
+     "nom": "Décès de Jean Rullier, époux Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 86, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Naissance de Jean Rullier, Chamouillac, Cote 2 E 85/3, vue 127",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -6313,9 +6462,9 @@
    "texte": "Un arbre fait remonter les de Sèze jusqu'à un homme né en 1450, avec trop peu de générations. L'arbre s'arrête ici à Bernard de Sèze, et rien de cette branche n'est vérifié."
   },
   {
-   "sosa": 39,
-   "titre": "Les parents de Clémence Eugénie Rullier",
-   "texte": "Elle a 46 ans en août 1892, donc elle naît vers 1846. Les tables de Salignac-de-Mirambeau ne donnent ni sa naissance, ni son mariage avec Pierre Alexis Rullier entre 1863 et 1872. Il reste à chercher dans les communes voisines."
+   "sosa": 79,
+   "titre": "Le mariage de Jean Rullier et Jeanne Eugénie Mainguenaud",
+   "texte": "Ils se marient avant 1846, mais pas à Chamouillac : les tables de 1833 à 1852 ne le donnent pas. L'acte nommerait les parents de Jeanne Eugénie. Il reste à chercher dans les communes voisines."
   }
  ],
  "parcours": [],
@@ -6403,6 +6552,10 @@
   "Porchères": [
    45.0363,
    -0.0003
+  ],
+  "Chamouillac": [
+   45.3058,
+   -0.4605
   ]
  },
  "actes": [
@@ -6482,6 +6635,48 @@
    "commune": "Salignac-de-Mirambeau",
    "dit": "Il est mort le 29 mars 1848 à midi, au village des Arnauds, à 86 ans. Il était cultivateur, né à Salignac, veuf de Marie Cathelineau, fils d'Étienne Garnier et de Marguerite Gaboriau, tous deux décédés. Le décès est déclaré par son gendre Pierre Rullier, laboureur, qui signe. Cote 2 E 441/7, vue 100, acte 4.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+  },
+  {
+   "date": "28 mars 1846",
+   "titre": "Naissance de Clémence Eugénie Rullier",
+   "commune": "Chamouillac",
+   "dit": "Elle est née à Chamouillac le 27 mars 1846 à onze heures du soir. Son père, Jean Rullier, 33 ans, et sa mère, Jeanne Mainguenaud, 24 ans, sont marchands épiciers. La table du registre la nomme seulement Eugénie. Le père déclare ne pas savoir signer. Cote 2 E 85/7*, vue 23, acte 5.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028072"
+  },
+  {
+   "date": "23 juin 1867",
+   "titre": "Publication du mariage de Pierre Alexis et Clémence Eugénie Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Le mariage est annoncé à Salignac les 23 et 30 juin 1867. Pierre Alexis, 29 ans, est marchand à Salignac. Clémence Eugénie, 21 ans, demeure à Chamouillac. Elle est fille de feu Jean Rullier et de Jeanne Eugénie Mainguenaud, marchande épicière. Cote 2 E 441/9, vue 125.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+  },
+  {
+   "date": "15 juillet 1867",
+   "titre": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier",
+   "commune": "Chamouillac",
+   "dit": "Pierre Alexis, 29 ans, est né à Salignac le 22 février 1838. Il est fils de Pierre Rullier, cultivateur de 69 ans, et de Jeanne Marie Garnier, 66 ans. Clémence Eugénie, 21 ans, est née à Chamouillac le 27 mars 1846. Son père Jean Rullier est mort le 25 janvier 1864, et sa mère Jeanne Eugénie Mainguenaud, 45 ans, est marchande épicière. Un contrat est passé chez maître Guignard, notaire à Tugéras. Le frère de l'épouse, Jean Prosper Rullier, 23 ans, instituteur, est témoin. Cote 2 E 85/9*, vue 59.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+  },
+  {
+   "date": "26 janvier 1864",
+   "titre": "Décès de Jean Rullier, époux Mainguenaud",
+   "commune": "Chamouillac",
+   "dit": "Il est mort le 25 janvier 1864 à neuf heures du matin, chez lui, au bourg de Chamouillac, à 51 ans. Il était commerçant, né à Chamouillac, fils de Jean Rullier, décédé, et de Jeanne Héraud. Le décès est déclaré par son cousin germain Pierre Rullier, cultivateur, et par Jean Trigeol, forgeron. Cote 2 E 85/9*, vue 86, acte 3.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+  },
+  {
+   "date": "11 octobre 1812",
+   "titre": "Naissance de Jean Rullier",
+   "commune": "Chamouillac",
+   "dit": "Il est né le 11 octobre 1812 à Chamouillac. Son père, Jean Rullier, est cultivateur, et sa mère est Jeanne Héraud. Un autre Jean Rullier naît dans la commune trois jours plus tard, fils de Jacques et de Marie Pignon : ce n'est pas le même. Cote 2 E 85/3, vue 127.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
+  },
+  {
+   "date": "25 août 1858",
+   "titre": "Naissance de Romain Rallion",
+   "commune": "Laruscade",
+   "dit": "Il est né le 24 août 1858 à six heures et demie du soir, au lieu de Chavent, à Laruscade. Son père, Pierre Oscar Rallion, est huissier et a 28 ans. Sa mère, Marie Justine Hervé, a 16 ans. Ils demeurent à Saint-Savin. L'acte ne donne que le prénom Romain, pas Jules. Une note en marge n'a pas pu être déchiffrée. Cote 4 E 8327/8, images 9 et 10, acte 29.",
+   "lien": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
   }
  ],
  "faits": [
@@ -6521,12 +6716,22 @@
     {
      "sosa": 39,
      "titre": "Rullier par son père et par son mari",
-     "texte": "Clémence Eugénie Rullier a épousé un Rullier. L'acte de naissance de leur fille, en 1868, et celui de son mariage, en 1892, donnent le même nom aux deux époux. Aucun lien de famille entre eux n'est établi."
+     "texte": "Clémence Eugénie Rullier épouse un Rullier à Chamouillac le 15 juillet 1867. Lui vient de Salignac, elle de Chamouillac. Leurs actes remontent à des couples différents, et aucun lien de famille entre eux n'est établi."
     },
     {
      "sosa": 76,
      "titre": "Deux frères, un seul prénom",
      "texte": "Pierre Rullier a un frère aîné qui s'appelle aussi Pierre. Les actes les distinguent par « aîné » et « jeune ». L'aîné est témoin au mariage de 1825 et meurt à Salignac le 21 novembre 1851, à 69 ans. C'est le jeune, l'ancêtre de Paulo, qui déclare sa mort (cote 2 E 441/7, vue 112, acte 5)."
+    },
+    {
+     "sosa": 79,
+     "titre": "L'épicerie se transmet par les femmes",
+     "texte": "Jean Rullier et Jeanne Eugénie Mainguenaud sont marchands épiciers à Chamouillac en 1846. Veuve, elle l'est encore en 1867. Leur gendre Pierre Alexis, fils de cultivateur, est à son tour marchand épicier à Salignac en 1892."
+    },
+    {
+     "sosa": 16,
+     "titre": "Une mère de seize ans",
+     "texte": "Romain Rallion naît le 24 août 1858, neuf mois après le mariage de ses parents, que les arbres datent du 23 novembre 1857. Son père a 28 ans, sa mère Justine Hervé en a 16 (acte de naissance, Laruscade)."
     }
    ]
   },
