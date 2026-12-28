@@ -1004,7 +1004,7 @@
    "nom": "Rullier",
    "naissance": "26 mars 1798",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
-   "deces": "avant 1914",
+   "deces": "19 septembre 1867",
    "mariage": "24 juin 1825 à Salignac-de-Mirambeau, Charente-Maritime",
    "metier": "Cultivateur, laboureur",
    "sources": [
@@ -1019,8 +1019,17 @@
     {
      "nom": "Décès de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/14, vue 106, acte 3",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
+    },
+    {
+     "nom": "Décès de Pierre Rullier, époux Garnier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 91, acte 9",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
     }
-   ]
+   ],
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 77,
@@ -1030,7 +1039,7 @@
    "nom": "Garnier",
    "naissance": "14 mai 1801",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
-   "deces": "avant 1914",
+   "deces": "entre 1867 et 1914",
    "mariage": "24 juin 1825 à Salignac-de-Mirambeau, Charente-Maritime",
    "sources": [
     {
@@ -1044,6 +1053,10 @@
     {
      "nom": "Décès de Pierre Alexis Rullier, Salignac-de-Mirambeau, Cote 2 E 441/14, vue 106, acte 3",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
+    },
+    {
+     "nom": "Décès de Pierre Rullier, époux Garnier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 91, acte 9",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
     }
    ]
   },
@@ -1560,6 +1573,10 @@
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    },
+    {
+     "nom": "Décès de Pierre Rullier, époux Garnier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 91, acte 9",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
     }
    ]
   },
@@ -1569,11 +1586,19 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Guitreau",
-   "deces": "après 1825",
+   "deces": "entre 1825 et 1851",
    "sources": [
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    },
+    {
+     "nom": "Décès de Pierre Rullier, époux Garnier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 91, acte 9",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Décès de Pierre Rullier aîné, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 112, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
     }
    ]
   },
@@ -1583,14 +1608,21 @@
    "bref": "",
    "prenoms": "François",
    "nom": "Garnier",
-   "deces": "après 1825",
+   "deces": "29 mars 1848",
    "metier": "Cultivateur",
    "sources": [
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    },
+    {
+     "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
     }
-   ]
+   ],
+   "naissance": "vers 1762",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 155,
@@ -1598,11 +1630,15 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Cathelineau",
-   "deces": "après 1825",
+   "deces": "entre 1825 et 1848",
    "sources": [
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+    },
+    {
+     "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
     }
    ]
   },
@@ -2390,6 +2426,34 @@
     {
      "nom": "Arbre de Catherine Méric de Bellefon-Henry (Geneanet)",
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=romain+jules&m=A&t=N&v=15"
+    }
+   ]
+  },
+  {
+   "sosa": 308,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Étienne",
+   "nom": "Garnier",
+   "deces": "avant 1848",
+   "sources": [
+    {
+     "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+    }
+   ]
+  },
+  {
+   "sosa": 309,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Gaboriau",
+   "deces": "avant 1848",
+   "sources": [
+    {
+     "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
     }
    ]
   },
@@ -6404,6 +6468,20 @@
    "commune": "Salignac-de-Mirambeau",
    "dit": "Pierre, cultivateur, 27 ans, est né à Salignac le 6 germinal an VI (26 mars 1798). Il est fils de Pierre Rullier, décédé, et de Marie Guitreau, présente. Jeanne Marie, 24 ans, est née à Salignac le 24 floréal an IX (14 mai 1801). Elle est fille de François Garnier, cultivateur, et de Marie Cathelineau. Pierre signe, Jeanne Marie déclare ne pas savoir écrire. Cote 2 E 441/5, vue 51.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+  },
+  {
+   "date": "20 septembre 1867",
+   "titre": "Décès de Pierre Rullier, époux Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Il est mort le 19 septembre 1867 vers neuf heures du soir, chez lui, au village de Chez Guédon. L'acte lui donne soixante-dix ans. Il est cultivateur, né à Salignac, fils de Pierre Rullier et de Marie Guitreau, tous deux morts, et époux de Jeanne Marie Garnier. Le décès est déclaré par un neveu qui s'appelle aussi Pierre Rullier. Cote 2 E 441/9, vue 91, acte 9.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+  },
+  {
+   "date": "29 mars 1848",
+   "titre": "Décès de François Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Il est mort le 29 mars 1848 à midi, au village des Arnauds, à 86 ans. Il était cultivateur, né à Salignac, veuf de Marie Cathelineau, fils d'Étienne Garnier et de Marguerite Gaboriau, tous deux décédés. Le décès est déclaré par son gendre Pierre Rullier, laboureur, qui signe. Cote 2 E 441/7, vue 100, acte 4.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
   }
  ],
  "faits": [
@@ -6444,6 +6522,11 @@
      "sosa": 39,
      "titre": "Rullier par son père et par son mari",
      "texte": "Clémence Eugénie Rullier a épousé un Rullier. L'acte de naissance de leur fille, en 1868, et celui de son mariage, en 1892, donnent le même nom aux deux époux. Aucun lien de famille entre eux n'est établi."
+    },
+    {
+     "sosa": 76,
+     "titre": "Deux frères, un seul prénom",
+     "texte": "Pierre Rullier a un frère aîné qui s'appelle aussi Pierre. Les actes les distinguent par « aîné » et « jeune ». L'aîné est témoin au mariage de 1825 et meurt à Salignac le 21 novembre 1851, à 69 ans. C'est le jeune, l'ancêtre de Paulo, qui déclare sa mort (cote 2 E 441/7, vue 112, acte 5)."
     }
    ]
   },
