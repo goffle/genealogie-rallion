@@ -201,6 +201,22 @@
     {
      "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
      "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1896, Montendre, Cote 8 M 2/74, page 19-2, ligne 27 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3ff3b47c522505f574e07c756595514911992c0c"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1901, Montendre, Cote 8 M 2/92, page 21-1, ligne 1 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/77e541cb0363531574e2ff1678701bbe0c3a6029"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1911, Montendre, Cote 8 M 2/144, page 21-1, ligne 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/9cfdb136e90d52d2de689d45d532b0995aa2d9e1"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1921, Montendre, Cote 8 M 2/176, page 21-1, ligne 23 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/6bc9259247d5f55cb43fe2d960c2af5cefeda960"
     }
    ],
    "fratrie": "Jeanne Marie Thérèse (1893), Marie Andrée Jeanne Isabelle (1896), Marie Lydie Édith (1898), Marie Clémence Valérie Madeleine (1901)"
@@ -573,6 +589,22 @@
     {
      "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, vue 9",
      "url": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000629"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1896, Montendre, Cote 8 M 2/74, page 19-2, ligne 27 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3ff3b47c522505f574e07c756595514911992c0c"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1901, Montendre, Cote 8 M 2/92, page 21-1, ligne 1 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/77e541cb0363531574e2ff1678701bbe0c3a6029"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1911, Montendre, Cote 8 M 2/144, page 21-1, ligne 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/9cfdb136e90d52d2de689d45d532b0995aa2d9e1"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1921, Montendre, Cote 8 M 2/176, page 21-1, ligne 23 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/6bc9259247d5f55cb43fe2d960c2af5cefeda960"
     }
    ],
    "metier": "Entrepreneur de travaux publics",
@@ -613,6 +645,22 @@
     {
      "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
      "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1896, Montendre, Cote 8 M 2/74, page 19-2, ligne 27 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3ff3b47c522505f574e07c756595514911992c0c"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1901, Montendre, Cote 8 M 2/92, page 21-1, ligne 1 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/77e541cb0363531574e2ff1678701bbe0c3a6029"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1911, Montendre, Cote 8 M 2/144, page 21-1, ligne 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/9cfdb136e90d52d2de689d45d532b0995aa2d9e1"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1921, Montendre, Cote 8 M 2/176, page 21-1, ligne 23 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/6bc9259247d5f55cb43fe2d960c2af5cefeda960"
     }
    ]
   },
@@ -1200,6 +1248,10 @@
     {
      "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, vue 9",
      "url": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000629"
+    },
+    {
+     "nom": "Recensement de Montendre : la famille Dubet, 1901, Montendre, Cote 8 M 2/92, page 21-1, ligne 1 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/77e541cb0363531574e2ff1678701bbe0c3a6029"
     }
    ],
    "lieu_naissance": "Périgueux, Dordogne",
@@ -2201,14 +2253,20 @@
    "nom": "Morillon",
    "naissance": "1810",
    "deces": "1865",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Naissance de Théophile Morillon, La Grimaudière, Cote 9 E 132 6, vue 42, acte 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
     }
-   ]
+   ],
+   "metier": "Cantonnier",
+   "note": "Il a 46 ans et il est cantonnier en novembre 1855. Que lui et Marie Réau soient les parents d'Éléonore vient d'un arbre."
   },
   {
    "sosa": 95,
@@ -2216,12 +2274,16 @@
    "nom": "Reau",
    "naissance": "vers 1809",
    "deces": "1873",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Naissance de Théophile Morillon, La Grimaudière, Cote 9 E 132 6, vue 42, acte 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
     }
    ]
   },
@@ -2638,7 +2700,7 @@
    "sosa": 115,
    "prenoms": "Jeanne",
    "nom": "Sier",
-   "naissance": "8 mars 1812",
+   "naissance": "17 mars 1812",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -2669,13 +2731,17 @@
     {
      "nom": "Naissance de Marguerite Echenne, Padern, Cote 100NUM/5E270/7, image 12, acte 11",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Sier, Padern, Cote 100NUM/5E270/3, image 166, acte 4",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "deces": "14 avril 1851",
    "lieu_deces": "Padern, Aude",
    "lieu_naissance": "Padern, Aude",
    "mariage": "25 juin 1835 à Padern",
-   "note": "Son nom est aussi écrit Sié ou Siar."
+   "note": "Son nom est aussi écrit Sié ou Siar. Son acte de naissance la dit née le 17 mars 1812, son acte de mariage le 8."
   },
   {
    "sosa": 128,
@@ -8462,13 +8528,16 @@
     {
      "nom": "Recensement de Padern : deux foyers Bertrand voisins, 1851, Cote 102NUM/6M97/7, image 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance de Noël Bertrand, Padern, Cote 100NUM/5E270/4, image 28, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
     }
    ],
-   "naissance": "vers 1814",
+   "naissance": "30 janvier 1814",
    "lieu_naissance": "Padern, Aude",
    "lieu_deces": "Padern, Aude",
-   "mariage": "30 juillet 1847 à Padern",
-   "note": "Son acte de mariage le dit né un 30 janvier et âgé de 33 ans, donc en 1814."
+   "mariage": "30 juillet 1847 à Padern"
   },
   {
    "sosa": 117,
@@ -8506,11 +8575,16 @@
     {
      "nom": "Recensement de Padern : deux foyers Bertrand voisins, 1851, Cote 102NUM/6M97/7, image 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Élisabeth Sisquet, Padern, Cote 100NUM/5E270/4, image 116, acte 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
     }
    ],
-   "naissance": "vers 1819",
+   "naissance": "3 novembre 1819",
    "lieu_deces": "Padern, Aude",
-   "mariage": "30 juillet 1847 à Padern"
+   "mariage": "30 juillet 1847 à Padern",
+   "lieu_naissance": "Padern, Aude"
   },
   {
    "sosa": 118,
@@ -8607,10 +8681,18 @@
     {
      "nom": "Naissance d'Antoine Bertrand, Padern, Cote 100NUM/5E270/7, image 110, acte 8",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Décès d'André Bertrand, Padern, Cote 100NUM/5E270/8, image 72, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Anne Canavy, Padern, Cote 100NUM/5E270/8, image 159, acte 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "naissance": "vers 1812",
-   "note": "Il est dit Lacoste dans l'acte de naissance de son fils."
+   "note": "Il est dit Lacoste dans l'acte de naissance de son fils et dans son acte de décès. Il a 35 ans en 1847, mais 36 à sa mort en 1855."
   },
   {
    "sosa": 125,
@@ -8620,7 +8702,7 @@
    "nom": "Canavy",
    "deces": "28 août 1859",
    "lieu_deces": "Padern, Aude",
-   "note": "Son nom se lit mal dans l'acte de mariage de son fils : Canavy ou Canarey.",
+   "note": "Son nom s'écrit Canavy, Canarey ou Canaby. Elle a 30 ans en 1847 et 38 à sa mort en 1859.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Bertrand et Joséphine Bertrand, Padern, Cote 100NUM/5E270/9, image 143 et 144, acte 1",
@@ -8629,9 +8711,17 @@
     {
      "nom": "Naissance d'Antoine Bertrand, Padern, Cote 100NUM/5E270/7, image 110, acte 8",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Décès d'André Bertrand, Padern, Cote 100NUM/5E270/8, image 72, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Anne Canavy, Padern, Cote 100NUM/5E270/8, image 159, acte 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
-   "naissance": "vers 1817"
+   "naissance": "vers 1819"
   },
   {
    "sosa": 126,
@@ -8692,11 +8782,16 @@
     {
      "nom": "Recensement de Padern : deux foyers Bertrand voisins, 1851, Cote 102NUM/6M97/7, image 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Sié, Padern, Cote 100NUM/5E270/4, image 46, acte 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
     }
    ],
-   "naissance": "24 mai 1815",
+   "naissance": "23 mai 1815",
    "lieu_naissance": "Padern, Aude",
-   "mariage": "21 février 1838 à Padern"
+   "mariage": "21 février 1838 à Padern",
+   "note": "Son acte de mariage la dit née le 24 mai, jour où sa naissance est déclarée."
   },
   {
    "sosa": 236,
@@ -8726,6 +8821,10 @@
     {
      "nom": "Recensement de Padern : les Montgaillard, 1851, Cote 102NUM/6M97/7, image 11",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Montgaillard, Padern, Cote 100NUM/5E270/3, image 131, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "naissance": "15 avril 1810",
@@ -8760,9 +8859,13 @@
     {
      "nom": "Recensement de Padern : les Montgaillard, 1851, Cote 102NUM/6M97/7, image 11",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Anne Bertrand, Padern, Cote 100NUM/5E270/3, image 112, acte 10",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
-   "naissance": "29 juillet 1809",
+   "naissance": "28 juillet 1809",
    "lieu_naissance": "Padern, Aude",
    "mariage": "7 décembre 1831 à Padern"
   },
@@ -8790,6 +8893,14 @@
     {
      "nom": "Recensement de Padern : Jean Sier et Julie Loumagne, 1851, Cote 102NUM/6M97/7, image 10",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Sié, Padern, Cote 100NUM/5E270/3, image 111, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Décès de Jeanne Bertrand, Padern, Cote 100NUM/5E270/5, image 153, acte 9",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     }
    ],
    "naissance": "30 mars 1809",
@@ -8904,6 +9015,10 @@
     {
      "nom": "Naissance de Marguerite Picard, Padern, Cote 100NUM/5E270/2, image 45",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Sier, Padern, Cote 100NUM/5E270/3, image 166, acte 4",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "naissance": "vers 1760",
@@ -9069,6 +9184,10 @@
     {
      "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Sier, Padern, Cote 100NUM/5E270/3, image 166, acte 4",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "naissance": "11 mars 1770",
@@ -9095,6 +9214,10 @@
     {
      "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Sier, Padern, Cote 100NUM/5E270/3, image 166, acte 4",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "naissance": "septembre 1779",
@@ -9131,6 +9254,14 @@
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Naissance de Noël Bertrand, Padern, Cote 100NUM/5E270/4, image 28, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     }
    ],
    "lieu_naissance": "Padern, Aude"
@@ -9156,8 +9287,17 @@
     {
      "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Noël Bertrand, Padern, Cote 100NUM/5E270/4, image 28, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1781"
   },
   {
    "sosa": 234,
@@ -9181,8 +9321,22 @@
     {
      "nom": "Recensement de Padern : Antoine Sisquet et Marie Vié, 1851, Cote 102NUM/6M97/7, image 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Publication du mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 110, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Élisabeth Sisquet, Padern, Cote 100NUM/5E270/4, image 116, acte 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1785",
+   "note": "Il habite Durban avant son mariage. Le maire de Padern de 1840 à 1843 porte son nom : c'est très probablement lui."
   },
   {
    "sosa": 235,
@@ -9205,8 +9359,21 @@
     {
      "nom": "Recensement de Padern : Antoine Sisquet et Marie Vié, 1851, Cote 102NUM/6M97/7, image 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Publication du mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 110, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Élisabeth Sisquet, Padern, Cote 100NUM/5E270/4, image 116, acte 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1800"
   },
   {
    "sosa": 252,
@@ -9242,6 +9409,10 @@
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     }
    ],
    "lieu_naissance": "Padern, Aude"
@@ -9267,8 +9438,13 @@
     {
      "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1781"
   },
   {
    "sosa": 254,
@@ -9291,6 +9467,10 @@
     {
      "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Sié, Padern, Cote 100NUM/5E270/4, image 46, acte 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
     }
    ],
    "naissance": "11 mars 1770",
@@ -9317,6 +9497,10 @@
     {
      "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Sié, Padern, Cote 100NUM/5E270/4, image 46, acte 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
     }
    ],
    "naissance": "septembre 1779",
@@ -9335,6 +9519,10 @@
     {
      "nom": "Mariage d'Antoine Montgaillard et Marie Anne Bertrand, Padern, Cote 100NUM/5E270/5, image 178 et 179",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Montgaillard, Padern, Cote 100NUM/5E270/3, image 131, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ]
   },
@@ -9350,6 +9538,10 @@
     {
      "nom": "Mariage d'Antoine Montgaillard et Marie Anne Bertrand, Padern, Cote 100NUM/5E270/5, image 178 et 179",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Montgaillard, Padern, Cote 100NUM/5E270/3, image 131, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ]
   },
@@ -9369,6 +9561,10 @@
     {
      "nom": "Naissance de Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 111",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Anne Bertrand, Padern, Cote 100NUM/5E270/3, image 112, acte 10",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ]
   },
@@ -9388,6 +9584,10 @@
     {
      "nom": "Naissance de Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 111",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Anne Bertrand, Padern, Cote 100NUM/5E270/3, image 112, acte 10",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ]
   },
@@ -9403,8 +9603,22 @@
     {
      "nom": "Mariage de Jean Sié et Juliette Loumagne, Duilhac, Cote 100NUM/5E123/6, image 139 et 140, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Sié, Padern, Cote 100NUM/5E270/3, image 111, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Sié, Padern, Cote 100NUM/5E270/5, image 55, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Décès de Jeanne Bertrand, Padern, Cote 100NUM/5E270/5, image 153, acte 9",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1770",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 477,
@@ -9418,8 +9632,21 @@
     {
      "nom": "Mariage de Jean Sié et Juliette Loumagne, Duilhac, Cote 100NUM/5E123/6, image 139 et 140, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Sié, Padern, Cote 100NUM/5E270/3, image 111, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Sié, Padern, Cote 100NUM/5E270/5, image 55, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Décès de Jeanne Bertrand, Padern, Cote 100NUM/5E270/5, image 153, acte 9",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1770"
   },
   {
    "sosa": 478,
@@ -9824,7 +10051,7 @@
    "prenoms": "Joseph",
    "nom": "Grazelles",
    "metier": "Maréchal-ferrant",
-   "deces": "après juillet 1798",
+   "deces": "entre juillet 1798 et février 1810",
    "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
    "sources": [
     {
@@ -9846,6 +10073,10 @@
     {
      "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Publication du mariage de Jean Grazeille et Anne Fabre, Padern, Cote 100NUM/5E270/3, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "mariage": "21 octobre 1778 à Padern",
@@ -9878,10 +10109,14 @@
     {
      "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Publication du mariage de Jean Grazeille et Anne Fabre, Padern, Cote 100NUM/5E270/3, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "mariage": "21 octobre 1778 à Padern",
-   "deces": "après septembre 1789"
+   "deces": "après février 1810"
   },
   {
    "sosa": 510,
@@ -9890,7 +10125,7 @@
    "prenoms": "Joseph",
    "nom": "Grazelles",
    "metier": "Maréchal-ferrant",
-   "deces": "après juillet 1798",
+   "deces": "entre juillet 1798 et février 1810",
    "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
    "sources": [
     {
@@ -9912,6 +10147,10 @@
     {
      "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Publication du mariage de Jean Grazeille et Anne Fabre, Padern, Cote 100NUM/5E270/3, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "mariage": "21 octobre 1778 à Padern",
@@ -9944,10 +10183,14 @@
     {
      "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Publication du mariage de Jean Grazeille et Anne Fabre, Padern, Cote 100NUM/5E270/3, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "mariage": "21 octobre 1778 à Padern",
-   "deces": "après septembre 1789"
+   "deces": "après février 1810"
   },
   {
    "sosa": 956,
@@ -10588,6 +10831,95 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 468,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Sisquet",
+   "metier": "Cultivateur",
+   "deces": "après février 1819",
+   "sources": [
+    {
+     "nom": "Publication du mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 110, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 469,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Rose",
+   "nom": "Vidal",
+   "deces": "avant janvier 1819",
+   "sources": [
+    {
+     "nom": "Publication du mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 110, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 470,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Alexis",
+   "nom": "Vié",
+   "naissance": "vers 1764",
+   "deces": "25 septembre 1829",
+   "lieu_deces": "Padern, Aude",
+   "metier": "Ménager, cultivateur",
+   "fratrie": "Antoine, serrurier à Saint-Paul-de-Fenouillet",
+   "sources": [
+    {
+     "nom": "Publication du mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 110, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Décès d'Alexis Vié, Padern, Cote 100NUM/5E270/5, image 127, acte 4",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Baptiste Vié et Marguerite Monmel, Padern, Cote 100NUM/5E270/7, image 16, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 471,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Fontanel",
+   "deces": "après novembre 1843",
+   "sources": [
+    {
+     "nom": "Publication du mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 110, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage de Baptiste Vié et Marguerite Monmel, Padern, Cote 100NUM/5E270/7, image 16, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -10639,17 +10971,27 @@
   {
    "sosa": 232,
    "titre": "Le mariage de Jean Martin et Marguerite Bertrand",
-   "texte": "Ce couple est deux fois ancêtre de Paulo. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Il est sans doute dans celui de Tuchan, qui réunit les mariages du canton des ans VII et VIII, cote 100NUM/5E401/4. Ce registre n'a pas pu être ouvert. L'acte nommerait les parents de Marguerite, inconnus, et dirait si le baptême de 1778 est bien celui de Jean Martin."
+   "texte": "Ce couple est deux fois ancêtre de Paulo. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Il est sans doute dans celui de Tuchan, qui réunit les mariages du canton des ans VII et VIII, cote 100NUM/5E401/4. Ses images ne s'ouvrent pas en ligne : le site indique que sa communication est soumise à conditions. L'acte nommerait les parents de Marguerite, inconnus, et dirait si le baptême de 1778 est bien celui de Jean Martin."
   },
   {
    "sosa": 224,
    "titre": "Les Picard avant Padern",
-   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV."
+   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV. Ceux de Paziols, cotes 100NUM/5E276/1 et 100NUM/AC276/1E4, sont annoncés en ligne, mais leurs images ne se sont pas ouvertes."
   },
   {
    "sosa": 10,
    "titre": "Le mariage de Lucien Panier et Gabrielle Guillot",
-   "texte": "Sa date n'est pas connue. Il est à chercher à La Grimaudière, dans le registre des mariages de 1913 à 1922, cote 9 E 132 13 2. Ce registre est en ligne, mais ses images ne se sont pas affichées."
+   "texte": "Sa date n'est pas connue. Il est à chercher à La Grimaudière, dans le registre des mariages de 1913 à 1922, cote 9 E 132 13 2. Ce registre est en ligne, mais ses images ne se sont pas affichées. Le site des archives est en maintenance le 29 décembre 2026."
+  },
+  {
+   "sosa": 476,
+   "titre": "Les parents de Jean Sié et de Jeanne Bertrand",
+   "texte": "Un Jean Séguier et une Jeanne Bertrand se marient à Padern le 6 février 1793. Séguier et Sié sont le même nom. Ce sont très probablement eux, mais ce Jean est né en 1764 et l'acte de décès de 1825 lui donne 55 ans, non 60. Un acte de naissance d'un de leurs enfants, comme André, vers 1800, pourrait trancher."
+  },
+  {
+   "sosa": 124,
+   "titre": "André Bertrand et Marie Anne Canavy",
+   "texte": "Leurs parents sont inconnus : leurs actes de décès ne les nomment pas. Leur mariage, avant juin 1847, n'a pas été trouvé à Padern dans les pages lues. Une Marianne Canavy, fille de Gilbert Canavy et de Françoise Boriès, naît à Padern en septembre 1809, mais les âges ne correspondent pas."
   }
  ],
  "parcours": [],
@@ -12171,6 +12513,160 @@
    "commune": "La Grimaudière",
    "dit": "Il est charron et a vingt-neuf ans. Elle est lingère et en a dix-neuf. Les quatre parents sont présents : Pierre Guillot, charron, et Louise Pillault, Pierre Gilbert, cantonnier, et Éléonore Morillon. Les témoins sont Paul Guillot, charron, frère du marié, Eugène Narcisse Brin, cordonnier, son cousin, et deux oncles de la mariée, François Morillon, chef cantonnier, et Martin Gilbert, cantonnier à Saint-Jean-de-Sauves. Les mariés signent, leurs parents ne savent pas. La marge porte « 29 juin » par erreur. Cote 9 E 132 10 2, vue 19, acte 2.",
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+  },
+  {
+   "date": "1896",
+   "titre": "Recensement de Montendre : la famille Dubet, 1896",
+   "commune": "Montendre",
+   "dit": "Hippolyte Dubet, 34 ans, est cimentier. Il vit avec sa femme Marie Alice Rullier et ses filles Thérèse et Marguerite. Marguerite est Gabrielle, l'ancêtre de Paulo. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs. Cote 8 M 2/74, page 19-2, ligne 27 (transcription automatique).",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/3ff3b47c522505f574e07c756595514911992c0c"
+  },
+  {
+   "date": "1901",
+   "titre": "Recensement de Montendre : la famille Dubet, 1901",
+   "commune": "Montendre",
+   "dit": "Hippolyte Dubet, 39 ans, est cimentier et patron. Il vit avec sa femme Alice Rullier, trois filles, Jeanne, Marguerite et Marie Thérèse, sa mère Anne Loubet, sa sœur Marie et une domestique, Louise Hognolle. La transcription dit Anne Loubet sœur du chef de ménage : c'est sa mère. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs. Cote 8 M 2/92, page 21-1, ligne 1 (transcription automatique).",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/77e541cb0363531574e2ff1678701bbe0c3a6029"
+  },
+  {
+   "date": "1911",
+   "titre": "Recensement de Montendre : la famille Dubet, 1911",
+   "commune": "Montendre",
+   "dit": "Hippolyte Dubet, né en 1861 à Périgueux, est patron. Il vit avec sa femme Alice et quatre filles : Marie Thérèse, Marguerite, Jeanne et Madeleine. La transcription le dit cuisinier : c'est très probablement cimentier, mal lu. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs. Cote 8 M 2/144, page 21-1, ligne 16 (transcription automatique).",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/9cfdb136e90d52d2de689d45d532b0995aa2d9e1"
+  },
+  {
+   "date": "1921",
+   "titre": "Recensement de Montendre : la famille Dubet, 1921",
+   "commune": "Montendre",
+   "dit": "Hippolyte Dubet, né en 1861 à Périgueux, est entrepreneur et patron. Il vit avec sa femme Alice, ses filles Marguerite et Madeleine et sa sœur Marie. Marguerite se marie le 1er juin de la même année. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs. Cote 8 M 2/176, page 21-1, ligne 23 (transcription automatique).",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/6bc9259247d5f55cb43fe2d960c2af5cefeda960"
+  },
+  {
+   "date": "20 novembre 1855",
+   "titre": "Naissance de Théophile Morillon",
+   "commune": "La Grimaudière",
+   "dit": "Il est né la veille à quatre heures du matin. Il est fils de Pierre Morillon, cantonnier, 46 ans, et de Marie Réau, 46 ans. C'est le couple que les arbres donnent pour parents à Éléonore Morillon. Aucun acte lu ne le confirme encore. Cote 9 E 132 6, vue 42, acte 10.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
+  },
+  {
+   "date": "31 mars 1809",
+   "titre": "Naissance de Jean Sié",
+   "commune": "Padern",
+   "dit": "Il est né la veille à six heures du matin. L'acte écrit Sier. Il est fils de Jean Sier, cultivateur, et de Jeanne Bertrand. Cote 100NUM/5E270/3, image 111, acte 5.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+  },
+  {
+   "date": "29 juillet 1809",
+   "titre": "Naissance de Marie Anne Bertrand",
+   "commune": "Padern",
+   "dit": "Elle est née la veille à neuf heures du matin. Elle est fille d'Étienne Bertrand et de Cécile Bertrand. Son acte de mariage la dit née le 29, jour de la déclaration. Cote 100NUM/5E270/3, image 112, acte 10.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+  },
+  {
+   "date": "15 avril 1810",
+   "titre": "Naissance d'Antoine Montgaillard",
+   "commune": "Padern",
+   "dit": "Il est né le jour même. Il est fils de Baptiste Montgaillard, 33 ans, et d'Anne Boriès. Son père ne sait pas signer. Cote 100NUM/5E270/3, image 131, acte 5.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+  },
+  {
+   "date": "février 1810",
+   "titre": "Publication du mariage de Jean Grazeille et Anne Fabre",
+   "commune": "Padern",
+   "dit": "Jean, 30 ans, est maréchal. Il est fils de Joseph Grazeille, maréchal, décédé, et d'Anne Boriès. C'est un frère de Catherine Grazielle. Cote 100NUM/5E270/3, image 125.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+  },
+  {
+   "date": "18 mars 1812",
+   "titre": "Naissance de Jeanne Sier",
+   "commune": "Padern",
+   "dit": "Elle est née la veille à neuf heures du soir. Elle est fille de Joseph Sier, cultivateur, 42 ans, et de Catherine Grazielle. Paul Picard, adjoint au maire, dresse l'acte et le signe. Cote 100NUM/5E270/3, image 166, acte 4.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+  },
+  {
+   "date": "30 janvier 1814",
+   "titre": "Naissance de Noël Bertrand",
+   "commune": "Padern",
+   "dit": "Il est né le jour même à dix heures du soir. L'acte écrit « Noi ». Il est fils de Jean Bertrand, cultivateur, 36 ans, et de Marguerite Bertrand. Personne ne sait signer. Cote 100NUM/5E270/4, image 28, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+  },
+  {
+   "date": "24 mai 1815",
+   "titre": "Naissance de Marguerite Sié",
+   "commune": "Padern",
+   "dit": "Elle est née la veille à huit heures du soir. Elle est fille de Joseph Sié, cultivateur, 42 ans, et de Catherine Grazielle. Cote 100NUM/5E270/4, image 46, acte 11.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+  },
+  {
+   "date": "24 janvier 1819",
+   "titre": "Publication du mariage d'Antoine Sisquet et Marie Vié",
+   "commune": "Padern",
+   "dit": "C'est la seconde publication. Antoine, 34 ans, est cultivateur à Durban, fils de Pierre Sisquet et de Rose Vidal, décédée. Marie, 19 ans, est fille d'Alexis Vié et de Marie Fontanel. Cote 100NUM/5E270/4, image 110, acte 3.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+  },
+  {
+   "date": "16 février 1819",
+   "titre": "Mariage d'Antoine Sisquet et Marie Vié",
+   "commune": "Padern",
+   "dit": "Antoine, 34 ans, est cultivateur et habite Durban. Son père, cultivateur, est présent. Sa mère Rose Vidal est morte. Marie, 19 ans, est fille d'Alexis Vié, ménager, et de Marie Fontanel, présents, qui habitent Padern. Son oncle paternel Antoine Vié, serrurier à Saint-Paul-de-Fenouillet, est témoin. Antoine signe, Marie ne sait pas. Cote 100NUM/5E270/4, image 118 et 119, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+  },
+  {
+   "date": "4 novembre 1819",
+   "titre": "Naissance d'Élisabeth Sisquet",
+   "commune": "Padern",
+   "dit": "Elle est née la veille à dix heures du soir. Elle est fille d'Antoine Sisquet, 34 ans, et de Marie Vié. Son père signe. Cote 100NUM/5E270/4, image 116, acte 15.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+  },
+  {
+   "date": "2 février 1825",
+   "titre": "Décès de Jean Sié",
+   "commune": "Padern",
+   "dit": "Il meurt à huit heures du soir, à 55 ans selon l'acte. Son fils André, 25 ans, déclare le décès. La marge le dit mari de Jeanne Bertrand. Cote 100NUM/5E270/5, image 55, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+  },
+  {
+   "date": "26 septembre 1829",
+   "titre": "Décès d'Alexis Vié",
+   "commune": "Padern",
+   "dit": "Il est mort la veille à dix heures du soir, à 65 ans, dans sa maison de la place publique. Il est cultivateur. Cote 100NUM/5E270/5, image 127, acte 4.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+  },
+  {
+   "date": "8 septembre 1830",
+   "titre": "Décès de Jeanne Bertrand",
+   "commune": "Padern",
+   "dit": "Elle meurt à six heures du matin, à 60 ans selon l'acte. Elle est veuve de Jean Sié. Son fils Jean, cultivateur, 21 ans, déclare le décès. Cote 100NUM/5E270/5, image 153, acte 9.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+  },
+  {
+   "date": "27 novembre 1831",
+   "titre": "Décès de Marguerite Bertrand, femme de Jean",
+   "commune": "Padern",
+   "dit": "Elle meurt à neuf heures du matin, à 50 ans selon l'acte. Son mari Jean Bertrand, cultivateur, déclare le décès et ne sait pas signer. Cote 100NUM/5E270/5, image 187.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+  },
+  {
+   "date": "21 novembre 1843",
+   "titre": "Mariage de Baptiste Vié et Marguerite Monmel",
+   "commune": "Padern",
+   "dit": "Baptiste est un frère de Marie Vié. Il est né le 2 mars 1812 et son acte de naissance vient de la mairie de Félines. Son père Alexis Vié est mort à Padern le 26 septembre 1829 selon cet acte. Sa mère Marie Fontanel est présente. Le nom de la mariée se lit mal. Cote 100NUM/5E270/7, image 16, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+  },
+  {
+   "date": "1er juin 1855",
+   "titre": "Décès d'André Bertrand",
+   "commune": "Padern",
+   "dit": "Il meurt à six heures du matin. Il est cordonnier. L'acte lui donne 36 ans, ce qui ne va pas avec les 35 ans qu'il avait déjà en 1847. Le nom de sa femme Marianne est mal écrit. Cote 100NUM/5E270/8, image 72, acte 5.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+  },
+  {
+   "date": "28 août 1859",
+   "titre": "Décès de Marie Anne Canavy",
+   "commune": "Padern",
+   "dit": "Elle meurt à huit heures du matin, veuve d'André Bertrand. L'acte lui donne 38 ans et écrit son nom Canaby. Cote 100NUM/5E270/8, image 159, acte 13.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
   }
  ],
  "faits": [
@@ -12301,6 +12797,16 @@
      "sosa": 316,
      "titre": "Deux fils nommés Jean",
      "texte": "Barnabé Mainguenaud a un fils Jean, boucher puis cultivateur à Chartuzac, l'ancêtre de Paulo. Un autre Jean Mainguenaud, tonnelier, vit au village où Barnabé est mort. C'est probablement un second fils."
+    },
+    {
+     "sosa": 18,
+     "titre": "Cimentier, patron, entrepreneur",
+     "texte": "À Montendre, Hippolyte Dubet est cimentier en 1896. En 1901, il est à son compte, « patron ». En 1921, un an avant sa mort, il est entrepreneur (recensements, transcriptions automatiques)."
+    },
+    {
+     "sosa": 37,
+     "titre": "Trois générations et une domestique",
+     "texte": "En 1901, à Montendre, Anne Loubet vit chez son fils Hippolyte Dubet, avec sa belle-fille, trois petites-filles, sa fille Marie et une domestique (cote 8 M 2/92, transcription automatique)."
     }
    ]
   },
@@ -12366,6 +12872,11 @@
      "sosa": 22,
      "titre": "Les premiers à signer",
      "texte": "En 1894, Ferdinand et Armance signent leur acte de mariage. Leurs quatre parents déclarent ne pas savoir signer."
+    },
+    {
+     "sosa": 94,
+     "titre": "Cantonnier dès 1855",
+     "texte": "Pierre Morillon est cantonnier à La Grimaudière en 1855. François Morillon, oncle d'Armance Gilbert, y est chef cantonnier en 1894. Un arbre en fait le père et le fils (cotes 9 E 132 6, vue 42, et 9 E 132 10 2, vue 19)."
     }
    ]
   },
@@ -12616,6 +13127,26 @@
      "sosa": 462,
      "titre": "Maréchal, fils de cordonnier",
      "texte": "Joseph Grazeille vient de Cucugnan, où son père Pierre est cordonnier. Il se marie à Padern en 1778 et y travaille comme maréchal-ferrant. Paul Picard y fait le même métier (cote 100NUM/5E270/1, images 125 et 186)."
+    },
+    {
+     "sosa": 224,
+     "titre": "Il inscrit une future belle-mère",
+     "texte": "En mars 1812, Paul Picard est adjoint au maire et signe l'acte de naissance de Jeanne Sier. En 1861, son petit-fils Louis épouse la fille de Jeanne (cotes 100NUM/5E270/3, image 166, et 5E270/8, image 199)."
+    },
+    {
+     "sosa": 234,
+     "titre": "Un Sisquet maire de Padern",
+     "texte": "Antoine Sisquet est maire de Padern de novembre 1840 au moins jusqu'en février 1843. Il s'agit très probablement de l'ancêtre de Paulo, venu de Durban et marié à Padern en 1819 (cotes 100NUM/5E270/6, image 160, et 5E270/7, image 18)."
+    },
+    {
+     "sosa": 470,
+     "titre": "Une maison sur la place",
+     "texte": "Alexis Vié meurt le 25 septembre 1829 dans sa maison de la place publique de Padern, à 65 ans. Sa veuve Marie Fontanel vit encore en 1843, au mariage de leur fils Baptiste (cotes 100NUM/5E270/5, image 127, et 5E270/7, image 16)."
+    },
+    {
+     "sosa": 477,
+     "titre": "Orphelin cinq mois avant son mariage",
+     "texte": "Jean Sié déclare la mort de sa mère Jeanne Bertrand le 8 septembre 1830. Il a 21 ans et son père est mort depuis 1825. Il se marie à Duilhac le 3 février 1831 (cote 100NUM/5E270/5, images 55 et 153)."
     }
    ]
   }
