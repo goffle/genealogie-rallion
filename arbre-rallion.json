@@ -154,6 +154,10 @@
     {
      "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : Jules Rallion, propriétaire, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/098cdae6ec596749a0d3b5b0a8619451f99a556b"
     }
    ],
    "fratrie": "Jeanne Charlotte (avant 1891)"
@@ -227,8 +231,8 @@
      "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668"
     },
     {
-     "nom": "Recensement de Marnes : Lucien Panier et ses parents, page 10 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
+     "nom": "Recensement de Marnes : Lucien Panier et ses parents, Cote 6 M 224, images 9 et 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
     }
    ],
    "metier": "Employé au ministère de la Justice en 1926, gardien de prison selon un arbre",
@@ -302,6 +306,10 @@
     {
      "nom": "Fiche « Mort pour la France » d'Adolphe Pla, Gerbéviller, mort le 29 août 1914",
      "url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48ccb86"
+    },
+    {
+     "nom": "Recensement de Duilhac : François Sadi Pla enfant, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2db7500f5d9cd90aa294ddcf638215b309ac6b28"
     }
    ],
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
@@ -372,6 +380,10 @@
     {
      "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard enfant, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/1bf743974a783b5465288e7187a59f483b21c870"
     }
    ],
    "metier": "Cultivateur"
@@ -386,7 +398,7 @@
    "lieu_deces": "Padern, Aude",
    "preuve": "recoupe",
    "bref": "Née et morte à Padern",
-   "note": "Les dates sont celles de la seule Antoinette Bertrand née et morte à Padern dans le fichier de l'INSEE. Le recensement de 1926 donne à la femme de Marcel Picard la même année et le même village. En 1906 et 1911, une Antoinette Bertrand née en 1900 vit chez ses grands-parents, Antoine et Joséphine Bertrand.",
+   "note": "Les dates sont celles de la seule Antoinette Bertrand née et morte à Padern dans le fichier de l'INSEE. Le recensement de 1926 donne à la femme de Marcel Picard la même année et le même village. En 1901, 1906 et 1911, elle vit chez ses grands-parents, Antoine et Joséphine Bertrand.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Padern, 28 décembre 1985, acte n° 4",
@@ -395,6 +407,10 @@
     {
      "nom": "Recensement de Padern : le foyer d'Estelle Picard, page 2, lignes 19 à 23 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/348519c21f67e63d2d066116d3c88b1ecc1ea55f"
+    },
+    {
+     "nom": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a9155f1c26998ec43e83b4fc715196ce9416796f"
     }
    ]
   },
@@ -426,6 +442,10 @@
     {
      "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : Jules Rallion, propriétaire, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/098cdae6ec596749a0d3b5b0a8619451f99a556b"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
@@ -494,12 +514,12 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     },
     {
-     "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, page 9 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/239b0d0e4612fe342a27d32e8722aaf67fddc368"
+     "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, vue 9",
+     "url": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000629"
     }
    ],
    "metier": "Entrepreneur de travaux publics",
-   "fratrie": "Marguerite (vers 1863), tailleuse, et Marie (vers 1868)"
+   "fratrie": "Marguerite (vers 1863) et Marie (vers 1868), tailleuses"
   },
   {
    "sosa": 19,
@@ -557,8 +577,12 @@
      "url": "https://gw.geneanet.org/poussinus?lang=fr&n=panier&p=lucien+rene+alexis"
     },
     {
-     "nom": "Recensement de Marnes : Lucien Panier et ses parents, page 10 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
+     "nom": "Recensement de Marnes : Lucien Panier et ses parents, Cote 6 M 224, images 9 et 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
+    },
+    {
+     "nom": "Recensement de Marnes : Gustave Panier, domestique meunier, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/132bee608bc02df1149d264868166d5dd5fbb9c1"
     }
    ],
    "lieu_naissance": "Frontenay-sur-Dive, Vienne",
@@ -581,20 +605,21 @@
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie"
     },
     {
-     "nom": "Recensement de Marnes : Lucien Panier et ses parents, page 10 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
+     "nom": "Recensement de Marnes : Lucien Panier et ses parents, Cote 6 M 224, images 9 et 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
     }
    ],
    "lieu_naissance": "Marnes, Deux-Sèvres",
    "lieu_deces": "Marnes, Deux-Sèvres",
-   "mariage": "13 juillet 1885 à Marnes, Deux-Sèvres"
+   "mariage": "13 juillet 1885 à Marnes, Deux-Sèvres",
+   "note": "Un arbre la dit fille de Jean Moulin et de Louise Dubois. Elle n'est pas avec eux au recensement de Marnes de 1872, où elle aurait dix-sept ans."
   },
   {
    "sosa": 22,
    "prenoms": "Ferdinand",
    "nom": "Guillot",
    "naissance": "1864",
-   "deces": "après 1925",
+   "deces": "après 1936",
    "preuve": "recoupe",
    "bref": "",
    "sources": [
@@ -605,8 +630,22 @@
     {
      "nom": "Recensement de La Grimaudière : Gabrielle Guillot et ses parents, Cote 8 M 3/126/15, page 6 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : le jeune couple Guillot, Cote 8 M 3/126/13, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot seul, Cote 8 M 3/126/20, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
     }
-   ]
+   ],
+   "metier": "Charron",
+   "note": "Le recensement de 1896 l'appelle Alfred. Ceux de 1886, 1906 et 1936 l'appellent Ferdinand."
   },
   {
    "sosa": 23,
@@ -624,8 +663,17 @@
     {
      "nom": "Recensement de La Grimaudière : Gabrielle Guillot et ses parents, Cote 8 M 3/126/15, page 6 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Marie Gilbert chez ses parents, Cote 8 M 3/126/12, page 6 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/e6483898043f84065148eff8d17f73c3f5e4dbf4"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : le jeune couple Guillot, Cote 8 M 3/126/13, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
     }
-   ]
+   ],
+   "metier": "Lingère en 1896"
   },
   {
    "sosa": 24,
@@ -642,6 +690,14 @@
     {
      "nom": "Recensement de Duilhac : trois générations de Pla, Duilhac-sous-Peyrepertuse, page 4, lignes 15 à 19 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
+    },
+    {
+     "nom": "Recensement de Duilhac : François Sadi Pla enfant, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2db7500f5d9cd90aa294ddcf638215b309ac6b28"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
     }
    ]
   },
@@ -660,6 +716,14 @@
     {
      "nom": "Recensement de Duilhac : trois générations de Pla, Duilhac-sous-Peyrepertuse, page 4, lignes 15 à 19 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
+    },
+    {
+     "nom": "Recensement de Duilhac : François Sadi Pla enfant, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2db7500f5d9cd90aa294ddcf638215b309ac6b28"
+    },
+    {
+     "nom": "Recensement de Duilhac : Rose Loumagne chez son père, 1866 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/eff47811703cdfeb6b7e4a23bb018b4b9c8b5122"
     }
    ]
   },
@@ -682,10 +746,23 @@
     {
      "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard enfant, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/1bf743974a783b5465288e7187a59f483b21c870"
+    },
+    {
+     "nom": "Recensement de Padern : Joseph Picard et Marie Bertrand, page 7 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/c2a7cd50a005db1173ff4477a3b8c109e8d33353"
+    },
+    {
+     "nom": "Recensement de Padern : Joseph Picard chez ses parents, 1876 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
     }
    ],
    "lieu_naissance": "Padern, Aude",
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "deces": "après 1936"
   },
   {
    "sosa": 29,
@@ -703,9 +780,22 @@
     {
      "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard enfant, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/1bf743974a783b5465288e7187a59f483b21c870"
+    },
+    {
+     "nom": "Recensement de Padern : Joseph Picard et Marie Bertrand, page 7 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/c2a7cd50a005db1173ff4477a3b8c109e8d33353"
+    },
+    {
+     "nom": "Recensement de Padern : Amélie Bertrand chez ses parents, page 8 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
     }
    ],
-   "note": "Le recensement de 1906 nomme Marie Bertrand la femme de Joseph Picard, un arbre Amélie Albanie."
+   "note": "Elle s'appelle Amélie en 1876, chez ses parents, puis Marie Bertrand dans les recensements où elle est mariée. Un arbre la nomme Amélie Albanie.",
+   "deces": "après 1936"
   },
   {
    "sosa": 32,
@@ -758,6 +848,10 @@
     {
      "nom": "Recensement de Saint-Savin de 1906, page 3 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/bd9419c8affa136ad0c970573308fc1b66f9591e"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : Jules Rallion, propriétaire, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/098cdae6ec596749a0d3b5b0a8619451f99a556b"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
@@ -859,8 +953,8 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     },
     {
-     "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, page 9 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/239b0d0e4612fe342a27d32e8722aaf67fddc368"
+     "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, vue 9",
+     "url": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000629"
     }
    ],
    "lieu_naissance": "Périgueux, Dordogne",
@@ -992,6 +1086,10 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Marnes : Jean Moulin et Louise Dubois, 1872 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b89e728f84aa5c3f8f7694d1afd7c921f14d9d5d"
     }
    ]
   },
@@ -1007,6 +1105,10 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Marnes : Jean Moulin et Louise Dubois, 1872 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b89e728f84aa5c3f8f7694d1afd7c921f14d9d5d"
     }
    ]
   },
@@ -1016,12 +1118,16 @@
    "nom": "Guillot",
    "naissance": "vers 1836",
    "deces": "1910",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
     }
    ]
   },
@@ -1031,12 +1137,16 @@
    "nom": "Pillault",
    "naissance": "vers 1833",
    "deces": "1907",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
     }
    ]
   },
@@ -1045,12 +1155,16 @@
    "prenoms": "Pierre",
    "nom": "Gilbert",
    "naissance": "1845",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Marie Gilbert chez ses parents, Cote 8 M 3/126/12, page 6 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/e6483898043f84065148eff8d17f73c3f5e4dbf4"
     }
    ]
   },
@@ -1059,12 +1173,16 @@
    "prenoms": "Eléonore",
    "nom": "Morillon",
    "naissance": "1851",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Marie Gilbert chez ses parents, Cote 8 M 3/126/12, page 6 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/e6483898043f84065148eff8d17f73c3f5e4dbf4"
     }
    ]
   },
@@ -1073,26 +1191,39 @@
    "prenoms": "Jean",
    "nom": "Pla",
    "naissance": "1831",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Duilhac : François Sadi Pla enfant, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2db7500f5d9cd90aa294ddcf638215b309ac6b28"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
     }
-   ]
+   ],
+   "deces": "après 1906"
   },
   {
    "sosa": 49,
    "prenoms": "Angelique",
    "nom": "Seguy",
    "naissance": "1833",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
     }
    ]
   },
@@ -1101,12 +1232,16 @@
    "prenoms": "Joseph",
    "nom": "Loumagne",
    "naissance": "1813",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Duilhac : Rose Loumagne chez son père, 1866 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/eff47811703cdfeb6b7e4a23bb018b4b9c8b5122"
     }
    ]
   },
@@ -1139,9 +1274,14 @@
     {
      "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
+    },
+    {
+     "nom": "Recensement de Padern : Joseph Picard chez ses parents, 1876 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
     }
    ],
-   "lieu_naissance": "Padern, Aude"
+   "lieu_naissance": "Padern, Aude",
+   "note": "Un arbre le dit fils de Paul Picard et de Cécile Pla. Il n'est pas avec eux aux recensements de Padern de 1846 et 1851."
   },
   {
    "sosa": 57,
@@ -1158,12 +1298,16 @@
     {
      "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
+    },
+    {
+     "nom": "Recensement de Padern : Joseph Picard chez ses parents, 1876 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
     }
    ]
   },
   {
    "sosa": 58,
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "prenoms": "Jean Pierre",
    "nom": "Bertrand",
@@ -1172,12 +1316,16 @@
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=bertrand&p=jean+pierre"
+    },
+    {
+     "nom": "Recensement de Padern : Amélie Bertrand chez ses parents, page 8 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
     }
    ]
   },
   {
    "sosa": 59,
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "prenoms": "Mélanie",
    "nom": "Darbon",
@@ -1186,6 +1334,10 @@
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=bertrand&p=amelie+albanie"
+    },
+    {
+     "nom": "Recensement de Padern : Amélie Bertrand chez ses parents, page 8 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
     }
    ]
   },
@@ -1579,12 +1731,16 @@
    "nom": "Pla",
    "naissance": "1802",
    "deces": "1877",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
     }
    ]
   },
@@ -1593,12 +1749,16 @@
    "prenoms": "Marie",
    "nom": "Delprat",
    "naissance": "1802",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
     }
    ]
   },
@@ -1671,6 +1831,10 @@
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=joseph&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Padern : Paul Picard et Cécile Pla, 1851 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/9d8349627a768a6d5d5f0c3d7d67bbb84314bda6"
     }
    ]
   },
@@ -1685,6 +1849,10 @@
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=joseph&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Padern : Paul Picard et Cécile Pla, 1851 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/9d8349627a768a6d5d5f0c3d7d67bbb84314bda6"
     }
    ]
   },
@@ -6789,7 +6957,7 @@
    "bref": "",
    "prenoms": "Jean",
    "nom": "Mainguenaud",
-   "naissance": "vers 1781",
+   "naissance": "27 décembre 1781",
    "lieu_naissance": "Rouffignac, Charente-Maritime",
    "deces": "16 août 1831",
    "lieu_deces": "Chartuzac, Charente-Maritime",
@@ -6806,8 +6974,13 @@
     {
      "nom": "Décès de Jean Mainguenaud, Chartuzac, Cote 2 E 97/5*, vue 94",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028123"
+    },
+    {
+     "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
     }
-   ]
+   ],
+   "mariage": "3 mai 1808 à Chartuzac"
   },
   {
    "sosa": 159,
@@ -6815,7 +6988,7 @@
    "bref": "",
    "prenoms": "Jeanne",
    "nom": "Pérotteau",
-   "naissance": "vers 1780",
+   "naissance": "11 janvier 1781",
    "deces": "après 1842",
    "metier": "Cultivatrice",
    "note": "Elle a 62 ans et vit à Chartuzac au mariage de sa fille, en octobre 1842. La Jeanne Pérotteau morte à Chartuzac en janvier 1850 est une autre personne, célibataire de 42 ans.",
@@ -6831,8 +7004,14 @@
     {
      "nom": "Décès de Jean Mainguenaud, Chartuzac, Cote 2 E 97/5*, vue 94",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028123"
+    },
+    {
+     "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
     }
-   ]
+   ],
+   "lieu_naissance": "Coux, Charente-Maritime",
+   "mariage": "3 mai 1808 à Chartuzac"
   },
   {
    "sosa": 312,
@@ -6899,6 +7078,143 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
     }
    ]
+  },
+  {
+   "sosa": 316,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Barnabé",
+   "nom": "Mainguenaud",
+   "naissance": "vers 1739",
+   "lieu_naissance": "Rouffignac, Charente-Maritime",
+   "deces": "19 septembre 1829",
+   "lieu_deces": "Tugéras, Charente-Maritime",
+   "metier": "Cultivateur",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    },
+    {
+     "nom": "Décès de Jeanne Barraud, Tugéras, Cote 2 E 477/4*, vue 130",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
+    },
+    {
+     "nom": "Décès de Barnabé Mainguenaud, Tugéras, Cote 2 E 477/5*, vue 102",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    }
+   ]
+  },
+  {
+   "sosa": 317,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne",
+   "nom": "Barraud",
+   "naissance": "vers 1746",
+   "lieu_naissance": "Rouffignac, Charente-Maritime",
+   "deces": "5 décembre 1821",
+   "lieu_deces": "Tugéras, Charente-Maritime",
+   "note": "L'acte de mariage de son fils écrit Barreau.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    },
+    {
+     "nom": "Décès de Jeanne Barraud, Tugéras, Cote 2 E 477/4*, vue 130",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
+    },
+    {
+     "nom": "Décès de Barnabé Mainguenaud, Tugéras, Cote 2 E 477/5*, vue 102",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    }
+   ]
+  },
+  {
+   "sosa": 318,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Pérotteau",
+   "deces": "après 1808",
+   "metier": "Boucher",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    }
+   ]
+  },
+  {
+   "sosa": 319,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Couilleau",
+   "deces": "avant 1808",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    }
+   ]
+  },
+  {
+   "sosa": 632,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Étienne",
+   "nom": "Mainguenaud",
+   "deces": "avant 1829",
+   "sources": [
+    {
+     "nom": "Décès de Barnabé Mainguenaud, Tugéras, Cote 2 E 477/5*, vue 102",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    }
+   ]
+  },
+  {
+   "sosa": 633,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Sorin",
+   "deces": "avant 1829",
+   "sources": [
+    {
+     "nom": "Décès de Barnabé Mainguenaud, Tugéras, Cote 2 E 477/5*, vue 102",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    }
+   ]
+  },
+  {
+   "sosa": 634,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Barraud",
+   "deces": "avant 1821",
+   "sources": [
+    {
+     "nom": "Décès de Jeanne Barraud, Tugéras, Cote 2 E 477/4*, vue 130",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
+    }
+   ]
+  },
+  {
+   "sosa": 635,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "deces": "avant 1821",
+   "note": "Son nom de famille se lit mal dans l'acte de décès de sa fille. C'est peut-être Huchet.",
+   "sources": [
+    {
+     "nom": "Décès de Jeanne Barraud, Tugéras, Cote 2 E 477/4*, vue 130",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -6910,17 +7226,17 @@
   {
    "sosa": 13,
    "titre": "Les parents de Gabrielle Maymil",
-   "texte": "Le recensement de Perpignan de 1906 lui donne pour parents Henri Maymil et Joséphine Forra. Son acte de naissance, à Perpignan le 3 novembre 1902, donnerait l'orthographe exacte de leurs noms."
+   "texte": "Le recensement de Perpignan de 1906 lui donne pour parents Henri Maymil et Joséphine Forra. Son acte de naissance, à Perpignan le 3 novembre 1902, donnerait l'orthographe exacte de leurs noms. L'image du recensement n'a pas pu être lue : le site des archives est en maintenance."
   },
   {
    "sosa": 14,
    "titre": "Marcel Jean Picard et ses parents",
-   "texte": "Le recensement de Padern de 1906 le montre avec Joseph Picard et Marie Bertrand. Un arbre nomme sa mère Amélie Albanie Bertrand. Il reste à lire son acte de naissance et son mariage avec Antoinette Bertrand."
+   "texte": "Les recensements de Padern de 1901 et 1906 le montrent avec Joseph Picard et Marie Bertrand, qui s'appelle Amélie chez ses parents en 1876. Il reste à lire son acte de naissance et son mariage avec Antoinette Bertrand."
   },
   {
    "sosa": 15,
    "titre": "Les parents d'Antoinette Bertrand",
-   "texte": "Ils ne sont pas connus. En 1906 et 1911, elle vit à Padern chez ses grands-parents, Antoine et Joséphine Bertrand. Son acte de naissance, le 8 août 1900, nommerait ses parents."
+   "texte": "Ils ne sont pas connus. De 1901 à 1911, elle vit à Padern chez ses grands-parents, Antoine et Joséphine Bertrand. Les recensements ne leur montrent que deux filles, Denise et Marie Estelle, dite Stella. Stella, 25 ans, vit avec eux en 1901, quand Antoinette a huit mois. Elle pourrait être sa mère, mais rien ne le prouve. L'acte de naissance du 8 août 1900 le dirait."
   },
   {
    "sosa": 11,
@@ -6950,7 +7266,12 @@
   {
    "sosa": 16,
    "titre": "La mort de Romain Jules Rallion",
-   "texte": "Les arbres le disent mort au printemps 1925, mais le recensement de Montendre le compte encore en 1926. Les registres en ligne s'arrêtent en 1922."
+   "texte": "Les arbres le disent mort au printemps 1925, mais le recensement de Montendre le compte encore en 1926. En ligne, les décès s'arrêtent en 1922 et les recensements de Montendre en 1926. Sa date de mort se demande à la mairie."
+  },
+  {
+   "sosa": 316,
+   "titre": "Les Mainguenaud de Rouffignac",
+   "texte": "Barnabé Mainguenaud et Jeanne Barraud sont nés tous deux à Rouffignac, vers 1739 et 1746. Leurs baptêmes et leur mariage sont à chercher dans les registres de la paroisse. Ils donneraient aussi le nom de la mère de Jeanne, mal lisible sur son acte de décès."
   }
  ],
  "parcours": [],
@@ -7066,6 +7387,14 @@
   "Corneilla-la-Rivière": [
    42.7098,
    2.7247
+  ],
+  "Tugéras": [
+   45.3576,
+   -0.4045
+  ],
+  "Coux": [
+   45.3216,
+   -0.4094
   ]
  },
  "actes": [
@@ -7255,8 +7584,8 @@
    "date": "1901",
    "titre": "Recensement de Marnes : Lucien Panier et ses parents",
    "commune": "Marnes",
-   "dit": "Lucien Panier, sept ans, vit avec Gustave Panier, chef de ménage et son père, Léonie Moulin, femme de Gustave, et son frère Alix. Page 10. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
+   "dit": "Gustave Panier, 41 ans, propriétaire cultivateur, est chef de ménage. Vivent avec lui sa femme Léonie Moulin, 46 ans, et leurs fils Alix, 14 ans, et Lucien, 7 ans. Image lue. Cote 6 M 224, images 9 et 10.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
   },
   {
    "date": "1891",
@@ -7276,8 +7605,8 @@
    "date": "1891",
    "titre": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs",
    "commune": "Mirambeau",
-   "dit": "Hippolyte Dubet, 29 ans, cimentier, est chef de ménage. Vivent avec lui sa mère, Anne Loubet, et ses sœurs Marguerite, 28 ans, tailleuse, et Marie, 23 ans. Cote 8 M 2/54, page 9. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/239b0d0e4612fe342a27d32e8722aaf67fddc368"
+   "dit": "Hippolyte Dubet, 29 ans, cimentier, est chef de ménage. Vivent avec lui sa mère, Anne Loubet, 60 ans, et ses sœurs Marguerite et Marie, 23 ans, toutes deux tailleuses. L'âge de Marguerite se lit 25 ou 28 ans. Image lue. Cote 8 M 2/54, vue 9, numéros 497 à 500.",
+   "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000629"
   },
   {
    "date": "11 octobre 1918",
@@ -7327,6 +7656,139 @@
    "commune": "Courpignac",
    "dit": "Le 10 floréal an XIII, Jean Rullier, propriétaire, 21 ans, né à Chamouillac le 29 décembre 1783, épouse Jeanne Héraud, 19 ans, née à Courpignac. Il est fils de Pierre Rullier et de Catherine Cayé, tous deux décédés. Elle est fille de Jean Héraud, décédé, et de Marguerite Martinière, présente. Aucun des deux ne sait signer. Cote 2 E 138/2, vue 205.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+  },
+  {
+   "date": "3 mai 1808",
+   "titre": "Mariage de Jean Mainguenaud et Jeanne Pérotteau",
+   "commune": "Chartuzac",
+   "dit": "Jean, boucher, 27 ans, est né à Rouffignac le 27 décembre 1781 et vit à Tugéras. Il est fils de Barnabé Mainguenaud, cultivateur, et de Jeanne Barreau, qui vivent à Tugéras. Jeanne, 27 ans, est née à Coux le 11 janvier 1781 et vit à Chartuzac. Elle est fille de Jean Pérotteau, boucher, et de feue Marguerite Couilleau. Un cousin germain de l'époux, Pierre Sorin, de Rouffignac, est témoin. Cote 2 E 97/3, vue 86.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+  },
+  {
+   "date": "6 décembre 1821",
+   "titre": "Décès de Jeanne Barraud",
+   "commune": "Tugéras",
+   "dit": "Elle est morte le 5 décembre 1821 au soir, à 75 ans. Elle était née à Rouffignac et épouse de Barnabé Mainguenaud. Elle était fille de Pierre Barraud et d'une Marie dont le nom se lit mal, tous deux décédés. Jean Mainguenaud, cultivateur, déclare le décès et signe. Cote 2 E 477/4*, vue 130.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
+  },
+  {
+   "date": "19 septembre 1829",
+   "titre": "Décès de Barnabé Mainguenaud",
+   "commune": "Tugéras",
+   "dit": "Il est mort le 19 septembre 1829 à sept heures du matin, chez lui, au village de Chez les Jeans. L'acte lui donne 90 ans. Il était cultivateur, né à Rouffignac, veuf de Jeanne Barraud, fils d'Étienne Mainguenaud et de Marie Sorin, tous deux décédés. Son fils Jean, cultivateur de 49 ans, déclare le décès et signe. Cote 2 E 477/5*, vue 102.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+  },
+  {
+   "date": "1901",
+   "titre": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents",
+   "commune": "Padern",
+   "dit": "Antoinette a huit mois. Elle vit chez Antoine Bertrand, 54 ans, cultivateur et chef de ménage, et Joséphine, 51 ans, sa femme. Elle est dite petite-fille. Une fille de la maison, Stella, a 25 ans. Page 2, lignes 5 à 8. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/a9155f1c26998ec43e83b4fc715196ce9416796f"
+  },
+  {
+   "date": "1901",
+   "titre": "Recensement de Padern : Marcel Picard enfant",
+   "commune": "Padern",
+   "dit": "Marcel, sept ans, vit avec son père Joseph, sa mère Marie Bertrand, son frère Étienne et sa sœur Jeanne. Page 2, ligne 11. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/1bf743974a783b5465288e7187a59f483b21c870"
+  },
+  {
+   "date": "1936",
+   "titre": "Recensement de Padern : Joseph Picard et Marie Bertrand",
+   "commune": "Padern",
+   "dit": "Joseph Picard, né en 1868, cultivateur, vit avec son épouse Marie Bertrand. Page 7, ligne 12. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/c2a7cd50a005db1173ff4477a3b8c109e8d33353"
+  },
+  {
+   "date": "1876",
+   "titre": "Recensement de Padern : Joseph Picard chez ses parents",
+   "commune": "Padern",
+   "dit": "Joseph, huit ans, vit avec son père Louis Picard, sa mère née Echenne et sa sœur Julie. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
+  },
+  {
+   "date": "1876",
+   "titre": "Recensement de Padern : Amélie Bertrand chez ses parents",
+   "commune": "Padern",
+   "dit": "Jean Pierre Bertrand est chef de ménage. Vivent avec lui Mélanie Darbon, 21 ans, sa femme, et leurs enfants Victorin et Amélie. Page 8, ligne 26. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
+  },
+  {
+   "date": "1851",
+   "titre": "Recensement de Padern : Paul Picard et Cécile Pla",
+   "commune": "Padern",
+   "dit": "Paul Picard et sa femme Cécile Pla vivent avec cinq enfants : Jean, Marguerite, Pierre, Marie et Paul, 11 ans. Louis, que l'arbre leur donne pour fils, n'est pas dans la liste. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/9d8349627a768a6d5d5f0c3d7d67bbb84314bda6"
+  },
+  {
+   "date": "1901",
+   "titre": "Recensement de Duilhac : François Sadi Pla enfant",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Claude Pla, 48 ans, vit avec sa femme Rose, 38 ans, leurs fils Emmanuel, Germain, Joseph et Paulin, son père Jean et un berger, Philippe Pratse. Paulin est François Sadi. Page 4. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/2db7500f5d9cd90aa294ddcf638215b309ac6b28"
+  },
+  {
+   "date": "1872",
+   "titre": "Recensement de Duilhac : trois générations de Pla sous un toit",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Claude Pla, 69 ans, propriétaire, est chef de ménage. Vivent avec lui sa femme Marie Delprat, leur fils Jean, Angélique Séguy, femme de Jean, et les enfants de ceux-ci, Claude, 18 ans, et Marie. Une tante, Jeanne Montoulieu, et un domestique, Achille Guittard, complètent la maison. Page 4. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
+  },
+  {
+   "date": "1866",
+   "titre": "Recensement de Duilhac : Rose Loumagne chez son père",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Rose, deux ans, vit avec son père Joseph Loumagne et sa sœur Anne Marie. Aucune mère n'est inscrite. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/eff47811703cdfeb6b7e4a23bb018b4b9c8b5122"
+  },
+  {
+   "date": "1886",
+   "titre": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents",
+   "commune": "La Grimaudière",
+   "dit": "Ferdinand, 22 ans, charron, vit avec son père Pierre Guillot et sa mère Louise Pillault. Cote 8 M 3/126/11, page 4. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+  },
+  {
+   "date": "1891",
+   "titre": "Recensement de La Grimaudière : Marie Gilbert chez ses parents",
+   "commune": "La Grimaudière",
+   "dit": "Marie, 16 ans, vit avec son père Pierre Gilbert, sa mère Éléonore Morillon, son frère Joseph et sa sœur Berthe. Cote 8 M 3/126/12, page 6. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/e6483898043f84065148eff8d17f73c3f5e4dbf4"
+  },
+  {
+   "date": "1896",
+   "titre": "Recensement de La Grimaudière : le jeune couple Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Le mari est inscrit sous le prénom d'Alfred, pas de Ferdinand. Sa femme est Marie Gilbert, 21 ans, lingère. Cote 8 M 3/126/13, page 2. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
+  },
+  {
+   "date": "1936",
+   "titre": "Recensement de La Grimaudière : Ferdinand Guillot seul",
+   "commune": "La Grimaudière",
+   "dit": "Ferdinand Guillot, né en 1864, charron, vit seul. Cote 8 M 3/126/20, page 3. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
+  },
+  {
+   "date": "1881",
+   "titre": "Recensement de Marnes : Gustave Panier, domestique meunier",
+   "commune": "Marnes",
+   "dit": "Gustave Panier, 22 ans, est domestique meunier chez Pierre Tachet. Page 4. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/132bee608bc02df1149d264868166d5dd5fbb9c1"
+  },
+  {
+   "date": "1872",
+   "titre": "Recensement de Marnes : Jean Moulin et Louise Dubois",
+   "commune": "Marnes",
+   "dit": "Jean Moulin, 55 ans, cultivateur, vit avec sa femme Louise Dubois et deux enfants, Eugène et Marie. Léonie, que l'arbre leur donne pour fille, n'est pas dans la liste. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/b89e728f84aa5c3f8f7694d1afd7c921f14d9d5d"
+  },
+  {
+   "date": "1901",
+   "titre": "Recensement de Saint-Savin : Jules Rallion, propriétaire",
+   "commune": "Saint-Savin",
+   "dit": "Jules Rallion, 42 ans, propriétaire, vit avec sa femme Jeanne Marcou, son fils Henri, sa fille Charlotte et sa mère Marie. Page 5, ligne 1. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/098cdae6ec596749a0d3b5b0a8619451f99a556b"
   }
  ],
  "faits": [
@@ -7411,7 +7873,7 @@
     {
      "sosa": 18,
      "titre": "Cimentier comme son père",
-     "texte": "En 1891, Hippolyte Dubet a 29 ans et il est cimentier à Mirambeau, comme l'était son père. Il fait vivre sous son toit sa mère et ses deux sœurs (recensement, cote 8 M 2/54, transcription automatique)."
+     "texte": "En 1891, Hippolyte Dubet a 29 ans et il est cimentier à Mirambeau, comme l'était son père. Il vit avec sa mère et ses deux sœurs tailleuses (recensement, cote 8 M 2/54, vue 9)."
     },
     {
      "sosa": 16,
@@ -7432,6 +7894,16 @@
      "sosa": 157,
      "titre": "Deux sœurs épousent deux Rullier le même jour",
      "texte": "Le 30 avril 1805, à Courpignac, Jeanne Héraud épouse Jean Rullier et sa sœur Marie épouse Pierre Rullier. Les deux hommes viennent de Chamouillac et n'ont pas les mêmes parents (cote 2 E 138/2, vue 205)."
+    },
+    {
+     "sosa": 159,
+     "titre": "Bouchers des deux côtés",
+     "texte": "En 1808, à Chartuzac, le boucher Jean Mainguenaud épouse la fille d'un boucher, Jean Pérotteau. Leur fils Barnabé est boucher à son tour en 1842 (cotes 2 E 97/3, vue 86, et 2 E 97/6*, vue 56)."
+    },
+    {
+     "sosa": 316,
+     "titre": "Mort à quatre-vingt-dix ans",
+     "texte": "C'est l'âge que donne l'acte de décès de Barnabé Mainguenaud, en 1829 à Tugéras. Son petit-fils, le boucher de Chartuzac, porte son prénom (cote 2 E 477/5*, vue 102)."
     }
    ]
   },
@@ -7457,6 +7929,16 @@
      "sosa": 5,
      "titre": "Une adresse au palais de justice de Paris",
      "texte": "En 1926, la famille est inscrite au 3, quai de l'Horloge, le quai du palais de justice et de la Conciergerie. Lucien est employé au ministère de la Justice, ce qui va avec le métier de gardien de prison donné par un arbre. Gabrielle et Odette sont notées absentes (cote D2M8 220, image 31)."
+    },
+    {
+     "sosa": 22,
+     "titre": "Le charron de La Grimaudière",
+     "texte": "Ferdinand Guillot est charron à 22 ans, en 1886, chez ses parents. Il l'est encore en 1936, à 72 ans, et vit seul. En 1896, le recensement l'appelle Alfred (transcriptions automatiques)."
+    },
+    {
+     "sosa": 20,
+     "titre": "De domestique à propriétaire",
+     "texte": "Gustave Panier est domestique à Marnes à 17 ans, en 1876, puis domestique meunier en 1881 (transcriptions automatiques). En 1901, il est propriétaire cultivateur (image lue, cote 6 M 224)."
     }
    ]
   },
@@ -7492,6 +7974,16 @@
      "sosa": 13,
      "titre": "Une fille de charretier de Perpignan",
      "texte": "En 1906, Gabrielle Maymil a quatre ans. Son père Henri est charretier à Perpignan. Il a quatre filles à la maison (recensement, transcription automatique)."
+    },
+    {
+     "sosa": 96,
+     "titre": "Huit personnes sous le toit de Claude Pla",
+     "texte": "En 1872, à Duilhac, Claude Pla loge sa femme, son fils, sa belle-fille, deux petits-enfants, une tante et un domestique. Son petit-fils, qui s'appelle aussi Claude, est le grand-père de Paul Pla (recensement, transcription automatique)."
+    },
+    {
+     "sosa": 25,
+     "titre": "Élevée sans mère",
+     "texte": "De 1866 à 1881, les recensements de Duilhac montrent Rose Loumagne chez son père Joseph, sans jamais inscrire de mère (transcriptions automatiques)."
     }
    ]
   },
@@ -7512,6 +8004,11 @@
      "sosa": 14,
      "titre": "Trois générations sous un toit",
      "texte": "En 1906, à Padern, Marcel Picard vit chez son grand-père Louis, avec ses parents, son frère et sa sœur (recensement, transcription automatique)."
+    },
+    {
+     "sosa": 15,
+     "titre": "Élevée par ses grands-parents",
+     "texte": "Antoinette Bertrand a huit mois en 1901 et vit déjà chez ses grands-parents, Antoine et Joséphine. Elle y est encore en 1911 (recensements de Padern, transcriptions automatiques)."
     }
    ]
   }
