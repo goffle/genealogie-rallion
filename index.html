@@ -98,12 +98,48 @@ td button:hover { color: var(--c); }
 .faits p { margin: 4px 0; }
 .journaux img { display: block; max-width: 100%; margin: 10px 0; border: 1px solid var(--line); background: #fff; }
 .faits button { color: var(--c); padding: 0; }
+.histoire { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 12px; height: calc(100dvh - 48px); min-height: 460px; }
+main:has(.histoire:not([hidden])) header { display: none; }
+.histoire .tabs { margin: 0; }
+.pages { position: relative; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; border: 1px solid var(--line); border-radius: 18px; }
+.pages::-webkit-scrollbar { display: none; }
+.page { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+.page figure { margin: 0; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.page img { width: 100%; height: 100%; object-fit: cover; background: var(--soft); }
+.page .document { object-fit: contain; padding: 16px; }
+.page figcaption { padding: 8px 14px; font-size: 12.5px; line-height: 1.4; color: var(--muted); }
+.page figcaption a { color: inherit; }
+.texte { min-height: 0; overflow-y: auto; padding: 32px 36px; display: grid; align-content: safe center; gap: 14px; }
+.texte h2 { margin: 0; font: 600 clamp(1.5rem, 2.5vw, 2.4rem)/1.15 Georgia, "Times New Roman", serif; text-wrap: balance; }
+.texte p { margin: 0; font-size: 1.08rem; line-height: 1.55; max-width: 48ch; }
+.texte .epoque { color: var(--c); font-weight: 600; font-size: .95rem; }
+.texte .preuve, .texte .sources { font-size: 13px; line-height: 1.5; }
+.texte .sources { color: var(--muted); }
+.texte .sources a { color: var(--c); }
+.qui { display: flex; flex-wrap: wrap; gap: 8px; }
+.qui button { border: 1px solid var(--c); color: var(--c); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+.qui button:hover { background: var(--soft); }
+.tourne { display: flex; justify-content: center; align-items: center; gap: 18px; color: var(--muted); }
+.tourne button { width: 44px; height: 44px; text-align: center; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); }
+.tourne button:hover { background: var(--hover); }
+.tourne button:disabled { opacity: .3; cursor: default; }
+#folio { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
 @media (max-width: 760px) {
   .rail { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 62px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
   .rail .tip { display: none !important; }
   main { padding-left: 10px; padding-right: 10px; padding-bottom: 94px; }
 }
 @media (max-width: 900px) { .arbre { grid-template-columns: minmax(0, 1fr); } .vue { height: 55vh; min-height: 0; } .fiche { position: static; } .parcours { grid-template-columns: minmax(0, 1fr); } .parcours .carte-geo, .carte-geo { position: static; height: 45vh; min-height: 0; } }
+@media (max-width: 900px) {
+  .histoire { height: calc(100dvh - 108px); gap: 8px; }
+  .histoire .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .histoire .tabs button { flex: none; }
+  .page { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 38%) minmax(0, 1fr); }
+  .texte { padding: 14px 16px 18px; gap: 10px; align-content: start; }
+  .texte p { font-size: 1rem; }
+  .page .document { padding: 6px; }
+  .page figcaption { padding: 5px 12px; font-size: 11.5px; }
+}
 @media (max-width: 640px) {
   main { padding: 14px 10px 94px; gap: 12px; }
   h1 { font-size: 1.25rem; }
@@ -125,12 +161,17 @@ td button:hover { color: var(--c); }
 </style>
 </head>
 <body>
-<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre" title="Arbre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-5M6 16h12M6 16v-3M18 16v-3M3 8h6M15 8h6M3 8V5M9 8V5M15 8V5M21 8V5M6 13V8M18 13V8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Arbre</span></button><button data-vue="personnes" aria-label="Personnes" title="Personnes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Personnes</span></button><button data-vue="lieux" aria-label="Carte" title="Carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Carte</span></button><button data-vue="parcours" aria-label="Soldats" title="Soldats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Soldats</span></button><button data-vue="actes" aria-label="Documents" title="Documents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7V3Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 3v4h4M10 12h6M10 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Documents</span></button><button data-vue="faits" aria-label="Faits" title="Faits"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.5 15c-1.6-1.1-2.5-2.9-2.5-5a6 6 0 1 1 12 0c0 2.1-.9 3.9-2.5 5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Faits</span></button><button data-vue="journaux" aria-label="Journaux" title="Journaux"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5ZM17 9h3v8a2 2 0 0 1-2 2h-1M7 9h7M7 12.5h7M7 16h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Journaux</span></button><button data-vue="pistes" aria-label="À trouver" title="À trouver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">À trouver</span></button></nav>
+<nav class="rail" aria-label="Vues"><button data-vue="histoire" aria-label="Le récit" title="Le récit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.8v13.4c3.5-.3 6.500.2 8.500 1.700 2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500v13.400" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Le récit</span></button><button data-vue="arbre" aria-label="Arbre" title="Arbre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-5M6 16h12M6 16v-3M18 16v-3M3 8h6M15 8h6M3 8V5M9 8V5M15 8V5M21 8V5M6 13V8M18 13V8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Arbre</span></button><button data-vue="personnes" aria-label="Personnes" title="Personnes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Personnes</span></button><button data-vue="lieux" aria-label="Carte" title="Carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Carte</span></button><button data-vue="parcours" aria-label="Soldats" title="Soldats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Soldats</span></button><button data-vue="actes" aria-label="Documents" title="Documents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7V3Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 3v4h4M10 12h6M10 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Documents</span></button><button data-vue="faits" aria-label="Faits" title="Faits"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.5 15c-1.6-1.1-2.5-2.9-2.5-5a6 6 0 1 1 12 0c0 2.1-.9 3.9-2.5 5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Faits</span></button><button data-vue="journaux" aria-label="Journaux" title="Journaux"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2V5ZM17 9h3v8a2 2 0 0 1-2 2h-1M7 9h7M7 12.5h7M7 16h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Journaux</span></button><button data-vue="pistes" aria-label="À trouver" title="À trouver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">À trouver</span></button></nav>
 <main>
   <header><h1 id="titre">Généalogie</h1>
     
   </header>
   <p id="erreur" hidden>L'arbre n'a pas pu être chargé. Recharge la page.</p>
+  <section id="v-histoire" class="histoire" aria-label="Le récit" hidden>
+    <nav class="tabs" id="chapitres" aria-label="Chapitres"></nav>
+    <div class="pages" id="pages" tabindex="0"></div>
+    <div class="tourne"><button data-tourne="-1" aria-label="Page précédente">←</button><span id="folio" aria-live="polite"></span><button data-tourne="1" aria-label="Page suivante">→</button></div>
+  </section>
   <section id="v-arbre" class="arbre">
     <div class="cadre">
       <div class="vue" id="vue"><div class="toile" id="toile"></div></div>
@@ -164,6 +205,8 @@ const LARGEUR = 154, HAUTEUR = 82, PAS_X = 164, PAS_Y = 136, MARGE = 30;
 const ouverts = new Set();
 let choisi = 1;
 let zoom = 1;
+let pages = [];
+let page = 0;
 let lieux, parcours, carteLieux, carteParcours;
 const fichier = new URLSearchParams(location.search).get("arbre") || "rallion";
 const [ta, Ton, Ta] = fichier ? ["sa", "Son", "Sa"] : ["ta", "Ton", "Ta"];
@@ -340,6 +383,28 @@ function montrer(vue) {
     $(`v-${b.dataset.vue}`).hidden = b.dataset.vue !== vue;
   }
   if (vue === "lieux" && !carteLieux) situer();
+  if (vue === "histoire") tourner(page, "instant");
+}
+
+function relier(xs) {
+  pages = xs;
+  const compte = { total: gens.size };
+  for (const p of gens.values()) compte[p.preuve] = (compte[p.preuve] || 0) + 1;
+  const image = (p) => `<figure><img src="${esc(p.image)}" alt="${esc(p.legende)}"${p.document ? ' class="document"' : ""} loading="lazy"><figcaption>${esc(p.legende)}${p.credit ? ` <a href="${esc(p.credit_url)}" target="_blank" rel="noreferrer">${esc(p.credit)}</a>` : ""}</figcaption></figure>`;
+  $("pages").innerHTML = pages.map((p, i) => `<article class="page" aria-label="Page ${i + 1}">${image(p)}<div class="texte">${p.date ? `<p class="epoque">${esc(p.date)}</p>` : ""}<h2>${esc(p.titre)}</h2>${p.texte.map((t) => `<p>${esc(t.replace(/@(\w+)/g, (_, k) => compte[k]))}</p>`).join("")}${p.prudence ? `<p class="preuve">${esc(p.prudence)}</p>` : ""}${p.personnes ? `<div class="qui">${p.personnes.map((n) => `<button data-aller="${n}">${esc(nomCourt(gens.get(n)))}</button>`).join("")}</div>` : ""}${p.sources ? `<p class="sources">Sources : ${p.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.nom)}</a>`).join(" · ")}</p>` : ""}</div></article>`).join("");
+  $("chapitres").innerHTML = [...new Set(pages.map((p) => p.chapitre))].map((c) => `<button data-page="${pages.findIndex((p) => p.chapitre === c)}">${esc(c)}</button>`).join("");
+}
+function numeroter(n) {
+  page = n;
+  $("folio").textContent = `${n + 1} / ${pages.length}`;
+  document.querySelector('[data-tourne="-1"]').disabled = n === 0;
+  document.querySelector('[data-tourne="1"]').disabled = n === pages.length - 1;
+  for (const b of $("chapitres").children) b.setAttribute("aria-pressed", b.textContent === pages[n].chapitre);
+}
+function tourner(n, behavior = "smooth") {
+  if (!pages[n]) return;
+  $("pages").scrollTo({ left: n * $("pages").clientWidth, behavior });
+  numeroter(n);
 }
 
 function aller(n) {
@@ -367,6 +432,8 @@ function cliquer(e) {
     dessiner();
     centrer(Number(b.dataset.ouvre));
   }
+  if (b.dataset.tourne) tourner(page + Number(b.dataset.tourne));
+  if (b.dataset.page) tourner(Number(b.dataset.page));
   if (b.dataset.parcours) raconter(Number(b.dataset.parcours));
   if (b.dataset.aller) aller(Number(b.dataset.aller));
 }
@@ -387,8 +454,17 @@ $("vue").addEventListener("pointerdown", (e) => {
 });
 $("vue").addEventListener("click", (e) => { if ($("vue").classList.contains("tire")) e.stopPropagation(); }, true);
 $("q").addEventListener("input", lister);
+$("pages").addEventListener("scrollend", () => { if ($("pages").clientWidth) numeroter(Math.round($("pages").scrollLeft / $("pages").clientWidth)); });
+window.addEventListener("resize", () => { if (!$("v-histoire").hidden) tourner(page, "instant"); });
+document.addEventListener("keydown", (e) => {
+  const sens = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+  if (!sens || $("v-histoire").hidden) return;
+  e.preventDefault();
+  tourner(page + sens);
+});
 
-fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
+const lire = (nom) => fetch(nom, { cache: "no-cache" }).then((r) => r.json());
+Promise.all([lire(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json"), lire("recit.json")]).then(([data, recit]) => {
   for (const p of data.personnes) gens.set(p.sosa, p);
   ({ lieux, parcours } = data);
   if (fichier) {
@@ -411,8 +487,10 @@ fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json", { ca
   $("journaux").innerHTML = !journaux.length ? "<p>Aucun article trouvé pour l’instant.</p>" : journaux.map((s) => `<section><h2>${esc(s.section)}</h2>${s.articles.map((a) => `<div><p class="lien">${esc(a.date)} · ${esc(a.journal)}</p><h3>${esc(a.titre)}</h3><p>${esc(a.texte)}</p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy">` : ""}<p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Lire la page</a></p><button data-aller="${a.sosa}">${esc(nomComplet(gens.get(a.sosa)))}</button> <span class="lien">${lien(a.sosa)}</span></div>`).join("")}</section>`).join("");
   $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
   lister();
+  relier(recit);
   montrer("arbre");
   depart();
+  montrer("histoire");
 }).catch(() => { $("erreur").hidden = false; });
 </script>
 </body>
