@@ -1988,6 +1988,10 @@
     {
      "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Décès de Jeanne Marie Garnier, Salignac, Cote 2 E 441/10*, vue 78, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029620"
     }
    ],
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
@@ -2000,7 +2004,7 @@
    "nom": "Garnier",
    "naissance": "14 mai 1801",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
-   "deces": "entre 1867 et 1914",
+   "deces": "20 février 1878",
    "mariage": "24 juin 1825 à Salignac-de-Mirambeau, Charente-Maritime",
    "sources": [
     {
@@ -2026,8 +2030,13 @@
     {
      "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Décès de Jeanne Marie Garnier, Salignac, Cote 2 E 441/10*, vue 78, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029620"
     }
-   ]
+   ],
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 80,
@@ -2597,6 +2606,10 @@
     {
      "nom": "Naissance de Paul Picard, Padern, Cote 100NUM/5E270/2, image 113",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de Pierre Picard, Padern, Cote 100NUM/5E270/8, image 161, acte 21",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "metier": "Propriétaire",
@@ -2648,6 +2661,10 @@
     {
      "nom": "Naissance de Cécile Pla, Padern, Cote 100NUM/5E270/2, image 77",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de Pierre Picard, Padern, Cote 100NUM/5E270/8, image 161, acte 21",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "metier": "Propriétaire",
@@ -2880,7 +2897,7 @@
    "bref": "",
    "prenoms": "Pierre",
    "nom": "Rullier",
-   "deces": "avant 1825",
+   "deces": "1er février 1813",
    "sources": [
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
@@ -2889,8 +2906,20 @@
     {
      "nom": "Décès de Pierre Rullier, époux Garnier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 91, acte 9",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Décès de Pierre Rullier, époux Guitreau, Salignac, Cote 2 E 441/4*, vue 87",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    },
+    {
+     "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
     }
-   ]
+   ],
+   "naissance": "vers 1744",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
+   "metier": "Propriétaire laboureur"
   },
   {
    "sosa": 153,
@@ -2898,7 +2927,7 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Guitreau",
-   "deces": "entre 1825 et 1851",
+   "deces": "8 décembre 1834",
    "sources": [
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
@@ -2911,8 +2940,19 @@
     {
      "nom": "Décès de Pierre Rullier aîné, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 112, acte 5",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+    },
+    {
+     "nom": "Décès de Pierre Rullier, époux Guitreau, Salignac, Cote 2 E 441/4*, vue 87",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    },
+    {
+     "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
     }
-   ]
+   ],
+   "naissance": "vers 1757",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 154,
@@ -2930,6 +2970,14 @@
     {
      "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+    },
+    {
+     "nom": "Décès de Marie Cathelineau, Salignac, Cote 2 E 441/6*, vue 95",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Décès de Jean Garnier, Salignac, Cote 2 E 441/4*, vue 90",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
     }
    ],
    "naissance": "vers 1762",
@@ -2942,7 +2990,7 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Cathelineau",
-   "deces": "entre 1825 et 1848",
+   "deces": "15 août 1840",
    "sources": [
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
@@ -2951,8 +2999,19 @@
     {
      "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+    },
+    {
+     "nom": "Décès de Marie Cathelineau, Salignac, Cote 2 E 441/6*, vue 95",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Décès de Jean Garnier, Salignac, Cote 2 E 441/4*, vue 90",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
     }
-   ]
+   ],
+   "naissance": "vers 1772",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 160,
@@ -8540,6 +8599,18 @@
     {
      "nom": "Naissance de Noël Bertrand, Padern, Cote 100NUM/5E270/4, image 28, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Décès d'Antoine Sisquet, Padern, Cote 100NUM/5E270/7, image 218, acte 8",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Décès de Léopold Bertrand, Padern, Cote 100NUM/5E270/7, image 217, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Décès de Jourdain Bertrand, Padern, Cote 100NUM/5E270/8, image 206, acte 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "naissance": "30 janvier 1814",
@@ -8587,6 +8658,14 @@
     {
      "nom": "Naissance d'Élisabeth Sisquet, Padern, Cote 100NUM/5E270/4, image 116, acte 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Décès de Léopold Bertrand, Padern, Cote 100NUM/5E270/7, image 217, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Décès de Jourdain Bertrand, Padern, Cote 100NUM/5E270/8, image 206, acte 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "naissance": "3 novembre 1819",
@@ -9313,7 +9392,7 @@
    "bref": "",
    "prenoms": "Antoine",
    "nom": "Sisquet",
-   "deces": "entre 1851 et 1875",
+   "deces": "12 avril 1851",
    "lieu_deces": "Padern, Aude",
    "metier": "Propriétaire",
    "mariage": "16 février 1819 à Padern",
@@ -9341,10 +9420,22 @@
     {
      "nom": "Naissance d'Élisabeth Sisquet, Padern, Cote 100NUM/5E270/4, image 116, acte 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Sisquet, Padern, Cote 100NUM/5E270/6, image 158, acte 16",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Décès d'Antoine Sisquet, Padern, Cote 100NUM/5E270/7, image 218, acte 8",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Burgat et Jeanne Sisquet, Padern, Cote 100NUM/5E270/9, image 21 et 22, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
     }
    ],
    "naissance": "vers 1785",
-   "note": "Il habite Durban avant son mariage. Le maire de Padern de 1840 à 1843 porte son nom : c'est très probablement lui."
+   "note": "Il habite Durban avant son mariage. Maire de Padern de 1840 à 1843 : la signature du père, le 12 octobre 1840, ressemble à celle du maire, cinq semaines plus tard, et aucun autre Antoine Sisquet adulte n'a été vu à Padern."
   },
   {
    "sosa": 235,
@@ -9379,6 +9470,14 @@
     {
      "nom": "Naissance d'Élisabeth Sisquet, Padern, Cote 100NUM/5E270/4, image 116, acte 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Sisquet, Padern, Cote 100NUM/5E270/6, image 158, acte 16",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Burgat et Jeanne Sisquet, Padern, Cote 100NUM/5E270/9, image 21 et 22, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
     }
    ],
    "naissance": "vers 1800"
@@ -10904,6 +11003,10 @@
     {
      "nom": "Mariage de Baptiste Vié et Marguerite Monmel, Padern, Cote 100NUM/5E270/7, image 16, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Fontanel, Padern, Cote 100NUM/5E270/7, image 167, acte 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
     }
    ]
   },
@@ -10913,7 +11016,7 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Fontanel",
-   "deces": "après novembre 1843",
+   "deces": "novembre 1849",
    "sources": [
     {
      "nom": "Publication du mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 110, acte 3",
@@ -10926,6 +11029,93 @@
     {
      "nom": "Mariage de Baptiste Vié et Marguerite Monmel, Padern, Cote 100NUM/5E270/7, image 16, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Fontanel, Padern, Cote 100NUM/5E270/7, image 167, acte 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    }
+   ],
+   "naissance": "vers 1774",
+   "lieu_deces": "Padern, Aude"
+  },
+  {
+   "sosa": 304,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Rullier",
+   "sources": [
+    {
+     "nom": "Décès de Pierre Rullier, époux Guitreau, Salignac, Cote 2 E 441/4*, vue 87",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    }
+   ]
+  },
+  {
+   "sosa": 305,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne",
+   "nom": "Huchet",
+   "sources": [
+    {
+     "nom": "Décès de Pierre Rullier, époux Guitreau, Salignac, Cote 2 E 441/4*, vue 87",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    }
+   ]
+  },
+  {
+   "sosa": 306,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Guitreau",
+   "sources": [
+    {
+     "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    }
+   ]
+  },
+  {
+   "sosa": 307,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Guérineau",
+   "sources": [
+    {
+     "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    }
+   ]
+  },
+  {
+   "sosa": 310,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Cathelineau",
+   "deces": "avant août 1840",
+   "sources": [
+    {
+     "nom": "Décès de Marie Cathelineau, Salignac, Cote 2 E 441/6*, vue 95",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    }
+   ]
+  },
+  {
+   "sosa": 311,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Guitreau",
+   "deces": "avant août 1840",
+   "note": "Elle porte le même nom que Marie Guitreau, femme de Pierre Rullier. Aucun acte lu ne dit si elles sont parentes.",
+   "sources": [
+    {
+     "nom": "Décès de Marie Cathelineau, Salignac, Cote 2 E 441/6*, vue 95",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
     }
    ]
   }
@@ -11000,6 +11190,11 @@
    "sosa": 124,
    "titre": "André Bertrand et Marie Anne Canavy",
    "texte": "Leurs parents sont inconnus : leurs actes de décès ne les nomment pas. Leur mariage, avant juin 1847, n'a pas été trouvé à Padern dans les pages lues. Une Marianne Canavy, fille de Gilbert Canavy et de Françoise Boriès, naît à Padern en septembre 1809, mais les âges ne correspondent pas."
+  },
+  {
+   "sosa": 234,
+   "titre": "Le matelot Antoine Sisquet",
+   "texte": "Un matelot du même nom, né à Padern, meurt à l'ambulance de Saïgon le 15 mai 1861. Le nom de ses parents est effacé sur la copie. Son acte de naissance dirait s'il est de la famille (cote 100NUM/5E270/8, image 207, acte 18)."
   }
  ],
  "parcours": [],
@@ -12675,6 +12870,90 @@
    "commune": "Padern",
    "dit": "Elle meurt à huit heures du matin, veuve d'André Bertrand. L'acte lui donne 38 ans et écrit son nom Canaby. Cote 100NUM/5E270/8, image 159, acte 13.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+  },
+  {
+   "date": "1er février 1813",
+   "titre": "Décès de Pierre Rullier, époux Guitreau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Il meurt à sept heures du soir dans sa maison du bourg, à 69 ans. Il est propriétaire laboureur, fils de Jean Rullier et de Jeanne Huchet. Cote 2 E 441/4*, vue 87.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+  },
+  {
+   "date": "8 décembre 1834",
+   "titre": "Décès de Marie Guitreau, veuve Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Elle meurt à cinq heures du soir dans le bourg, à 77 ans. Elle est fille de Jean Guitreau et de Marie Guérineau. Son fils Pierre déclare le décès. Cote 2 E 441/6*, vue 79.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+  },
+  {
+   "date": "15 août 1840",
+   "titre": "Décès de Marie Cathelineau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Elle meurt à neuf heures du matin au village des Arnauds, à 68 ans. Elle est femme de François Garnier, fille de Pierre Cathelineau et de Marie Guitreau, déjà morts. Cote 2 E 441/6*, vue 95.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+  },
+  {
+   "date": "20 février 1878",
+   "titre": "Décès de Jeanne Marie Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Elle meurt à dix heures du soir chez elle, au village de chez Guédon, veuve de Pierre Rullier. L'acte lui donne 78 ans ; elle en a 76. Le nom de ses parents est resté en blanc. Cote 2 E 441/10*, vue 78, acte 5.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029620"
+  },
+  {
+   "date": "19 août 1813",
+   "titre": "Décès de Jean Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Il meurt à 17 mois au village des Arnauds. Il est fils de François Garnier, laboureur, et de Marie Cathelineau. Cote 2 E 441/4*, vue 90.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+  },
+  {
+   "date": "12 octobre 1840",
+   "titre": "Naissance de Jeanne Sisquet",
+   "commune": "Padern",
+   "dit": "Elle est fille d'Antoine Sisquet, cultivateur, 53 ans, et de Marie Vié, 40 ans. Le père signe « Sisquet ». Le maire est encore André Bertrand. Cote 100NUM/5E270/6, image 158, acte 16.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+  },
+  {
+   "date": "12 avril 1851",
+   "titre": "Décès d'Antoine Sisquet",
+   "commune": "Padern",
+   "dit": "Il meurt à onze heures du soir dans sa maison, à 68 ans, propriétaire. L'acte est du 13 avril. Son gendre Noël Bertrand et son beau-frère Jean Pla le déclarent. L'acte ne dit pas qu'il a été maire et ne nomme pas ses parents. Cote 100NUM/5E270/7, image 218, acte 8.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+  },
+  {
+   "date": "novembre 1849",
+   "titre": "Décès de Marie Fontanel",
+   "commune": "Padern",
+   "dit": "Elle meurt à neuf heures du soir chez son fils Baptiste Vié, à 75 ans, veuve d'Alexis Vié. Son fils et son gendre Jean Pla déclarent le décès. Le jour exact est caché par la reliure, après le 20. Ses parents ne sont pas nommés. Cote 100NUM/5E270/7, image 167, acte 11.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+  },
+  {
+   "date": "mai 1863",
+   "titre": "Mariage de Pierre Burgat et Jeanne Sisquet",
+   "commune": "Padern",
+   "dit": "La mariée, 22 ans, est fille d'Antoine Sisquet, mort en avril 1851, et de Marie Vié, qui est présente. Le marié, 25 ans, vient de Cucugnan. Le jour se lit 13 ou 16. Cote 100NUM/5E270/9, image 21 et 22, acte 6.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+  },
+  {
+   "date": "2 octobre 1859",
+   "titre": "Décès de Pierre Picard",
+   "commune": "Padern",
+   "dit": "Il est fils de Paul Picard et de Cécile Pla, né à Padern le 23 avril 1836. Fusilier au 57e de ligne, il meurt de la typhoïde à l'hôpital du Val-de-Grâce, à Paris. L'acte de Paris est recopié à l'image 204. Cote 100NUM/5E270/8, image 161, acte 21.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+  },
+  {
+   "date": "9 janvier 1851",
+   "titre": "Décès de Léopold Bertrand",
+   "commune": "Padern",
+   "dit": "Il meurt à deux mois. Il est fils de Noël Bertrand et d'Élisabeth Sisquet. Son oncle Étienne Bertrand déclare le décès. Cote 100NUM/5E270/7, image 217, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+  },
+  {
+   "date": "9 août 1861",
+   "titre": "Décès de Jourdain Bertrand",
+   "commune": "Padern",
+   "dit": "Il meurt à un an. Il est fils de Noël Bertrand, propriétaire, et d'Élisabeth Sisquet. Cote 100NUM/5E270/8, image 206, acte 13.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
   }
  ],
  "faits": [
@@ -12820,6 +13099,11 @@
      "sosa": 37,
      "titre": "Jamais loin de son fils",
      "texte": "Anne Loubet vit avec Hippolyte Dubet à Mirambeau en 1891, dans la maison voisine à Montendre en 1896 et chez lui en 1901. En 1911, son ménage suit le sien sur la liste. Elle meurt chez lui en 1918 (cotes 8 M 2/54, 8 M 2/74, 8 M 2/92, 8 M 2/144 et 2 E 251/17)."
+    },
+    {
+     "sosa": 152,
+     "titre": "Trois décès, six ancêtres de plus",
+     "texte": "Pierre Rullier meurt à Salignac-de-Mirambeau en 1813, Marie Guitreau en 1834, Marie Cathelineau en 1840. Leurs actes nomment leurs parents, nés au XVIIIe siècle (cotes 2 E 441/4*, vue 87, et 2 E 441/6*, vues 79 et 95)."
     }
    ]
   },
@@ -13148,8 +13432,8 @@
     },
     {
      "sosa": 234,
-     "titre": "Un Sisquet maire de Padern",
-     "texte": "Antoine Sisquet est maire de Padern de novembre 1840 au moins jusqu'en février 1843. Il s'agit très probablement de l'ancêtre de Paulo, venu de Durban et marié à Padern en 1819 (cotes 100NUM/5E270/6, image 160, et 5E270/7, image 18)."
+     "titre": "Antoine Sisquet, maire de Padern",
+     "texte": "Le 12 octobre 1840, Antoine Sisquet déclare sa fille Jeanne et signe. Le 17 novembre, le maire signe « Sisquet maire », d'une écriture qui ressemble à la sienne : même grand S, même trait dessous. Il est maire au moins jusqu'en mai 1843. Aucun acte ne le dit en toutes lettres (cotes 100NUM/5E270/6, images 158 et 159, et 5E270/7, image 24)."
     },
     {
      "sosa": 470,
@@ -13160,6 +13444,16 @@
      "sosa": 477,
      "titre": "Orphelin cinq mois avant son mariage",
      "texte": "Jean Sié déclare la mort de sa mère Jeanne Bertrand le 8 septembre 1830. Il a 21 ans et son père est mort depuis 1825. Il se marie à Duilhac le 3 février 1831 (cote 100NUM/5E270/5, images 55 et 153)."
+    },
+    {
+     "sosa": 112,
+     "titre": "Un fils soldat, mort au Val-de-Grâce",
+     "texte": "Pierre Picard, fils de Paul et de Cécile Pla, est soldat au 57e de ligne. Il entre à l'hôpital du Val-de-Grâce, à Paris, le 24 septembre 1859. Il y meurt de la typhoïde le 2 octobre, à 23 ans (cote 100NUM/5E270/8, images 161 et 204)."
+    },
+    {
+     "sosa": 471,
+     "titre": "Vingt ans de veuvage chez son fils",
+     "texte": "Marie Fontanel perd son mari Alexis Vié en 1829. Elle meurt en novembre 1849, à 75 ans, chez leur fils Baptiste (cote 100NUM/5E270/7, image 167)."
     }
    ]
   }
