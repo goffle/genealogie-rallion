@@ -8886,8 +8886,22 @@
     {
      "nom": "Baptême de Jean Mainguenaud, Rouffignac, Cote 2 E 317/1, vue 29",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
+    },
+    {
+     "nom": "Baptême de Barnabé, fils d'Étienne, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 30",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+    },
+    {
+     "nom": "Baptême de Pierre Mainguenaud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 94",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+    },
+    {
+     "nom": "Baptême de Jeanne Mainguenaud, fille de Barnabé, Rouffignac, Cote 2 E 317/1 (1777-1792), vue 9",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
     }
-   ]
+   ],
+   "mariage": "avant avril 1774",
+   "note": "Un Barnabé, fils d'Étienne et de Jeanne Sorin, est baptisé à Rouffignac le 25 juin 1747. C'est peut-être lui, mais l'acte de 1829 le fait naître vers 1739 d'une Marie Sorin."
   },
   {
    "sosa": 317,
@@ -8916,8 +8930,25 @@
     {
      "nom": "Baptême de Jean Mainguenaud, Rouffignac, Cote 2 E 317/1, vue 29",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
+    },
+    {
+     "nom": "Baptême de Marie Barraud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 27",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+    },
+    {
+     "nom": "Baptême de Pierre Mainguenaud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 94",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+    },
+    {
+     "nom": "Remariage de Marie Barraud, veuve Mainguenaud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 99",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+    },
+    {
+     "nom": "Baptême de Jeanne Mainguenaud, fille de Barnabé, Rouffignac, Cote 2 E 317/1 (1777-1792), vue 9",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
     }
-   ]
+   ],
+   "mariage": "avant avril 1774"
   },
   {
    "sosa": 318,
@@ -8970,13 +9001,18 @@
    "bref": "",
    "prenoms": "Étienne",
    "nom": "Mainguenaud",
-   "deces": "avant 1829",
+   "deces": "probablement le 17 septembre 1778",
    "sources": [
     {
      "nom": "Décès de Barnabé Mainguenaud, Tugéras, Cote 2 E 477/5*, vue 102",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    },
+    {
+     "nom": "Enterrement d'Étienne Mainguenaud, Rouffignac, Cote 2 E 317/1 (1777-1792), vue 9",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
     }
-   ]
+   ],
+   "lieu_deces": "Rouffignac, Charente-Maritime"
   },
   {
    "sosa": 633,
@@ -9003,6 +9039,14 @@
     {
      "nom": "Décès de Jeanne Barraud, Tugéras, Cote 2 E 477/4*, vue 130",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
+    },
+    {
+     "nom": "Baptême de Marie Barraud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 27",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+    },
+    {
+     "nom": "Remariage de Marie Barraud, veuve Mainguenaud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 99",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
     }
    ]
   },
@@ -9012,13 +9056,22 @@
    "bref": "",
    "prenoms": "Marie",
    "deces": "avant 1821",
-   "note": "Son nom de famille se lit mal dans l'acte de décès de sa fille. C'est peut-être Huchet.",
+   "note": "Son nom se lit mal dans l'acte de décès de sa fille Jeanne. Le baptême et le remariage de sa fille Marie l'écrivent Huchet.",
    "sources": [
     {
      "nom": "Décès de Jeanne Barraud, Tugéras, Cote 2 E 477/4*, vue 130",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
+    },
+    {
+     "nom": "Baptême de Marie Barraud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 27",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+    },
+    {
+     "nom": "Remariage de Marie Barraud, veuve Mainguenaud, Rouffignac, Cote 2 E 317/1 (1692-1776), vue 99",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
     }
-   ]
+   ],
+   "nom": "Huchet"
   },
   {
    "sosa": 31,
@@ -12058,7 +12111,7 @@
   {
    "sosa": 316,
    "titre": "Les Mainguenaud de Rouffignac",
-   "texte": "Barnabé Mainguenaud et Jeanne Barraud sont nés tous deux à Rouffignac, vers 1739 et 1746. Leurs baptêmes et leur mariage sont à chercher dans les registres de la paroisse. Ils donneraient aussi le nom de la mère de Jeanne, mal lisible sur son acte de décès."
+   "texte": "Le mariage de Barnabé Mainguenaud et de Jeanne Barraud est antérieur à avril 1774, date du baptême de leur fils Pierre. Il n'apparaît pas dans les registres de Rouffignac conservés de 1761 à 1767, ni à partir de juin 1772. Il tombe probablement entre les deux, là où la paroisse n'a plus de registre en ligne, ou dans une paroisse voisine. Il n'y a pas non plus de registre entre 1715 et 1745, où chercher un baptême de Barnabé vers 1739."
   },
   {
    "sosa": 232,
@@ -14720,6 +14773,48 @@
    "commune": "Salignac-de-Mirambeau",
    "dit": "Il est laboureur et a environ 65 ans. L'acte ne nomme pas sa famille. C'est probablement le père de François Garnier, qui était tisserand en 1788. Collection communale 1773-1792, vue 85.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+  },
+  {
+   "date": "27 décembre 1745",
+   "titre": "Baptême de Marie Barraud",
+   "commune": "Rouffignac",
+   "dit": "Née la veille, elle est fille de Pierre Barraud et de Marie Huchet, les parents de Jeanne Barraud. Son parrain est Jean Barreau, sa marraine Marie Huchet. C'est donc une sœur de l'ancêtre de Paul-Henri. L'acte donne en clair le nom de la mère, mal lisible en 1821. Cote 2 E 317/1 (1692-1776), vue 27.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+  },
+  {
+   "date": "25 juin 1747",
+   "titre": "Baptême de Barnabé, fils d'Étienne",
+   "commune": "Rouffignac",
+   "dit": "C'est peut-être le baptême de Barnabé Mainguenaud, sans certitude. L'enfant est fils d'Étienne, dont le nom se lit mal, et de Jeanne Sorin. Son parrain est Barnabé Sorin, sa marraine Marguerite Roy. L'acte de décès de 1829 appelle la mère Marie Sorin et donne à Barnabé un âge qui le ferait naître vers 1739. Cote 2 E 317/1 (1692-1776), vue 30.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+  },
+  {
+   "date": "17 avril 1774",
+   "titre": "Baptême de Pierre Mainguenaud",
+   "commune": "Rouffignac",
+   "dit": "Il est fils de Barnabé Mainguenaud et de Jeanne Barraud, écrite ici Barreau. Son parrain est Pierre Durant, sa marraine Jeanne Billot. C'est le plus ancien enfant trouvé du couple. Cote 2 E 317/1 (1692-1776), vue 94.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+  },
+  {
+   "date": "22 novembre 1774",
+   "titre": "Remariage de Marie Barraud, veuve Mainguenaud",
+   "commune": "Rouffignac",
+   "dit": "Marie Barraud est veuve d'Alexis Mainguenaud, fille de Pierre Barraud et de Marie Huchet. Elle épouse Jean Chevaillier, fils de Jean Chevaillier et de Catherine Verdon. C'est une sœur de Jeanne Barraud. Cote 2 E 317/1 (1692-1776), vue 99.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886"
+  },
+  {
+   "date": "14 septembre 1778",
+   "titre": "Baptême de Jeanne Mainguenaud, fille de Barnabé",
+   "commune": "Rouffignac",
+   "dit": "Née la veille, elle est fille de Barnabé Mainguenaud et de Jeanne Barraud, écrits Mingueneau et Barros. Son parrain est Pierre Fradin, sa marraine Jeanne Limoge. C'est une sœur aînée de Jean, l'ancêtre de Paul-Henri. Cote 2 E 317/1 (1777-1792), vue 9.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
+  },
+  {
+   "date": "18 septembre 1778",
+   "titre": "Enterrement d'Étienne Mainguenaud",
+   "commune": "Rouffignac",
+   "dit": "Il est mort la veille, à un peu plus de 70 ans. L'acte ne nomme ni sa femme ni ses enfants. C'est très probablement le père de Barnabé, qui porte ce prénom dans l'acte de décès de son fils. Cote 2 E 317/1 (1777-1792), vue 9.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
   }
  ],
  "faits": [
@@ -15066,6 +15161,24 @@
      "texte": "Jeanne Pérotteau meurt le 20 novembre 1863 chez son gendre Jean Rullier, l'épicier de Chamouillac. C'est lui qui déclare sa mort. Il meurt à son tour le 25 janvier 1864 (cote 2 E 85/9*, vues 83 et 86).",
      "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074",
      "cle": "belle-mere-et-gendre-a-deux-mois-pres",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+    },
+    {
+     "sosa": 317,
+     "titre": "Deux sœurs Barraud, deux maris Mainguenaud",
+     "texte": "À Rouffignac, Jeanne Barraud épouse Barnabé Mainguenaud et sa sœur Marie épouse Alexis Mainguenaud. Marie, déjà veuve, se remarie le 22 novembre 1774 avec Jean Chevaillier (cote 2 E 317/1, 1692-1776, vue 99). Le lien entre Barnabé et Alexis n'est pas établi.",
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170061886",
+     "cle": "deux-soeurs-barraud-deux-maris-mainguenaud",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+    },
+    {
+     "sosa": 632,
+     "titre": "Une naissance et un enterrement en quatre jours",
+     "texte": "Jeanne, fille de Barnabé Mainguenaud, est baptisée à Rouffignac le 14 septembre 1778. Le 18, on y enterre Étienne Mainguenaud, un peu plus de 70 ans, très probablement son grand-père (cote 2 E 317/1, 1777-1792, vue 9).",
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991",
+     "cle": "une-naissance-et-un-enterrement-en-quatre-jours",
      "image": "recit/registre.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     }
