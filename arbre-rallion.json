@@ -2610,6 +2610,10 @@
     {
      "nom": "Décès de Pierre Picard, Padern, Cote 100NUM/5E270/8, image 161, acte 21",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Décès de Paul Picard, époux Alquié, Padern, Cote 100NUM/5E270/6, image 64, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     }
    ],
    "metier": "Propriétaire",
@@ -7906,13 +7910,19 @@
     {
      "nom": "Baptême de Jeanne Héraud, Courpignac, collection communale 1780-1793, vue 19",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028323"
+    },
+    {
+     "nom": "Décès de Jeanne Héraud, Chamouillac, Cote 2 E 85/9*, vue 101, acte 14",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
     }
    ],
    "naissance": "14 ou 15 octobre 1786",
    "lieu_naissance": "Courpignac, Charente-Maritime",
-   "deces": "après 1842",
+   "deces": "24 décembre 1867",
    "mariage": "30 avril 1805 à Courpignac",
-   "metier": "Cultivatrice"
+   "metier": "Cultivatrice",
+   "lieu_deces": "Chamouillac, Charente-Maritime",
+   "note": "Veuve de Jean Rullier depuis 1824, elle s'est remariée avec Pierre Bernard. Son acte de décès appelle son père Pierre, les actes plus anciens Jean."
   },
   {
    "sosa": 72,
@@ -8141,6 +8151,10 @@
     {
      "nom": "Baptême de Jeanne Héraud, Courpignac, collection communale 1780-1793, vue 19",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028323"
+    },
+    {
+     "nom": "Décès de Jeanne Héraud, Chamouillac, Cote 2 E 85/9*, vue 101, acte 14",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
     }
    ],
    "naissance": "vers 1753",
@@ -9060,7 +9074,7 @@
    "bref": "",
    "prenoms": "Paul",
    "nom": "Picard",
-   "deces": "après 1828",
+   "deces": "27 mai 1835",
    "metier": "Maréchal-ferrant",
    "sources": [
     {
@@ -9106,10 +9120,19 @@
     {
      "nom": "Naissance de Jeanne Sier, Padern, Cote 100NUM/5E270/3, image 166, acte 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Décès de Paul Picard, époux Alquié, Padern, Cote 100NUM/5E270/6, image 64, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Décès de Louise Alquié, Padern, Cote 100NUM/5E270/6, image 65, acte 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     }
    ],
    "naissance": "vers 1760",
-   "note": "Il est agent municipal de Padern en 1797 et 1798. Il est très probablement veuf de Marguerite Fabre. L'acte de mariage avec Louise Alquié n'est pas retrouvé."
+   "note": "Il est agent municipal de Padern en 1797 et 1798. Il est très probablement veuf de Marguerite Fabre. L'acte de mariage avec Louise Alquié n'est pas retrouvé.",
+   "lieu_deces": "Padern, Aude"
   },
   {
    "sosa": 225,
@@ -9117,7 +9140,7 @@
    "bref": "",
    "prenoms": "Louise",
    "nom": "Alquié",
-   "deces": "après 1828",
+   "deces": "24 novembre 1835",
    "note": "Son nom est aussi écrit Alquier.",
    "sources": [
     {
@@ -9135,8 +9158,13 @@
     {
      "nom": "Naissance de Marguerite Picard, Padern, Cote 100NUM/5E270/2, image 45",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de Louise Alquié, Padern, Cote 100NUM/5E270/6, image 65, acte 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     }
-   ]
+   ],
+   "lieu_deces": "Padern, Aude"
   },
   {
    "sosa": 226,
@@ -9432,6 +9460,14 @@
     {
      "nom": "Mariage de Pierre Burgat et Jeanne Sisquet, Padern, Cote 100NUM/5E270/9, image 21 et 22, acte 6",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    },
+    {
+     "nom": "Naissance du fils Antoine Sisquet, Padern, Cote 100NUM/5E270/6, image 32, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Décès du fils Antoine Sisquet, matelot, Padern, Cote 100NUM/5E270/8, image 207, acte 18",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "naissance": "vers 1785",
@@ -9478,6 +9514,14 @@
     {
      "nom": "Mariage de Pierre Burgat et Jeanne Sisquet, Padern, Cote 100NUM/5E270/9, image 21 et 22, acte 6",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    },
+    {
+     "nom": "Naissance du fils Antoine Sisquet, Padern, Cote 100NUM/5E270/6, image 32, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Décès du fils Antoine Sisquet, matelot, Padern, Cote 100NUM/5E270/8, image 207, acte 18",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "naissance": "vers 1800"
@@ -11190,11 +11234,6 @@
    "sosa": 124,
    "titre": "André Bertrand et Marie Anne Canavy",
    "texte": "Leurs parents sont inconnus : leurs actes de décès ne les nomment pas. Leur mariage, avant juin 1847, n'a pas été trouvé à Padern dans les pages lues. Une Marianne Canavy, fille de Gilbert Canavy et de Françoise Boriès, naît à Padern en septembre 1809, mais les âges ne correspondent pas."
-  },
-  {
-   "sosa": 234,
-   "titre": "Le matelot Antoine Sisquet",
-   "texte": "Un matelot du même nom, né à Padern, meurt à l'ambulance de Saïgon le 15 mai 1861. Le nom de ses parents est effacé sur la copie. Son acte de naissance dirait s'il est de la famille (cote 100NUM/5E270/8, image 207, acte 18)."
   }
  ],
  "parcours": [],
@@ -12954,6 +12993,41 @@
    "commune": "Padern",
    "dit": "Il meurt à un an. Il est fils de Noël Bertrand, propriétaire, et d'Élisabeth Sisquet. Cote 100NUM/5E270/8, image 206, acte 13.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+  },
+  {
+   "date": "24 décembre 1867",
+   "titre": "Décès de Jeanne Héraud",
+   "commune": "Chamouillac",
+   "dit": "Elle meurt à sept heures du soir chez elle, au bourg, à 81 ans. Elle est née à Courpignac. L'acte la dit veuve de Pierre Bernard et fille de Pierre Héraud et de Marguerite Martinière. Les actes plus anciens appellent son père Jean. Cote 2 E 85/9*, vue 101, acte 14.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+  },
+  {
+   "date": "27 mai 1835",
+   "titre": "Décès de Paul Picard, époux Alquié",
+   "commune": "Padern",
+   "dit": "Il est maréchal à forge. Son fils Paul, 34 ans, déclare le décès. L'acte, très pâle, lui donne 76 ans, à relire. Ses parents ne sont pas nommés. Cote 100NUM/5E270/6, image 64, acte 6.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+  },
+  {
+   "date": "24 novembre 1835",
+   "titre": "Décès de Louise Alquié",
+   "commune": "Padern",
+   "dit": "Elle meurt à quatre heures du matin, veuve de Paul Picard, six mois après lui. L'acte, très pâle, lui donne plus de 80 ans. Ses parents ne sont pas nommés. Cote 100NUM/5E270/6, image 65, acte 15.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+  },
+  {
+   "date": "1er janvier 1834",
+   "titre": "Naissance du fils Antoine Sisquet",
+   "commune": "Padern",
+   "dit": "Il est fils d'Antoine Sisquet, cultivateur, 46 ans, et de Marie Vié. Le père signe. Cote 100NUM/5E270/6, image 32, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+  },
+  {
+   "date": "15 mai 1861",
+   "titre": "Décès du fils Antoine Sisquet, matelot",
+   "commune": "Padern",
+   "dit": "Il meurt à quatre heures du matin à l'ambulance de Saïgon, en Cochinchine. La copie est très pâle. On y lit sa naissance à Padern, le 1er janvier 1834. Cote 100NUM/5E270/8, image 207, acte 18.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
   }
  ],
  "faits": [
@@ -13454,6 +13528,16 @@
      "sosa": 471,
      "titre": "Vingt ans de veuvage chez son fils",
      "texte": "Marie Fontanel perd son mari Alexis Vié en 1829. Elle meurt en novembre 1849, à 75 ans, chez leur fils Baptiste (cote 100NUM/5E270/7, image 167)."
+    },
+    {
+     "sosa": 234,
+     "titre": "Un fils matelot, mort à Saïgon",
+     "texte": "Antoine Sisquet, fils d'Antoine et de Marie Vié, naît à Padern le 1er janvier 1834. Matelot, il meurt à l'ambulance de Saïgon le 15 mai 1861, à 27 ans (cotes 100NUM/5E270/6, image 32, et 5E270/8, image 207)."
+    },
+    {
+     "sosa": 225,
+     "titre": "Six mois après son mari",
+     "texte": "Paul Picard, maréchal-ferrant, meurt à Padern le 27 mai 1835. Sa veuve Louise Alquié meurt le 24 novembre de la même année (cote 100NUM/5E270/6, images 64 et 65)."
     }
    ]
   }
