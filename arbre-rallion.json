@@ -325,8 +325,12 @@
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=paul"
     },
     {
-     "nom": "Grand Mémorial, registre matricule de François Sadi Félix Pla, classe 1915, Narbonne, cote RW638, n° 789",
-     "url": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Fran%C3%A7ois+Sadi&op=Rechercher"
+     "nom": "Registre matricule de François Sadi Félix Pla, Duilhac-sous-Peyrepertuse, 1914, Cote 104NUM/RW638, image 339",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_339.jpg"
+    },
+    {
+     "nom": "Blessure de François Sadi Félix Pla à Saint-Quentin, Saint-Quentin, 22 mars 1917, Cote 104NUM/RW638, image 341",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_341.jpg"
     },
     {
      "nom": "Grand Mémorial, Léopold Jean Germain Pla, mort le 11 octobre 1918",
@@ -376,8 +380,8 @@
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
    "lieu_deces": "Perpignan, Pyrénées-Orientales",
    "fratrie": "Jean Joseph Emmanuel (1883), Léopold (1888-1918), Adolphe (1891-1914)",
-   "note": "Son acte de naissance nomme ses parents. Deux arbres et le recensement de Duilhac de 1926 en font le père de Paul. Un arbre le dit mort en novembre 1971, l'INSEE en septembre.",
-   "metier": "Conducteur d'automobile, puis entrepreneur de transports automobiles"
+   "note": "Son acte de naissance nomme ses parents. Deux arbres et le recensement de Duilhac de 1926 en font le père de Paul. Un arbre le dit mort en novembre 1971, l'INSEE en septembre. Il est blessé à la guerre en mars 1917.",
+   "metier": "Cultivateur, conducteur d'automobile, puis entrepreneur de transports automobiles"
   },
   {
    "sosa": 13,
@@ -420,7 +424,7 @@
    "deces": "1946",
    "lieu_deces": "Padern, Aude",
    "fratrie": "Louis Étienne (1897-1987), Marcelle (1900), Louis (1906-1995)",
-   "note": "Une tombe de Padern porte un Marcel Picard, 1894-1946. Le recensement de 1926 le donne avec sa femme Antoinette et une fille née en 1925.",
+   "note": "Une tombe de Padern porte un Marcel Picard, 1894-1946. Le recensement de 1926 le donne avec sa femme Antoinette et une fille née en 1925. Il est prisonnier en Allemagne de mars 1915 à décembre 1918.",
    "sources": [
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
@@ -431,8 +435,8 @@
      "url": "https://www.geneanet.org/cercles/view/colgnecac11n/1977773"
     },
     {
-     "nom": "Grand Mémorial, registre matricule de Marcel Jean Picard, classe 1914, Narbonne, cote RW629, n° 559",
-     "url": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher"
+     "nom": "Registre matricule de Marcel Jean Picard, Padern, 1914, Cote 104NUM/RW629, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW629&fichier=AD11_RW00629_096.jpg"
     },
     {
      "nom": "Recensement de Padern : le foyer d'Estelle Picard, 1926, Cote 102NUM/6M391/6, image 2",
@@ -493,6 +497,10 @@
     {
      "nom": "Mariage de Marcel Jean Picard et Antoinette Bertrand, Padern, Cote 100NUM/5E270/15, image 115 et 116, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755911/504933:543383:543388:543389:755911/1107/1710"
+    },
+    {
+     "nom": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents, 1911, Padern, 1911, Cote 102NUM/6M363/7, image 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/746842/546168:554012:748685:746842/1107/1710"
     }
    ],
    "mariage": "1er janvier 1920 à Padern"
@@ -579,12 +587,12 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
     },
     {
-     "nom": "Recensement de Bordeaux : Jeanne Marcon, quatre ans, page 1074 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+     "nom": "Recensement de Bordeaux : les Marcon, 1872, Cote BORDEAUX 1 F 73, vue 129",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadfe1f560c2058bce/daoloc/0/129"
     },
     {
-     "nom": "Recensement de Bordeaux : les Marcon et leurs enfants, page 2693 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
+     "nom": "Recensement de Bordeaux : les Marcon, 1876, Cote BORDEAUX 1 F 83, vue 330",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330"
     }
    ]
   },
@@ -820,8 +828,8 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
     },
     {
-     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, 1886, Cote 8 M 3/126/11, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtae8853053af74a423/daogrp/0/4"
     },
     {
      "nom": "Recensement de La Grimaudière : le jeune couple Guillot, Cote 8 M 3/126/13, page 2 (transcription automatique)",
@@ -1019,8 +1027,8 @@
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=joseph"
     },
     {
-     "nom": "Grand Mémorial, registre matricule de Joseph Picard, classe 1888, Narbonne, cote RW366_1, n° 188",
-     "url": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher"
+     "nom": "Registre matricule de Joseph Picard, Padern, 1889, Cote 104NUM/RW366/1, image 111",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW366/1&fichier=AD11_RW00366_1_111.jpg"
     },
     {
      "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, 1906, Cote 102NUM/6M344/1, image 5",
@@ -1062,7 +1070,8 @@
    "lieu_naissance": "Padern, Aude",
    "metier": "Cultivateur, épicier en 1920",
    "deces": "après 1936",
-   "mariage": "26 avril 1893 à Padern"
+   "mariage": "26 avril 1893 à Padern",
+   "note": "Son registre matricule le fait naître le 19 mars 1868. Son acte de naissance, dressé le 22, le dit né le jour même."
   },
   {
    "sosa": 29,
@@ -1207,16 +1216,16 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
     },
     {
-     "nom": "Recensement de Bordeaux : Jeanne Marcon, quatre ans, page 1074 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+     "nom": "Recensement de Bordeaux : les Marcon, 1872, Cote BORDEAUX 1 F 73, vue 129",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadfe1f560c2058bce/daoloc/0/129"
     },
     {
-     "nom": "Recensement de Bordeaux : les Marcon et leurs enfants, page 2693 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
+     "nom": "Recensement de Bordeaux : les Marcon, 1876, Cote BORDEAUX 1 F 83, vue 330",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330"
     }
    ],
    "naissance": "vers 1814",
-   "metier": "Marchand, puis chapelier"
+   "metier": "Marchand, fournisseur de chapellerie, puis rentier"
   },
   {
    "sosa": 35,
@@ -1238,12 +1247,12 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
     },
     {
-     "nom": "Recensement de Bordeaux : Jeanne Marcon, quatre ans, page 1074 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+     "nom": "Recensement de Bordeaux : les Marcon, 1872, Cote BORDEAUX 1 F 73, vue 129",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadfe1f560c2058bce/daoloc/0/129"
     },
     {
-     "nom": "Recensement de Bordeaux : les Marcon et leurs enfants, page 2693 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
+     "nom": "Recensement de Bordeaux : les Marcon, 1876, Cote BORDEAUX 1 F 83, vue 330",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330"
     },
     {
      "nom": "Recensement de Saint-Savin : Mélia, veuve Marcon, 1891, page 16 (transcription automatique)",
@@ -1568,8 +1577,8 @@
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
     },
     {
-     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, 1886, Cote 8 M 3/126/11, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtae8853053af74a423/daogrp/0/4"
     },
     {
      "nom": "Naissance de Ferdinand Guillot, La Grimaudière, Cote 9 E 132 6, vue 73, acte 4",
@@ -1603,8 +1612,8 @@
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
     },
     {
-     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, 1886, Cote 8 M 3/126/11, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtae8853053af74a423/daogrp/0/4"
     },
     {
      "nom": "Naissance de Ferdinand Guillot, La Grimaudière, Cote 9 E 132 6, vue 73, acte 4",
@@ -1620,7 +1629,8 @@
     }
    ],
    "note": "Elle a trente et un ans en mai 1864 et soixante et un en janvier 1894.",
-   "lieu_deces": "La Grimaudière, Vienne"
+   "lieu_deces": "La Grimaudière, Vienne",
+   "metier": "Aubergiste en 1886"
   },
   {
    "sosa": 46,
@@ -4045,7 +4055,7 @@
    "sosa": 194,
    "prenoms": "Pierre",
    "nom": "Delprat",
-   "naissance": "1765",
+   "naissance": "vers 1765",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4072,9 +4082,14 @@
     {
      "nom": "Décès de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 120",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "mariage": "3 février 1787 à Duilhac"
   },
   {
    "sosa": 195,
@@ -4102,10 +4117,20 @@
     {
      "nom": "Décès de Jean Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 119",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Montolieu, Duilhac-sous-Peyrepertuse, 18 mars 1764, Cote 100NUM/5E123/2, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
-   "naissance": "vers 1766",
-   "deces": "après 1830"
+   "naissance": "18 mars 1764",
+   "deces": "après 1830",
+   "mariage": "3 février 1787 à Duilhac",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude"
   },
   {
    "sosa": 196,
@@ -5407,11 +5432,15 @@
     {
      "nom": "Décès de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 120",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "metier": "Tisserand",
-   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paul-Henri."
+   "note": "Les mariages de ses fils Pierre, en 1787, et Joseph, en 1796, le nomment comme père. Ce couple est deux fois ancêtre de Paul-Henri."
   },
   {
    "sosa": 389,
@@ -5433,6 +5462,10 @@
     {
      "nom": "Décès de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/4, image 108, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
@@ -5442,7 +5475,7 @@
    "sosa": 390,
    "prenoms": "Antoine",
    "nom": "Montolieu",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -5452,26 +5485,47 @@
     {
      "nom": "Décès d'Antoine Montolieu, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/4, image 108, acte 7",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Montolieu, Duilhac-sous-Peyrepertuse, 18 mars 1764, Cote 100NUM/5E123/2, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Décès de Jeanne Loumagne, femme d'Antoine Montolieu, Duilhac-sous-Peyrepertuse, 26 octobre 1762, Cote 100NUM/5E123/2, image 100",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "naissance": "vers 1725",
    "deces": "23 juillet 1811",
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
-   "metier": "Maçon",
-   "note": "Aucun acte lu ne le dit père de Marie Montolieu. Mais un Pierre Delprat, le nom de son gendre, déclare sa mort."
+   "metier": "Maître maçon",
+   "note": "L'acte de mariage de sa fille Marie, en 1787, le nomme et il le signe « montoliu ». Une première femme, Jeanne Loumagne, meurt en octobre 1762."
   },
   {
    "sosa": 391,
    "prenoms": "Jeanne",
    "nom": "Chavanette",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Montolieu, Duilhac-sous-Peyrepertuse, 18 mars 1764, Cote 100NUM/5E123/2, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
-   ]
+   ],
+   "note": "Les actes écrivent son nom Chabanette ou Chabannéte."
   },
   {
    "sosa": 414,
@@ -12021,11 +12075,15 @@
     {
      "nom": "Décès de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 120",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "metier": "Tisserand",
-   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paul-Henri."
+   "note": "Les mariages de ses fils Pierre, en 1787, et Joseph, en 1796, le nomment comme père. Ce couple est deux fois ancêtre de Paul-Henri."
   },
   {
    "sosa": 397,
@@ -12047,6 +12105,10 @@
     {
      "nom": "Décès de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/4, image 108, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
@@ -12101,7 +12163,7 @@
   {
    "sosa": 8,
    "titre": "La guerre des quatre arrière-grands-pères",
-   "texte": "Les fiches militaires de Jean Rallion, Lucien Panier, François Sadi Pla et Marcel Picard existent et sont numérisées. Leurs cotes sont dans les sources de chacun. Elles donneraient leur taille, leurs régiments, leurs blessures et leurs adresses."
+   "texte": "Les fiches militaires de François Sadi Pla et de Marcel Picard sont lues : l'un est blessé en 1917, l'autre prisonnier de 1915 à 1918. Restent celles de Jean Rallion, en Gironde, et de Lucien Panier, dans les Deux-Sèvres. Leurs images existent, mais les deux visionneuses n'ont pas voulu les ouvrir en décembre 2026."
   },
   {
    "sosa": 16,
@@ -12673,8 +12735,10 @@
    "date": "1886",
    "titre": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents",
    "commune": "La Grimaudière",
-   "dit": "Ferdinand, 22 ans, charron, vit avec son père Pierre Guillot et sa mère Louise Pillault. Cote 8 M 3/126/11, page 4. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+   "dit": "Au bourg. Pierre Guillot, 50 ans, est charron. Sa femme Louise Pillault, 53 ans, est aubergiste. Leur fils Ferdinand, 22 ans, est charron. Image lue. Cote 8 M 3/126/11, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtae8853053af74a423/daogrp/0/4",
+   "fichier": "actes/vienne-8-m-3-126-11-image-4.webp",
+   "credit": "Archives départementales de la Vienne, 8 M 3/126/11, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1891",
@@ -12979,15 +13043,19 @@
    "date": "1872",
    "titre": "Recensement de Bordeaux : Jeanne Marcon, quatre ans",
    "commune": "Bordeaux",
-   "dit": "Jeanne vit avec son père Simon Marcon, chapelier, sa mère Jeanne Lemoine et son frère Ferdinand. Page 1074, ligne 16, cote 1 F 73. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+   "dit": "Rue du Parlement-Sainte-Catherine. Simon Marcon, 59 ans, né en Gironde, est fournisseur de chapellerie. Il vit avec sa femme Jeanne Lemoine, 44 ans, et leurs enfants Ludovic, 17 ans, Mary, 15 ans, Jeanne, 4 ans, et Ferdinand, 25 ans, avec sa femme Matilde Barbet. Deux domestiques. Image lue. Cote BORDEAUX 1 F 73, vue 129.",
+   "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadfe1f560c2058bce/daoloc/0/129",
+   "fichier": "actes/bordeaux-1-f-73-vue-129.webp",
+   "credit": "Archives Bordeaux Métropole, BORDEAUX 1 F 73, vue 129. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1876",
    "titre": "Recensement de Bordeaux : les Marcon et leurs enfants",
    "commune": "Bordeaux",
-   "dit": "Jeanne a huit ans. Son père Simon, 60 ans, est rentier. Sa mère est appelée Mélia. Deux garçons vivent avec eux, Ludovic et Ferdinand. Page 2693, cote 1 F 83. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
+   "dit": "Chemin d'Arès, n° 64. Simon Marcon, 60 ans, est rentier. Sa femme est appelée Mélia, 48 ans. Ferdinand a 28 ans, Ludovic 21 ans, Jeanne 8 ans. Une domestique, la veuve Rose Bernadin. Image lue. Cote BORDEAUX 1 F 83, vue 330.",
+   "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330",
+   "fichier": "actes/bordeaux-1-f-83-vue-330.webp",
+   "credit": "Archives Bordeaux Métropole, BORDEAUX 1 F 83, vue 330. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1878",
@@ -14815,6 +14883,78 @@
    "commune": "Rouffignac",
    "dit": "Il est mort la veille, à un peu plus de 70 ans. L'acte ne nomme ni sa femme ni ses enfants. C'est très probablement le père de Barnabé, qui porte ce prénom dans l'acte de décès de son fils. Cote 2 E 317/1 (1777-1792), vue 9.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
+  },
+  {
+   "date": "1914",
+   "titre": "Registre matricule de François Sadi Félix Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né le 30 mars 1895 à Duilhac, fils de Claude et de Rose Loumagne. « Cultivateur » est barré et remplacé par « conducteur d'automobile ». Il est incorporé le 18 décembre 1914. Image lue. Cote 104NUM/RW638, image 339, n° 789.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_339.jpg",
+   "fichier": "actes/aude-104num-rw638-image-339.webp",
+   "credit": "Archives départementales de l'Aude, 104NUM/RW638, image 339. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "22 mars 1917",
+   "titre": "Blessure de François Sadi Félix Pla à Saint-Quentin",
+   "commune": "Saint-Quentin",
+   "dit": "Sa fiche militaire compte ses campagnes : aux armées du 18 mai 1915 au 21 mars 1917. Il est blessé à la jambe droite le 22 mars 1917. Image lue. Cote 104NUM/RW638, image 341, n° 789.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_341.jpg",
+   "fichier": "actes/aude-104num-rw638-image-341.webp",
+   "credit": "Archives départementales de l'Aude, 104NUM/RW638, image 341. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "1914",
+   "titre": "Registre matricule de Marcel Jean Picard",
+   "commune": "Padern",
+   "dit": "Il est né le 8 février 1894 à Padern, cultivateur, fils de Joseph et d'Albanie Philomène Bertrand. Il est incorporé le 6 septembre 1914, prisonnier à Göttingen le 19 mars 1915, rapatrié le 27 décembre 1918. Image lue. Cote 104NUM/RW629, image 96, n° 559.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW629&fichier=AD11_RW00629_096.jpg",
+   "fichier": "actes/aude-104num-rw629-image-96.webp",
+   "credit": "Archives départementales de l'Aude, 104NUM/RW629, image 96. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "1889",
+   "titre": "Registre matricule de Joseph Picard",
+   "commune": "Padern",
+   "dit": "Cultivateur, fils de Louis et de Jeanne Echenne. Il arrive au 3e régiment d'artillerie le 13 novembre 1889. Il est brigadier le 18 septembre 1890 et rentre chez lui le 21 septembre 1892. La fiche le fait naître le 19 mars 1868, son acte de naissance le 22. Image lue. Cote 104NUM/RW366/1, image 111, n° 188.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW366/1&fichier=AD11_RW00366_1_111.jpg",
+   "fichier": "actes/aude-104num-rw366-1-image-111.webp",
+   "credit": "Archives départementales de l'Aude, 104NUM/RW366/1, image 111. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "1911",
+   "titre": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents, 1911",
+   "commune": "Padern",
+   "dit": "Antoinette, née en 1900, vit avec son grand-père Antoine Bertrand, né en 1846, cultivateur, et sa grand-mère Joséphine, née en 1848. Image lue. Cote 102NUM/6M363/7, image 6.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/746842/546168:554012:748685:746842/1107/1710",
+   "fichier": "actes/aude-102num-6m363-7-image-6.webp",
+   "credit": "Archives départementales de l'Aude, 102NUM/6M363/7, image 6. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "3 février 1787",
+   "titre": "Mariage de Pierre Delprat et Marie Montolieu",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Pierre a environ vingt-deux ans. Il est fils de Pierre Delprat, tisserand, et de Marguerite Loumagne. Marie est fille d'Antoine Montolieu, maître maçon, et de Jeanne Chabanette. Les deux pères sont présents. Les mariés ne savent pas signer. Image lue. Cote 100NUM/5E123/2, image 190.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-190.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 190. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "18 mars 1764",
+   "titre": "Baptême de Marie Montolieu",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Marie naît le 18 mars 1764. Elle est fille d'Antoine Montolieu et de Jeanne Chabanette, mariés, de la paroisse. L'encre a traversé la page et plusieurs mots sont difficiles à lire. Image lue. Cote 100NUM/5E123/2, image 104.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-104.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 104. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "26 octobre 1762",
+   "titre": "Décès de Jeanne Loumagne, femme d'Antoine Montolieu",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Jeanne Loumagne, épouse d'Antoine Montolieu, meurt à environ vingt-huit ans. C'est sans doute la première femme du père de Marie Montolieu, née dix-sept mois plus tard d'une autre mère. Image lue. Cote 100NUM/5E123/2, image 100.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-100.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 100. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   }
  ],
  "faits": [
@@ -15372,33 +15512,31 @@
     },
     {
      "sosa": 34,
-     "titre": "Un chapelier de Bordeaux",
-     "texte": "Simon Marcon est marchand à Bordeaux en 1856, chapelier en 1872, rentier en 1876. Sa fille Jeanne, née en 1868, épousera Jules Rallion (recensements, transcriptions automatiques).",
+     "titre": "Un fournisseur de chapellerie à Bordeaux",
+     "texte": "En 1872, Simon Marcon est fournisseur de chapellerie, rue du Parlement-Sainte-Catherine. Il a cinquante-neuf ans, deux fils, deux filles et deux domestiques. En 1876, il est rentier. Sa plus jeune fille, Jeanne, a quatre ans, puis huit : c'est très probablement la femme de Jules Rallion.",
      "cle": "un-chapelier-de-bordeaux",
-     "image": "recit/chapelier.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 45,
-     "pourquoi": "Les trois recensements ne sont connus que par une transcription automatique, et le lien de famille reste probable.",
+     "image": "actes/bordeaux-1-f-73-vue-129.webp",
+     "legende": "Recensement de Bordeaux : Simon Marcon et sa famille, 1872",
+     "confiance": 70,
+     "pourquoi": "Les deux recensements sont lus. Que cette Jeanne soit la femme de Jules Rallion vient de l'âge, de la ville et du prénom : son acte de mariage n'a pas été lu.",
      "sources": [
       {
-       "document": "Recensement de Bordeaux : Simon Marcon et Jeanne Lemoine (transcription automatique)",
-       "date": "1856",
-       "archives": "FranceArchives, 1 F 55",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
-      },
-      {
-       "document": "Recensement de Bordeaux : Jeanne Marcon, quatre ans (transcription automatique)",
+       "document": "Recensement de Bordeaux, rue du Parlement-Sainte-Catherine : les Marcon",
        "date": "1872",
-       "archives": "FranceArchives, 1 F 73",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+       "archives": "Archives Bordeaux Métropole, BORDEAUX 1 F 73, vue 129",
+       "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadfe1f560c2058bce/daoloc/0/129",
+       "passage": "Marcon Simond, fournisseur de chapellerie, 59, Gironde ; Lemoine Jeanne, sa femme, 44, Bordeaux ; Marcon Ludovic, son fils, 17 ; Marcon Mary, sa fille, 15 ; Marcon Jeanne, sa fille, 4 ; Marcon Ferdinand, son fils, 25 ; Barbet Matilde, sa femme, 21"
       },
       {
-       "document": "Recensement de Bordeaux : les Marcon et leurs enfants (transcription automatique)",
+       "document": "Recensement de Bordeaux, chemin d'Arès, n° 64 : les Marcon",
        "date": "1876",
-       "archives": "FranceArchives, 1 F 83",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
+       "archives": "Archives Bordeaux Métropole, BORDEAUX 1 F 83, vue 330",
+       "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330",
+       "passage": "Marcon Simon, rentier, 60 ; Marcon Mélia, sa femme, 48 ; Marcon Ferdinand, 28 ; Marcon Ludovic, 21 ; Marcon Jeanne, 8 ; Vve Bernadin Rose, domestique, 50"
       }
-     ]
+     ],
+     "credit": "Archives Bordeaux Métropole, BORDEAUX 1 F 73, vue 129. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadfe1f560c2058bce/daoloc/0/129"
     },
     {
      "sosa": 315,
@@ -15960,18 +16098,19 @@
     {
      "sosa": 22,
      "titre": "Le charron de La Grimaudière",
-     "texte": "Ferdinand Guillot est charron à 22 ans, en 1886, chez ses parents. Il l'est encore en 1936, à 72 ans, et vit seul. En 1896, le recensement l'appelle Alfred (transcriptions automatiques).",
+     "texte": "Ferdinand Guillot est charron à 22 ans, en 1886, chez ses parents. Son père est charron aussi, et sa mère tient une auberge. Il l'est encore en 1936, à 72 ans, et vit seul. En 1896, le recensement l'appelle Alfred (transcriptions automatiques pour 1896 et 1936).",
      "cle": "le-charron-de-la-grimaudiere",
      "image": "recit/charron.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 45,
-     "pourquoi": "Les trois recensements ne sont connus que par une transcription automatique.",
+     "confiance": 58,
+     "pourquoi": "Le recensement de 1886 est lu. Ceux de 1896 et de 1936 ne sont connus que par une transcription automatique.",
      "sources": [
       {
-       "document": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents (transcription automatique)",
+       "document": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents",
        "date": "1886",
-       "archives": "FranceArchives, 8 M 3/126/11, page 4",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+       "archives": "Archives départementales de la Vienne, 8 M 3/126/11, image 4",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtae8853053af74a423/daogrp/0/4",
+       "passage": "Le Bourg. Guillot Pierre, 50, charron, chef de famille ; Pillault Louise, 53, aubergiste, sa femme ; Guillot Ferdinand, 22, charron"
       },
       {
        "document": "Recensement de La Grimaudière : le jeune couple Guillot (transcription automatique)",
@@ -16426,19 +16565,50 @@
     },
     {
      "sosa": 12,
-     "titre": "Conducteur d'automobile en 1915",
-     "texte": "François Sadi Pla est de la classe 1915. Son registre matricule le dit conducteur d'automobile à Duilhac et sachant lire (Grand Mémorial, cote RW638, n° 789).",
+     "titre": "Cultivateur, puis conducteur d'automobile",
+     "texte": "François Sadi Pla est d'abord inscrit cultivateur sur son registre matricule. Le mot est barré. Au-dessus, on a écrit plus tard : conducteur d'automobile. L'armée le note aussi : un mètre soixante-trois, les cheveux châtain clair.",
      "cle": "conducteur-d-automobile-en-1915",
-     "image": "recit/autocar.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 50,
-     "pourquoi": "Seule la notice du Grand Mémorial est connue. La fiche militaire n'a pas été lue.",
+     "image": "actes/aude-104num-rw638-image-339.webp",
+     "legende": "Registre matricule de François Sadi Félix Pla, classe 1915",
+     "confiance": 92,
+     "pourquoi": "La fiche est lue. La correction n'est pas datée.",
      "sources": [
       {
-       "document": "Registre matricule de François Sadi Pla, classe 1915",
-       "archives": "Grand Mémorial, RW638, n° 789",
-       "lien": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Fran%C3%A7ois+Sadi&op=Rechercher",
-       "passage": "Où regarder : la notice au nom de François Sadi Pla, classe 1915, n° 789."
+       "document": "Registre matricule de François Sadi Félix Pla, classe 1915",
+       "date": "1914",
+       "archives": "Archives départementales de l'Aude, 104NUM/RW638, image 339, n° 789",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_339.jpg",
+       "passage": "Né le 30 mars 1895 à Duilhac […] profession de cultivateur [barré, au-dessus : conducteur d'automobile], fils de Claude et de Loumagne Rose […] Incorporé à compter du 18 décembre 1914 […] Passé au 157e Régt d'Infanterie le 18 mai 1915 […] Passé au 75e Régt d'Infanterie le 26 mai 1916 […] Blessé évacué le 22.3.1917"
+      }
+     ],
+     "credit": "Archives départementales de l'Aude, 104NUM/RW638, image 339. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_339.jpg"
+    },
+    {
+     "sosa": 12,
+     "titre": "Blessé à Saint-Quentin",
+     "texte": "Paulin Pla entre à l'armée le 18 décembre 1914. Il passe vingt-deux mois au front, au 157e puis au 75e régiment d'infanterie. Le 22 mars 1917, à Saint-Quentin, il est blessé à la jambe droite. Il ne retourne pas au front. En septembre, l'armée le réforme.",
+     "cle": "blesse-a-saint-quentin-en-1917",
+     "image": "actes/aude-104num-rw638-image-341.webp",
+     "legende": "Campagnes et blessure de François Sadi Félix Pla",
+     "credit": "Archives départementales de l'Aude, 104NUM/RW638, image 341. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_341.jpg",
+     "confiance": 90,
+     "pourquoi": "La fiche est lue. Des notes ajoutées sur la même fiche en 1959 et 1961 donnent une autre date de blessure, le 25 juin 1915.",
+     "sources": [
+      {
+       "document": "Registre matricule de François Sadi Félix Pla : campagnes et blessure",
+       "date": "1917-03-22",
+       "archives": "Archives départementales de l'Aude, 104NUM/RW638, image 341, n° 789",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_341.jpg",
+       "passage": "Contre l'Allemagne. Intérieur du 18.12.1914 au 17.5.1915, aux armées du 18.5.1915 au 21.3.1917, intérieur, blessé, du 22.3.1917 au 12.9.1917 […] Blessé le 22 mars 1917 à St Quentin par E.O. « plaie en séton jambe droite »"
+      },
+      {
+       "document": "Registre matricule de François Sadi Félix Pla, classe 1915",
+       "date": "1914",
+       "archives": "Archives départementales de l'Aude, 104NUM/RW638, image 339, n° 789",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW638&fichier=AD11_RW00638_339.jpg",
+       "passage": "Né le 30 mars 1895 à Duilhac […] profession de cultivateur [barré, au-dessus : conducteur d'automobile], fils de Claude et de Loumagne Rose […] Incorporé à compter du 18 décembre 1914 […] Passé au 157e Régt d'Infanterie le 18 mai 1915 […] Passé au 75e Régt d'Infanterie le 26 mai 1916 […] Blessé évacué le 22.3.1917"
       }
      ]
     },
@@ -16901,15 +17071,22 @@
     {
      "sosa": 388,
      "titre": "Deux frères Delprat, un seul arbre",
-     "texte": "Marie Delprat et Marguerite Sophie Delprat, nées en 1802 et 1809, sont les filles de Pierre et de Joseph. Ces deux hommes seraient frères, fils du tisserand Pierre Delprat. L'acte de 1796 le prouve pour Joseph, l'arbre le dit pour Pierre. Le fils de Marie et la fille de Sophie, Jean Pla et Angélique Seguy, se marient : ils auraient donc les mêmes arrière-grands-parents.",
+     "texte": "Marie Delprat et Marguerite Sophie Delprat, nées en 1802 et 1809, sont les filles de Pierre et de Joseph. Ces deux hommes sont frères, fils du tisserand Pierre Delprat et de Marguerite Loumagne : leurs deux actes de mariage, en 1787 et en 1796, le disent. Le fils de Marie et la fille de Sophie, Jean Pla et Angélique Seguy, se marient : ils ont donc les mêmes arrière-grands-parents.",
      "cle": "deux-freres-delprat-un-seul-arbre",
      "image": "actes/aude-100num-5e123-3-image-55-et-56.webp",
      "legende": "Mariage de Joseph Delprat et Paule Burjade, 20 octobre 1796",
      "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, images 55 et 56. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
-     "confiance": 45,
-     "pourquoi": "Que Pierre soit le frère de Joseph n'est dit que par un arbre d'amateur.",
+     "confiance": 94,
+     "pourquoi": "Les deux mariages nomment les mêmes parents, avec le même métier de tisserand. Les actes suivants sont lus.",
      "sources": [
+      {
+       "document": "Mariage de Pierre Delprat et Marie Montolieu",
+       "date": "1787-02-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 190",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "pierre delprad agé d'environ vingt deux ans, fils legitime et naturel de pierre Delprad tisserand et de marguerite Loumagne d'une part, et marie montoulieu fille legitime et naturelle d'antoine montoulieu Me Maçon et de jeanne Chabannéte d'autre part, en presence des peres des époux, et des soussignés avec nous, non les parties qui ont déclaré ne scavoir"
+      },
       {
        "document": "Mariage de Joseph Delprat et Paule Burjade",
        "date": "1796-10-20",
@@ -16936,11 +17113,27 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E123/9, images 12 et 13, acte 2",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710",
        "passage": "Pla Jean, cultivateur, âgé de vingt deux ans […] fils majeur de Pla Claude et de Marie Delprat […] et la demoiselle Seguy Angélique […] fille mineure de Seguy Germain et de Marguerite Sophie Delprat"
-      },
+      }
+     ]
+    },
+    {
+     "sosa": 194,
+     "titre": "Les pères signent, pas les mariés",
+     "texte": "Le 3 février 1787, Pierre Delprat épouse Marie Montolieu à Duilhac. Les mariés déclarent ne pas savoir signer. En bas de l'acte, il y a pourtant leurs deux noms : Delprat et « montoliu ». Ce sont leurs pères, le tisserand et le maçon, présents au mariage.",
+     "cle": "les-peres-signent-pas-les-maries",
+     "image": "actes/aude-100num-5e123-2-image-190.webp",
+     "legende": "Mariage de Pierre Delprat et Marie Montolieu, 3 février 1787",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 190. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+     "confiance": 90,
+     "pourquoi": "L'acte est lu. Il dit que les mariés ne signent pas et que les pères sont là. Que les deux signatures soient celles des pères s'en déduit.",
+     "sources": [
       {
-       "document": "Arbre de pinkie11 (Geneanet)",
-       "lien": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15",
-       "passage": "Où regarder : la fiche de Pierre Delprat."
+       "document": "Mariage de Pierre Delprat et Marie Montolieu",
+       "date": "1787-02-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 190",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "pierre delprad agé d'environ vingt deux ans, fils legitime et naturel de pierre Delprad tisserand et de marguerite Loumagne d'une part, et marie montoulieu fille legitime et naturelle d'antoine montoulieu Me Maçon et de jeanne Chabannéte d'autre part, en presence des peres des époux, et des soussignés avec nous, non les parties qui ont déclaré ne scavoir"
       }
      ]
     },
@@ -17004,20 +17197,28 @@
     {
      "sosa": 14,
      "titre": "Cultivateurs à Padern, de père en fils",
-     "texte": "Joseph Picard, né en 1868, sait lire et écrire. Marcel Jean, né en 1894, sait lire. Leurs registres matricules, classes 1888 et 1914, les disent tous deux cultivateurs à Padern (Grand Mémorial, cotes RW366_1 et RW629). Le recensement de 1906 confirme qu'ils sont père et fils.",
+     "texte": "Joseph Picard, né en 1868, et son fils Marcel, né en 1894, sont tous deux inscrits cultivateurs à Padern sur leur registre matricule. Celui de Marcel nomme son père et sa mère.",
      "cle": "cultivateurs-a-padern-de-pere-en-fils",
      "image": "recit/padern.jpg",
      "legende": "Les ruines du château de Padern",
      "credit": "Liberliger, CC BY-SA 4.0, Wikimedia Commons",
      "credit_url": "https://commons.wikimedia.org/wiki/File:Padern_chateau_09.jpg",
-     "confiance": 50,
-     "pourquoi": "Les métiers viennent des notices des registres. Celle de Joseph n'a pas été relue. Le lien du père au fils est lu.",
+     "confiance": 95,
+     "pourquoi": "Les deux fiches sont lues. Celle de Joseph le fait naître le 19 mars 1868. Son acte de naissance, lu aussi, dit le 22.",
      "sources": [
       {
-       "document": "Registres matricules de Joseph Picard, classe 1888, et de Marcel Jean Picard, classe 1914",
-       "archives": "Grand Mémorial, RW366_1 et RW629",
-       "lien": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher",
-       "passage": "Où regarder : les notices de Joseph Picard, classe 1888, et de Marcel Jean Picard, classe 1914."
+       "document": "Registre matricule de Joseph Picard, classe 1888",
+       "date": "1889",
+       "archives": "Archives départementales de l'Aude, 104NUM/RW366/1, image 111, n° 188",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW366/1&fichier=AD11_RW00366_1_111.jpg",
+       "passage": "Né le 19 mars 1868 à Padern […] profession de cultivateur, fils de Louis et de Echenne Jeanne […] Dirigé le 13 novembre 1889, arrivé au corps le dit jour […] Nommé brigadier le 18 septembre 1890. Renvoyé dans ses foyers le 21 7bre 1892. Certificat de bonne conduite accordé"
+      },
+      {
+       "document": "Registre matricule de Marcel Jean Picard, classe 1914",
+       "date": "1914",
+       "archives": "Archives départementales de l'Aude, 104NUM/RW629, image 96, n° 559",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW629&fichier=AD11_RW00629_096.jpg",
+       "passage": "Né le 8 février 1894 à Padern […] profession de cultivateur, fils de Joseph et de Bertrand Albanie Philomène […] Incorporé à compter du 6 septembre 1914 […] Prisonnier de guerre en captivité à Gottingue le 19 mars 1915 […] Rapatrié, arrivé au Dépôt […] le 27 décembre 1918"
       },
       {
        "document": "Recensement de Padern : Marcel Picard chez ses grands-parents",
@@ -17025,6 +17226,60 @@
        "archives": "Archives départementales de l'Aude, 102NUM/6M344/1, image 5",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548668/546168:554012:559182:548668/1107/1710",
        "passage": "Picard Louis, 1838, chef ; Echenne Jeanne, 1840, femme ; Picard Joseph, 1868, fils, cult. ; Bertrand Marie, 1876, belle-fille ; Picard Marcel, 1894, petit-fils ; Picard Étienne, 1897 ; Picard Jeanne, 1900, petite-fille"
+      }
+     ]
+    },
+    {
+     "sosa": 14,
+     "titre": "Presque quatre ans prisonnier en Allemagne",
+     "texte": "Marcel Picard est incorporé le 6 septembre 1914, à vingt ans. Six mois plus tard, le 19 mars 1915, il est prisonnier à Göttingen. Il ne rentre que le 27 décembre 1918, après l'armistice. Un an plus tard, il se marie.",
+     "cle": "prisonnier-a-gottingen",
+     "image": "actes/aude-104num-rw629-image-96.webp",
+     "legende": "Registre matricule de Marcel Jean Picard, classe 1914",
+     "credit": "Archives départementales de l'Aude, 104NUM/RW629, image 96. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW629&fichier=AD11_RW00629_096.jpg",
+     "confiance": 93,
+     "pourquoi": "La fiche est lue. Elle écrit « Gottingue », le nom français de Göttingen. Le jour de sa capture n'est pas dit.",
+     "sources": [
+      {
+       "document": "Registre matricule de Marcel Jean Picard, classe 1914",
+       "date": "1914",
+       "archives": "Archives départementales de l'Aude, 104NUM/RW629, image 96, n° 559",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW629&fichier=AD11_RW00629_096.jpg",
+       "passage": "Né le 8 février 1894 à Padern […] profession de cultivateur, fils de Joseph et de Bertrand Albanie Philomène […] Incorporé à compter du 6 septembre 1914 […] Prisonnier de guerre en captivité à Gottingue le 19 mars 1915 […] Rapatrié, arrivé au Dépôt […] le 27 décembre 1918"
+      },
+      {
+       "document": "Mariage de Marcel Jean Picard et Antoinette Bertrand",
+       "date": "1920-01-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/15, images 115 et 116, acte 1",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755911/504933:543383:543388:543389:755911/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 28,
+     "titre": "Joseph Picard, brigadier d'artillerie",
+     "texte": "Joseph Picard fait près de trois ans de service. Il arrive au 3e régiment d'artillerie le 13 novembre 1889. Dix mois plus tard, il est nommé brigadier. Il rentre à Padern en septembre 1892 et se marie au printemps suivant.",
+     "cle": "joseph-picard-brigadier-d-artillerie",
+     "image": "actes/aude-104num-rw366-1-image-111.webp",
+     "legende": "Registre matricule de Joseph Picard, classe 1888",
+     "credit": "Archives départementales de l'Aude, 104NUM/RW366/1, image 111. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW366/1&fichier=AD11_RW00366_1_111.jpg",
+     "confiance": 94,
+     "pourquoi": "La fiche est lue. Les dates sont écrites clairement.",
+     "sources": [
+      {
+       "document": "Registre matricule de Joseph Picard, classe 1888",
+       "date": "1889",
+       "archives": "Archives départementales de l'Aude, 104NUM/RW366/1, image 111, n° 188",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/afficheUdDocNum/?cote=104NUM/RW366/1&fichier=AD11_RW00366_1_111.jpg",
+       "passage": "Né le 19 mars 1868 à Padern […] profession de cultivateur, fils de Louis et de Echenne Jeanne […] Dirigé le 13 novembre 1889, arrivé au corps le dit jour […] Nommé brigadier le 18 septembre 1890. Renvoyé dans ses foyers le 21 7bre 1892. Certificat de bonne conduite accordé"
+      },
+      {
+       "document": "Mariage de Joseph Picard et Albanie Philomène Bertrand",
+       "date": "1893-04-26",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/13, images 19 et 20, acte 2",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
       }
      ]
     },
@@ -17052,14 +17307,14 @@
     {
      "sosa": 15,
      "titre": "Élevée par ses grands-parents",
-     "texte": "Antoinette Bertrand a huit mois en 1901 et vit chez ses grands-parents, Antoine et Joséphine, avec sa mère. Stella meurt en 1903. Antoinette est encore chez ses grands-parents en 1911 (transcription automatique).",
+     "texte": "Antoinette Bertrand a huit mois en 1901 et vit chez ses grands-parents, Antoine et Joséphine, avec sa mère. Stella meurt en 1903. En 1911, Antoinette est encore chez eux : ils ne sont plus que trois dans la maison.",
      "cle": "elevee-par-ses-grands-parents",
      "image": "actes/aude-102num-6m336-1-image-2.webp",
      "legende": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents, 1901",
      "credit": "Archives départementales de l'Aude, 102NUM/6M336/1, image 2. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/549019/546168:554012:559073:549019/1107/1710",
-     "confiance": 55,
-     "pourquoi": "1901 et 1903 sont lus. L'année 1911 ne vient que d'une transcription automatique.",
+     "confiance": 96,
+     "pourquoi": "Les deux recensements et le décès sont lus. Ils disent la même chose.",
      "sources": [
       {
        "document": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents",
@@ -17076,8 +17331,11 @@
        "passage": "Bertrand Marie Noémie Stella, sans profession, âgée de vingt-sept ans, célibataire, fille de Bertrand Antoine et de Bertrand Joséphine […] est décédée en son domicile […] 2 novembre"
       },
       {
-       "document": "Recensement de Padern : Antoinette Bertrand (transcription automatique)",
-       "date": "1911"
+       "document": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents",
+       "date": "1911",
+       "archives": "Archives départementales de l'Aude, 102NUM/6M363/7, image 6",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/746842/546168:554012:748685:746842/1107/1710",
+       "passage": "Bertrand Antoine, 1846, chef, cult. ; Bertrand Joséphine, 1848, femme, s.p. ; Bertrand Antoinette, 1900, petite-fille"
       }
      ]
     },
