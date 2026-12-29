@@ -268,7 +268,7 @@
    "nom": "Pla",
    "naissance": "30 mars 1895",
    "deces": "10 septembre 1971",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Né à Duilhac, mort à Perpignan",
    "sources": [
     {
@@ -310,12 +310,16 @@
     {
      "nom": "Recensement de Duilhac : François Sadi Pla enfant, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2db7500f5d9cd90aa294ddcf638215b309ac6b28"
+    },
+    {
+     "nom": "Naissance de François Sadi Félix Paulin Pla, Duilhac, Cote 100NUM/5E123/14, image 25 et 26, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710"
     }
    ],
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
    "lieu_deces": "Perpignan, Pyrénées-Orientales",
    "fratrie": "Jean Joseph Emmanuel (1883), Léopold (1888-1918), Adolphe (1891-1914)",
-   "note": "Deux arbres et le recensement de Duilhac de 1926 en font le père de Paul. Un arbre le dit mort en novembre 1971, l'INSEE en septembre.",
+   "note": "Son acte de naissance nomme ses parents. Deux arbres et le recensement de Duilhac de 1926 en font le père de Paul. Un arbre le dit mort en novembre 1971, l'INSEE en septembre.",
    "metier": "Conducteur d'automobile"
   },
   {
@@ -352,14 +356,14 @@
    "sosa": 14,
    "prenoms": "Marcel Jean",
    "nom": "Picard",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Né à Padern",
-   "naissance": "1894",
+   "naissance": "8 février 1894",
    "lieu_naissance": "Padern, Aude",
    "deces": "1946",
    "lieu_deces": "Padern, Aude",
-   "fratrie": "Louis Étienne (1897-1987), Jeanne (1900), Louis (1906-1995)",
-   "note": "Une tombe de Padern porte un Marcel Picard, 1894-1946. Le recensement de 1926 donne Marcel Picard, né en 1894, avec sa femme Antoinette et une fille née en 1925.",
+   "fratrie": "Louis Étienne (1897-1987), Marcelle (1900), Louis (1906-1995)",
+   "note": "Une tombe de Padern porte un Marcel Picard, 1894-1946. Le recensement de 1926 le donne avec sa femme Antoinette et une fille née en 1925.",
    "sources": [
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
@@ -384,9 +388,18 @@
     {
      "nom": "Recensement de Padern : Marcel Picard enfant, page 2 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/1bf743974a783b5465288e7187a59f483b21c870"
+    },
+    {
+     "nom": "Naissance d'Antoinette Bertrand, Padern, Cote 100NUM/5E270/13, image 147, acte 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marcel Jean Picard, Padern, Cote 100NUM/5E270/13, image 31 et 32, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "mariage": "janvier 1920 à Padern"
   },
   {
    "sosa": 15,
@@ -396,9 +409,9 @@
    "lieu_naissance": "Padern, Aude",
    "deces": "28 décembre 1985",
    "lieu_deces": "Padern, Aude",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Née et morte à Padern",
-   "note": "Les dates sont celles de la seule Antoinette Bertrand née et morte à Padern dans le fichier de l'INSEE. Le recensement de 1926 donne à la femme de Marcel Picard la même année et le même village. En 1901, 1906 et 1911, elle vit chez ses grands-parents, Antoine et Joséphine Bertrand.",
+   "note": "Sa mère est Stella Bertrand. Son père n'est pas nommé dans l'acte de naissance. En 1901, 1906 et 1911, elle vit chez ses grands-parents, Antoine et Joséphine Bertrand.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Padern, 28 décembre 1985, acte n° 4",
@@ -411,8 +424,13 @@
     {
      "nom": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents, page 2 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/a9155f1c26998ec43e83b4fc715196ce9416796f"
+    },
+    {
+     "nom": "Naissance d'Antoinette Bertrand, Padern, Cote 100NUM/5E270/13, image 147, acte 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
     }
-   ]
+   ],
+   "mariage": "janvier 1920 à Padern"
   },
   {
    "sosa": 16,
@@ -446,6 +464,10 @@
     {
      "nom": "Recensement de Saint-Savin : Jules Rallion, propriétaire, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/098cdae6ec596749a0d3b5b0a8619451f99a556b"
+    },
+    {
+     "nom": "Registre militaire de Romain Jules Rallion, Cote 1 R 1259, n° 1011 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/bf6c57a81646fed605e6b802b5acea232985f49e"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
@@ -477,6 +499,14 @@
     {
      "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
+    },
+    {
+     "nom": "Recensement de Bordeaux : Jeanne Marcon, quatre ans, page 1074 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+    },
+    {
+     "nom": "Recensement de Bordeaux : les Marcon et leurs enfants, page 2693 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
     }
    ]
   },
@@ -583,13 +613,29 @@
     {
      "nom": "Recensement de Marnes : Gustave Panier, domestique meunier, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/132bee608bc02df1149d264868166d5dd5fbb9c1"
+    },
+    {
+     "nom": "Registre militaire de Delphin Gustave Panier, Cote 9 R 1/17-1 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/253ef29e0b43508e1c266186f88bcdd772442d78"
+    },
+    {
+     "nom": "Recensement de Frontenay : Gustave Panier chez ses parents, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/973b8be86b34ec6a30e86612a29d1a61ea396440"
+    },
+    {
+     "nom": "Recensement de Frontenay : la veuve Panier et ses enfants, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+    },
+    {
+     "nom": "Recensement de Marnes : Gustave Panier et Léonie Moulin, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/c097a4504899df1bf0de0a37a09b1425674581df"
     }
    ],
    "lieu_naissance": "Frontenay-sur-Dive, Vienne",
    "lieu_deces": "Marnes, Deux-Sèvres",
    "mariage": "13 juillet 1885 à Marnes, Deux-Sèvres",
    "metier": "Meunier, domestique, cultivateur",
-   "note": "Trois arbres en font le père de Lucien. Un registre militaire de 1913 cite aussi Gustave Panier et Léonie Moulin, de Marnes, comme parents."
+   "note": "Son registre militaire confirme sa naissance. Trois arbres en font le père de Lucien. Un registre militaire de 1913 cite aussi Gustave Panier et Léonie Moulin, de Marnes, comme parents."
   },
   {
    "sosa": 21,
@@ -607,12 +653,16 @@
     {
      "nom": "Recensement de Marnes : Lucien Panier et ses parents, Cote 6 M 224, images 9 et 10",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
+    },
+    {
+     "nom": "Recensement de Marnes : Gustave Panier et Léonie Moulin, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/c097a4504899df1bf0de0a37a09b1425674581df"
     }
    ],
    "lieu_naissance": "Marnes, Deux-Sèvres",
    "lieu_deces": "Marnes, Deux-Sèvres",
    "mariage": "13 juillet 1885 à Marnes, Deux-Sèvres",
-   "note": "Un arbre la dit fille de Jean Moulin et de Louise Dubois. Elle n'est pas avec eux au recensement de Marnes de 1872, où elle aurait dix-sept ans."
+   "note": "Un seul arbre la dit fille de Jean Moulin et de Louise Dubois. Aucun recensement ne le confirme : elle n'est pas avec eux à Marnes en 1872. Une Léonie Moulin de dix-sept ans est domestique à Loudun cette année-là, mais ses parents ne sont pas nommés."
   },
   {
    "sosa": 22,
@@ -679,8 +729,8 @@
    "sosa": 24,
    "prenoms": "Claude",
    "nom": "Pla",
-   "naissance": "1853",
-   "preuve": "recoupe",
+   "naissance": "5 octobre 1853",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -698,15 +748,38 @@
     {
      "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
+    },
+    {
+     "nom": "Naissance de François Sadi Félix Paulin Pla, Duilhac, Cote 100NUM/5E123/14, image 25 et 26, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710"
+    },
+    {
+     "nom": "Mariage de Claude Pla et Rose Loumagne, Duilhac, Cote 100NUM/5E123/11, image 137, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Loumagne, Duilhac, Cote 100NUM/5E123/11, image 140, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Claude Pla, Duilhac, Cote 100NUM/5E123/9, image 10, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : les Pla et leur fils Emmanuel, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/8ed8aed3ab381a5b0004ee07ea55e589d710b4a5"
     }
-   ]
+   ],
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "12 juin 1882 à Duilhac",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 25,
    "prenoms": "Rose",
    "nom": "Loumagne",
-   "naissance": "1864",
-   "preuve": "recoupe",
+   "naissance": "25 janvier 1864",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -724,15 +797,33 @@
     {
      "nom": "Recensement de Duilhac : Rose Loumagne chez son père, 1866 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/eff47811703cdfeb6b7e4a23bb018b4b9c8b5122"
+    },
+    {
+     "nom": "Naissance de François Sadi Félix Paulin Pla, Duilhac, Cote 100NUM/5E123/14, image 25 et 26, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710"
+    },
+    {
+     "nom": "Mariage de Claude Pla et Rose Loumagne, Duilhac, Cote 100NUM/5E123/11, image 137, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Rose Loumagne, Duilhac, Cote 100NUM/5E123/9, image 181, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : les Pla et leur fils Emmanuel, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/8ed8aed3ab381a5b0004ee07ea55e589d710b4a5"
     }
-   ]
+   ],
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "12 juin 1882 à Duilhac"
   },
   {
    "sosa": 28,
    "prenoms": "Joseph",
    "nom": "Picard",
-   "naissance": "1868",
-   "preuve": "recoupe",
+   "naissance": "22 mars 1868",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -758,19 +849,32 @@
     {
      "nom": "Recensement de Padern : Joseph Picard chez ses parents, 1876 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
+    },
+    {
+     "nom": "Naissance de Marcel Jean Picard, Padern, Cote 100NUM/5E270/13, image 31 et 32, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Picard et Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/13, image 19 et 20, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance de Joseph Picard, Padern, Cote 100NUM/5E270/9, image 121, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
     }
    ],
    "lieu_naissance": "Padern, Aude",
    "metier": "Cultivateur",
-   "deces": "après 1936"
+   "deces": "après 1936",
+   "mariage": "26 avril 1893 à Padern"
   },
   {
    "sosa": 29,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
-   "prenoms": "Amélie Albanie",
+   "prenoms": "Albanie Philomène, dite Marie",
    "nom": "Bertrand",
-   "naissance": "1876",
+   "naissance": "21 février 1876",
    "lieu_naissance": "Padern, Aude",
    "sources": [
     {
@@ -790,12 +894,21 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/c2a7cd50a005db1173ff4477a3b8c109e8d33353"
     },
     {
-     "nom": "Recensement de Padern : Amélie Bertrand chez ses parents, page 8 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
+     "nom": "Naissance de Marcel Jean Picard, Padern, Cote 100NUM/5E270/13, image 31 et 32, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Picard et Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/13, image 19 et 20, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/10, image 64, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
     }
    ],
-   "note": "Elle s'appelle Amélie en 1876, chez ses parents, puis Marie Bertrand dans les recensements où elle est mariée. Un arbre la nomme Amélie Albanie.",
-   "deces": "après 1936"
+   "note": "Elle signe « Marie Bertrand » à son mariage, et les recensements l'appellent Marie. Un arbre en ligne la nomme Amélie et lui donne d'autres parents : ses actes de naissance et de mariage le démentent.",
+   "deces": "après 1936",
+   "mariage": "26 avril 1893 à Padern"
   },
   {
    "sosa": 32,
@@ -859,7 +972,7 @@
   },
   {
    "sosa": 34,
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "prenoms": "Simon",
    "nom": "Marcon",
@@ -867,8 +980,22 @@
     {
      "nom": "Arbre de Guy Massias (Geneanet)",
      "url": "https://gw.geneanet.org/isnela?lang=fr&n=marcon&p=marie+jeanne"
+    },
+    {
+     "nom": "Recensement de Bordeaux : Simon Marcon et Jeanne Lemoine, page 779 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
+    },
+    {
+     "nom": "Recensement de Bordeaux : Jeanne Marcon, quatre ans, page 1074 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+    },
+    {
+     "nom": "Recensement de Bordeaux : les Marcon et leurs enfants, page 2693 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
     }
-   ]
+   ],
+   "naissance": "vers 1814",
+   "metier": "Marchand, puis chapelier"
   },
   {
    "sosa": 35,
@@ -884,9 +1011,27 @@
     {
      "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
+    },
+    {
+     "nom": "Recensement de Bordeaux : Simon Marcon et Jeanne Lemoine, page 779 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
+    },
+    {
+     "nom": "Recensement de Bordeaux : Jeanne Marcon, quatre ans, page 1074 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+    },
+    {
+     "nom": "Recensement de Bordeaux : les Marcon et leurs enfants, page 2693 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : Mélia, veuve Marcon, 1891, page 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/dff8649f8cad1d522c3d069094e69059897e3925"
     }
    ],
-   "note": "Un arbre la nomme Jeanne Lemoine. Au recensement de 1891, la veuve Marcon vit chez son gendre, mais la transcription de son nom est confuse."
+   "note": "Le recensement de Bordeaux la nomme Jeanne Lemoine en 1872 et Mélia en 1876. En 1891, à Saint-Savin, Mélia, veuve Marcon, 62 ans, vit chez son gendre Jules Rallion : c'est la même personne.",
+   "naissance": "vers 1828",
+   "deces": "après 1891"
   },
   {
    "sosa": 36,
@@ -1050,14 +1195,19 @@
    "nom": "Panier",
    "naissance": "1823",
    "deces": "1865",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Frontenay : Gustave Panier chez ses parents, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/973b8be86b34ec6a30e86612a29d1a61ea396440"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 41,
@@ -1065,14 +1215,24 @@
    "nom": "Sergent",
    "naissance": "1829",
    "deces": "1908",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Frontenay : Gustave Panier chez ses parents, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/973b8be86b34ec6a30e86612a29d1a61ea396440"
+    },
+    {
+     "nom": "Recensement de Frontenay : la veuve Panier et ses enfants, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
     }
-   ]
+   ],
+   "metier": "Cultivatrice",
+   "note": "Un arbre la nomme Théophile Virginie. Le recensement l'appelle Flavie en 1861 et Désirée en 1872."
   },
   {
    "sosa": 42,
@@ -1091,7 +1251,8 @@
      "nom": "Recensement de Marnes : Jean Moulin et Louise Dubois, 1872 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/b89e728f84aa5c3f8f7694d1afd7c921f14d9d5d"
     }
-   ]
+   ],
+   "note": "Le lien avec Léonie Moulin ne repose que sur un arbre. Aucun recensement ne le confirme."
   },
   {
    "sosa": 43,
@@ -1110,7 +1271,8 @@
      "nom": "Recensement de Marnes : Jean Moulin et Louise Dubois, 1872 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/b89e728f84aa5c3f8f7694d1afd7c921f14d9d5d"
     }
-   ]
+   ],
+   "note": "Le lien avec Léonie Moulin ne repose que sur un arbre. Aucun recensement ne le confirme."
   },
   {
    "sosa": 44,
@@ -1190,8 +1352,8 @@
    "sosa": 48,
    "prenoms": "Jean",
    "nom": "Pla",
-   "naissance": "1831",
-   "preuve": "recoupe",
+   "naissance": "8 mai 1831",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1205,16 +1367,35 @@
     {
      "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
+    },
+    {
+     "nom": "Mariage de Claude Pla et Rose Loumagne, Duilhac, Cote 100NUM/5E123/11, image 137, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Claude Pla, Duilhac, Cote 100NUM/5E123/9, image 10, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Angélique Seguy, Duilhac, Cote 100NUM/5E123/9, image 12 et 13, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : les Pla et leur fils Emmanuel, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/8ed8aed3ab381a5b0004ee07ea55e589d710b4a5"
     }
    ],
-   "deces": "après 1906"
+   "deces": "après 1906",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "8 juillet 1853 à Duilhac",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 49,
-   "prenoms": "Angelique",
+   "prenoms": "Angélique",
    "nom": "Seguy",
-   "naissance": "1833",
-   "preuve": "recoupe",
+   "naissance": "30 juin 1833",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1224,15 +1405,36 @@
     {
      "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
+    },
+    {
+     "nom": "Mariage de Claude Pla et Rose Loumagne, Duilhac, Cote 100NUM/5E123/11, image 137, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Claude Pla, Duilhac, Cote 100NUM/5E123/9, image 10, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Angélique Seguy, Duilhac, Cote 100NUM/5E123/9, image 12 et 13, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : Angélique Seguy chez ses parents, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/790ceaa9dc9b31c8d99c6536b9e5f77a9c21bb85"
+    },
+    {
+     "nom": "Recensement de Duilhac : les Pla et leur fils Emmanuel, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/8ed8aed3ab381a5b0004ee07ea55e589d710b4a5"
     }
-   ]
+   ],
+   "mariage": "8 juillet 1853 à Duilhac"
   },
   {
    "sosa": 50,
    "prenoms": "Joseph",
    "nom": "Loumagne",
    "naissance": "1813",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1242,29 +1444,71 @@
     {
      "nom": "Recensement de Duilhac : Rose Loumagne chez son père, 1866 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/eff47811703cdfeb6b7e4a23bb018b4b9c8b5122"
+    },
+    {
+     "nom": "Mariage de Claude Pla et Rose Loumagne, Duilhac, Cote 100NUM/5E123/11, image 137, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Loumagne, Duilhac, Cote 100NUM/5E123/11, image 140, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Rose Loumagne, Duilhac, Cote 100NUM/5E123/9, image 181, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : Joseph Loumagne et sa mère, pages 4 et 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b893184a307c6981cc701bd007436d4df711393b"
+    },
+    {
+     "nom": "Recensement de Duilhac : Joseph Loumagne veuf, 1866 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/05ed7c20186eec1a2b10be91e6e3439e036d84d1"
     }
-   ]
+   ],
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "deces": "12 décembre 1882",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 51,
    "prenoms": "Rose Marguerite",
    "nom": "Sabouraud",
    "naissance": "1834",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Claude Pla et Rose Loumagne, Duilhac, Cote 100NUM/5E123/11, image 137, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Loumagne, Duilhac, Cote 100NUM/5E123/11, image 140, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Rose Loumagne, Duilhac, Cote 100NUM/5E123/9, image 181, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : Joseph Loumagne et sa mère, pages 4 et 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b893184a307c6981cc701bd007436d4df711393b"
     }
-   ]
+   ],
+   "deces": "entre 1864 et 1866",
+   "note": "Elle est vivante à la naissance de sa fille, en janvier 1864. Joseph est veuf au recensement de 1866."
   },
   {
    "sosa": 56,
-   "prenoms": "Louis",
+   "prenoms": "Louis, dit Jean",
    "nom": "Picard",
-   "naissance": "1838",
-   "preuve": "recoupe",
+   "naissance": "14 janvier 1839",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1278,17 +1522,31 @@
     {
      "nom": "Recensement de Padern : Joseph Picard chez ses parents, 1876 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
+    },
+    {
+     "nom": "Mariage de Joseph Picard et Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/13, image 19 et 20, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance de Joseph Picard, Padern, Cote 100NUM/5E270/9, image 121, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Picard et Marguerite Echenne, Padern, Cote 100NUM/5E270/8, image 199 et 200, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
    ],
    "lieu_naissance": "Padern, Aude",
-   "note": "Un arbre le dit fils de Paul Picard et de Cécile Pla. Il n'est pas avec eux aux recensements de Padern de 1846 et 1851."
+   "note": "Il se marie sous le prénom de Louis. L'acte de naissance de son fils Joseph l'appelle Jean. De 1853 à 1872, les tables de Padern n'ont qu'un mariage entre Picard et Echenne, et les âges concordent : c'est le même homme.",
+   "mariage": "17 avril 1861 à Padern",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 57,
-   "prenoms": "Jeanne",
+   "prenoms": "Marguerite, dite Jeanne",
    "nom": "Echenne",
-   "naissance": "1841",
-   "preuve": "recoupe",
+   "naissance": "4 août 1843",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1302,44 +1560,27 @@
     {
      "nom": "Recensement de Padern : Joseph Picard chez ses parents, 1876 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
-    }
-   ]
-  },
-  {
-   "sosa": 58,
-   "preuve": "recoupe",
-   "bref": "",
-   "prenoms": "Jean Pierre",
-   "nom": "Bertrand",
-   "naissance": "1851",
-   "sources": [
-    {
-     "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
-     "url": "https://gw.geneanet.org/jphi111?lang=fr&n=bertrand&p=jean+pierre"
     },
     {
-     "nom": "Recensement de Padern : Amélie Bertrand chez ses parents, page 8 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
-    }
-   ]
-  },
-  {
-   "sosa": 59,
-   "preuve": "recoupe",
-   "bref": "",
-   "prenoms": "Mélanie",
-   "nom": "Darbon",
-   "naissance": "1855",
-   "sources": [
-    {
-     "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
-     "url": "https://gw.geneanet.org/jphi111?lang=fr&n=bertrand&p=amelie+albanie"
+     "nom": "Mariage de Joseph Picard et Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/13, image 19 et 20, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
     },
     {
-     "nom": "Recensement de Padern : Amélie Bertrand chez ses parents, page 8 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
+     "nom": "Naissance de Joseph Picard, Padern, Cote 100NUM/5E270/9, image 121, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Picard et Marguerite Echenne, Padern, Cote 100NUM/5E270/8, image 199 et 200, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Recensement de Padern : Vincent Echenne et sa famille, page 10 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/5afce51ed6a51945703a404fac8bf497d094d36b"
     }
-   ]
+   ],
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "17 avril 1861 à Padern",
+   "note": "Elle se marie sous le prénom de Marguerite. Le recensement de 1846 et les actes de son fils Joseph l'appellent Jeanne."
   },
   {
    "sosa": 64,
@@ -1501,6 +1742,14 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Messais : Martin Panier et Louise Proust, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a592fc1345c66e263f4ffa100a2757694e640f76"
+    },
+    {
+     "nom": "Recensement de Messais : Martin Panier, veuf, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b7ebb0ceac99448b58becffe1774e5ee928dc790"
     }
    ]
   },
@@ -1516,6 +1765,10 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Messais : Martin Panier et Louise Proust, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/a592fc1345c66e263f4ffa100a2757694e640f76"
     }
    ]
   },
@@ -1531,6 +1784,10 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Frontenay : Pierre Sergent et Marie Guillon, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2eebb119720090da362a5a485b351fed55e9e383"
     }
    ]
   },
@@ -1546,6 +1803,10 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Frontenay : Pierre Sergent et Marie Guillon, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2eebb119720090da362a5a485b351fed55e9e383"
     }
    ]
   },
@@ -1731,7 +1992,7 @@
    "nom": "Pla",
    "naissance": "1802",
    "deces": "1877",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1741,6 +2002,14 @@
     {
      "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
+    },
+    {
+     "nom": "Naissance de Claude Pla, Duilhac, Cote 100NUM/5E123/9, image 10, acte 6",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Angélique Seguy, Duilhac, Cote 100NUM/5E123/9, image 12 et 13, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
     }
    ]
   },
@@ -1749,7 +2018,7 @@
    "prenoms": "Marie",
    "nom": "Delprat",
    "naissance": "1802",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1759,6 +2028,10 @@
     {
      "nom": "Recensement de Duilhac : trois générations de Pla sous un toit, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/a22ca36833e31f402ba5a9c61368caa6155ce079"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Angélique Seguy, Duilhac, Cote 100NUM/5E123/9, image 12 et 13, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
     }
    ]
   },
@@ -1767,14 +2040,23 @@
    "prenoms": "Germain",
    "nom": "Seguy",
    "naissance": "1809",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Angélique Seguy, Duilhac, Cote 100NUM/5E123/9, image 12 et 13, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : Angélique Seguy chez ses parents, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/790ceaa9dc9b31c8d99c6536b9e5f77a9c21bb85"
     }
-   ]
+   ],
+   "deces": "après 1853"
   },
   {
    "sosa": 99,
@@ -1782,12 +2064,20 @@
    "nom": "Delprat",
    "naissance": "1809",
    "deces": "1868",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Angélique Seguy, Duilhac, Cote 100NUM/5E123/9, image 12 et 13, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : Angélique Seguy chez ses parents, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/790ceaa9dc9b31c8d99c6536b9e5f77a9c21bb85"
     }
    ]
   },
@@ -1825,7 +2115,7 @@
    "prenoms": "Paul",
    "nom": "Picard",
    "naissance": "1798",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1835,15 +2125,21 @@
     {
      "nom": "Recensement de Padern : Paul Picard et Cécile Pla, 1851 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/9d8349627a768a6d5d5f0c3d7d67bbb84314bda6"
+    },
+    {
+     "nom": "Mariage de Louis Picard et Marguerite Echenne, Padern, Cote 100NUM/5E270/8, image 199 et 200, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
-   ]
+   ],
+   "metier": "Propriétaire",
+   "note": "Un Paul Picard meurt à Padern le 10 mars 1876. C'est probablement lui, mais son acte de décès n'a pas été lu."
   },
   {
    "sosa": 113,
    "prenoms": "Cécile",
    "nom": "Pla",
    "naissance": "1799",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1853,36 +2149,63 @@
     {
      "nom": "Recensement de Padern : Paul Picard et Cécile Pla, 1851 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/9d8349627a768a6d5d5f0c3d7d67bbb84314bda6"
+    },
+    {
+     "nom": "Mariage de Louis Picard et Marguerite Echenne, Padern, Cote 100NUM/5E270/8, image 199 et 200, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     }
-   ]
+   ],
+   "metier": "Propriétaire",
+   "deces": "après 1861"
   },
   {
    "sosa": 114,
    "prenoms": "Vincent",
    "nom": "Echenne",
    "naissance": "1808",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=joseph&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Mariage de Louis Picard et Marguerite Echenne, Padern, Cote 100NUM/5E270/8, image 199 et 200, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Recensement de Padern : Vincent Echenne et sa famille, page 10 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/5afce51ed6a51945703a404fac8bf497d094d36b"
     }
-   ]
+   ],
+   "deces": "10 décembre 1848",
+   "lieu_deces": "Padern, Aude",
+   "metier": "Voiturier"
   },
   {
    "sosa": 115,
    "prenoms": "Jeanne",
    "nom": "Sier",
    "naissance": "1809",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=joseph&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Mariage de Louis Picard et Marguerite Echenne, Padern, Cote 100NUM/5E270/8, image 199 et 200, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Recensement de Padern : Vincent Echenne et sa famille, page 10 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/5afce51ed6a51945703a404fac8bf497d094d36b"
     }
-   ]
+   ],
+   "deces": "1851",
+   "lieu_deces": "Padern, Aude"
   },
   {
    "sosa": 128,
@@ -6821,6 +7144,10 @@
     {
      "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    },
+    {
+     "nom": "Décès de Marguerite Martinière, Courpignac, Cote 2 E 138/4*, vue 128",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028324"
     }
    ],
    "naissance": "29 décembre 1783",
@@ -6854,9 +7181,13 @@
     {
      "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    },
+    {
+     "nom": "Baptême de Jeanne Héraud, Courpignac, collection communale 1780-1793, vue 19",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028323"
     }
    ],
-   "naissance": "vers 1785",
+   "naissance": "14 ou 15 octobre 1786",
    "lieu_naissance": "Courpignac, Charente-Maritime",
    "deces": "après 1842",
    "mariage": "30 avril 1805 à Courpignac",
@@ -6980,7 +7311,8 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
     }
    ],
-   "mariage": "3 mai 1808 à Chartuzac"
+   "mariage": "3 mai 1808 à Chartuzac",
+   "note": "Un autre fils de Barnabé, tonnelier à Tugéras, s'appelle probablement aussi Jean."
   },
   {
    "sosa": 159,
@@ -7061,6 +7393,10 @@
     {
      "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    },
+    {
+     "nom": "Baptême de Jeanne Héraud, Courpignac, collection communale 1780-1793, vue 19",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028323"
     }
    ]
   },
@@ -7070,14 +7406,25 @@
    "bref": "",
    "prenoms": "Marguerite",
    "nom": "Martinière",
-   "deces": "après 1805",
-   "note": "Elle vit à Courpignac et consent au mariage de sa fille en 1805.",
+   "deces": "24 décembre 1820",
+   "note": "Veuve, elle s'est remariée avec Jean Baptiste Chapuy, scieur de long. Elle consent au mariage de sa fille en 1805.",
    "sources": [
     {
      "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    },
+    {
+     "nom": "Décès de Marguerite Martinière, Courpignac, Cote 2 E 138/4*, vue 128",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028324"
+    },
+    {
+     "nom": "Baptême de Jeanne Héraud, Courpignac, collection communale 1780-1793, vue 19",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028323"
     }
-   ]
+   ],
+   "naissance": "vers 1753",
+   "lieu_naissance": "Marcillac, Gironde",
+   "lieu_deces": "Courpignac, Charente-Maritime"
   },
   {
    "sosa": 316,
@@ -7101,6 +7448,10 @@
     },
     {
      "nom": "Décès de Barnabé Mainguenaud, Tugéras, Cote 2 E 477/5*, vue 102",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    },
+    {
+     "nom": "Décès de Jeanne Mainguenaud, seize ans, Tugéras, Cote 2 E 477/5*, vue 105",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
     }
    ]
@@ -7215,6 +7566,352 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029701"
     }
    ]
+  },
+  {
+   "sosa": 31,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie Noémie Stella",
+   "nom": "Bertrand",
+   "naissance": "2 février 1876",
+   "lieu_naissance": "Padern, Aude",
+   "note": "Elle n'est pas mariée quand Antoinette naît, en 1900. Le nom du père n'est pas dans l'acte. Elle reconnaît sa fille le 20 septembre 1900 et signe.",
+   "sources": [
+    {
+     "nom": "Naissance d'Antoinette Bertrand, Padern, Cote 100NUM/5E270/13, image 147, acte 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Noémie Stella Bertrand, Padern, Cote 100NUM/5E270/10, image 63, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 58,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Justin",
+   "nom": "Bertrand",
+   "naissance": "6 août 1846",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "21 avril 1869 à Padern",
+   "metier": "Cultivateur",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Picard et Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/13, image 19 et 20, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/10, image 64, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
+    },
+    {
+     "nom": "Mariage de Justin Bertrand et Jeanne Montgaillard, Padern, Cote 100NUM/5E270/9, image 145 et 146, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 59,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne",
+   "nom": "Montgaillard",
+   "naissance": "22 décembre 1853",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "21 avril 1869 à Padern",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Picard et Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/13, image 19 et 20, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Albanie Philomène Bertrand, Padern, Cote 100NUM/5E270/10, image 64, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
+    },
+    {
+     "nom": "Mariage de Justin Bertrand et Jeanne Montgaillard, Padern, Cote 100NUM/5E270/9, image 145 et 146, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 62,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Bertrand",
+   "naissance": "24 juin 1847",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "27 janvier 1869 à Padern",
+   "metier": "Cordonnier, puis cultivateur",
+   "sources": [
+    {
+     "nom": "Naissance d'Antoinette Bertrand, Padern, Cote 100NUM/5E270/13, image 147, acte 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Noémie Stella Bertrand, Padern, Cote 100NUM/5E270/10, image 63, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Bertrand et Joséphine Bertrand, Padern, Cote 100NUM/5E270/9, image 143 et 144, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 63,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Joséphine",
+   "nom": "Bertrand",
+   "naissance": "7 août 1850",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "27 janvier 1869 à Padern",
+   "sources": [
+    {
+     "nom": "Naissance de Marie Noémie Stella Bertrand, Padern, Cote 100NUM/5E270/10, image 63, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Bertrand et Joséphine Bertrand, Padern, Cote 100NUM/5E270/9, image 143 et 144, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 100,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Loumagne",
+   "deces": "avant décembre 1882",
+   "note": "L'acte de décès de son fils l'appelle Jean, dit L'Hoste.",
+   "sources": [
+    {
+     "nom": "Décès de Joseph Loumagne, Duilhac, Cote 100NUM/5E123/11, image 140, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 101,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Clotilde",
+   "nom": "Bille",
+   "naissance": "vers 1783",
+   "deces": "avant décembre 1882",
+   "note": "Elle est veuve au recensement de Duilhac de 1851.",
+   "sources": [
+    {
+     "nom": "Décès de Joseph Loumagne, Duilhac, Cote 100NUM/5E123/11, image 140, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Recensement de Duilhac : Joseph Loumagne et sa mère, pages 4 et 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/b893184a307c6981cc701bd007436d4df711393b"
+    }
+   ]
+  },
+  {
+   "sosa": 116,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Noël",
+   "nom": "Bertrand",
+   "deces": "après 1869",
+   "metier": "Propriétaire",
+   "sources": [
+    {
+     "nom": "Mariage de Justin Bertrand et Jeanne Montgaillard, Padern, Cote 100NUM/5E270/9, image 145 et 146, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 117,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Élisabeth",
+   "nom": "Sisquet",
+   "deces": "après 1869",
+   "metier": "Propriétaire",
+   "sources": [
+    {
+     "nom": "Mariage de Justin Bertrand et Jeanne Montgaillard, Padern, Cote 100NUM/5E270/9, image 145 et 146, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 118,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean Baptiste",
+   "nom": "Montgaillard",
+   "naissance": "12 novembre 1831",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "2 août 1853 à Padern",
+   "metier": "Cultivateur",
+   "deces": "après 1869",
+   "sources": [
+    {
+     "nom": "Mariage de Justin Bertrand et Jeanne Montgaillard, Padern, Cote 100NUM/5E270/9, image 145 et 146, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Sier, Padern, Cote 100NUM/5E270/8, image 20, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 119,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Anne",
+   "nom": "Sier",
+   "naissance": "14 janvier 1832",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "2 août 1853 à Padern",
+   "deces": "après 1869",
+   "note": "Son nom est aussi écrit Sié.",
+   "sources": [
+    {
+     "nom": "Mariage de Justin Bertrand et Jeanne Montgaillard, Padern, Cote 100NUM/5E270/9, image 145 et 146, acte 3",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Sier, Padern, Cote 100NUM/5E270/8, image 20, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 124,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "André",
+   "nom": "Bertrand",
+   "deces": "1er juin 1855",
+   "lieu_deces": "Padern, Aude",
+   "metier": "Cordonnier",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Bertrand et Joséphine Bertrand, Padern, Cote 100NUM/5E270/9, image 143 et 144, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 125,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie Anne",
+   "nom": "Canavy",
+   "deces": "28 août 1859",
+   "lieu_deces": "Padern, Aude",
+   "note": "Son nom se lit mal dans l'acte de mariage de son fils : Canavy ou Canarey.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Bertrand et Joséphine Bertrand, Padern, Cote 100NUM/5E270/9, image 143 et 144, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 126,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Bertrand",
+   "deces": "mars 1850",
+   "lieu_deces": "Padern, Aude",
+   "note": "Il meurt en mars 1850. Sa fille Joséphine naît le 7 août suivant.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Bertrand et Joséphine Bertrand, Padern, Cote 100NUM/5E270/9, image 143 et 144, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 127,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Sié",
+   "deces": "après 1869",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Bertrand et Joséphine Bertrand, Padern, Cote 100NUM/5E270/9, image 143 et 144, acte 1",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 236,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Montgaillard",
+   "deces": "après 1853",
+   "metier": "Propriétaire",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Sier, Padern, Cote 100NUM/5E270/8, image 20, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 237,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marianne",
+   "nom": "Bertrand",
+   "deces": "après 1853",
+   "metier": "Propriétaire",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Sier, Padern, Cote 100NUM/5E270/8, image 20, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 238,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Sier",
+   "deces": "après 1853",
+   "metier": "Propriétaire",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Sier, Padern, Cote 100NUM/5E270/8, image 20, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 239,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jacquette",
+   "nom": "Loumagne",
+   "deces": "après 1853",
+   "metier": "Propriétaire",
+   "note": "Son prénom se lit mal dans l'acte de mariage de sa fille : Jacquette ou Jeannette.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Sier, Padern, Cote 100NUM/5E270/8, image 20, acte 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -7229,14 +7926,14 @@
    "texte": "Le recensement de Perpignan de 1906 lui donne pour parents Henri Maymil et Joséphine Forra. Son acte de naissance, à Perpignan le 3 novembre 1902, donnerait l'orthographe exacte de leurs noms. L'image du recensement n'a pas pu être lue : le site des archives est en maintenance."
   },
   {
-   "sosa": 14,
-   "titre": "Marcel Jean Picard et ses parents",
-   "texte": "Les recensements de Padern de 1901 et 1906 le montrent avec Joseph Picard et Marie Bertrand, qui s'appelle Amélie chez ses parents en 1876. Il reste à lire son acte de naissance et son mariage avec Antoinette Bertrand."
+   "sosa": 21,
+   "titre": "Les parents de Léonie Moulin",
+   "texte": "Un arbre la dit fille de Jean Moulin et de Louise Dubois, de Marnes. Elle n'est pas chez eux au recensement de 1872. Son acte de mariage avec Gustave Panier, à Marnes le 13 juillet 1885, nommerait ses parents. Le site des archives des Deux-Sèvres n'affichait pas ses images quand il a été essayé."
   },
   {
-   "sosa": 15,
-   "titre": "Les parents d'Antoinette Bertrand",
-   "texte": "Ils ne sont pas connus. De 1901 à 1911, elle vit à Padern chez ses grands-parents, Antoine et Joséphine Bertrand. Les recensements ne leur montrent que deux filles, Denise et Marie Estelle, dite Stella. Stella, 25 ans, vit avec eux en 1901, quand Antoinette a huit mois. Elle pourrait être sa mère, mais rien ne le prouve. L'acte de naissance du 8 août 1900 le dirait."
+   "sosa": 50,
+   "titre": "Le mariage de Joseph Loumagne et Rose Sabouraud",
+   "texte": "Il n'est pas dans les registres de Duilhac de 1853 à 1857. Il donnerait les parents de Rose, connus seulement par un arbre."
   },
   {
    "sosa": 11,
@@ -7395,6 +8092,14 @@
   "Coux": [
    45.3216,
    -0.4094
+  ],
+  "Messais": [
+   46.8664,
+   0.0259
+  ],
+  "Marcillac": [
+   45.2738,
+   -0.4979
   ]
  },
  "actes": [
@@ -7675,7 +8380,7 @@
    "date": "19 septembre 1829",
    "titre": "Décès de Barnabé Mainguenaud",
    "commune": "Tugéras",
-   "dit": "Il est mort le 19 septembre 1829 à sept heures du matin, chez lui, au village de Chez les Jeans. L'acte lui donne 90 ans. Il était cultivateur, né à Rouffignac, veuf de Jeanne Barraud, fils d'Étienne Mainguenaud et de Marie Sorin, tous deux décédés. Son fils Jean, cultivateur de 49 ans, déclare le décès et signe. Cote 2 E 477/5*, vue 102.",
+   "dit": "Il est mort le 19 septembre 1829 à sept heures du matin, chez lui, au village de Chez les Jeans. L'acte lui donne 90 ans. Il était cultivateur, né à Rouffignac, veuf de Jeanne Barraud, fils d'Étienne Mainguenaud et de Marie Sorin, tous deux décédés. Son fils Jean, cultivateur de 49 ans, déclare le décès et signe. C'est probablement Jean le tonnelier, de Tugéras, et non son frère de Chartuzac. Cote 2 E 477/5*, vue 102.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
   },
   {
@@ -7707,17 +8412,10 @@
    "lien": "https://francearchives.gouv.fr/fr/basedenoms/67272767caf77907b867670ad65f98206ebfa2bc"
   },
   {
-   "date": "1876",
-   "titre": "Recensement de Padern : Amélie Bertrand chez ses parents",
-   "commune": "Padern",
-   "dit": "Jean Pierre Bertrand est chef de ménage. Vivent avec lui Mélanie Darbon, 21 ans, sa femme, et leurs enfants Victorin et Amélie. Page 8, ligne 26. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/fcae8c76935ea4d8b76a0f403192032f588277f4"
-  },
-  {
    "date": "1851",
    "titre": "Recensement de Padern : Paul Picard et Cécile Pla",
    "commune": "Padern",
-   "dit": "Paul Picard et sa femme Cécile Pla vivent avec cinq enfants : Jean, Marguerite, Pierre, Marie et Paul, 11 ans. Louis, que l'arbre leur donne pour fils, n'est pas dans la liste. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "dit": "Paul Picard et sa femme Cécile Pla vivent avec cinq enfants : Jean, Marguerite, Pierre, Marie et Paul, 11 ans. Louis n'est pas dans la liste sous ce prénom, mais son acte de mariage prouve qu'il est leur fils. D'autres actes l'appellent Jean. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
    "lien": "https://francearchives.gouv.fr/fr/basedenoms/9d8349627a768a6d5d5f0c3d7d67bbb84314bda6"
   },
   {
@@ -7789,6 +8487,244 @@
    "commune": "Saint-Savin",
    "dit": "Jules Rallion, 42 ans, propriétaire, vit avec sa femme Jeanne Marcou, son fils Henri, sa fille Charlotte et sa mère Marie. Page 5, ligne 1. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
    "lien": "https://francearchives.gouv.fr/fr/basedenoms/098cdae6ec596749a0d3b5b0a8619451f99a556b"
+  },
+  {
+   "date": "8 août 1900",
+   "titre": "Naissance d'Antoinette Bertrand",
+   "commune": "Padern",
+   "dit": "Elle naît à dix heures du matin dans la maison d'Antoine Bertrand, cultivateur, 53 ans, qui la déclare. Sa mère est Stella Bertrand, 24 ans. Le père n'est pas nommé. Le 20 septembre 1900, Stella reconnaît sa fille et signe. En marge : mariée à Padern en janvier 1920 avec Marcel Jean Picard. Cote 100NUM/5E270/13, image 147, acte 7.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+  },
+  {
+   "date": "8 février 1894",
+   "titre": "Naissance de Marcel Jean Picard",
+   "commune": "Padern",
+   "dit": "Il naît à une heure du matin. Il est fils de Joseph Picard, cultivateur, 25 ans, et d'Albanie Philomène Bertrand, 18 ans. Son oncle Étienne Pannolié, instituteur, est témoin. En marge : marié à Padern en janvier 1920. Cote 100NUM/5E270/13, image 31 et 32, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+  },
+  {
+   "date": "26 avril 1893",
+   "titre": "Mariage de Joseph Picard et Albanie Philomène Bertrand",
+   "commune": "Padern",
+   "dit": "Joseph, cultivateur, est né à Padern le 22 mars 1868. Son père est appelé Jean Picard, cultivateur, 54 ans, et sa mère Jeanne Echenne. Albanie Philomène, 17 ans, est née à Padern le 21 février 1876. Elle est fille de Justin Bertrand, cultivateur, et de Jeanne Montgaillard. Elle signe « Marie Bertrand ». Cote 100NUM/5E270/13, image 19 et 20, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+  },
+  {
+   "date": "3 février 1876",
+   "titre": "Naissance de Marie Noémie Stella Bertrand",
+   "commune": "Padern",
+   "dit": "Elle est née la veille à huit heures du soir. Elle est fille d'Antoine Bertrand, cultivateur, 29 ans, et de Joséphine Bertrand, 26 ans. Son père signe. Cote 100NUM/5E270/10, image 63, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
+  },
+  {
+   "date": "22 février 1876",
+   "titre": "Naissance d'Albanie Philomène Bertrand",
+   "commune": "Padern",
+   "dit": "Elle est née la veille à huit heures du matin. Elle est fille de Justin Bertrand, 29 ans, et de Jeanne Montgaillard, 22 ans. Cote 100NUM/5E270/10, image 64, acte 3.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715051/504933:543383:543388:543390:715051/1107/1710"
+  },
+  {
+   "date": "22 mars 1868",
+   "titre": "Naissance de Joseph Picard",
+   "commune": "Padern",
+   "dit": "Son père est appelé Jean Picard, propriétaire, 29 ans. Sa mère est Jeanne Echenne, 28 ans. Le père ne sait pas signer. Cote 100NUM/5E270/9, image 121, acte 5.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+  },
+  {
+   "date": "27 janvier 1869",
+   "titre": "Mariage d'Antoine Bertrand et Joséphine Bertrand",
+   "commune": "Padern",
+   "dit": "Antoine, cordonnier, 21 ans, est né à Padern le 24 juin 1847. Son père André Bertrand, cordonnier, est mort le 1er juin 1855. Sa mère Marie Anne, au nom mal lisible, est morte le 28 août 1859. Joséphine, 18 ans, est née à Padern le 7 août 1850. Son père Antoine Bertrand est mort en mars 1850. Sa mère Marguerite Sié est présente. Les parties ne savent pas signer. Cote 100NUM/5E270/9, image 143 et 144, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+  },
+  {
+   "date": "21 avril 1869",
+   "titre": "Mariage de Justin Bertrand et Jeanne Montgaillard",
+   "commune": "Padern",
+   "dit": "Justin, cultivateur, 22 ans, est né à Padern le 6 août 1846. Il est fils de Noël Bertrand et d'Élisabeth Sisquet. Jeanne, 15 ans, est née à Padern le 22 décembre 1853. Elle est fille de Jean Baptiste Montgaillard et d'Anne Sié. Les quatre parents sont présents. Personne ne sait signer. La table du registre dit 29 avril, l'acte dit 21. Cote 100NUM/5E270/9, image 145 et 146, acte 3.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+  },
+  {
+   "date": "17 avril 1861",
+   "titre": "Mariage de Louis Picard et Marguerite Echenne",
+   "commune": "Padern",
+   "dit": "Louis, cultivateur, 22 ans, est né à Padern le 14 janvier 1839. Il est fils de Paul Picard et de Cécile Pla, présents. Marguerite, 18 ans, est née à Padern le 4 août 1843. Son père Vincent Echenne est mort le 10 décembre 1848 et sa mère Jeanne Sier en 1851. Son oncle et tuteur Jean Sier l'assiste. Les époux ne savent pas signer. Cote 100NUM/5E270/8, image 199 et 200, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+  },
+  {
+   "date": "2 août 1853",
+   "titre": "Mariage de Jean Baptiste Montgaillard et Anne Sier",
+   "commune": "Padern",
+   "dit": "Jean Baptiste, cultivateur, 21 ans, est né à Padern le 12 novembre 1831. Il est fils d'Antoine Montgaillard et de Marianne Bertrand. Anne, 21 ans, est née à Padern le 14 janvier 1832. Elle est fille de Jean Sier et d'une Loumagne dont le prénom se lit mal. Cote 100NUM/5E270/8, image 20, acte 5.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+  },
+  {
+   "date": "31 mars 1895",
+   "titre": "Naissance de François Sadi Félix Paulin Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né la veille à onze heures du matin. Il est fils de Claude Pla, cultivateur, 42 ans, qui signe « C. Pla », et de Rose Loumagne, 31 ans. C'est la seule naissance de Duilhac cette année-là. Cote 100NUM/5E123/14, image 25 et 26, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710"
+  },
+  {
+   "date": "12 juin 1882",
+   "titre": "Mariage de Claude Pla et Rose Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Ils se marient à cinq heures du matin. Claude, propriétaire, 28 ans, est né à Duilhac le 5 octobre 1853. Il est fils de Jean Pla et d'Angélique Seguy. Rose, 18 ans, est née à Duilhac le 25 janvier 1864. Elle est fille de Joseph Loumagne, propriétaire, et de feue Rose Sabouraud. Ils ont signé un contrat chez un notaire de Tuchan le 9 juin. Cote 100NUM/5E123/11, image 137, acte 1.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+  },
+  {
+   "date": "12 décembre 1882",
+   "titre": "Décès de Joseph Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est mort le jour même. Il était né à Duilhac, veuf de Rose Sabouraud, fils de Jean Loumagne, dit L'Hoste, et de Clotilde Bille, tous deux décédés. Son gendre Claude Pla déclare le décès. Cote 100NUM/5E123/11, image 140, acte 5.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+  },
+  {
+   "date": "25 janvier 1864",
+   "titre": "Naissance de Rose Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle naît à neuf heures du matin. Elle est fille de Joseph Loumagne, cultivateur, 51 ans, et de Rose Sabouraud, son épouse. Son père ne sait pas signer. Cote 100NUM/5E123/9, image 181, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+  },
+  {
+   "date": "6 octobre 1853",
+   "titre": "Naissance de Claude Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né la veille vers six heures du matin, dans la maison de son grand-père Claude Pla. Il est fils de Jean Pla, cultivateur, 22 ans, et d'Angélique Seguy, 20 ans. Cote 100NUM/5E123/9, image 10, acte 6.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+  },
+  {
+   "date": "8 juillet 1853",
+   "titre": "Mariage de Jean Pla et Angélique Seguy",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Ils se marient à six heures du soir. Jean, cultivateur, 22 ans, est né à Duilhac le 8 mai 1831. Il est fils de Claude Pla et de Marie Delprat. Angélique, 20 ans, est née le 30 juin 1833. Elle est fille de Germain Seguy et de Marguerite Sophie Delprat. Les quatre parents sont présents. Cote 100NUM/5E123/9, image 12 et 13, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+  },
+  {
+   "date": "2 avril 1830",
+   "titre": "Décès de Jeanne Mainguenaud, seize ans",
+   "commune": "Tugéras",
+   "dit": "Elle meurt célibataire à Chez les Jeans. Elle est fille de Jean Mainguenaud, tonnelier, 50 ans, qui signe. Ce Jean n'est pas l'ancêtre de Paulo, qui vit à Chartuzac : c'est probablement son frère, du même prénom. Cote 2 E 477/5*, vue 105.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+  },
+  {
+   "date": "25 décembre 1820",
+   "titre": "Décès de Marguerite Martinière",
+   "commune": "Courpignac",
+   "dit": "Elle est morte la veille, à 67 ans. Elle était née à Marcillac, en Gironde, et remariée à Jean Baptiste Chapuy, scieur de long. Ses deux gendres, Pierre et Jean Rullier, cultivateurs à Chamouillac, déclarent le décès et ne savent pas signer. Cote 2 E 138/4*, vue 128.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028324"
+  },
+  {
+   "date": "15 octobre 1786",
+   "titre": "Baptême de Jeanne Héraud",
+   "commune": "Courpignac",
+   "dit": "Elle est née la nuit précédente, fille de Jean Héraud et de Marguerite Martinière. Son parrain est François Bregeon, sa marraine Catherine Héraud. Collection communale 1780-1793, vue 19.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028323"
+  },
+  {
+   "date": "1846",
+   "titre": "Recensement de Padern : Vincent Echenne et sa famille",
+   "commune": "Padern",
+   "dit": "Vincent, 38 ans, est voiturier. Il vit avec Jeanne Sier, 37 ans, et leur fille, appelée Jeanne, trois ans. Page 10, ligne 29. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/5afce51ed6a51945703a404fac8bf497d094d36b"
+  },
+  {
+   "date": "1846",
+   "titre": "Recensement de Duilhac : Angélique Seguy chez ses parents",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Angélique, douze ans, vit avec Germain Seguy, Sophie Delprat et son frère Joseph. Page 2, ligne 12. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/790ceaa9dc9b31c8d99c6536b9e5f77a9c21bb85"
+  },
+  {
+   "date": "1851",
+   "titre": "Recensement de Duilhac : Joseph Loumagne et sa mère",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Joseph, 38 ans, est célibataire. Il vit avec sa mère Clotilde Bille, veuve, 68 ans. La ligne suivante est Rose Sabouraud, 16 ans, bergère. Pages 4 et 5. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/b893184a307c6981cc701bd007436d4df711393b"
+  },
+  {
+   "date": "1886",
+   "titre": "Recensement de Duilhac : les Pla et leur fils Emmanuel",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Claude Pla et Rose Loumagne vivent avec Jean Pla, Angélique Seguy, le petit Emmanuel et un domestique, Antoine Guichou. Page 3. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/8ed8aed3ab381a5b0004ee07ea55e589d710b4a5"
+  },
+  {
+   "date": "1879",
+   "titre": "Registre militaire de Delphin Gustave Panier",
+   "commune": "Châtellerault",
+   "dit": "Il est de la classe 1879, bureau de Châtellerault. Il est né le 27 avril 1859 à Frontenay-sur-Dive. Cote 9 R 1/17-1. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/253ef29e0b43508e1c266186f88bcdd772442d78"
+  },
+  {
+   "date": "1861",
+   "titre": "Recensement de Frontenay : Gustave Panier chez ses parents",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Gustave, deux ans, vit avec son père Jean, 36 ans, cultivateur, que la transcription écrit « Fanier », sa mère née Sergent et sa sœur Antoinette. Page 3, cote 8 M 3/119/6. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/973b8be86b34ec6a30e86612a29d1a61ea396440"
+  },
+  {
+   "date": "1872",
+   "titre": "Recensement de Frontenay : la veuve Panier et ses enfants",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "La mère, née Sergent, est veuve et cultivatrice, 43 ans. Elle vit avec Gustave, treize ans, Antoinette, Léon et un domestique, Delphin Ridoir. Page 3, cote 8 M 3/119/8. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+  },
+  {
+   "date": "1886",
+   "titre": "Recensement de Marnes : Gustave Panier et Léonie Moulin",
+   "commune": "Marnes",
+   "dit": "Léonie, 31 ans, vit avec son mari Gustave Panier. Page 5, ligne 9. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/c097a4504899df1bf0de0a37a09b1425674581df"
+  },
+  {
+   "date": "1846",
+   "titre": "Recensement de Messais : Martin Panier et Louise Proust",
+   "commune": "Messais",
+   "dit": "Martin Panier a 55 ans et vit avec sa femme Louise Proust. Page 2. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/a592fc1345c66e263f4ffa100a2757694e640f76"
+  },
+  {
+   "date": "1872",
+   "titre": "Recensement de Messais : Martin Panier, veuf",
+   "commune": "Messais",
+   "dit": "Martin Panier est veuf et a 80 ans. Page 5. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/b7ebb0ceac99448b58becffe1774e5ee928dc790"
+  },
+  {
+   "date": "1866",
+   "titre": "Recensement de Frontenay : Pierre Sergent et Marie Guillon",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Pierre Sergent a 63 ans. Il vit avec sa femme Marie Guillon et leur fille Victorine. Page 5. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/2eebb119720090da362a5a485b351fed55e9e383"
+  },
+  {
+   "date": "1856",
+   "titre": "Recensement de Bordeaux : Simon Marcon et Jeanne Lemoine",
+   "commune": "Bordeaux",
+   "dit": "Simon Marcon, 42 ans, est marchand. Jeanne Lemoine a 28 ans. Page 779, cote 1 F 55. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
+  },
+  {
+   "date": "1872",
+   "titre": "Recensement de Bordeaux : Jeanne Marcon, quatre ans",
+   "commune": "Bordeaux",
+   "dit": "Jeanne vit avec son père Simon Marcon, chapelier, sa mère Jeanne Lemoine et son frère Ferdinand. Page 1074, ligne 16, cote 1 F 73. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+  },
+  {
+   "date": "1876",
+   "titre": "Recensement de Bordeaux : les Marcon et leurs enfants",
+   "commune": "Bordeaux",
+   "dit": "Jeanne a huit ans. Son père Simon, 60 ans, est rentier. Sa mère est appelée Mélia. Deux garçons vivent avec eux, Ludovic et Ferdinand. Page 2693, cote 1 F 83. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/74ee4c21f2f41d41074395a4e70c0fafc838be53"
+  },
+  {
+   "date": "1878",
+   "titre": "Registre militaire de Romain Jules Rallion",
+   "commune": "Libourne",
+   "dit": "Il est de la classe 1878, bureau de Libourne. Il est né le 24 août 1858 à Laruscade. Cote 1 R 1259, n° 1011. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/bf6c57a81646fed605e6b802b5acea232985f49e"
   }
  ],
  "faits": [
@@ -7904,6 +8840,21 @@
      "sosa": 316,
      "titre": "Mort à quatre-vingt-dix ans",
      "texte": "C'est l'âge que donne l'acte de décès de Barnabé Mainguenaud, en 1829 à Tugéras. Son petit-fils, le boucher de Chartuzac, porte son prénom (cote 2 E 477/5*, vue 102)."
+    },
+    {
+     "sosa": 34,
+     "titre": "Un chapelier de Bordeaux",
+     "texte": "Simon Marcon est marchand à Bordeaux en 1856, chapelier en 1872, rentier en 1876. Sa fille Jeanne, née en 1868, épousera Jules Rallion (recensements, transcriptions automatiques)."
+    },
+    {
+     "sosa": 315,
+     "titre": "Ses deux gendres déclarent sa mort",
+     "texte": "Marguerite Martinière meurt à Courpignac le 24 décembre 1820. Pierre et Jean Rullier, qui avaient épousé ses deux filles le même jour de 1805, viennent ensemble déclarer le décès (cote 2 E 138/4*, vue 128)."
+    },
+    {
+     "sosa": 316,
+     "titre": "Deux fils nommés Jean",
+     "texte": "Barnabé Mainguenaud a un fils Jean, boucher puis cultivateur à Chartuzac, l'ancêtre de Paulo. Un autre Jean Mainguenaud, tonnelier, vit au village où Barnabé est mort. C'est probablement un second fils."
     }
    ]
   },
@@ -7939,6 +8890,11 @@
      "sosa": 20,
      "titre": "De domestique à propriétaire",
      "texte": "Gustave Panier est domestique à Marnes à 17 ans, en 1876, puis domestique meunier en 1881 (transcriptions automatiques). En 1901, il est propriétaire cultivateur (image lue, cote 6 M 224)."
+    },
+    {
+     "sosa": 41,
+     "titre": "Veuve avec trois enfants",
+     "texte": "En 1872, à Frontenay, la mère de Gustave Panier est veuve et cultivatrice. Elle élève trois enfants et emploie un domestique. Gustave a treize ans (recensement, transcription automatique)."
     }
    ]
   },
@@ -7984,6 +8940,21 @@
      "sosa": 25,
      "titre": "Élevée sans mère",
      "texte": "De 1866 à 1881, les recensements de Duilhac montrent Rose Loumagne chez son père Joseph, sans jamais inscrire de mère (transcriptions automatiques)."
+    },
+    {
+     "sosa": 51,
+     "titre": "La bergère inscrite juste après",
+     "texte": "En 1851, à Duilhac, Joseph Loumagne, 38 ans, est célibataire et vit avec sa mère. La ligne suivante du recensement est Rose Sabouraud, 16 ans, bergère. Elle sera sa femme (transcription automatique)."
+    },
+    {
+     "sosa": 12,
+     "titre": "La seule naissance de l'année",
+     "texte": "En 1895, le registre de Duilhac ne compte qu'une naissance, celle de François Sadi Félix Paulin Pla (cote 100NUM/5E123/14, images 25 à 27)."
+    },
+    {
+     "sosa": 24,
+     "titre": "Un mariage à cinq heures du matin",
+     "texte": "Claude Pla et Rose Loumagne se marient à Duilhac le 12 juin 1882, à cinq heures du matin. Elle a 18 ans, lui 28. Le père de Rose meurt six mois plus tard, et c'est Claude qui déclare le décès (cote 100NUM/5E123/11, images 137 et 140)."
     }
    ]
   },
@@ -8009,6 +8980,41 @@
      "sosa": 15,
      "titre": "Élevée par ses grands-parents",
      "texte": "Antoinette Bertrand a huit mois en 1901 et vit déjà chez ses grands-parents, Antoine et Joséphine. Elle y est encore en 1911 (recensements de Padern, transcriptions automatiques)."
+    },
+    {
+     "sosa": 29,
+     "titre": "Un acte corrige l'arbre en ligne",
+     "texte": "Un arbre donnait pour parents à la mère de Marcel Picard un couple Jean Pierre Bertrand et Mélanie Darbon. Son acte de naissance, en 1876, et son acte de mariage, en 1893, disent autre chose : elle est fille de Justin Bertrand et de Jeanne Montgaillard."
+    },
+    {
+     "sosa": 31,
+     "titre": "Stella reconnaît sa fille",
+     "texte": "Antoinette naît le 8 août 1900 chez son grand-père Antoine, qui la déclare. Six semaines plus tard, le 20 septembre, sa mère Stella, 24 ans, vient la reconnaître à la mairie et signe (cote 100NUM/5E270/13, image 147)."
+    },
+    {
+     "sosa": 59,
+     "titre": "Mariée à quinze ans, à Padern",
+     "texte": "Jeanne Montgaillard naît le 22 décembre 1853. Elle épouse Justin Bertrand, 22 ans, le 21 avril 1869. Ses parents sont présents (cote 100NUM/5E270/9, images 145 et 146)."
+    },
+    {
+     "sosa": 63,
+     "titre": "Née après la mort de son père",
+     "texte": "Antoine Bertrand meurt à Padern en mars 1850. Sa fille Joséphine naît le 7 août suivant (acte de mariage de Joséphine, 27 janvier 1869)."
+    },
+    {
+     "sosa": 56,
+     "titre": "Deux prénoms chacun",
+     "texte": "Louis Picard et Marguerite Echenne se marient en 1861. Sept ans plus tard, à la naissance de leur fils Joseph, l'acte les appelle Jean et Jeanne."
+    },
+    {
+     "sosa": 57,
+     "titre": "Orpheline à huit ans",
+     "texte": "Marguerite Echenne perd son père, voiturier, en 1848 et sa mère en 1851. À son mariage, en 1861, c'est son oncle et tuteur Jean Sier qui l'assiste (cote 100NUM/5E270/8, images 199 et 200)."
+    },
+    {
+     "sosa": 15,
+     "titre": "Trois familles Bertrand",
+     "texte": "Antoinette est une Bertrand, comme son grand-père et sa grand-mère. La mère de son mari en est une aussi. Aucun lien entre ces familles de Padern n'est établi."
     }
    ]
   }
