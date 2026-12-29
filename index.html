@@ -98,7 +98,7 @@ td button:hover { color: var(--c); }
 .faits p { margin: 4px 0; }
 .journaux img { display: block; max-width: 100%; margin: 10px 0; border: 1px solid var(--line); background: #fff; }
 .faits button { color: var(--c); padding: 0; }
-.histoire { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 12px; height: calc(100dvh - 48px); min-height: 460px; }
+.histoire { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 12px; height: calc(100dvh - 72px); min-height: 460px; }
 main:has(.histoire:not([hidden])) header { display: none; }
 .histoire .tabs { margin: 0; }
 .pages { position: relative; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; border: 1px solid var(--line); border-radius: 18px; }
@@ -390,8 +390,8 @@ function relier(xs) {
   pages = xs;
   const compte = { total: gens.size };
   for (const p of gens.values()) compte[p.preuve] = (compte[p.preuve] || 0) + 1;
-  const image = (p) => `<figure><img src="${esc(p.image)}" alt="${esc(p.legende)}"${p.document ? ' class="document"' : ""} loading="lazy"><figcaption>${esc(p.legende)}${p.credit ? ` <a href="${esc(p.credit_url)}" target="_blank" rel="noreferrer">${esc(p.credit)}</a>` : ""}</figcaption></figure>`;
-  $("pages").innerHTML = pages.map((p, i) => `<article class="page" aria-label="Page ${i + 1}">${image(p)}<div class="texte">${p.date ? `<p class="epoque">${esc(p.date)}</p>` : ""}<h2>${esc(p.titre)}</h2>${p.texte.map((t) => `<p>${esc(t.replace(/@(\w+)/g, (_, k) => compte[k]))}</p>`).join("")}${p.prudence ? `<p class="preuve">${esc(p.prudence)}</p>` : ""}${p.personnes ? `<div class="qui">${p.personnes.map((n) => `<button data-aller="${n}">${esc(nomCourt(gens.get(n)))}</button>`).join("")}</div>` : ""}${p.sources ? `<p class="sources">Sources : ${p.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.nom)}</a>`).join(" · ")}</p>` : ""}</div></article>`).join("");
+  const image = (p) => `<figure><img src="${esc(p.image)}" alt="${esc(p.legende)}"${p.document ? ' class="document"' : ""} loading="lazy"><figcaption>${esc(p.legende)}${p.credit ? ` · <a href="${esc(p.credit_url)}" target="_blank" rel="noreferrer">${esc(p.credit)}</a>` : ""}</figcaption></figure>`;
+  $("pages").innerHTML = pages.map((p, i) => `<article class="page" aria-label="Page ${i + 1}">${image(p)}<div class="texte">${p.date ? `<p class="epoque">${esc(p.date)}</p>` : ""}<h2>${esc(p.titre)}</h2>${p.texte.map((t) => `<p>${esc(t.replace(/@(\w+)/g, (_, k) => compte[k]))}</p>`).join("")}${p.prudence ? `<p class="preuve">${esc(p.prudence)}</p>` : ""}${p.personnes ? `<div class="qui">${p.personnes.map((x) => `<button data-aller="${x.sosa}">${esc(x.nom)}</button>`).join("")}</div>` : ""}${p.sources ? `<p class="sources">Sources : ${p.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.nom)}</a>`).join(" · ")}</p>` : ""}</div></article>`).join("");
   $("chapitres").innerHTML = [...new Set(pages.map((p) => p.chapitre))].map((c) => `<button data-page="${pages.findIndex((p) => p.chapitre === c)}">${esc(c)}</button>`).join("");
 }
 function numeroter(n) {
