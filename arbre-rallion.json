@@ -1527,7 +1527,7 @@
    "sosa": 42,
    "prenoms": "Jean",
    "nom": "Moulin",
-   "naissance": "1816",
+   "naissance": "16 novembre 1816",
    "deces": "20 mai 1893",
    "preuve": "acte",
    "bref": "",
@@ -1551,17 +1551,22 @@
     {
      "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Louise Dubois, Marnes, Cote 4 E 174 8, image 73, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta21d5c4bce7cf68f7/daogrp/0/73"
     }
    ],
    "metier": "Cultivateur",
    "lieu_naissance": "Marnes, Deux-Sèvres",
-   "lieu_deces": "Marnes, Deux-Sèvres"
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "mariage": "25 juin 1850 à Marnes, Deux-Sèvres"
   },
   {
    "sosa": 43,
    "prenoms": "Louise",
    "nom": "Dubois",
-   "naissance": "vers 1827",
+   "naissance": "31 mars 1827",
    "deces": "1907",
    "preuve": "acte",
    "bref": "",
@@ -1581,8 +1586,18 @@
     {
      "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
+    },
+    {
+     "nom": "Naissance de Louise Dubois, Moncontour, Cote 9 E 191 10, image 29, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Louise Dubois, Marnes, Cote 4 E 174 8, image 73, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta21d5c4bce7cf68f7/daogrp/0/73"
     }
-   ]
+   ],
+   "lieu_naissance": "Moncontour, Vienne",
+   "mariage": "25 juin 1850 à Marnes, Deux-Sèvres"
   },
   {
    "sosa": 44,
@@ -2374,7 +2389,7 @@
    "sosa": 84,
    "prenoms": "Jean",
    "nom": "Moulin",
-   "naissance": "1791",
+   "naissance": "25 mars 1791",
    "deces": "31 août 1820",
    "preuve": "acte",
    "bref": "",
@@ -2394,15 +2409,21 @@
     {
      "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Renée Clerc, Marnes, Cote 4 E 174 6, image 61",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61"
     }
    ],
-   "lieu_deces": "Marnes, Deux-Sèvres"
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "lieu_naissance": "Marnes, Deux-Sèvres",
+   "mariage": "17 mars 1813 à Marnes, Deux-Sèvres"
   },
   {
    "sosa": 85,
    "prenoms": "Renée",
    "nom": "Clerc",
-   "naissance": "1785",
+   "naissance": "28 mai 1785",
    "deces": "14 février 1856",
    "preuve": "acte",
    "bref": "",
@@ -2422,40 +2443,76 @@
     {
      "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Renée Clerc, Marnes, Cote 4 E 174 6, image 61",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61"
     }
    ],
    "lieu_naissance": "Marnes, Deux-Sèvres",
-   "lieu_deces": "Marnes, Deux-Sèvres"
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "mariage": "17 mars 1813 à Marnes, Deux-Sèvres"
   },
   {
    "sosa": 86,
    "prenoms": "Jean",
    "nom": "Dubois",
    "naissance": "1794",
-   "deces": "1865",
-   "preuve": "arbre",
+   "deces": "2 octobre 1865",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Dubois et Louise Vaslin, Moncontour, Cote 9 E 191 11, image 24, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24"
+    },
+    {
+     "nom": "Naissance de Louise Dubois, Moncontour, Cote 9 E 191 10, image 29, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29"
+    },
+    {
+     "nom": "Décès de Jean Dubois, Moncontour, Cote 9 E 191 18, image 21, acte 26",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4c88599d7b5e3a4d/daogrp/0/21"
     }
-   ]
+   ],
+   "lieu_naissance": "Moncontour, Vienne",
+   "lieu_deces": "Moncontour, Vienne",
+   "mariage": "6 juin 1826 à Moncontour, Vienne",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 87,
    "prenoms": "Louise",
    "nom": "Vaslin",
    "naissance": "vers 1801",
-   "deces": "1881",
-   "preuve": "arbre",
+   "deces": "1er février 1881",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Dubois et Louise Vaslin, Moncontour, Cote 9 E 191 11, image 24, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24"
+    },
+    {
+     "nom": "Naissance de Louise Dubois, Moncontour, Cote 9 E 191 10, image 29, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29"
+    },
+    {
+     "nom": "Décès de Louise Vaslin, Marnes, Cote 4 E 174 14, image 49, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4f452b91022d0eb0/daogrp/0/49"
     }
-   ]
+   ],
+   "lieu_naissance": "Moncontour, Vienne",
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "mariage": "6 juin 1826 à Moncontour, Vienne"
   },
   {
    "sosa": 88,
@@ -3629,120 +3686,197 @@
    "sosa": 168,
    "prenoms": "Jean",
    "nom": "Moulin",
-   "deces": "1793",
-   "preuve": "arbre",
+   "deces": "5 octobre 1793",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Renée Clerc, Marnes, Cote 4 E 174 6, image 61",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61"
     }
-   ]
+   ],
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "note": "La date vient de l'acte de mariage de son fils. Son acte de décès n'est pas dans le registre de Marnes, qui passe du 16 septembre au 23 octobre 1793."
   },
   {
    "sosa": 169,
    "prenoms": "Geneviève",
    "nom": "Sureau",
    "naissance": "vers 1749",
-   "deces": "1817",
-   "preuve": "arbre",
+   "deces": "8 juin 1817",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Renée Clerc, Marnes, Cote 4 E 174 6, image 61",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61"
+    },
+    {
+     "nom": "Décès de Geneviève Sureau, Marnes, Cote 4 E 174 12, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/4"
     }
-   ]
+   ],
+   "lieu_deces": "Marnes, Deux-Sèvres"
   },
   {
    "sosa": 170,
    "prenoms": "Hyacinthe",
    "nom": "Clerc",
    "naissance": "1742",
-   "deces": "1815",
-   "preuve": "arbre",
+   "deces": "26 mars 1815",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Renée Clerc, Marnes, Cote 4 E 174 6, image 61",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61"
+    },
+    {
+     "nom": "Décès de Hyacinthe Clerc, Marnes, Cote 4 E 174 11, image 80",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafff736576f4b1028/daogrp/0/80"
     }
-   ]
+   ],
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "metier": "Huilier"
   },
   {
    "sosa": 171,
    "prenoms": "Gabrielle",
    "nom": "Olivier",
    "naissance": "1743",
-   "deces": "1824",
-   "preuve": "arbre",
+   "deces": "7 janvier 1824",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Renée Clerc, Marnes, Cote 4 E 174 6, image 61",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61"
+    },
+    {
+     "nom": "Décès de Gabrielle Olivier, Marnes, Cote 4 E 174 12, image 46, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/46"
     }
-   ]
+   ],
+   "lieu_deces": "Marnes, Deux-Sèvres"
   },
   {
    "sosa": 172,
    "prenoms": "Jean",
    "nom": "Dubois",
    "naissance": "1763",
-   "deces": "1807",
-   "preuve": "arbre",
+   "deces": "22 juin 1807",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jean Dubois, dit Boulot, Moncontour, Cote 9 E 191 9, image 43, acte 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43"
+    },
+    {
+     "nom": "Mariage de Jean Dubois et Louise Vaslin, Moncontour, Cote 9 E 191 11, image 24, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24"
     }
-   ]
+   ],
+   "lieu_deces": "Moncontour, Vienne",
+   "note": "Dit Boulot. L'acte de mariage de son fils date sa mort du 25 août 1808 ; l'acte de décès, écrit le jour même, est plus sûr."
   },
   {
    "sosa": 173,
    "prenoms": "Jeanne",
    "nom": "Aubry",
    "naissance": "1769",
-   "deces": "1840",
-   "preuve": "arbre",
+   "deces": "4 mai 1840",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Dubois et Louise Vaslin, Moncontour, Cote 9 E 191 11, image 24, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24"
+    },
+    {
+     "nom": "Décès de Jeanne Aubry, Moncontour, Cote 9 E 191 12, image 89, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89"
     }
-   ]
+   ],
+   "lieu_naissance": "Moncontour, Vienne",
+   "lieu_deces": "Moncontour, Vienne"
   },
   {
    "sosa": 174,
    "prenoms": "Louis",
    "nom": "Vaslin",
    "naissance": "vers 1756",
-   "deces": "1850",
-   "preuve": "arbre",
+   "deces": "23 septembre 1850",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Dubois et Louise Vaslin, Moncontour, Cote 9 E 191 11, image 24, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24"
+    },
+    {
+     "nom": "Décès de Jeanne Neveu, écrite Louise, Moncontour, Cote 9 E 191 9, image 112, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112"
+    },
+    {
+     "nom": "Décès de Louis Vaslin, Moncontour, Cote 9 E 191 15, image 34, acte 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df05f511ebe23ac/daogrp/0/34"
     }
-   ]
+   ],
+   "lieu_deces": "Moncontour, Vienne"
   },
   {
    "sosa": 175,
    "prenoms": "Jeanne",
    "nom": "Neveu",
    "naissance": "vers 1770",
-   "deces": "1818",
-   "preuve": "arbre",
+   "deces": "10 juillet 1818",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Neveu, écrite Louise, Moncontour, Cote 9 E 191 9, image 112, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112"
+    },
+    {
+     "nom": "Mariage de Jean Dubois et Louise Vaslin, Moncontour, Cote 9 E 191 11, image 24, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24"
     }
-   ]
+   ],
+   "lieu_deces": "Moncontour, Vienne",
+   "note": "Son acte de décès l'appelle Louise et lui donne cinquante-cinq ans."
   },
   {
    "sosa": 176,
@@ -4957,12 +5091,16 @@
    "nom": "Dubois",
    "naissance": "1726",
    "deces": "1797",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jean Dubois, dit Boulot, Moncontour, Cote 9 E 191 9, image 43, acte 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43"
     }
    ]
   },
@@ -4972,14 +5110,19 @@
    "nom": "Neveu",
    "naissance": "1732",
    "deces": "avant 1793",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jean Dubois, dit Boulot, Moncontour, Cote 9 E 191 9, image 43, acte 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43"
     }
-   ]
+   ],
+   "note": "L'arbre hésite entre Catherine et Jeanne. L'acte de décès de son fils Jean dit Jeanne."
   },
   {
    "sosa": 346,
@@ -4987,12 +5130,16 @@
    "nom": "Aubry",
    "naissance": "1736",
    "deces": "1803",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Aubry, Moncontour, Cote 9 E 191 12, image 89, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89"
     }
    ]
   },
@@ -5002,12 +5149,16 @@
    "nom": "Jabrault",
    "naissance": "1738",
    "deces": "1801",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Aubry, Moncontour, Cote 9 E 191 12, image 89, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89"
     }
    ]
   },
@@ -5016,12 +5167,16 @@
    "prenoms": "Jean",
    "nom": "Neveu",
    "deces": "avant 1800",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Neveu, écrite Louise, Moncontour, Cote 9 E 191 9, image 112, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112"
     }
    ]
   },
@@ -5031,12 +5186,16 @@
    "nom": "Bonneau",
    "naissance": "vers 1740",
    "deces": "1789",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Neveu, écrite Louise, Moncontour, Cote 9 E 191 9, image 112, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112"
     }
    ]
   },
@@ -12391,6 +12550,10 @@
   "Borcq-sur-Airvault": [
    46.8331,
    -0.0788
+  ],
+  "Moncontour": [
+   46.8818,
+   -0.0171
   ]
  },
  "actes": [
@@ -15031,6 +15194,123 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/290",
    "fichier": "actes/deux-sevres-r-680-image-290.webp",
    "credit": "Archives départementales des Deux-Sèvres, R 680, image 290. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "25 juin 1850",
+   "titre": "Mariage de Jean Moulin et Louise Dubois",
+   "commune": "Marnes",
+   "dit": "Jean Moulin, cultivateur, trente-quatre ans, né à Marnes le 16 novembre 1816, épouse Louise Dubois, vingt-trois ans, née à Moncontour le 31 mars 1827. Il est le fils de feu Jean Moulin et de Renée Clair. Elle est la fille de Jean Dubois, cultivateur à Moncontour, et de Louise Vaslin, écrite Vâlain. Les parents de la mariée et la mère du marié sont là. Parmi les témoins, Louis Dubois, oncle et parrain de la mariée. Seul Médard Sicault, un autre oncle, sait signer. Image lue. Cote 4 E 174 8, image 73.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta21d5c4bce7cf68f7/daogrp/0/73",
+   "fichier": "actes/deux-sevres-4-e-174-8-image-73.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 8, image 73. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "6 juin 1826",
+   "titre": "Mariage de Jean Dubois et Louise Vaslin",
+   "commune": "Moncontour",
+   "dit": "Jean Dubois, trente et un ans, né à Moncontour, fils de feu Jean Dubois et de Jeanne Aubry, épouse Louise Vaslin, vingt-quatre ans, fille de Louis Vaslin et de feue Jeanne Neveu. L'acte est plein de fautes : la mariée est écrite « louis Valin » et « fils ». Il date la mort du père du marié du 25 août 1808 ; l'acte de décès dit le 22 juin 1807. Image lue. Cote 9 E 191 11, image 24.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24",
+   "fichier": "actes/vienne-9-e-191-11-image-24.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 191 11, image 24. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "31 mars 1827",
+   "titre": "Naissance de Louise Dubois",
+   "commune": "Moncontour",
+   "dit": "Louise naît à trois heures du matin, à Moncontour. Son père, Jean Dubois, journalier, trente-deux ans, la présente à la mairie le matin même. Sa mère est Louise Vaslin, vingt-cinq ans. Le père ne sait pas signer. L'instituteur et un menuisier sont témoins. Image lue. Cote 9 E 191 10, image 29.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29",
+   "fichier": "actes/vienne-9-e-191-10-image-29.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 191 10, image 29. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "22 juin 1807",
+   "titre": "Décès de Jean Dubois, dit Boulot",
+   "commune": "Moncontour",
+   "dit": "Jean Dubois, dit Boulot, « riveron », meurt dans sa maison l'après-midi, à quarante-trois ans. Il est le mari de Jeanne Aubry et le fils de Pierre Dubois, dit Boulot lui aussi, et de Jeanne Neveu. Le prénom du père est surchargé et se lit mal. Pierre Courant, son beau-frère, et Charles Aubry, son cousin germain, déclarent sa mort. Image lue. Cote 9 E 191 9, image 43.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43",
+   "fichier": "actes/vienne-9-e-191-9-image-43.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 191 9, image 43. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "10 juillet 1818",
+   "titre": "Décès de Jeanne Neveu, écrite Louise",
+   "commune": "Moncontour",
+   "dit": "La femme de Louis Vaslin, journalier, meurt à cinq heures du matin, à cinquante-cinq ans, dans sa maison derrière les halles. Elle était malade depuis treize jours, de « fièvres qualifiées putrides vermineuses ». Elle est la fille de feu Jean Neveu et de Jeanne Bonneau. L'acte l'appelle Louise ; les actes de ses enfants et de son mari l'appellent Jeanne. Image lue. Cote 9 E 191 9, image 112.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112",
+   "fichier": "actes/vienne-9-e-191-9-image-112.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 191 9, image 112. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "4 mai 1840",
+   "titre": "Décès de Jeanne Aubry",
+   "commune": "Moncontour",
+   "dit": "Jeanne Aubry, veuve de Jean Dubois, rentière, meurt chez elle à six heures du matin, à soixante-treize ans. Elle est née à Moncontour, de Louis Aubry et de Marie Jabrault. Ses fils Jean, quarante-neuf ans, et Louis, quarante ans, tous deux « riverons », déclarent sa mort. Ils ne savent pas signer. Image lue. Cote 9 E 191 12, image 89.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89",
+   "fichier": "actes/vienne-9-e-191-12-image-89.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 191 12, image 89. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "23 septembre 1850",
+   "titre": "Décès de Louis Vaslin",
+   "commune": "Moncontour",
+   "dit": "Louis Vaslin, cultivateur, veuf de Jeanne Neveu, meurt chez lui à quatre heures du matin. L'acte lui donne quatre-vingt-quatorze ans. Le nom de sa commune de naissance se lit mal, peut-être Saint-Chartres. Son fils Louis et son gendre Médard Sicault déclarent sa mort. Image lue. Cote 9 E 191 15, image 34.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df05f511ebe23ac/daogrp/0/34",
+   "fichier": "actes/vienne-9-e-191-15-image-34.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 191 15, image 34. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "2 octobre 1865",
+   "titre": "Décès de Jean Dubois",
+   "commune": "Moncontour",
+   "dit": "Jean Dubois, propriétaire et cultivateur, meurt chez lui à deux heures du matin, à soixante et onze ans. Il est né à Moncontour, de Jean Dubois et de Jeanne Aubry. Sa femme, Louise Vaslin, a soixante-quatre ans. Deux voisins, un maréchal et le greffier de la justice de paix, déclarent sa mort. Image lue. Cote 9 E 191 18, image 21.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4c88599d7b5e3a4d/daogrp/0/21",
+   "fichier": "actes/vienne-9-e-191-18-image-21.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 191 18, image 21. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "1er février 1881",
+   "titre": "Décès de Louise Vaslin",
+   "commune": "Marnes",
+   "dit": "Louise Vaslin, veuve de Jean Dubois, meurt à huit heures du matin dans sa maison de Marnes, à quatre-vingts ans. Elle est née à Moncontour, de Louis Vaslin et de Jeanne Neveu. Son gendre Pierre Guillard, cultivateur, déclare sa mort et signe. Image lue. Cote 4 E 174 14, image 49.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4f452b91022d0eb0/daogrp/0/49",
+   "fichier": "actes/deux-sevres-4-e-174-14-image-49.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 14, image 49. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "17 mars 1813",
+   "titre": "Mariage de Jean Moulin et Renée Clerc",
+   "commune": "Marnes",
+   "dit": "Jean Moulin, journalier, vingt-deux ans, né à Marnes le 25 mars 1791, épouse Renée Clerc, écrite Clair, vingt-sept ans, née à Marnes le 28 mai 1785. Le père du marié, Jean Moulin, est mort à Marnes le 14 vendémiaire an II, le 5 octobre 1793. Sa mère, Geneviève Sureau, est là. Les parents de la mariée, Hyacinthe Clerc, huilier, et Gabrielle Olivier, sont là aussi. Sébastien, frère de la mariée, est témoin. Image lue. Cote 4 E 174 6, image 61.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61",
+   "fichier": "actes/deux-sevres-4-e-174-6-image-61.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 6, image 61. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "26 mars 1815",
+   "titre": "Décès de Hyacinthe Clerc",
+   "commune": "Marnes",
+   "dit": "Hyacinthe Clerc, huilier, mari de Gabrielle Olivier, meurt à huit heures du soir, à soixante-quatorze ans. Son fils Hyacinthe, huilier lui aussi, quarante ans, et son gendre Jean Moulin, journalier, déclarent sa mort. Le maire se trompe et l'écrit « mère » et « belle mère » des deux hommes. L'acte commence au bas de l'image 79. Image lue. Cote 4 E 174 11, image 80.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafff736576f4b1028/daogrp/0/80",
+   "fichier": "actes/deux-sevres-4-e-174-11-image-80.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 11, image 80. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "8 juin 1817",
+   "titre": "Décès de Geneviève Sureau",
+   "commune": "Marnes",
+   "dit": "Geneviève Sureau, veuve de Jean Moulin, meurt à neuf heures du matin, à soixante-huit ans. Son fils Jean Moulin, journalier, vingt-cinq ans, déclare sa mort. Il ne sait pas signer. Image lue. Cote 4 E 174 12, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/4",
+   "fichier": "actes/deux-sevres-4-e-174-12-image-4.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 12, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "7 janvier 1824",
+   "titre": "Décès de Gabrielle Olivier",
+   "commune": "Marnes",
+   "dit": "Gabrielle Olivier, veuve de Hyacinthe Clerc, meurt à sept heures du soir, à quatre-vingts ans. Son fils Hyacinthe, cultivateur, et son gendre Louis Baudu, « riveron » à Moncontour, déclarent sa mort. Image lue. Cote 4 E 174 12, image 46.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/46",
+   "fichier": "actes/deux-sevres-4-e-174-12-image-46.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 12, image 46. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   }
  ],
  "faits": [
@@ -16731,6 +17011,258 @@
        "archives": "Archives départementales de la Vienne, collection communale 1611, image 4",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7506a5accb74c13f/daogrp/0/4",
        "passage": "est comparu dans la salle de la maison commune Louis Guillot laboureur fermier de la métairie de La Croix […] que Mary Garnier son épouse en légitime"
+      }
+     ]
+    },
+    {
+     "sosa": 43,
+     "titre": "Née à Moncontour, mariée à Marnes",
+     "texte": "Louise Dubois naît à Moncontour, dans la Vienne, le 31 mars 1827, à trois heures du matin. Elle se marie à Marnes en 1850. Ses parents sont là tous les deux.",
+     "cle": "nee-a-moncontour-mariee-a-marnes",
+     "image": "actes/vienne-9-e-191-10-image-29.webp",
+     "legende": "Naissance de Louise Dubois, 31 mars 1827",
+     "credit": "Archives départementales de la Vienne, 9 E 191 10, image 29. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29",
+     "confiance": 96,
+     "pourquoi": "Les deux actes sont lus. Ils donnent la même date de naissance et les mêmes parents.",
+     "sources": [
+      {
+       "document": "Naissance de Louise Dubois",
+       "date": "1827-03-31",
+       "archives": "Archives départementales de la Vienne, 9 E 191 10, image 29, acte 5",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29",
+       "passage": "un enfant du sexe féminin né d'aujourd'hui en cette ville à trois heures du matin de lui déclarant et de Louise Vaslin son épouse âgée de vingt cinq ans"
+      },
+      {
+       "document": "Mariage de Jean Moulin et Louise Dubois",
+       "date": "1850-06-25",
+       "archives": "Archives départementales des Deux-Sèvres, 4 E 174 8, image 73, acte 1",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta21d5c4bce7cf68f7/daogrp/0/73",
+       "passage": "Louise Dubois, âgée de vingt trois ans, sans profession, née en la commune de Moncontour (Vienne), le trente un mars mil huit cent vingt sept"
+      }
+     ]
+    },
+    {
+     "sosa": 87,
+     "titre": "Une mariée écrite au masculin",
+     "texte": "À Moncontour, en 1826, l'acte de mariage appelle Louise Vaslin « louis Valin » et la dit « fils ». Dans la marge, elle porte le nom de sa mère. Les actes suivants l'appellent bien Louise Vaslin.",
+     "cle": "une-mariee-ecrite-au-masculin",
+     "image": "actes/vienne-9-e-191-11-image-24.webp",
+     "legende": "Mariage de Jean Dubois et Louise Vaslin, 6 juin 1826",
+     "credit": "Archives départementales de la Vienne, 9 E 191 11, image 24. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24",
+     "confiance": 92,
+     "pourquoi": "L'acte est lu, malgré son orthographe. La naissance de sa fille, moins de dix mois plus tard, confirme qui est la mariée.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Dubois et Louise Vaslin",
+       "date": "1826-06-06",
+       "archives": "Archives départementales de la Vienne, 9 E 191 11, image 24, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24",
+       "passage": "et louis valin âgé de ving quatre en fils mageur de loui valin isi présent et consentant audit mariage et de feux janne neveu"
+      },
+      {
+       "document": "Naissance de Louise Dubois",
+       "date": "1827-03-31",
+       "archives": "Archives départementales de la Vienne, 9 E 191 10, image 29, acte 5",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29",
+       "passage": "Louise Vaslin son épouse âgée de vingt cinq ans"
+      }
+     ]
+    },
+    {
+     "sosa": 86,
+     "titre": "Journalier, puis propriétaire",
+     "texte": "En 1827, Jean Dubois est journalier. En 1840, il est « riveron », comme son père. Quand il meurt, en 1865, il est propriétaire et cultivateur. Ces actes le montrent toujours à Moncontour.",
+     "cle": "riveron-puis-proprietaire",
+     "image": "actes/vienne-9-e-191-18-image-21.webp",
+     "legende": "Décès de Jean Dubois, 2 octobre 1865",
+     "credit": "Archives départementales de la Vienne, 9 E 191 18, image 21. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4c88599d7b5e3a4d/daogrp/0/21",
+     "confiance": 93,
+     "pourquoi": "Les trois métiers sont écrits dans les actes. Ce qu'il a fait entre ces dates n'est pas connu.",
+     "sources": [
+      {
+       "document": "Décès de Jean Dubois",
+       "date": "1865-10-02",
+       "archives": "Archives départementales de la Vienne, 9 E 191 18, image 21, acte 26",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4c88599d7b5e3a4d/daogrp/0/21",
+       "passage": "Jean Dubois, âgé de soixante onze ans, propriétaire cultivateur, demeurant à Moncontour, époux de Louise Vaslin"
+      },
+      {
+       "document": "Naissance de Louise Dubois",
+       "date": "1827-03-31",
+       "archives": "Archives départementales de la Vienne, 9 E 191 10, image 29, acte 5",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8336596dbe6f3969/daogrp/0/29",
+       "passage": "Jean Dubois journalier âgé de trente deux ans"
+      },
+      {
+       "document": "Décès de Jeanne Aubry",
+       "date": "1840-05-04",
+       "archives": "Archives départementales de la Vienne, 9 E 191 12, image 89, acte 6",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89",
+       "passage": "Jean Dubois, riveron âgé de quarante neuf ans"
+      }
+     ]
+    },
+    {
+     "sosa": 172,
+     "titre": "Dit Boulot, de père en fils",
+     "texte": "Jean Dubois meurt à quarante-trois ans, en 1807, dans sa maison de Moncontour. L'acte donne son surnom : Boulot. Son père le portait déjà.",
+     "cle": "dit-boulot-de-pere-en-fils",
+     "image": "actes/vienne-9-e-191-9-image-43.webp",
+     "legende": "Décès de Jean Dubois, dit Boulot, 22 juin 1807",
+     "credit": "Archives départementales de la Vienne, 9 E 191 9, image 43. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43",
+     "confiance": 86,
+     "pourquoi": "Le surnom est écrit deux fois. Le prénom du père, sans doute Pierre, est surchargé et se lit mal.",
+     "sources": [
+      {
+       "document": "Décès de Jean Dubois, dit Boulot",
+       "date": "1807-06-22",
+       "archives": "Archives départementales de la Vienne, 9 E 191 9, image 43, acte 17",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43",
+       "passage": "Jean Dubois dit Boulot vivant riveron, mari de Jeanne Aubry, fils de Pierre Dubois dit Boulot et de Jeanne Neveu"
+      }
+     ]
+    },
+    {
+     "sosa": 173,
+     "titre": "Près de trente-trois ans veuve",
+     "texte": "Jeanne Aubry perd son mari en juin 1807. Elle meurt en mai 1840, à soixante-treize ans, dans sa maison. L'acte la dit rentière.",
+     "cle": "trente-deux-ans-de-veuvage",
+     "image": "actes/vienne-9-e-191-12-image-89.webp",
+     "legende": "Décès de Jeanne Aubry, 4 mai 1840",
+     "credit": "Archives départementales de la Vienne, 9 E 191 12, image 89. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89",
+     "confiance": 95,
+     "pourquoi": "Les deux dates viennent des deux actes de décès, lus en entier.",
+     "sources": [
+      {
+       "document": "Décès de Jeanne Aubry",
+       "date": "1840-05-04",
+       "archives": "Archives départementales de la Vienne, 9 E 191 12, image 89, acte 6",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89",
+       "passage": "rentière, âgée de soixante treize ans demeurante en cette ville où elle est née de feu Louis Aubry et de Marie Jabrault"
+      },
+      {
+       "document": "Décès de Jean Dubois, dit Boulot",
+       "date": "1807-06-22",
+       "archives": "Archives départementales de la Vienne, 9 E 191 9, image 43, acte 17",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43",
+       "passage": "mari de Jeanne Aubry"
+      }
+     ]
+    },
+    {
+     "sosa": 175,
+     "titre": "Treize jours de fièvre",
+     "texte": "Jeanne Neveu meurt à Moncontour le 10 juillet 1818, dans sa maison derrière les halles. Elle avait de la fièvre depuis treize jours. Dans ce registre, le maire note de quoi l'on meurt.",
+     "cle": "treize-jours-de-fievre",
+     "image": "actes/vienne-9-e-191-9-image-112.webp",
+     "legende": "Décès de Jeanne Neveu, écrite Louise, 10 juillet 1818",
+     "credit": "Archives départementales de la Vienne, 9 E 191 9, image 112. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112",
+     "confiance": 89,
+     "pourquoi": "L'acte est clair, mais il l'appelle Louise. Le mari, la date et le nom de famille sont les mêmes que dans l'acte de mariage de sa fille.",
+     "sources": [
+      {
+       "document": "Décès de Jeanne Neveu, écrite Louise",
+       "date": "1818-07-10",
+       "archives": "Archives départementales de la Vienne, 9 E 191 9, image 112, acte 7",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112",
+       "passage": "cette même femme étant malade depuis treize jours avait succombé des suites de fièvres qualifiées putrides vermineuses"
+      },
+      {
+       "document": "Mariage de Jean Dubois et Louise Vaslin",
+       "date": "1826-06-06",
+       "archives": "Archives départementales de la Vienne, 9 E 191 11, image 24, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacc794c05f02b8a69/daogrp/0/24",
+       "passage": "feux janne neveu décédé en cette commune le dix jullet mil huit cens dix huit"
+      }
+     ]
+    },
+    {
+     "sosa": 174,
+     "titre": "Quatre-vingt-quatorze ans, ou presque",
+     "texte": "En 1818, Louis Vaslin a cinquante-six ans. En 1850, il en a quatre-vingt-quatorze. Trente-deux ans ont passé, mais les actes lui en comptent trente-huit. Il a donc entre quatre-vingt-huit et quatre-vingt-quatorze ans à sa mort.",
+     "cle": "quatre-vingt-quatorze-ans-ou-presque",
+     "image": "actes/vienne-9-e-191-15-image-34.webp",
+     "legende": "Décès de Louis Vaslin, 23 septembre 1850",
+     "credit": "Archives départementales de la Vienne, 9 E 191 15, image 34. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df05f511ebe23ac/daogrp/0/34",
+     "confiance": 92,
+     "pourquoi": "Les deux âges sont écrits en lettres. Son baptême, qui trancherait, n'a pas été trouvé.",
+     "sources": [
+      {
+       "document": "Décès de Louis Vaslin",
+       "date": "1850-09-23",
+       "archives": "Archives départementales de la Vienne, 9 E 191 15, image 34, acte 17",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df05f511ebe23ac/daogrp/0/34",
+       "passage": "Louis Vaslin, cultivateur, âgé de quatre vingt quatorze ans, veuf de Jeanne Neveu"
+      },
+      {
+       "document": "Décès de Jeanne Neveu, écrite Louise",
+       "date": "1818-07-10",
+       "archives": "Archives départementales de la Vienne, 9 E 191 9, image 112, acte 7",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/112",
+       "passage": "Vaslin Louis, journallier, âgé de cinquante six ans"
+      }
+     ]
+    },
+    {
+     "sosa": 84,
+     "titre": "Orphelin de père à deux ans, comme il laissera ses fils",
+     "texte": "Jean Moulin naît à Marnes en mars 1791. Son père meurt en octobre 1793. Lui-même meurt en 1820, quand son fils Jean a trois ans.",
+     "cle": "orphelin-de-pere-a-deux-ans",
+     "image": "actes/deux-sevres-4-e-174-6-image-61.webp",
+     "legende": "Mariage de Jean Moulin et Renée Clerc, 17 mars 1813",
+     "credit": "Archives départementales des Deux-Sèvres, 4 E 174 6, image 61. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61",
+     "confiance": 91,
+     "pourquoi": "Les dates viennent de son acte de mariage et de deux autres actes. L'acte de décès de son père manque dans le registre.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Moulin et Renée Clerc",
+       "date": "1813-03-17",
+       "archives": "Archives départementales des Deux-Sèvres, 4 E 174 6, image 61",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61",
+       "passage": "né à Marnes le vingt cinq mars mil sept cent quatre vingt onze, fils mineur de feu Jean Moulin décédé à Marnes le quatorze vendémiaire an deux"
+      },
+      {
+       "document": "Mariage de Jean Moulin et Louise Dubois",
+       "date": "1850-06-25",
+       "archives": "Archives départementales des Deux-Sèvres, 4 E 174 8, image 73, acte 1",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta21d5c4bce7cf68f7/daogrp/0/73",
+       "passage": "fils majeur de feu Jean Moulin, décédé en cette commune le trente un août mil huit cent vingt"
+      }
+     ]
+    },
+    {
+     "sosa": 170,
+     "titre": "Huiliers de père en fils",
+     "texte": "Hyacinthe Clerc est huilier à Marnes. Il fait de l'huile, et son fils Hyacinthe aussi. En 1815, le maire écrit par erreur que le mort est la « mère » de son fils.",
+     "cle": "une-famille-d-huiliers",
+     "image": "actes/deux-sevres-4-e-174-11-image-80.webp",
+     "legende": "Décès de Hyacinthe Clerc, 26 mars 1815",
+     "credit": "Archives départementales des Deux-Sèvres, 4 E 174 11, image 80. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafff736576f4b1028/daogrp/0/80",
+     "confiance": 93,
+     "pourquoi": "Le métier est écrit pour les deux hommes. Le nom est écrit Clair ou Claire.",
+     "sources": [
+      {
+       "document": "Décès de Hyacinthe Clerc",
+       "date": "1815-03-26",
+       "archives": "Archives départementales des Deux-Sèvres, 4 E 174 11, image 80",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafff736576f4b1028/daogrp/0/80",
+       "passage": "hyacente claire huillier epoux de gabriel olivier […] est décédé de ce jour a huit heures du soir agé de soixante quatorze ans"
+      },
+      {
+       "document": "Mariage de Jean Moulin et Renée Clerc",
+       "date": "1813-03-17",
+       "archives": "Archives départementales des Deux-Sèvres, 4 E 174 6, image 61",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61",
+       "passage": "fille majeur de hiacinte claire huillier et de gabrielle olivier domiciliés en cette commune"
       }
      ]
     }
