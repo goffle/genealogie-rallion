@@ -750,8 +750,12 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
     },
     {
-     "nom": "Recensement de Marnes : Gustave Panier, domestique meunier, page 4 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/132bee608bc02df1149d264868166d5dd5fbb9c1"
+     "nom": "Recensement de Marnes : Gustave Panier, domestique, 1876, Cote 6 M 224, image 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtae11fe796048a51bc/daogrp/0/17"
+    },
+    {
+     "nom": "Recensement de Marnes : Gustave Panier, domestique meunier, 1881, Cote 6 M 224, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac08a121718ca74b2/daogrp/0/4"
     },
     {
      "nom": "Registre militaire de Delphin Gustave Panier, Cote 9 R 1/17-1 (transcription automatique)",
@@ -762,8 +766,8 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/973b8be86b34ec6a30e86612a29d1a61ea396440"
     },
     {
-     "nom": "Recensement de Frontenay : la veuve Panier et ses enfants, page 3 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+     "nom": "Recensement de Frontenay : la veuve Panier et ses enfants, 1872, Cote 8 M 3/119/8, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35d304ef3262b314/daogrp/0/3"
     },
     {
      "nom": "Recensement de Marnes : Gustave Panier et Léonie Moulin, page 5 (transcription automatique)",
@@ -1504,8 +1508,8 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/973b8be86b34ec6a30e86612a29d1a61ea396440"
     },
     {
-     "nom": "Recensement de Frontenay : la veuve Panier et ses enfants, page 3 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+     "nom": "Recensement de Frontenay : la veuve Panier et ses enfants, 1872, Cote 8 M 3/119/8, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35d304ef3262b314/daogrp/0/3"
     },
     {
      "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
@@ -1517,7 +1521,7 @@
     }
    ],
    "metier": "Cultivatrice",
-   "note": "Son nom est Théophile Virginie dans l'acte de mariage de son fils. Le recensement l'appelle Flavie en 1861 et Désirée en 1872."
+   "note": "Son nom est Théophile Virginie dans l'acte de mariage de son fils. Les recensements de 1861 et de 1872 l'appellent Flavie."
   },
   {
    "sosa": 42,
@@ -12783,11 +12787,22 @@
    "credit": "Archives départementales de la Vienne, 8 M 3/126/20, image 3. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
+   "date": "1876",
+   "titre": "Recensement de Marnes : Gustave Panier, domestique",
+   "commune": "Marnes",
+   "dit": "Au bourg. Gustave Panier, né en 1859 dans la Vienne, est domestique chez un fermier nommé Houllier et sa femme. Image lue. Cote 6 M 224, 1876, image 17.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtae11fe796048a51bc/daogrp/0/17",
+   "fichier": "actes/deux-sevres-6-m-224-1876-image-17.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 6 M 224, 1876, image 17. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
    "date": "1881",
    "titre": "Recensement de Marnes : Gustave Panier, domestique meunier",
    "commune": "Marnes",
-   "dit": "Gustave Panier, 22 ans, est domestique meunier chez Pierre Tachet. Page 4. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/132bee608bc02df1149d264868166d5dd5fbb9c1"
+   "dit": "Au bourg. Gustave Panier, 22 ans, est meunier et domestique chez Pierre Tâchet, meunier, 38 ans. La maison compte aussi une servante de douze ans. Image lue. Cote 6 M 224, 1881, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac08a121718ca74b2/daogrp/0/4",
+   "fichier": "actes/deux-sevres-6-m-224-1881-image-4.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 6 M 224, 1881, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1872",
@@ -13022,8 +13037,10 @@
    "date": "1872",
    "titre": "Recensement de Frontenay : la veuve Panier et ses enfants",
    "commune": "Frontenay-sur-Dive",
-   "dit": "La mère, née Sergent, est veuve et cultivatrice, 43 ans. Elle vit avec Gustave, treize ans, Antoinette, Léon et un domestique, Delphin Ridoir. Page 3, cote 8 M 3/119/8. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+   "dit": "Au bourg. Flavie Sergent, veuve Panier, 43 ans, est cultivatrice et chef de ménage. Elle vit avec une fille de quinze ans, Gustave, treize ans, et Léon, six ans. Son beau-frère Victor Panier, cultivateur, veuf, 43 ans, né à Messais, vit là avec sa fille Mélanie, treize ans. La transcription automatique leur donnait un domestique : l'image le met chez leurs voisins. Image lue. Cote 8 M 3/119/8, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35d304ef3262b314/daogrp/0/3",
+   "fichier": "actes/vienne-8-m-3-119-8-image-3.webp",
+   "credit": "Archives départementales de la Vienne, 8 M 3/119/8, image 3. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1886",
@@ -16300,24 +16317,28 @@
     {
      "sosa": 20,
      "titre": "De domestique à propriétaire",
-     "texte": "Gustave Panier est domestique à Marnes à 17 ans, en 1876, puis domestique meunier en 1881 (transcriptions automatiques). En 1901, il est propriétaire cultivateur (image lue).",
+     "texte": "En 1876, à dix-sept ans, Gustave Panier est domestique chez un fermier de Marnes. En 1881, il est domestique chez un meunier. En 1901, il est propriétaire cultivateur.",
      "cle": "de-domestique-a-proprietaire",
      "image": "actes/deux-sevres-6-m-224-image-9-et-10.webp",
      "legende": "Recensement de Marnes : Lucien Panier et ses parents, 1901",
      "credit": "Archives départementales des Deux-Sèvres, 6 M 224, images 9 et 10. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
      "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10",
-     "confiance": 50,
-     "pourquoi": "L'image de 1901 est lue. Celles de 1876 et de 1881 ne sont connues que par une transcription automatique.",
+     "confiance": 96,
+     "pourquoi": "Les trois recensements sont lus. Son nom, son âge et son état y sont écrits en clair.",
      "sources": [
       {
-       "document": "Recensement de Marnes : Gustave Panier, domestique (transcription automatique)",
-       "date": "1876"
+       "document": "Recensement de Marnes : Gustave Panier, domestique",
+       "date": "1876",
+       "archives": "Archives départementales des Deux-Sèvres, 6 M 224, 1876, image 17",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtae11fe796048a51bc/daogrp/0/17",
+       "passage": "Panier Gustave, leur domestique, garçon, 1859, Vienne"
       },
       {
-       "document": "Recensement de Marnes : Gustave Panier, domestique meunier (transcription automatique)",
+       "document": "Recensement de Marnes : Gustave Panier, domestique meunier",
        "date": "1881",
-       "archives": "FranceArchives",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/132bee608bc02df1149d264868166d5dd5fbb9c1"
+       "archives": "Archives départementales des Deux-Sèvres, 6 M 224, 1881, image 4",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac08a121718ca74b2/daogrp/0/4",
+       "passage": "Tâchet Pierre, 38 ans, meunier, chef de ménage […] Panier Gustave, 22 ans, id., domestique"
       },
       {
        "document": "Recensement de Marnes : Lucien Panier et ses parents",
@@ -16331,20 +16352,23 @@
     {
      "sosa": 41,
      "titre": "Veuve avec trois enfants",
-     "texte": "En 1872, à Frontenay, la mère de Gustave Panier est veuve et cultivatrice. Elle élève trois enfants et emploie un domestique. Gustave a treize ans (recensement, transcription automatique).",
+     "texte": "En 1872, au bourg de Frontenay, la mère de Gustave Panier est veuve et cultivatrice. Elle élève trois enfants : une fille de quinze ans, Gustave, treize ans, et Léon, six ans. Son beau-frère Victor, veuf lui aussi, vit avec eux et sa fille Mélanie.",
      "cle": "veuve-avec-trois-enfants",
-     "image": "recit/ferme.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 45,
-     "pourquoi": "Le recensement n'est connu que par une transcription automatique.",
+     "image": "actes/vienne-8-m-3-119-8-image-3.webp",
+     "legende": "Recensement de Frontenay : la veuve Panier et ses enfants, 1872",
+     "confiance": 94,
+     "pourquoi": "L'image du recensement est lue. Seul le prénom de la fille aînée est difficile à lire. La transcription automatique se trompait : elle ajoutait un domestique, qui vit chez les voisins.",
      "sources": [
       {
-       "document": "Recensement de Frontenay : la veuve Panier et ses enfants (transcription automatique)",
+       "document": "Recensement de Frontenay : la veuve Panier et ses enfants",
        "date": "1872",
-       "archives": "FranceArchives, 8 M 3/119/8",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+       "archives": "Archives départementales de la Vienne, 8 M 3/119/8, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35d304ef3262b314/daogrp/0/3",
+       "passage": "Sergent veuve Panier Flavie, cultivatrice, chef de ménage, 43 ; […] sa fille, 15 ; Panier Gustave, son fils, 13 ; Panier Léon, son fils, 6 ; Panier Victor, cultivateur, son beau-frère, veuf, 43, Messais ; Panier Mélanie, fille du précédent, 13"
       }
-     ]
+     ],
+     "credit": "Archives départementales de la Vienne, 8 M 3/119/8, image 3. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35d304ef3262b314/daogrp/0/3"
     },
     {
      "sosa": 21,
