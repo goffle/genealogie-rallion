@@ -2404,9 +2404,15 @@
     {
      "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Pierre Gilbert, La Grimaudière, Cote 9 E 132 8, image 26, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
     }
    ],
-   "lieu_deces": "La Grimaudière, Vienne"
+   "lieu_deces": "La Grimaudière, Vienne",
+   "metier": "Journalier",
+   "lieu_naissance": "La Grimaudière, Vienne"
   },
   {
    "sosa": 93,
@@ -2424,6 +2430,10 @@
     {
      "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Pierre Gilbert, La Grimaudière, Cote 9 E 132 8, image 26, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
     }
    ],
    "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
@@ -2453,10 +2463,14 @@
     {
      "nom": "Décès de Pierre Morillon, La Grimaudière, Cote 9 E 132 8, image 68, acte 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68"
+    },
+    {
+     "nom": "Décès de Jeanne Sigonneau, La Grimaudière, Cote 9 E 132 8, image 26, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
     }
    ],
    "metier": "Cantonnier",
-   "note": "Son acte de décès ne nomme pas ses parents. Ceux qui sont donnés ici viennent d'un arbre.",
+   "note": "Son acte de décès ne nomme pas ses parents. Mais en 1852, un Pierre Mourillon de 42 ans, de Marconnay, déclare la mort de sa mère Jeanne Sigonneau : même âge, même lieu.",
    "lieu_deces": "La Grimaudière, Vienne",
    "lieu_naissance": "Verger-sur-Dive, Vienne"
   },
@@ -3444,10 +3458,10 @@
    "sosa": 176,
    "prenoms": "Louis",
    "nom": "Guillot",
-   "naissance": "1766",
-   "deces": "1843",
+   "naissance": "20 décembre 1765",
+   "deces": "22 octobre 1843",
    "preuve": "acte",
-   "bref": "",
+   "bref": "Garde champêtre de La Grimaudière",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
@@ -3456,10 +3470,16 @@
     {
      "nom": "Décès de Pierre Guillot, le père, La Grimaudière, Cote 9 E 132 11 1, image 20, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
+    },
+    {
+     "nom": "Décès de Louis Guillot, La Grimaudière, Cote 9 E 132 8, image 2, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
-   "metier": "Journalier"
+   "metier": "Garde champêtre",
+   "lieu_naissance": "La Grimaudière, Vienne",
+   "note": "L'acte de décès de son fils, en 1880, le dit journalier."
   },
   {
    "sosa": 177,
@@ -3477,6 +3497,10 @@
     {
      "nom": "Décès de Pierre Guillot, le père, La Grimaudière, Cote 9 E 132 11 1, image 20, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
+    },
+    {
+     "nom": "Décès de Louis Guillot, La Grimaudière, Cote 9 E 132 8, image 2, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne"
@@ -3597,12 +3621,16 @@
    "nom": "Mourillon",
    "naissance": "1768",
    "deces": "1826",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Sigonneau, La Grimaudière, Cote 9 E 132 8, image 26, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
     }
    ]
   },
@@ -3611,14 +3639,21 @@
    "prenoms": "Jeanne",
    "nom": "Sigonneau",
    "naissance": "1778",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Sigonneau, La Grimaudière, Cote 9 E 132 8, image 26, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
     }
-   ]
+   ],
+   "deces": "12 février 1852",
+   "lieu_deces": "La Grimaudière, Vienne",
+   "lieu_naissance": "Sainte-Radegonde-de-Marconnay, Vienne"
   },
   {
    "sosa": 190,
@@ -4615,12 +4650,16 @@
    "prenoms": "Louis",
    "nom": "Guillot",
    "deces": "avant 1793",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Louis Guillot, La Grimaudière, Cote 9 E 132 8, image 2, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
     }
    ]
   },
@@ -4637,7 +4676,8 @@
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
     }
-   ]
+   ],
+   "note": "Un arbre l'appelle Marie Jaulin. L'acte de décès de son fils, en 1843, dit Louise Fraudreau. Rien ne tranche encore."
   },
   {
    "sosa": 354,
@@ -11604,8 +11644,8 @@
   },
   {
    "sosa": 178,
-   "titre": "Louis ou Pierre Méron, Recoupé ou Aguillon",
-   "texte": "Deux actes de La Grimaudière contredisent un arbre. En 1881, le père de Jeanne Méron est Louis, pas Pierre. En 1873, la mère de Marie Réau est Marie Recoupé, pas Marie Aguillon. Les baptêmes ou naissances de Jeanne à Saint-Jean-de-Sauves, vers 1810, et de Marie au Rochereau, vers 1809, trancheraient."
+   "titre": "Trois noms où l'acte contredit l'arbre",
+   "texte": "Trois actes de décès de La Grimaudière contredisent un arbre. En 1843, la mère de Louis Guillot est Louise Fraudreau, pas Marie Jaulin. En 1881, le père de Jeanne Méron est Louis, pas Pierre. En 1873, la mère de Marie Réau est Marie Recoupé, pas Marie Aguillon. Les baptêmes ou naissances de Jeanne à Saint-Jean-de-Sauves, vers 1810, de Marie au Rochereau, vers 1809, et de Louis à La Grimaudière, en décembre 1765, trancheraient."
   },
   {
    "sosa": 384,
@@ -13542,6 +13582,27 @@
    "commune": "La Grimaudière",
    "dit": "Jeanne Méron meurt chez elle à cinq heures du soir, à soixante et onze ans. Elle est née à Saint-Jean-de-Sauves, veuve de Pierre Guillot. Elle est dite fille de Louis Méron et de Marie Thomas, morts tous deux à Saint-Jean-de-Sauves. Son gendre Aimé Taffet et son fils Pierre Guillot, charron, déclarent sa mort et signent. Cote 9 E 132 11 1, image 24, acte 6.",
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
+  },
+  {
+   "date": "22 octobre 1843",
+   "titre": "Décès de Louis Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Louis Guillot, garde champêtre de la commune, meurt chez lui à cinq heures du soir. Il est né à La Grimaudière le 20 décembre 1765. Il est veuf de Marie Garnier et fils de Louis Guillot et de Louise Fraudreau (lecture à confirmer). L'acte lui donne soixante-dix-huit ans. Son fils Jean, menuisier, et son gendre Jean Taffet déclarent sa mort. Cote 9 E 132 8, image 2, acte 6.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
+  },
+  {
+   "date": "27 janvier 1852",
+   "titre": "Décès de Pierre Gilbert",
+   "commune": "La Grimaudière",
+   "dit": "Pierre Gilbert, journalier, meurt chez lui, sur les coteaux, à sept heures du matin. Il est né à La Grimaudière, a soixante-quatre ans et il est marié à Madeleine Daffy, 42 ans. Son beau-frère Pierre Daffy, journalier à Saint-Jean-de-Sauves, déclare sa mort. Cote 9 E 132 8, image 26, acte 1.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+  },
+  {
+   "date": "12 février 1852",
+   "titre": "Décès de Jeanne Sigonneau",
+   "commune": "La Grimaudière",
+   "dit": "Jeanne Sigonneau meurt chez elle à cinq heures du soir, à soixante-quinze ans. Elle est née à Sainte-Radegonde-de-Marconnay, veuve de Louis Mourillon. Son fils Pierre Mourillon, journalier de quarante-deux ans, déclare sa mort. L'âge et le lieu sont ceux du père d'Éléonore Morillon. Cote 9 E 132 8, image 26, acte 2.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
   }
  ],
  "faits": [
@@ -13864,6 +13925,18 @@
      "titre": "Deux Gilbert, deux Morillon",
      "texte": "Martin Gilbert est le gendre de Pierre Morillon dès 1865. Son frère Pierre épouse à son tour une fille Morillon, Éléonore, en 1869 (cotes 9 E 132 8, image 68, et 9 E 132 7, image 88).",
      "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68"
+    },
+    {
+     "sosa": 176,
+     "titre": "Le garde champêtre",
+     "texte": "Louis Guillot est garde champêtre de La Grimaudière quand il meurt, en octobre 1843. Il est né dans la commune sous Louis XV, en décembre 1765 (cote 9 E 132 8, image 2).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
+    },
+    {
+     "sosa": 92,
+     "titre": "Vingt ans de plus que sa femme",
+     "texte": "En 1852, Pierre Gilbert a soixante-quatre ans et sa femme Madeleine Daffy quarante-deux. Leur fils Pierre n'a que six ans quand il perd son père (cote 9 E 132 8, image 26).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
     }
    ]
   },
