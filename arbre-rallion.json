@@ -1494,7 +1494,7 @@
    "prenoms": "Jean",
    "nom": "Moulin",
    "naissance": "1816",
-   "deces": "1893",
+   "deces": "20 mai 1893",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -1509,9 +1509,19 @@
     {
      "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+    },
+    {
+     "nom": "Décès de Renée Clerc, Marnes, Cote 4 E 174 13, image 100",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtae075b8bad57a52d3/daogrp/0/100"
+    },
+    {
+     "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "lieu_naissance": "Marnes, Deux-Sèvres",
+   "lieu_deces": "Marnes, Deux-Sèvres"
   },
   {
    "sosa": 43,
@@ -1533,6 +1543,10 @@
     {
      "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+    },
+    {
+     "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
     }
    ]
   },
@@ -2329,6 +2343,14 @@
     {
      "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 12, image 22",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/22"
+    },
+    {
+     "nom": "Décès de Renée Clerc, Marnes, Cote 4 E 174 13, image 100",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtae075b8bad57a52d3/daogrp/0/100"
+    },
+    {
+     "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
     }
    ],
    "lieu_deces": "Marnes, Deux-Sèvres"
@@ -2338,7 +2360,7 @@
    "prenoms": "Renée",
    "nom": "Clerc",
    "naissance": "1785",
-   "deces": "1856",
+   "deces": "14 février 1856",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -2349,8 +2371,18 @@
     {
      "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 12, image 22",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/22"
+    },
+    {
+     "nom": "Décès de Renée Clerc, Marnes, Cote 4 E 174 13, image 100",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtae075b8bad57a52d3/daogrp/0/100"
+    },
+    {
+     "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 15, image 18",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18"
     }
-   ]
+   ],
+   "lieu_naissance": "Marnes, Deux-Sèvres",
+   "lieu_deces": "Marnes, Deux-Sèvres"
   },
   {
    "sosa": 86,
@@ -14399,6 +14431,24 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/12",
    "fichier": "actes/vienne-9-e-184-4-image-12.webp",
    "credit": "Archives départementales de la Vienne, 9 E 184 4, image 12. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "14 février 1856",
+   "titre": "Décès de Renée Clerc",
+   "commune": "Marnes",
+   "dit": "Renée Clerc, veuve de Jean Moulin, meurt à huit heures du matin, à soixante-douze ans. Elle est née à Marnes. Son fils Jean Moulin, cultivateur, trente-huit ans, déclare sa mort. L'acte ne nomme pas ses parents. Cote 4 E 174 13, image 100.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtae075b8bad57a52d3/daogrp/0/100",
+   "fichier": "actes/deux-sevres-4-e-174-13-image-100.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 13, image 100. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "20 mai 1893",
+   "titre": "Décès de Jean Moulin",
+   "commune": "Marnes",
+   "dit": "Jean Moulin, cultivateur, meurt chez lui à cinq heures du matin, à soixante-seize ans. Il est né à Marnes. Il est le mari de Louise Dubois et le fils de Jean Moulin et de Renée Clerc, tous deux morts. Son gendre Louis Penot, cultivateur, et l'instituteur du village déclarent sa mort. Cote 4 E 174 15, image 18.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18",
+   "fichier": "actes/deux-sevres-4-e-174-15-image-18.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 15, image 18. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   }
  ],
  "faits": [
