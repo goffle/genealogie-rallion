@@ -1947,6 +1947,18 @@
     {
      "nom": "Arbre de Catherine Méric de Bellefon-Henry (Geneanet)",
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=joseph"
+    },
+    {
+     "nom": "Annuaire de la Gironde de 1840 : Rallion (J.), huissier, pages 124 et 125, Séléné, bibliothèque de Bordeaux (très probable)",
+     "url": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1840/v0062"
+    },
+    {
+     "nom": "Annuaire de la Gironde de 1841 : Rallion (J.), huissier, pages 124 et 125, Séléné, bibliothèque de Bordeaux (très probable)",
+     "url": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1841/v0063"
+    },
+    {
+     "nom": "Calendrier de la Gironde de 1842 : Rallion (J.), huissier, pages 124 et 125, Séléné, bibliothèque de Bordeaux (très probable)",
+     "url": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1842/v0063"
     }
    ],
    "lieu_naissance": "Lussac, Gironde",
@@ -13116,6 +13128,27 @@
    "commune": "Duilhac-sous-Peyrepertuse",
    "dit": "La liste des morts pour la France de la commune porte les deux frères. Adolphe, né le 21 décembre 1891, caporal au 142e régiment d'infanterie, est mort le 29 août 1914 aux environs de Dieuze, en Moselle. Léopold, né le 12 janvier 1888, soldat au 167e, est mort le 11 octobre 1918 à Haringhe, en Belgique. Archives nationales, cote 19860711/55, image 3.",
    "lien": "https://francearchives.gouv.fr/fr/facomponent/62f30cf170bbb8fae15c8fcda59b35d97072de42"
+  },
+  {
+   "date": "1840",
+   "titre": "Annuaire de la Gironde de 1840 : Rallion (J.), huissier",
+   "commune": "Libourne",
+   "dit": "« Rallion (J.) » est dans la liste des huissiers de l'arrondissement de Libourne. C'est très probablement Joseph Rallion, huissier, mort à Guîtres en 1844. La page ne donne ni le prénom entier ni la commune. Annuaire judiciaire, administratif et commercial du département de la Gironde, pages 124 et 125, Séléné, bibliothèque de Bordeaux.",
+   "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1840/v0062"
+  },
+  {
+   "date": "1841",
+   "titre": "Annuaire de la Gironde de 1841 : Rallion (J.), huissier",
+   "commune": "Libourne",
+   "dit": "« Rallion (J.) » est dans la liste des huissiers de l'arrondissement de Libourne. C'est très probablement Joseph Rallion, huissier, mort à Guîtres en 1844. La page ne donne ni le prénom entier ni la commune. Annuaire judiciaire, administratif et commercial du département de la Gironde, pages 124 et 125, Séléné, bibliothèque de Bordeaux.",
+   "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1841/v0063"
+  },
+  {
+   "date": "1842",
+   "titre": "Calendrier de la Gironde de 1842 : Rallion (J.), huissier",
+   "commune": "Libourne",
+   "dit": "« Rallion (J.) » est dans la liste des huissiers de l'arrondissement de Libourne. C'est très probablement Joseph Rallion, huissier, mort à Guîtres en 1844. La page ne donne ni le prénom entier ni la commune. Calendrier judiciaire, administratif et commercial du département de la Gironde, pages 124 et 125, Séléné, bibliothèque de Bordeaux.",
+   "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1842/v0063"
   }
  ],
  "faits": [
@@ -13325,6 +13358,12 @@
      "titre": "Des timbres à échanger",
      "texte": "En juillet 1939, à 14 ans, Paul Rallion passe une annonce dans le journal Bayard. Il cherche des correspondants, en France et à l'étranger, pour échanger des timbres et des images (Bayard, 9 juillet 1939).",
      "lien": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be"
+    },
+    {
+     "sosa": 64,
+     "titre": "Joseph Rallion dans les annuaires de la Gironde",
+     "texte": "De 1840 à 1842, un « Rallion (J.) » est imprimé dans la liste des huissiers de l'arrondissement de Libourne. Le nom, l'initiale, le métier et les dates vont avec Joseph, mort à Guîtres en 1844. C'est très probablement lui, mais la page ne donne pas son prénom entier.",
+     "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1840/v0062"
     }
    ]
   },
