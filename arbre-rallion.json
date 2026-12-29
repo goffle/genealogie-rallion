@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29",
+ "mis_a_jour": "2026-12-30",
  "personnes": [
   {
    "sosa": 1,
@@ -3729,10 +3729,22 @@
     {
      "nom": "Mariage de Jean Moulin et Renée Clerc, Marnes, Cote 4 E 174 6, image 61",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
+    },
+    {
+     "nom": "Baptême de Jean Moulin, Marnes, Cote E DEPOT 33 2 E 162 8, image 42",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/42"
     }
    ],
    "lieu_deces": "Marnes, Deux-Sèvres",
-   "note": "La date vient de l'acte de mariage de son fils. Son acte de décès n'est pas dans le registre de Marnes, qui passe du 16 septembre au 23 octobre 1793."
+   "note": "Le baptême d'un Jean Moulin, le 26 décembre 1743, nomme les mêmes parents que son mariage : c'est sans doute lui. La date vient de l'acte de mariage de son fils. Son acte de décès n'est pas dans le registre de Marnes, qui passe du 16 septembre au 23 octobre 1793.",
+   "naissance": "vers 1743",
+   "lieu_naissance": "Marnes, Deux-Sèvres",
+   "mariage": "13 novembre 1786 à Marnes, Deux-Sèvres",
+   "metier": "Charpentier"
   },
   {
    "sosa": 169,
@@ -3754,15 +3766,22 @@
     {
      "nom": "Décès de Geneviève Sureau, Marnes, Cote 4 E 174 12, image 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/4"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
     }
    ],
-   "lieu_deces": "Marnes, Deux-Sèvres"
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "mariage": "13 novembre 1786 à Marnes, Deux-Sèvres",
+   "metier": "Servante",
+   "note": "Elle vient de la paroisse de Borcq. Les registres de Borcq d'avant 1790 ne sont pas en ligne : son baptême n'est pas lu."
   },
   {
    "sosa": 170,
    "prenoms": "Hyacinthe",
    "nom": "Clerc",
-   "naissance": "1742",
+   "naissance": "6 janvier 1742",
    "deces": "26 mars 1815",
    "preuve": "acte",
    "bref": "",
@@ -3778,10 +3797,20 @@
     {
      "nom": "Décès de Hyacinthe Clerc, Marnes, Cote 4 E 174 11, image 80",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafff736576f4b1028/daogrp/0/80"
+    },
+    {
+     "nom": "Baptême de Hyacinthe Clerc, Marnes, Cote E DEPOT 33 2 E 162 8, image 30",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/30"
+    },
+    {
+     "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
     }
    ],
    "lieu_deces": "Marnes, Deux-Sèvres",
-   "metier": "Huilier"
+   "metier": "Huilier",
+   "lieu_naissance": "Marnes, Deux-Sèvres",
+   "mariage": "26 janvier 1768 à Marnes, Deux-Sèvres"
   },
   {
    "sosa": 171,
@@ -3803,9 +3832,19 @@
     {
      "nom": "Décès de Gabrielle Olivier, Marnes, Cote 4 E 174 12, image 46, acte 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/46"
+    },
+    {
+     "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
+    },
+    {
+     "nom": "Sépulture de Renée Jaulin, Marnes, Cote E DEPOT 33 2 E 162 9, image 311",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311"
     }
    ],
-   "lieu_deces": "Marnes, Deux-Sèvres"
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "mariage": "26 janvier 1768 à Marnes, Deux-Sèvres",
+   "note": "À son mariage, elle est de la paroisse d'Irais, à côté de Marnes. Son baptême n'est pas lu."
   },
   {
    "sosa": 172,
@@ -5106,26 +5145,43 @@
    "prenoms": "Pierre",
    "nom": "Moulin",
    "deces": "1760",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
+    },
+    {
+     "nom": "Baptême de Jean Moulin, Marnes, Cote E DEPOT 33 2 E 162 8, image 42",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/42"
     }
-   ]
+   ],
+   "metier": "Foulonnier"
   },
   {
    "sosa": 337,
    "prenoms": "Françoise",
    "nom": "Michault",
-   "deces": "avant 1806",
-   "preuve": "arbre",
+   "deces": "avant novembre 1786",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
+    },
+    {
+     "nom": "Baptême de Jean Moulin, Marnes, Cote E DEPOT 33 2 E 162 8, image 42",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/42"
     }
    ]
   },
@@ -5135,14 +5191,19 @@
    "nom": "Sureau",
    "naissance": "1699",
    "deces": "1772",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
     }
-   ]
+   ],
+   "metier": "Journalier"
   },
   {
    "sosa": 339,
@@ -5150,12 +5211,16 @@
    "nom": "Delavault",
    "naissance": "vers 1718",
    "deces": "1793",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
     }
    ]
   },
@@ -5165,14 +5230,23 @@
    "nom": "Clerc",
    "naissance": "1707",
    "deces": "1777",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême de Hyacinthe Clerc, Marnes, Cote E DEPOT 33 2 E 162 8, image 30",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/30"
+    },
+    {
+     "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
     }
-   ]
+   ],
+   "metier": "Journalier"
   },
   {
    "sosa": 341,
@@ -5180,12 +5254,20 @@
    "nom": "Roy",
    "naissance": "vers 1715",
    "deces": "1791",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême de Hyacinthe Clerc, Marnes, Cote E DEPOT 33 2 E 162 8, image 30",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/30"
+    },
+    {
+     "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
     }
    ]
   },
@@ -5195,29 +5277,48 @@
    "nom": "Olivier",
    "naissance": "1716",
    "deces": "1747",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
+    },
+    {
+     "nom": "Sépulture de Renée Jaulin, Marnes, Cote E DEPOT 33 2 E 162 9, image 311",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311"
     }
-   ]
+   ],
+   "metier": "Journalier"
   },
   {
    "sosa": 343,
    "prenoms": "Mathurine Renée",
    "nom": "Jaulin",
    "naissance": "1715",
-   "deces": "1783",
-   "preuve": "arbre",
+   "deces": "juin 1783",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
+    },
+    {
+     "nom": "Sépulture de Renée Jaulin, Marnes, Cote E DEPOT 33 2 E 162 9, image 311",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311"
     }
-   ]
+   ],
+   "lieu_deces": "Marnes, Deux-Sèvres",
+   "note": "Les actes l'appellent Renée Jolin. Le prénom Mathurine vient de l'arbre."
   },
   {
    "sosa": 344,
@@ -6382,12 +6483,16 @@
    "prenoms": "Jean",
    "nom": "Clerc",
    "deces": "avant 1744",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Renée Dry, Marnes, Cote E DEPOT 33 2 E 162 9, image 160",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/160"
     }
    ]
   },
@@ -6396,15 +6501,20 @@
    "prenoms": "Renée",
    "nom": "Dry",
    "naissance": "1684",
-   "deces": "1770",
-   "preuve": "arbre",
+   "deces": "décembre 1770",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Renée Dry, Marnes, Cote E DEPOT 33 2 E 162 9, image 160",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/160"
     }
-   ]
+   ],
+   "lieu_deces": "Marnes, Deux-Sèvres"
   },
   {
    "sosa": 682,
@@ -15618,6 +15728,60 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69",
    "fichier": "actes/vienne-9-e-340-7-image-69.webp",
    "credit": "Archives départementales de la Vienne, 9 E 340 7, image 69. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "6 janvier 1742",
+   "titre": "Baptême de Hyacinthe Clerc",
+   "commune": "Marnes",
+   "dit": "Hyacinthe naît et reçoit le baptême le même jour. Il est le fils de Jean Clerc, journalier, et de Marie Roy. Le parrain s'appelle aussi Hyacinthe Clerc, la marraine Marie Hérault. Ils ne savent pas signer. Image lue. Cote E DEPOT 33 2 E 162 8, image 30.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/30",
+   "fichier": "actes/deux-sevres-e-depot-33-2-e-162-8-image-30.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 8, image 30. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 décembre 1743",
+   "titre": "Baptême de Jean Moulin",
+   "commune": "Marnes",
+   "dit": "Jean est le fils de Pierre Moulin, foulonnier, et de Françoise Michault, écrite michau. Le parrain est Jacques Philipponneau, la marraine Marie Hérault. Image lue. Cote E DEPOT 33 2 E 162 8, image 42.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/42",
+   "fichier": "actes/deux-sevres-e-depot-33-2-e-162-8-image-42.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 8, image 42. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 janvier 1768",
+   "titre": "Mariage de Hyacinthe Clerc et Gabrielle Olivier",
+   "commune": "Marnes",
+   "dit": "Hyacinthe Clerc, écrit jacinte, est le fils de Jean Clerc et de Marie Roy, de Marnes. Gabrielle Olivier est la fille de feu Généroux Olivier et de Renée Jaulin, écrite jolin, de la paroisse d'Irais. Le père du marié, la mère de la mariée et deux frères de chaque côté sont là. Image lue. Cote E DEPOT 33 2 E 162 9, image 139.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139",
+   "fichier": "actes/deux-sevres-e-depot-33-2-e-162-9-image-139.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 139. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 décembre 1770",
+   "titre": "Sépulture de Renée Dry",
+   "commune": "Marnes",
+   "dit": "Renée Dry, veuve de Jean Clerc, est enterrée à quatre-vingts ans passés : le curé a laissé un blanc après « quatrevingt ». Ses fils Jean et Hyacinthe, ses filles Charlotte, Renée et Marie, et deux gendres sont là. Image lue. Cote E DEPOT 33 2 E 162 9, image 160.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/160",
+   "fichier": "actes/deux-sevres-e-depot-33-2-e-162-9-image-160.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 160. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "13 juin 1783",
+   "titre": "Sépulture de Renée Jaulin",
+   "commune": "Marnes",
+   "dit": "Renée Jaulin, écrite jolin, veuve de Généroux Olivier, journalier, est enterrée à soixante-sept ou soixante-huit ans. Son fils André, sa fille Gabrielle et son gendre Hyacinthe Clerc sont là. Image lue. Cote E DEPOT 33 2 E 162 9, image 311.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311",
+   "fichier": "actes/deux-sevres-e-depot-33-2-e-162-9-image-311.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 311. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "13 novembre 1786",
+   "titre": "Mariage de Jean Moulin et Geneviève Sureau",
+   "commune": "Marnes",
+   "dit": "Jean Moulin, charpentier, est le fils de feu Pierre Moulin et de feue Françoise Michault, de Marnes. Geneviève Sureau, écrite Surault, servante à Marnes, est la fille de feu Philippe Sureau, journalier, et de Jeanne Delavault, de la paroisse de Borcq. La mère de la mariée est là, avec Pierre Bedin, beau-frère. Image lue. Cote E DEPOT 33 2 E 162 9, image 354.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354",
+   "fichier": "actes/deux-sevres-e-depot-33-2-e-162-9-image-354.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 354. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -17812,6 +17976,125 @@
        "date": "1835-12-19",
        "archives": "Archives départementales de la Vienne, 9 E 132 5, image 124, acte 6",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/124"
+      }
+     ]
+    },
+    {
+     "sosa": 168,
+     "titre": "Un mariage nomme quatre parents",
+     "texte": "En novembre 1786, Jean Moulin, charpentier, épouse Geneviève Sureau, servante. L'acte nomme les parents des deux côtés. Trois sont morts. Seule la mère de la mariée, Jeanne Delavault, est là.",
+     "cle": "quatre-parents-dans-un-acte",
+     "image": "actes/deux-sevres-e-depot-33-2-e-162-9-image-354.webp",
+     "legende": "Mariage de Jean Moulin et Geneviève Sureau, 13 novembre 1786",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 354. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354",
+     "confiance": 95,
+     "pourquoi": "L'acte est lu. Le jour, le treize, est mal écrit, mais il tombe entre un acte du 5 et un acte du 14.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Moulin et Geneviève Sureau",
+       "date": "1786-11-13",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 354",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354",
+       "passage": "entre jean moulin charpentier, fils majeur de deffunt pierre moulin et de deffunte françoise michault"
+      }
+     ]
+    },
+    {
+     "sosa": 168,
+     "titre": "Marié à quarante-deux ans",
+     "texte": "Jean Moulin a sans doute quarante-deux ans quand il se marie, et Geneviève Sureau environ trente-sept. Leur fils Jean naît en 1791. Le père meurt deux ans plus tard.",
+     "cle": "marie-a-quarante-deux-ans",
+     "image": "actes/deux-sevres-e-depot-33-2-e-162-9-image-354.webp",
+     "legende": "Mariage de Jean Moulin et Geneviève Sureau, 13 novembre 1786",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 354. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354",
+     "confiance": 78,
+     "pourquoi": "Le mariage est lu. L'âge de Jean vient d'un baptême de 1743 où les parents portent les mêmes noms ; un autre fils a pu s'appeler Jean. Celui de Geneviève vient de son décès en 1817.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Moulin et Geneviève Sureau",
+       "date": "1786-11-13",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 354",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354",
+       "passage": "fils majeur de deffunt pierre moulin et de deffunte françoise michault"
+      },
+      {
+       "document": "Baptême de Jean Moulin",
+       "date": "1743-12-26",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 8, image 42",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/42",
+       "passage": "Jean fils legitime de Pierre moulin foulonnier et de francoise michau"
+      }
+     ]
+    },
+    {
+     "sosa": 170,
+     "titre": "Deux familles réunies en janvier 1768",
+     "texte": "Hyacinthe Clerc épouse Gabrielle Olivier à Marnes. De son côté sont là son père, ses frères Jean et Pierre et son oncle Hyacinthe. Du côté de Gabrielle, sa mère et ses frères Louis et André. Son père est déjà mort.",
+     "cle": "les-freres-au-mariage",
+     "image": "actes/deux-sevres-e-depot-33-2-e-162-9-image-139.webp",
+     "legende": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, 26 janvier 1768",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 139. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139",
+     "confiance": 95,
+     "pourquoi": "L'acte est lu et la parenté de chacun y est écrite.",
+     "sources": [
+      {
+       "document": "Mariage de Hyacinthe Clerc et Gabrielle Olivier",
+       "date": "1768-01-26",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 139",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139",
+       "passage": "gabrielle olivier fille de deffunt generoux olivier et de renée jolin"
+      }
+     ]
+    },
+    {
+     "sosa": 681,
+     "titre": "Cinq enfants à son enterrement",
+     "texte": "Renée Dry est enterrée en décembre 1770. Ses deux fils, Jean et Hyacinthe, ses trois filles, Charlotte, Renée et Marie, et deux gendres sont là.",
+     "cle": "cinq-enfants-autour-de-la-tombe",
+     "image": "actes/deux-sevres-e-depot-33-2-e-162-9-image-160.webp",
+     "legende": "Sépulture de Renée Dry, 7 décembre 1770",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 160. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/160",
+     "confiance": 93,
+     "pourquoi": "L'acte est lu. L'âge n'est pas complet : le curé a écrit « quatrevingt », puis laissé un blanc.",
+     "sources": [
+      {
+       "document": "Sépulture de Renée Dry",
+       "date": "1770-12-07",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 160",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/160",
+       "passage": "en presence de jean et jacinte clerc ses enfans de charlotte de renée de marie clerc ses filles"
+      }
+     ]
+    },
+    {
+     "sosa": 343,
+     "titre": "Enterrée dans la paroisse de sa fille",
+     "texte": "En 1768, la famille Olivier est de la paroisse d'Irais. En juin 1783, Renée est enterrée à Marnes, où Gabrielle vit avec son mari. Son fils André est là aussi.",
+     "cle": "enterree-chez-sa-fille",
+     "image": "actes/deux-sevres-e-depot-33-2-e-162-9-image-311.webp",
+     "legende": "Sépulture de Renée Jaulin, 13 juin 1783",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 311. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311",
+     "confiance": 92,
+     "pourquoi": "Les deux actes sont lus. Ils écrivent Jolin. Le lien vient des noms de sa fille et de son gendre.",
+     "sources": [
+      {
+       "document": "Sépulture de Renée Jaulin",
+       "date": "1783-06-13",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 311",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311",
+       "passage": "renée jolin veufve de generoult olivier journalier"
+      },
+      {
+       "document": "Mariage de Hyacinthe Clerc et Gabrielle Olivier",
+       "date": "1768-01-26",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 139",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139",
+       "passage": "de renée jolin de la paroisse d'yrays"
       }
      ]
     }
