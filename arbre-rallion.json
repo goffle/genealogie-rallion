@@ -41,6 +41,10 @@
     {
      "nom": "Dossier de résistance GR 16 P 498418, Service historique de la Défense (relevé Geneanet)",
      "url": "https://www.geneanet.org/cercles/view/colgnecmmhtitresre/487803"
+    },
+    {
+     "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
+     "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
     }
    ],
    "fratrie": "Jeannine (1922), avocate, et Monique (1936), nées aussi à Montendre"
@@ -59,6 +63,10 @@
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Gattières, 2 septembre 2025, acte n° 48",
      "url": "https://deces.matchid.io/id/6CCwGzPpDWQB"
+    },
+    {
+     "nom": "Recensement de Paris : Lucien, Gabrielle et Odette Panier, Cote D2M8 220, image 31",
+     "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668"
     }
    ]
   },
@@ -76,6 +84,10 @@
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Duilhac-sous-Peyrepertuse, 1er mai 2016, acte n° 2",
      "url": "https://deces.matchid.io/id/tfNuXvb0AMG6"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla, Duilhac-sous-Peyrepertuse, page 4, lignes 15 à 19 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
     }
    ]
   },
@@ -94,13 +106,17 @@
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Amélie-les-Bains-Palalda, 26 janvier 2016, acte n° 9",
      "url": "https://deces.matchid.io/id/nJoc9B44uGE2"
+    },
+    {
+     "nom": "Recensement de Padern : le foyer d'Estelle Picard, page 2, lignes 19 à 23 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/348519c21f67e63d2d066116d3c88b1ecc1ea55f"
     }
    ]
   },
   {
    "sosa": 8,
-   "preuve": "recoupe",
-   "bref": "Sans doute le père de Paul",
+   "preuve": "acte",
+   "bref": "Négociant puis industriel",
    "prenoms": "Jean Albert Henri",
    "nom": "Rallion",
    "naissance": "28 juillet 1889",
@@ -108,8 +124,8 @@
    "deces": "28 avril 1965",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "1er juin 1921 à Montendre",
-   "metier": "Employé des Ponts et Chaussées en 1909, négociant à Montendre en 1922",
-   "note": "Les actes le nomment Jean Albert Henri, un arbre Henri Jean Albert. Son lien avec Paul reste une déduction : il se marie à Montendre en 1921, il y est négociant en 1922, et Paul y naît en 1924. Les prénoms Jules et Hippolyte de Paul sont ceux des deux grands-pères, Romain Jules Rallion et Hippolyte Dubet. L'acte de naissance de Paul trancherait.",
+   "metier": "Employé des Ponts et Chaussées en 1909, négociant à Montendre en 1922, industriel en 1926",
+   "note": "Les actes le nomment Jean Albert Henri, un arbre Henri Jean Albert. Le recensement de Montendre de 1926 le dit père de Paul.",
    "sources": [
     {
      "nom": "Arbre de Guy Massias (Geneanet)",
@@ -130,13 +146,22 @@
     {
      "nom": "Grand Mémorial, registre matricule de Jean Albert Henri Rallion, classe 1909, Libourne, cote 1 R 1425, n° 964",
      "url": "https://donnees.culture.gouv.fr/?nom=Rallion&prenoms=Jean+Albert&op=Rechercher"
+    },
+    {
+     "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
+     "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
     }
-   ]
+   ],
+   "fratrie": "Jeanne Charlotte (avant 1891)"
   },
   {
    "sosa": 9,
-   "preuve": "recoupe",
-   "bref": "Sans doute la mère de Paul",
+   "preuve": "acte",
+   "bref": "Née et morte à Montendre",
    "prenoms": "Gabrielle Marguerite Marie",
    "nom": "Dubet",
    "naissance": "13 décembre 1894",
@@ -144,7 +169,7 @@
    "deces": "18 janvier 1985",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "1er juin 1921 à Montendre",
-   "note": "Son acte de naissance la dit née le 13 décembre 1894, un arbre le 12. Son lien avec Paul reste une déduction, voir Jean Albert Henri Rallion.",
+   "note": "Son acte de naissance la dit née le 13 décembre 1894, un arbre le 12. Le recensement de Montendre de 1926, qui la nomme Marguerite, la dit mère de Paul.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Montendre, 18 janvier 1985, acte n° 2",
@@ -165,8 +190,13 @@
     {
      "nom": "Publication du mariage de Jean Albert Henri Rallion et Gabrielle Dubet, Montendre, Cote 2 E 251/17, vue 174, publication 14",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
+     "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
     }
-   ]
+   ],
+   "fratrie": "Jeanne Marie Thérèse (1893), Marie Andrée Jeanne Isabelle (1896), Marie Lydie Édith (1898), Marie Clémence Valérie Madeleine (1901)"
   },
   {
    "sosa": 10,
@@ -178,7 +208,7 @@
    "lieu_deces": "La Grimaudière, Vienne",
    "preuve": "officiel",
    "bref": "Né à Marnes, mort à La Grimaudière",
-   "note": "Mêmes nom et trois prénoms que le père d'Odette, et mort dans la commune où elle est née.",
+   "note": "Mêmes nom et trois prénoms que le père d'Odette, et mort dans la commune où elle est née. Le recensement de Paris de 1926 le donne avec sa femme Gabrielle et leur fille Odette.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), La Grimaudière, 19 mars 1974, acte n° 2",
@@ -191,9 +221,17 @@
     {
      "nom": "Grand Mémorial, registre matricule de Lucien René Alexis Panier, classe 1913, Niort",
      "url": "https://donnees.culture.gouv.fr/?nom=Panier&prenoms=Lucien+Ren%C3%A9&op=Rechercher"
+    },
+    {
+     "nom": "Recensement de Paris : Lucien, Gabrielle et Odette Panier, Cote D2M8 220, image 31",
+     "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668"
+    },
+    {
+     "nom": "Recensement de Marnes : Lucien Panier et ses parents, page 10 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
     }
    ],
-   "metier": "Gardien de prison",
+   "metier": "Employé au ministère de la Justice en 1926, gardien de prison selon un arbre",
    "fratrie": "Alix Eugène Gustave (1887-1959)"
   },
   {
@@ -204,11 +242,19 @@
    "bref": "Née à La Grimaudière",
    "naissance": "11 août 1896",
    "lieu_naissance": "La Grimaudière, Vienne",
-   "note": "Son nom vient de la famille. La naissance est celle de la seule Gabrielle Marie Guillot trouvée à La Grimaudière, le village où naît Odette. Une autre Gabrielle Marie Guillot, née à Tessonnière en 1906, n'est pas elle.",
+   "note": "Son nom vient de la famille. À La Grimaudière, une seule Gabrielle Guillot, née en 1896, figure aux recensements de 1901 à 1921. Celui de Paris, en 1926, donne à la femme de Lucien l'année 1897. Une autre Gabrielle Marie Guillot, née à Tessonnière en 1906, n'est pas elle.",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1"
+    },
+    {
+     "nom": "Recensement de Paris : Lucien, Gabrielle et Odette Panier, Cote D2M8 220, image 31",
+     "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Gabrielle Guillot et ses parents, Cote 8 M 3/126/15, page 6 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
     }
    ]
   },
@@ -218,7 +264,7 @@
    "nom": "Pla",
    "naissance": "30 mars 1895",
    "deces": "10 septembre 1971",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "Né à Duilhac, mort à Perpignan",
    "sources": [
     {
@@ -244,25 +290,37 @@
     {
      "nom": "Grand Mémorial, Jean Joseph Adolphe Pla, mort le 29 août 1914",
      "url": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Adolphe&op=Rechercher"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla, Duilhac-sous-Peyrepertuse, page 4, lignes 15 à 19 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
+    },
+    {
+     "nom": "Fiche « Mort pour la France » de Léopold Pla, Haringhe (Belgique), mort le 11 octobre 1918",
+     "url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48f15f1"
+    },
+    {
+     "nom": "Fiche « Mort pour la France » d'Adolphe Pla, Gerbéviller, mort le 29 août 1914",
+     "url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48ccb86"
     }
    ],
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
    "lieu_deces": "Perpignan, Pyrénées-Orientales",
    "fratrie": "Jean Joseph Emmanuel (1883), Léopold (1888-1918), Adolphe (1891-1914)",
-   "note": "Deux arbres en font le père de Paul. L'un le dit mort en novembre 1971, l'INSEE en septembre.",
+   "note": "Deux arbres et le recensement de Duilhac de 1926 en font le père de Paul. Un arbre le dit mort en novembre 1971, l'INSEE en septembre.",
    "metier": "Conducteur d'automobile"
   },
   {
    "sosa": 13,
    "preuve": "recoupe",
-   "bref": "Sans doute née à Perpignan",
+   "bref": "Née à Perpignan",
    "prenoms": "Gabrielle",
    "nom": "Maymil",
    "naissance": "3 novembre 1902",
    "lieu_naissance": "Perpignan, Pyrénées-Orientales",
    "deces": "30 mai 1998",
    "lieu_deces": "Quillan, Aude",
-   "note": "Deux arbres donnent son nom, sans date. Les dates sont celles de la seule Gabrielle Maymil du fichier de l'INSEE. Un registre des hypothèques de Perpignan cite aussi une Gabrielle Maymil, épouse Pla.",
+   "note": "Les dates sont celles de la seule Gabrielle Maymil du fichier de l'INSEE. Le recensement de Duilhac de 1926 donne à la femme de Paulin Pla le même prénom, la même année et la même ville de naissance.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Quillan, 30 mai 1998, acte n° 34",
@@ -271,6 +329,14 @@
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=paul"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla, Duilhac-sous-Peyrepertuse, page 4, lignes 15 à 19 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
+    },
+    {
+     "nom": "Recensement de Perpignan : la famille Maymil, page 431, ligne 8 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/ce419bd8250034090e73af51fce94ed5c93e45da"
     }
    ]
   },
@@ -279,13 +345,13 @@
    "prenoms": "Marcel Jean",
    "nom": "Picard",
    "preuve": "recoupe",
-   "bref": "Sans doute né et mort à Padern",
+   "bref": "Né à Padern",
    "naissance": "1894",
    "lieu_naissance": "Padern, Aude",
    "deces": "1946",
    "lieu_deces": "Padern, Aude",
    "fratrie": "Louis Étienne (1897-1987), Jeanne (1900), Louis (1906-1995)",
-   "note": "Son nom vient de la famille. Une tombe de Padern porte un Marcel Picard, 1894-1946, et un relevé des naissances de Padern donne un Marcel Jean Picard. L'âge et le village correspondent, mais aucun acte lu ne le relie encore à Estelle.",
+   "note": "Une tombe de Padern porte un Marcel Picard, 1894-1946. Le recensement de 1926 donne Marcel Picard, né en 1894, avec sa femme Antoinette et une fille née en 1925.",
    "sources": [
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
@@ -298,6 +364,14 @@
     {
      "nom": "Grand Mémorial, registre matricule de Marcel Jean Picard, classe 1914, Narbonne, cote RW629, n° 559",
      "url": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher"
+    },
+    {
+     "nom": "Recensement de Padern : le foyer d'Estelle Picard, page 2, lignes 19 à 23 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/348519c21f67e63d2d066116d3c88b1ecc1ea55f"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
     }
    ],
    "metier": "Cultivateur"
@@ -311,12 +385,16 @@
    "deces": "28 décembre 1985",
    "lieu_deces": "Padern, Aude",
    "preuve": "recoupe",
-   "bref": "Sans doute née et morte à Padern",
-   "note": "Son nom vient de la famille. Les dates sont celles de la seule Antoinette Bertrand née et morte à Padern dans le fichier de l'INSEE. L'âge et le village correspondent, mais aucun acte lu ne la relie encore à Estelle.",
+   "bref": "Née et morte à Padern",
+   "note": "Les dates sont celles de la seule Antoinette Bertrand née et morte à Padern dans le fichier de l'INSEE. Le recensement de 1926 donne à la femme de Marcel Picard la même année et le même village. En 1906 et 1911, une Antoinette Bertrand née en 1900 vit chez ses grands-parents, Antoine et Joséphine Bertrand.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), Padern, 28 décembre 1985, acte n° 4",
      "url": "https://deces.matchid.io/id/cQTdL9oXZFBn"
+    },
+    {
+     "nom": "Recensement de Padern : le foyer d'Estelle Picard, page 2, lignes 19 à 23 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/348519c21f67e63d2d066116d3c88b1ecc1ea55f"
     }
    ]
   },
@@ -325,7 +403,7 @@
    "prenoms": "Romain Jules",
    "nom": "Rallion",
    "naissance": "24 août 1858",
-   "deces": "1925",
+   "deces": "vers 1925",
    "preuve": "acte",
    "bref": "Mort à Montendre",
    "sources": [
@@ -340,17 +418,25 @@
     {
      "nom": "Naissance de Romain Rallion, Laruscade, Cote 4 E 8327/8, images 9 et 10, acte 29",
      "url": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
+    },
+    {
+     "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
+     "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "17 février 1884 à Ribérac, Dordogne",
-   "metier": "Employé des Ponts et Chaussées",
-   "note": "Son acte de naissance ne le nomme que Romain. Jules vient des arbres. Un arbre donne sa mort au 19 avril 1925, un autre au 19 mai 1925."
+   "metier": "Employé des Ponts et Chaussées, négociant en 1891",
+   "note": "Son acte de naissance ne le nomme que Romain. Un arbre donne sa mort au 19 avril 1925, un autre au 19 mai 1925. Le recensement de Montendre le compte pourtant encore en 1926 : la date reste à vérifier."
   },
   {
    "sosa": 17,
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Marie Jeanne",
    "nom": "Marcon",
@@ -363,6 +449,14 @@
     {
      "nom": "Arbre de Guy Massias (Geneanet)",
      "url": "https://gw.geneanet.org/isnela?lang=fr&n=marcon&p=marie+jeanne"
+    },
+    {
+     "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
+     "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
     }
    ]
   },
@@ -398,9 +492,14 @@
     {
      "nom": "Décès d'Anne Loubet, Montendre, Cote 2 E 251/17, vue 57",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, page 9 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/239b0d0e4612fe342a27d32e8722aaf67fddc368"
     }
    ],
-   "metier": "Entrepreneur de travaux publics"
+   "metier": "Entrepreneur de travaux publics",
+   "fratrie": "Marguerite (vers 1863), tailleuse, et Marie (vers 1868)"
   },
   {
    "sosa": 19,
@@ -433,6 +532,10 @@
     {
      "nom": "Naissance de Marie Alice Rullier, Salignac-de-Mirambeau, Cote 2 E 441/9, vue 24, acte 11",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+    },
+    {
+     "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
+     "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
     }
    ]
   },
@@ -442,7 +545,7 @@
    "nom": "Panier",
    "naissance": "27 avril 1859",
    "deces": "12 mars 1947",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "Meunier et cultivateur",
    "sources": [
     {
@@ -452,6 +555,10 @@
     {
      "nom": "Arbre de Christiane Bellamy (Geneanet)",
      "url": "https://gw.geneanet.org/poussinus?lang=fr&n=panier&p=lucien+rene+alexis"
+    },
+    {
+     "nom": "Recensement de Marnes : Lucien Panier et ses parents, page 10 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
     }
    ],
    "lieu_naissance": "Frontenay-sur-Dive, Vienne",
@@ -466,12 +573,16 @@
    "nom": "Moulin",
    "naissance": "24 mars 1855",
    "deces": "19 février 1940",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie"
+    },
+    {
+     "nom": "Recensement de Marnes : Lucien Panier et ses parents, page 10 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
     }
    ],
    "lieu_naissance": "Marnes, Deux-Sèvres",
@@ -484,12 +595,16 @@
    "nom": "Guillot",
    "naissance": "1864",
    "deces": "après 1925",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Gabrielle Guillot et ses parents, Cote 8 M 3/126/15, page 6 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
     }
    ]
   },
@@ -499,12 +614,16 @@
    "nom": "Gilbert",
    "naissance": "1874",
    "deces": "1925",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de La Grimaudière : Gabrielle Guillot et ses parents, Cote 8 M 3/126/15, page 6 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
     }
    ]
   },
@@ -513,12 +632,16 @@
    "prenoms": "Claude",
    "nom": "Pla",
    "naissance": "1853",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla, Duilhac-sous-Peyrepertuse, page 4, lignes 15 à 19 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
     }
    ]
   },
@@ -527,12 +650,16 @@
    "prenoms": "Rose",
    "nom": "Loumagne",
    "naissance": "1864",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Duilhac : trois générations de Pla, Duilhac-sous-Peyrepertuse, page 4, lignes 15 à 19 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
     }
    ]
   },
@@ -541,7 +668,7 @@
    "prenoms": "Joseph",
    "nom": "Picard",
    "naissance": "1868",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
@@ -551,6 +678,10 @@
     {
      "nom": "Grand Mémorial, registre matricule de Joseph Picard, classe 1888, Narbonne, cote RW366_1, n° 188",
      "url": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
     }
    ],
    "lieu_naissance": "Padern, Aude",
@@ -558,7 +689,7 @@
   },
   {
    "sosa": 29,
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "prenoms": "Amélie Albanie",
    "nom": "Bertrand",
@@ -568,8 +699,13 @@
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=bertrand&p=amelie+albanie"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
     }
-   ]
+   ],
+   "note": "Le recensement de 1906 nomme Marie Bertrand la femme de Joseph Picard, un arbre Amélie Albanie."
   },
   {
    "sosa": 32,
@@ -577,7 +713,7 @@
    "nom": "Rallion",
    "naissance": "16 juillet 1830",
    "deces": "5 avril 1895",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "Huissier, puis commissaire",
    "sources": [
     {
@@ -587,6 +723,10 @@
     {
      "nom": "Naissance de Romain Rallion, Laruscade, Cote 4 E 8327/8, images 9 et 10, acte 29",
      "url": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : Pierre Rallion et sa mère, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/481c79aa6f97b99b5b3307eaaf9e362c5e8934f4"
     }
    ],
    "lieu_naissance": "Guîtres, Gironde",
@@ -599,8 +739,8 @@
    "prenoms": "Marie Dite Justine",
    "nom": "Hervé",
    "naissance": "4 juin 1842",
-   "deces": "après 1896",
-   "preuve": "arbre",
+   "deces": "après 1906",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
@@ -610,6 +750,14 @@
     {
      "nom": "Naissance de Romain Rallion, Laruscade, Cote 4 E 8327/8, images 9 et 10, acte 29",
      "url": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : Pierre Rallion et sa mère, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/481c79aa6f97b99b5b3307eaaf9e362c5e8934f4"
+    },
+    {
+     "nom": "Recensement de Saint-Savin de 1906, page 3 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/bd9419c8affa136ad0c970573308fc1b66f9591e"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
@@ -630,7 +778,7 @@
   },
   {
    "sosa": 35,
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "prenoms": "Jeanne",
    "nom": "Lemoine",
@@ -638,8 +786,13 @@
     {
      "nom": "Arbre de Guy Massias (Geneanet)",
      "url": "https://gw.geneanet.org/isnela?lang=fr&n=marcon&p=marie+jeanne"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : la maison de Jules Rallion, page 16 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
     }
-   ]
+   ],
+   "note": "Un arbre la nomme Jeanne Lemoine. Au recensement de 1891, la veuve Marcon vit chez son gendre, mais la transcription de son nom est confuse."
   },
   {
    "sosa": 36,
@@ -704,6 +857,10 @@
     {
      "nom": "Décès d'Anne Loubet, Montendre, Cote 2 E 251/17, vue 57",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+    },
+    {
+     "nom": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs, Cote 8 M 2/54, page 9 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/239b0d0e4612fe342a27d32e8722aaf67fddc368"
     }
    ],
    "lieu_naissance": "Périgueux, Dordogne",
@@ -972,12 +1129,16 @@
    "prenoms": "Louis",
    "nom": "Picard",
    "naissance": "1838",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=louis"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
     }
    ],
    "lieu_naissance": "Padern, Aude"
@@ -987,12 +1148,16 @@
    "prenoms": "Jeanne",
    "nom": "Echenne",
    "naissance": "1841",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Jean Philippe Astruc (Geneanet)",
      "url": "https://gw.geneanet.org/jphi111?lang=fr&n=picard&p=joseph&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Recensement de Padern : Marcel Picard chez ses grands-parents, page 5 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
     }
    ]
   },
@@ -1049,12 +1214,16 @@
    "nom": "Gréau",
    "naissance": "1811",
    "deces": "1894",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Catherine Méric de Bellefon-Henry (Geneanet)",
      "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=romain+jules&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Recensement de Saint-Savin : Pierre Rallion et sa mère, page 2 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/481c79aa6f97b99b5b3307eaaf9e362c5e8934f4"
     }
    ]
   },
@@ -6409,8 +6578,13 @@
     {
      "nom": "Naissance de Jean Rullier, Chamouillac, Cote 2 E 85/3, vue 127",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
     }
-   ]
+   ],
+   "mariage": "25 octobre 1842 à Chartuzac"
   },
   {
    "sosa": 79,
@@ -6418,9 +6592,9 @@
    "bref": "",
    "prenoms": "Jeanne Eugénie",
    "nom": "Mainguenaud",
-   "naissance": "vers 1822",
-   "metier": "Marchande épicière",
-   "note": "Les actes écrivent aussi Mainguenau. Elle a 24 ans en 1846 et 45 ans en 1867.",
+   "naissance": "31 décembre 1821",
+   "metier": "Domestique, puis marchande épicière",
+   "note": "Son acte de naissance ne la nomme que Jeanne. Les actes écrivent aussi Mainguenau.",
    "sources": [
     {
      "nom": "Naissance de Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/7*, vue 23, acte 5",
@@ -6437,8 +6611,19 @@
     {
      "nom": "Décès de Jean Rullier, époux Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 86, acte 3",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+    },
+    {
+     "nom": "Naissance de Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/4*, vue 35",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028122"
     }
-   ]
+   ],
+   "mariage": "25 octobre 1842 à Chartuzac",
+   "lieu_naissance": "Chartuzac, Charente-Maritime",
+   "fratrie": "Marie (vers 1810-1888), Barnabé (vers 1811), boucher"
   },
   {
    "sosa": 156,
@@ -6446,8 +6631,8 @@
    "bref": "",
    "prenoms": "Jean",
    "nom": "Rullier",
-   "deces": "avant 1864",
-   "metier": "Cultivateur",
+   "deces": "20 janvier 1824",
+   "metier": "Propriétaire, cultivateur",
    "sources": [
     {
      "nom": "Décès de Jean Rullier, époux Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 86, acte 3",
@@ -6456,8 +6641,24 @@
     {
      "nom": "Naissance de Jean Rullier, Chamouillac, Cote 2 E 85/3, vue 127",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+    },
+    {
+     "nom": "Décès de Jean Rullier, époux Héraud, Chamouillac, Cote 2 E 85/5*, vue 92",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
     }
-   ]
+   ],
+   "naissance": "29 décembre 1783",
+   "lieu_naissance": "Chamouillac, Charente-Maritime",
+   "lieu_deces": "Chamouillac, Charente-Maritime",
+   "mariage": "30 avril 1805 à Courpignac"
   },
   {
    "sosa": 157,
@@ -6473,8 +6674,25 @@
     {
      "nom": "Naissance de Jean Rullier, Chamouillac, Cote 2 E 85/3, vue 127",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039608"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+    },
+    {
+     "nom": "Décès de Jean Rullier, époux Héraud, Chamouillac, Cote 2 E 85/5*, vue 92",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
     }
-   ]
+   ],
+   "naissance": "vers 1785",
+   "lieu_naissance": "Courpignac, Charente-Maritime",
+   "deces": "après 1842",
+   "mariage": "30 avril 1805 à Courpignac",
+   "metier": "Cultivatrice"
   },
   {
    "sosa": 72,
@@ -6531,14 +6749,159 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
     }
    ]
+  },
+  {
+   "sosa": 26,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Henri",
+   "nom": "Maymil",
+   "naissance": "1868",
+   "lieu_naissance": "Villelongue, Pyrénées-Orientales",
+   "metier": "Charretier",
+   "note": "Le recensement de Perpignan de 1906 le dit chef de famille et père de Gabrielle, née à Perpignan en 1902. La transcription écrit son lieu de naissance « Vellelongue ».",
+   "sources": [
+    {
+     "nom": "Recensement de Perpignan : la famille Maymil, page 431, ligne 8 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/ce419bd8250034090e73af51fce94ed5c93e45da"
+    }
+   ]
+  },
+  {
+   "sosa": 27,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Joséphine",
+   "nom": "Forra",
+   "naissance": "1868",
+   "lieu_naissance": "Corneilla-la-Rivière, Pyrénées-Orientales",
+   "note": "Le recensement de Perpignan de 1906 la dit épouse d'Henri Maymil. Son nom et son lieu de naissance viennent d'une transcription automatique, qui écrit « Forra » et « Corneilles sarnière » : ils restent à vérifier.",
+   "sources": [
+    {
+     "nom": "Recensement de Perpignan : la famille Maymil, page 431, ligne 8 (transcription automatique)",
+     "url": "https://francearchives.gouv.fr/fr/basedenoms/ce419bd8250034090e73af51fce94ed5c93e45da"
+    }
+   ]
+  },
+  {
+   "sosa": 158,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Mainguenaud",
+   "naissance": "vers 1781",
+   "lieu_naissance": "Rouffignac, Charente-Maritime",
+   "deces": "16 août 1831",
+   "lieu_deces": "Chartuzac, Charente-Maritime",
+   "metier": "Boucher, puis cultivateur",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+    },
+    {
+     "nom": "Naissance de Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/4*, vue 35",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028122"
+    },
+    {
+     "nom": "Décès de Jean Mainguenaud, Chartuzac, Cote 2 E 97/5*, vue 94",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028123"
+    }
+   ]
+  },
+  {
+   "sosa": 159,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne",
+   "nom": "Pérotteau",
+   "naissance": "vers 1780",
+   "deces": "après 1842",
+   "metier": "Cultivatrice",
+   "note": "Elle a 62 ans et vit à Chartuzac au mariage de sa fille, en octobre 1842. La Jeanne Pérotteau morte à Chartuzac en janvier 1850 est une autre personne, célibataire de 42 ans.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+    },
+    {
+     "nom": "Naissance de Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/4*, vue 35",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028122"
+    },
+    {
+     "nom": "Décès de Jean Mainguenaud, Chartuzac, Cote 2 E 97/5*, vue 94",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028123"
+    }
+   ]
+  },
+  {
+   "sosa": 312,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Rullier",
+   "deces": "avant 1805",
+   "sources": [
+    {
+     "nom": "Décès de Jean Rullier, époux Héraud, Chamouillac, Cote 2 E 85/5*, vue 92",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    }
+   ]
+  },
+  {
+   "sosa": 313,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Catherine",
+   "nom": "Cayé",
+   "deces": "avant 1805",
+   "note": "L'acte de mariage de son fils écrit Cayer.",
+   "sources": [
+    {
+     "nom": "Décès de Jean Rullier, époux Héraud, Chamouillac, Cote 2 E 85/5*, vue 92",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    }
+   ]
+  },
+  {
+   "sosa": 314,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Héraud",
+   "deces": "avant 1805",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    }
+   ]
+  },
+  {
+   "sosa": 315,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Martinière",
+   "deces": "après 1805",
+   "note": "Elle vit à Courpignac et consent au mariage de sa fille en 1805.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    }
+   ]
   }
  ],
  "pistes": [
-  {
-   "sosa": 8,
-   "titre": "Les parents de Paul Rallion",
-   "texte": "Jean Albert Henri Rallion et Gabrielle Dubet sont ses parents probables. Ils se marient à Montendre le 1er juin 1921, il y est négociant en 1922, et Paul y naît en 1924. Aucun acte lu ne le dit encore. L'acte de naissance de Paul, à Montendre le 25 août 1924, trancherait : les registres en ligne s'arrêtent en 1922, il faut le demander à la mairie. Toute la branche des Rallion en dépend."
-  },
   {
    "sosa": 4,
    "titre": "Le dossier de résistance de Paul Rallion",
@@ -6547,17 +6910,17 @@
   {
    "sosa": 13,
    "titre": "Les parents de Gabrielle Maymil",
-   "texte": "La seule Gabrielle Maymil du fichier de l'INSEE naît à Perpignan le 3 novembre 1902. Son acte de naissance nommerait ses parents et, en marge, peut-être son mariage avec François Sadi Pla."
+   "texte": "Le recensement de Perpignan de 1906 lui donne pour parents Henri Maymil et Joséphine Forra. Son acte de naissance, à Perpignan le 3 novembre 1902, donnerait l'orthographe exacte de leurs noms."
   },
   {
    "sosa": 14,
    "titre": "Marcel Jean Picard et ses parents",
-   "texte": "Un arbre donne à Marcel Picard, né à Padern en 1894, Joseph Picard et Amélie Albanie Bertrand pour parents. Il reste à lire son acte de naissance et son mariage avec Antoinette Bertrand."
+   "texte": "Le recensement de Padern de 1906 le montre avec Joseph Picard et Marie Bertrand. Un arbre nomme sa mère Amélie Albanie Bertrand. Il reste à lire son acte de naissance et son mariage avec Antoinette Bertrand."
   },
   {
    "sosa": 15,
    "titre": "Les parents d'Antoinette Bertrand",
-   "texte": "Ils ne sont pas connus. Elle naîtrait à Padern le 8 août 1900. Les Bertrand sont nombreux au village : l'INSEE en compte une vingtaine nés entre 1892 et 1946."
+   "texte": "Ils ne sont pas connus. En 1906 et 1911, elle vit à Padern chez ses grands-parents, Antoine et Joséphine Bertrand. Son acte de naissance, le 8 août 1900, nommerait ses parents."
   },
   {
    "sosa": 11,
@@ -6575,11 +6938,6 @@
    "texte": "Un arbre fait remonter les de Sèze jusqu'à un homme né en 1450, avec trop peu de générations. L'arbre s'arrête ici à Bernard de Sèze, et rien de cette branche n'est vérifié."
   },
   {
-   "sosa": 79,
-   "titre": "Le mariage de Jean Rullier et Jeanne Eugénie Mainguenaud",
-   "texte": "Ils se marient avant 1846, mais pas à Chamouillac : les tables de 1833 à 1852 ne le donnent pas. L'acte nommerait les parents de Jeanne Eugénie. Il reste à chercher dans les communes voisines."
-  },
-  {
    "sosa": 36,
    "titre": "Les Dubet de Dordogne",
    "texte": "Pierre Dubet est né vers 1822 à Antonne, près de Périgueux, et Anne Loubet à Périgueux le 30 juillet 1830. Ces deux naissances et leur mariage sont à lire aux archives de la Dordogne, qui demandent d'accepter une licence."
@@ -6588,6 +6946,11 @@
    "sosa": 8,
    "titre": "La guerre des quatre arrière-grands-pères",
    "texte": "Les fiches militaires de Jean Rallion, Lucien Panier, François Sadi Pla et Marcel Picard existent et sont numérisées. Leurs cotes sont dans les sources de chacun. Elles donneraient leur taille, leurs régiments, leurs blessures et leurs adresses."
+  },
+  {
+   "sosa": 16,
+   "titre": "La mort de Romain Jules Rallion",
+   "texte": "Les arbres le disent mort au printemps 1925, mais le recensement de Montendre le compte encore en 1926. Les registres en ligne s'arrêtent en 1922."
   }
  ],
  "parcours": [],
@@ -6687,6 +7050,22 @@
   "Mirambeau": [
    45.3645,
    -0.5715
+  ],
+  "Chartuzac": [
+   45.3374,
+   -0.4154
+  ],
+  "Courpignac": [
+   45.3157,
+   -0.4985
+  ],
+  "Rouffignac": [
+   45.3373,
+   -0.4523
+  ],
+  "Corneilla-la-Rivière": [
+   42.7098,
+   2.7247
   ]
  },
  "actes": [
@@ -6822,6 +7201,132 @@
    "commune": "Montendre",
    "dit": "Elle est morte le 19 avril 1918 à deux heures du soir, chez son fils Hippolyte Dubet, à Montendre. Elle était née à Périgueux le 30 juillet 1830, fille de François Loubet et de Jeanne Dumoulin, tous deux décédés, et veuve de Pierre Dubet. Hippolyte, 56 ans, entrepreneur de travaux publics, déclare le décès. Il signe aussi l'acte comme conseiller municipal délégué à l'état civil. Cote 2 E 251/17, vue 57.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+  },
+  {
+   "date": "1926",
+   "titre": "Recensement de Montendre : trois générations avenue de la République",
+   "commune": "Montendre",
+   "dit": "Dans la maison 239 vivent Henri Rallion, né en 1889 à La Tour-Blanche, chef de ménage, industriel, sa femme Marguerite, née en 1894 à Montendre, et leurs enfants, dont Paul, né en 1924 à Montendre. Dans la même maison vivent la veuve d'Hippolyte Dubet, née en 1868 à Salignac, et sa fille Madeleine, née en 1901. Dans la maison d'à côté vivent Jules Rallion, né en 1858 à Laruscade, employé, et sa femme Jeanne, née en 1868 à Bordeaux. Image lue. Cote 8 M 2 210, image 16.",
+   "lien": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+  },
+  {
+   "date": "1926",
+   "titre": "Recensement de Paris : Lucien, Gabrielle et Odette Panier",
+   "commune": "Paris",
+   "dit": "Au 3, quai de l'Horloge, le recensement donne Lucien Panier, né en 1893 dans les Deux-Sèvres, chef de ménage, employé au ministère de la Justice, son épouse Gabrielle, née en 1897, et leur fille Odette. Les lignes de Gabrielle et d'Odette sont barrées, avec la mention « abs. » (absentes). Image lue. Cote D2M8 220, image 31.",
+   "lien": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668"
+  },
+  {
+   "date": "1926",
+   "titre": "Recensement de Duilhac : trois générations de Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Cinq lignes se suivent : Claude Pla, né en 1853, Rose, son épouse, née en 1864, Paulin Pla, cultivateur, né en 1895, Gabrielle, son épouse, née en 1902 à Perpignan, et leur fils Paul, né en 1924. Page 4, lignes 15 à 19. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/3d828501f620cbc84c7e8203a2b17fb74a7b4d1a"
+  },
+  {
+   "date": "1926",
+   "titre": "Recensement de Padern : le foyer d'Estelle Picard",
+   "commune": "Padern",
+   "dit": "Marcel Picard, né en 1894 à Padern, cultivateur, vit avec son épouse Antoinette, née en 1900 à Padern, et leurs enfants, dont une fille née en 1925. La transcription écrit son prénom « Iselle ». Page 2, lignes 19 à 23. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/348519c21f67e63d2d066116d3c88b1ecc1ea55f"
+  },
+  {
+   "date": "1906",
+   "titre": "Recensement de Perpignan : la famille Maymil",
+   "commune": "Perpignan",
+   "dit": "Henri Maymil, charretier, né en 1868, vit avec son épouse Joséphine Forra, née en 1868, et quatre filles. L'une est Gabrielle, née à Perpignan en 1902. Page 431, ligne 8. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/ce419bd8250034090e73af51fce94ed5c93e45da"
+  },
+  {
+   "date": "1906",
+   "titre": "Recensement de Padern : Marcel Picard chez ses grands-parents",
+   "commune": "Padern",
+   "dit": "Le chef de ménage est Louis Picard. Vivent avec lui sa femme Jeanne, son fils Joseph, né en 1868, cultivateur, sa belle-fille Marie Bertrand et trois petits-enfants : Marcel, Étienne et Jeanne. Page 5. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/2bd85e36487c9ec6392c28262eaa844d44d2566c"
+  },
+  {
+   "date": "1906",
+   "titre": "Recensement de La Grimaudière : Gabrielle Guillot et ses parents",
+   "commune": "La Grimaudière",
+   "dit": "Gabrielle Guillot, née en 1896 à La Grimaudière, vit avec Ferdinand Guillot, chef de ménage et son père, et Marie Gilbert, femme de Ferdinand. Cote 8 M 3/126/15, page 6. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
+  },
+  {
+   "date": "1901",
+   "titre": "Recensement de Marnes : Lucien Panier et ses parents",
+   "commune": "Marnes",
+   "dit": "Lucien Panier, sept ans, vit avec Gustave Panier, chef de ménage et son père, Léonie Moulin, femme de Gustave, et son frère Alix. Page 10. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/e48f42ce57f3affbf3316bebae9b8e487259877e"
+  },
+  {
+   "date": "1891",
+   "titre": "Recensement de Saint-Savin : la maison de Jules Rallion",
+   "commune": "Saint-Savin",
+   "dit": "Jules Rallion, 32 ans, négociant, vit avec sa femme Jeanne Marie Marcon, leur fils Henri Jean et leur fille Jeanne Charlotte. Vivent aussi chez lui sa belle-mère, la veuve Marcon, un cousin, Raoul Jacques Marcon, et deux domestiques. Page 16. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
+  },
+  {
+   "date": "1891",
+   "titre": "Recensement de Saint-Savin : Pierre Rallion et sa mère",
+   "commune": "Saint-Savin",
+   "dit": "Pierre Rallion, 60 ans, sans profession, vit avec sa femme Marie Hervé, son fils Romain et sa mère Françoise Gréau. Page 2. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/481c79aa6f97b99b5b3307eaaf9e362c5e8934f4"
+  },
+  {
+   "date": "1891",
+   "titre": "Recensement de Mirambeau : Hippolyte Dubet, sa mère et ses sœurs",
+   "commune": "Mirambeau",
+   "dit": "Hippolyte Dubet, 29 ans, cimentier, est chef de ménage. Vivent avec lui sa mère, Anne Loubet, et ses sœurs Marguerite, 28 ans, tailleuse, et Marie, 23 ans. Cote 8 M 2/54, page 9. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
+   "lien": "https://francearchives.gouv.fr/fr/basedenoms/239b0d0e4612fe342a27d32e8722aaf67fddc368"
+  },
+  {
+   "date": "11 octobre 1918",
+   "titre": "Fiche « Mort pour la France » de Léopold Pla",
+   "commune": "Haringhe (Belgique)",
+   "dit": "Léopold Jean Germain Pla, soldat au 167e régiment d'infanterie, classe 1908, meurt le 11 octobre 1918 à l'ambulance 242, à Haringhe, en Belgique, des suites de blessures de guerre. Le décès est transcrit à Duilhac le 20 décembre 1919.",
+   "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48f15f1"
+  },
+  {
+   "date": "29 août 1914",
+   "titre": "Fiche « Mort pour la France » d'Adolphe Pla",
+   "commune": "Gerbéviller",
+   "dit": "Jean Joseph Adolphe Pla, caporal au 142e régiment d'infanterie, classe 1911, est tué à l'ennemi le 29 août 1914, entre Dieuze et Gerbéviller. Un jugement rendu à Carcassonne le 10 mars 1920 le déclare mort. Il est transcrit à Duilhac le 17 mars 1920.",
+   "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48ccb86"
+  },
+  {
+   "date": "25 octobre 1842",
+   "titre": "Mariage de Jean Rullier et Jeanne Mainguenaud",
+   "commune": "Chartuzac",
+   "dit": "Jean, marchand, 30 ans, est né à Chamouillac le 11 octobre 1812. Son père Jean est mort, sa mère Jeanne Héraud, 56 ans, est présente. Jeanne, 20 ans, est née à Chartuzac le 31 décembre 1821 et vit à Soumeras comme domestique. Son père Jean Mainguenaud est mort, sa mère Jeanne Pérotteau, 62 ans, est présente. Son frère Barnabé, boucher de 31 ans, est témoin. La mariée signe. Cote 2 E 97/6*, vue 56, acte 2.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+  },
+  {
+   "date": "31 décembre 1821",
+   "titre": "Naissance de Jeanne Mainguenaud",
+   "commune": "Chartuzac",
+   "dit": "Elle est née le 31 décembre 1821 à Vignaud. Son père, Jean Mainguenaud, est boucher et a 40 ans. Sa mère est Jeanne Pérotteau. Le père signe. Cote 2 E 97/4*, vue 35.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028122"
+  },
+  {
+   "date": "16 août 1831",
+   "titre": "Décès de Jean Mainguenaud",
+   "commune": "Chartuzac",
+   "dit": "Il est mort le 16 août 1831 à Vignaud, à 50 ans. Il était cultivateur, né à Rouffignac et époux de Jeanne Pérotteau. Le décès est déclaré par son beau-frère François Pérotteau, 47 ans. Cote 2 E 97/5*, vue 94.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028123"
+  },
+  {
+   "date": "21 janvier 1824",
+   "titre": "Décès de Jean Rullier, époux Héraud",
+   "commune": "Chamouillac",
+   "dit": "Il est mort le 20 janvier 1824 à quatre heures du soir, « d'une mort subite », à 40 ans. Il était né à Chamouillac, époux de Jeanne Héraud, fils de Pierre Rullier et de Catherine Cayé, tous deux décédés. Son corps est examiné devant témoins et aucune blessure n'est trouvée. Cote 2 E 85/5*, vue 92.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070"
+  },
+  {
+   "date": "30 avril 1805",
+   "titre": "Mariage de Jean Rullier et Jeanne Héraud",
+   "commune": "Courpignac",
+   "dit": "Le 10 floréal an XIII, Jean Rullier, propriétaire, 21 ans, né à Chamouillac le 29 décembre 1783, épouse Jeanne Héraud, 19 ans, née à Courpignac. Il est fils de Pierre Rullier et de Catherine Cayé, tous deux décédés. Elle est fille de Jean Héraud, décédé, et de Marguerite Martinière, présente. Aucun des deux ne sait signer. Cote 2 E 138/2, vue 205.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
   }
  ],
  "faits": [
@@ -6835,8 +7340,8 @@
     },
     {
      "sosa": 4,
-     "titre": "Jules et Hippolyte, sans doute les prénoms des grands-pères",
-     "texte": "Paul Jules Hippolyte porterait le prénom de Romain Jules Rallion et celui d'Hippolyte Dubet. C'est l'un des indices qui désignent ses parents."
+     "titre": "Jules et Hippolyte, les prénoms des grands-pères",
+     "texte": "Paul Jules Hippolyte porte le prénom de Romain Jules Rallion et celui d'Hippolyte Dubet."
     },
     {
      "sosa": 32,
@@ -6892,6 +7397,41 @@
      "sosa": 8,
      "titre": "Jean Rallion est de la classe 1909",
      "texte": "Né à La Tour-Blanche, il est recensé à Libourne, en Gironde. Son registre matricule porte la cote 1 R 1425, n° 964 (Grand Mémorial). La fiche, qui dirait sa guerre, n'a pas encore été lue."
+    },
+    {
+     "sosa": 4,
+     "titre": "Trois générations côte à côte",
+     "texte": "En 1926, à Montendre, Paul a deux ans. Il vit avenue de la République avec ses parents. Sa grand-mère Dubet habite la même maison, ses grands-parents Rallion la maison d'à côté (recensement, cote 8 M 2 210, image 16)."
+    },
+    {
+     "sosa": 9,
+     "titre": "Cinq filles en huit ans",
+     "texte": "Hippolyte Dubet et Marie Alice Rullier ont cinq filles à Montendre entre septembre 1893 et décembre 1901. Gabrielle est la deuxième (tables de Montendre, cote 2 E 251/13, vue 3)."
+    },
+    {
+     "sosa": 18,
+     "titre": "Cimentier comme son père",
+     "texte": "En 1891, Hippolyte Dubet a 29 ans et il est cimentier à Mirambeau, comme l'était son père. Il fait vivre sous son toit sa mère et ses deux sœurs (recensement, cote 8 M 2/54, transcription automatique)."
+    },
+    {
+     "sosa": 16,
+     "titre": "Négociant à Saint-Savin, avec deux domestiques",
+     "texte": "En 1891, Jules Rallion est négociant à Saint-Savin, en Gironde. Il loge sa femme, ses deux enfants, sa belle-mère, un cousin et deux domestiques. En 1901, il se dit propriétaire et sa mère vit chez lui (recensements, transcription automatique)."
+    },
+    {
+     "sosa": 79,
+     "titre": "Domestique à vingt ans, épicière à vingt-quatre",
+     "texte": "À son mariage, en 1842, Jeanne Mainguenaud est domestique à Soumeras. Son père, boucher, est mort quand elle avait neuf ans. En 1846, elle tient une épicerie à Chamouillac avec son mari."
+    },
+    {
+     "sosa": 156,
+     "titre": "Une mort subite, un corps examiné",
+     "texte": "Jean Rullier meurt à 40 ans, le 20 janvier 1824, à Chamouillac. L'acte parle d'une mort subite. Son corps est examiné devant témoins, et aucune blessure n'est trouvée. Son fils Jean, l'ancêtre de Paulo, a onze ans."
+    },
+    {
+     "sosa": 157,
+     "titre": "Deux sœurs épousent deux Rullier le même jour",
+     "texte": "Le 30 avril 1805, à Courpignac, Jeanne Héraud épouse Jean Rullier et sa sœur Marie épouse Pierre Rullier. Les deux hommes viennent de Chamouillac et n'ont pas les mêmes parents (cote 2 E 138/2, vue 205)."
     }
    ]
   },
@@ -6912,17 +7452,17 @@
      "sosa": 10,
      "titre": "Lucien Panier est de la classe 1913",
      "texte": "Il a vingt et un ans en août 1914. Il est recensé à Niort et habite Marnes (Grand Mémorial). Sa fiche n'a pas encore été lue."
+    },
+    {
+     "sosa": 5,
+     "titre": "Une adresse au palais de justice de Paris",
+     "texte": "En 1926, la famille est inscrite au 3, quai de l'Horloge, le quai du palais de justice et de la Conciergerie. Lucien est employé au ministère de la Justice, ce qui va avec le métier de gardien de prison donné par un arbre. Gabrielle et Odette sont notées absentes (cote D2M8 220, image 31)."
     }
    ]
   },
   {
    "section": "Les Pla de Duilhac",
    "faits": [
-    {
-     "sosa": 12,
-     "titre": "Deux frères morts à la guerre",
-     "texte": "François Sadi Pla perd deux frères. Adolphe, né le 21 décembre 1891, meurt à Gerbéviller le 29 août 1914, à vingt-deux ans. Léopold, cultivateur, né le 12 janvier 1888, meurt à Haringhe, en Belgique, le 11 octobre 1918, un mois avant l'armistice. La base des Morts pour la France donne ces dates et ces lieux (Grand Mémorial). Un arbre ajoute les régiments : le 142e d'infanterie pour Adolphe, le 167e pour Léopold (arbre de pinkie11)."
-    },
     {
      "sosa": 6,
      "titre": "Paul Pla naît et meurt dans le même village",
@@ -6932,6 +7472,26 @@
      "sosa": 12,
      "titre": "Conducteur d'automobile en 1915",
      "texte": "François Sadi Pla est de la classe 1915. Son registre matricule le dit conducteur d'automobile à Duilhac et sachant lire (Grand Mémorial, cote RW638, n° 789)."
+    },
+    {
+     "sosa": 12,
+     "titre": "Son frère Adolphe, tué en août 1914",
+     "texte": "Adolphe Pla, né le 21 décembre 1891, est caporal au 142e régiment d'infanterie. Il est tué à l'ennemi le 29 août 1914, entre Dieuze et Gerbéviller, à vingt-deux ans. Sa mort n'est reconnue par un jugement qu'en 1920 (fiche Mort pour la France, lien dans les Actes)."
+    },
+    {
+     "sosa": 12,
+     "titre": "Son frère Léopold, mort un mois avant l'armistice",
+     "texte": "Léopold Pla, né le 12 janvier 1888, est soldat au 167e régiment d'infanterie. Il meurt de ses blessures le 11 octobre 1918 à l'ambulance 242, à Haringhe, en Belgique (fiche Mort pour la France, lien dans les Actes)."
+    },
+    {
+     "sosa": 6,
+     "titre": "Trois générations de Pla en 1926",
+     "texte": "Paul a deux ans. Au recensement de Duilhac, il suit sur la liste ses grands-parents Claude et Rose et ses parents Paulin et Gabrielle (transcription automatique)."
+    },
+    {
+     "sosa": 13,
+     "titre": "Une fille de charretier de Perpignan",
+     "texte": "En 1906, Gabrielle Maymil a quatre ans. Son père Henri est charretier à Perpignan. Il a quatre filles à la maison (recensement, transcription automatique)."
     }
    ]
   },
@@ -6946,7 +7506,12 @@
     {
      "sosa": 14,
      "titre": "Cultivateurs à Padern, de père en fils",
-     "texte": "Joseph Picard, né en 1868, sait lire et écrire. Marcel Jean, né en 1894, sait lire. Leurs registres matricules, classes 1888 et 1914, les disent tous deux cultivateurs à Padern (Grand Mémorial, cotes RW366_1 et RW629). C'est un arbre qui les dit père et fils."
+     "texte": "Joseph Picard, né en 1868, sait lire et écrire. Marcel Jean, né en 1894, sait lire. Leurs registres matricules, classes 1888 et 1914, les disent tous deux cultivateurs à Padern (Grand Mémorial, cotes RW366_1 et RW629). Le recensement de 1906 confirme qu'ils sont père et fils."
+    },
+    {
+     "sosa": 14,
+     "titre": "Trois générations sous un toit",
+     "texte": "En 1906, à Padern, Marcel Picard vit chez son grand-père Louis, avec ses parents, son frère et sa sœur (recensement, transcription automatique)."
     }
    ]
   }
