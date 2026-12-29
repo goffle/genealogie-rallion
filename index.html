@@ -400,6 +400,8 @@ function numeroter(n) {
   document.querySelector('[data-tourne="-1"]').disabled = n === 0;
   document.querySelector('[data-tourne="1"]').disabled = n === pages.length - 1;
   for (const b of $("chapitres").children) b.setAttribute("aria-pressed", b.textContent === pages[n].chapitre);
+  const onglet = $("chapitres").querySelector('[aria-pressed="true"]');
+  $("chapitres").scrollTo({ left: onglet.offsetLeft - $("chapitres").offsetLeft - 16 });
 }
 function tourner(n, behavior = "smooth") {
   if (!pages[n]) return;

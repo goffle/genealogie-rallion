@@ -1,0 +1,588 @@
+[
+ {
+  "chapitre": "Début",
+  "date": "1633 – 2025",
+  "titre": "La famille de Paul-Henri, de 1633 à aujourd'hui",
+  "texte": [
+   "Des huissiers et des cimentiers entre Bordeaux et Royan. Des meuniers et des charrons dans le Poitou. Des cultivateurs au pied de Peyrepertuse, des maréchaux-ferrants à Padern.",
+   "Paul Rallion, Odette Panier, Paul Pla et Estelle Picard naissent en quinze mois, entre avril 1924 et juillet 1925. Ce sont les grands-parents de Paul-Henri."
+  ],
+  "personnes": [
+   {
+    "sosa": 1,
+    "nom": "Paul-Henri Rallion"
+   }
+  ],
+  "image": "recit/peyrepertuse.jpg",
+  "legende": "Le château de Peyrepertuse, au-dessus de Duilhac",
+  "credit": "Rémi Guillot, CC BY-SA 4.0, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Chateau_de_Peyrepertuse_avion.jpg"
+ },
+ {
+  "chapitre": "Les Rallion et les Dubet",
+  "date": "Vers 1633 – 1708",
+  "titre": "Un tailleur d'habits à Coutras",
+  "texte": [
+   "Hélie Rallion naît à Porchères vers 1633. Il est tailleur d'habits et meurt à Coutras en 1708.",
+   "C'est l'un des plus anciens Rallion connus. Son fils Pierre porte un surnom : La Chicane."
+  ],
+  "prudence": "Vient de l'arbre d'un amateur. Les actes n'ont pas encore été vérifiés.",
+  "personnes": [
+   {
+    "sosa": 4096,
+    "nom": "Hélie Rallion"
+   },
+   {
+    "sosa": 2048,
+    "nom": "Pierre Rallion"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Un tailleur d'habits à Coutras",
+    "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=helie"
+   }
+  ],
+  "image": "recit/tailleur.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Rallion et les Dubet",
+  "date": "1770 – 1867",
+  "titre": "Huissiers de père en fils",
+  "texte": [
+   "Jean Rallion vend du drap, puis devient huissier royal. Son fils Joseph l'est aussi, à Guîtres.",
+   "Son petit-fils Oscar est huissier à Saint-Savin en 1858. Puis il change de métier et entre dans la police."
+  ],
+  "prudence": "Le lien entre ces trois générations vient surtout de l'arbre d'un amateur.",
+  "personnes": [
+   {
+    "sosa": 128,
+    "nom": "Jean Rallion"
+   },
+   {
+    "sosa": 64,
+    "nom": "Joseph Rallion"
+   },
+   {
+    "sosa": 32,
+    "nom": "Oscar Rallion"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Huissiers de père en fils",
+    "url": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=jean"
+   },
+   {
+    "nom": "Joseph Rallion dans les annuaires de la Gironde",
+    "url": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1840/v0062"
+   }
+  ],
+  "image": "recit/huissier.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Rallion et les Dubet",
+  "date": "1875 – 1876",
+  "titre": "« Je balayerais tous les employés de la mairie »",
+  "texte": [
+   "Après des élections, à minuit, sur le quai de La Ciotat, le commissaire Rallion dit : « Si j'étais maire, je balayerais tous les employés de la mairie. »",
+   "Il passe au tribunal en 1875. Il est acquitté, mais blâmé.",
+   "Un an plus tard, il enquête sur un jeune homme trouvé mort dans un train. Puis on l'envoie à Aubenas."
+  ],
+  "prudence": "Le journal ne donne pas son prénom. C'est très probablement Oscar.",
+  "personnes": [
+   {
+    "sosa": 32,
+    "nom": "Oscar Rallion"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le commissaire Rallion devant le tribunal",
+    "url": "https://www.retronews.fr/journal/lavenir-republicain-troyes/11-mai-1875/3/84586bb8-b270-40ea-8b2c-6aed9f769693"
+   },
+   {
+    "nom": "Un drame en wagon entre Cassis et La Ciotat",
+    "url": "https://www.retronews.fr/journal/le-petit-marseillais/23-juillet-1876/2/31f347c4-0d82-49e5-b59c-b968cf3d5121"
+   },
+   {
+    "nom": "Rallion quitte La Ciotat",
+    "url": "https://www.retronews.fr/journal/le-petit-marseillais/01-aout-1876/2/96a2f90a-fc72-42d9-852b-0cb31004e795"
+   }
+  ],
+  "image": "recit/ciotat.jpg",
+  "legende": "Le port de La Ciotat, vu plus tard, au XXe siècle",
+  "credit": "auteur inconnu, carte postale, domaine public, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:La_Ciotat.Panorama_du_port.jpg"
+ },
+ {
+  "chapitre": "Les Rallion et les Dubet",
+  "date": "1891 – 1910",
+  "titre": "Deux villas perdues à Pontaillac",
+  "texte": [
+   "Jules, le fils d'Oscar, est négociant à Saint-Savin. En 1891, il loge sa famille, sa belle-mère, un cousin et deux domestiques.",
+   "Il a deux villas près de Royan, Marguarita et Mathilda. En 1910, le tribunal de Marennes les saisit et les vend."
+  ],
+  "personnes": [
+   {
+    "sosa": 16,
+    "nom": "Jules Rallion"
+   },
+   {
+    "sosa": 17,
+    "nom": "Jeanne Marcon"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Négociant à Saint-Savin, avec deux domestiques",
+    "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
+   },
+   {
+    "nom": "Deux villas vendues aux enchères à Pontaillac",
+    "url": "https://www.retronews.fr/journal/le-conservateur/24-juillet-1910/3/207fdfbd-a026-4d09-9cdb-ed64b271941d"
+   },
+   {
+    "nom": "La villa Marguarita remise en vente",
+    "url": "https://www.retronews.fr/journal/le-conservateur/13-novembre-1910/3/b76a021d-b50a-44ec-9520-65005ea78e41"
+   }
+  ],
+  "image": "recit/pontaillac.jpg",
+  "legende": "Pontaillac et la station du tramway de Royan, en 1892",
+  "credit": "photographe inconnu, 1892, domaine public, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_Cordonair,_Station_du_Tram,_Pontaillac_-_La_Falaise_-_A_Mallet_locomotive_supplied_by_Tubize-Decauville_to_the_Tramway_of_Royan,_1892.jpg"
+ },
+ {
+  "chapitre": "Les Rallion et les Dubet",
+  "date": "1896 – 1910",
+  "titre": "L'homme des cuves en ciment",
+  "texte": [
+   "À Montendre, Hippolyte Dubet est cimentier. En juillet 1896, à Saintes, il parle devant environ 300 personnes, à la réunion des viticulteurs.",
+   "Il défend les cuves à vin en ciment : « économie, propreté et solidité plus grandes » qu'avec le bois.",
+   "En 1910, il reçoit le Mérite agricole pour ces cuves."
+  ],
+  "personnes": [
+   {
+    "sosa": 18,
+    "nom": "Hippolyte Dubet"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Dubet défend les cuves en ciment",
+    "url": "https://www.retronews.fr/journal/lindependant-de-la-charente-inferieure/05-septembre-1896/2/6509f87c-dc83-47e5-92b5-ea9a99976275"
+   },
+   {
+    "nom": "Dubet distingué pour ses cuves en ciment",
+    "url": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/23-janvier-1910/23/01a211be-be4b-743c-9f6a-fadac3f7cc07"
+   },
+   {
+    "nom": "Cimentier, patron, entrepreneur",
+    "url": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140001304"
+   }
+  ],
+  "image": "recit/cuves.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Rallion et les Dubet",
+  "date": "1921 – 1926",
+  "titre": "Trois générations, avenue de la République",
+  "texte": [
+   "Jean Rallion épouse Gabrielle Dubet à Montendre le 1er juin 1921. Leur fils Paul naît le 25 août 1924.",
+   "En 1926, Paul a deux ans. Sa grand-mère Dubet vit dans la même maison, ses grands-parents Rallion dans celle d'à côté."
+  ],
+  "personnes": [
+   {
+    "sosa": 8,
+    "nom": "Jean Rallion"
+   },
+   {
+    "sosa": 9,
+    "nom": "Gabrielle Dubet"
+   },
+   {
+    "sosa": 4,
+    "nom": "Paul Rallion"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Trois générations côte à côte",
+    "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+   }
+  ],
+  "image": "recit/montendre.jpg",
+  "legende": "Une rue de Montendre aujourd'hui",
+  "credit": "Yzergues, CC BY-SA 4.0, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Montendre_-_rue_du_Minage,_vue_vers_le_ch%C3%A2teau.jpg"
+ },
+ {
+  "chapitre": "Les Rallion et les Dubet",
+  "date": "1939 – 1944",
+  "titre": "Des timbres, puis la Résistance",
+  "texte": [
+   "En juillet 1939, Paul a 14 ans. Il passe une annonce dans le journal Bayard : il cherche des correspondants pour échanger des timbres.",
+   "Deux mois plus tard, c'est la guerre. À Vincennes, l'armée garde un dossier à son nom, parmi ceux des Forces françaises de l'intérieur.",
+   "Ce dossier n'a pas encore été lu."
+  ],
+  "personnes": [
+   {
+    "sosa": 4,
+    "nom": "Paul Rallion"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Paul Rallion cherche des correspondants",
+    "url": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be"
+   },
+   {
+    "nom": "Paul Rallion a un dossier de résistance",
+    "url": "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4275361"
+   }
+  ],
+  "image": "recit/timbres.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Panier et les Guillot",
+  "date": "1859 – 1901",
+  "titre": "De domestique à propriétaire",
+  "texte": [
+   "Gustave Panier a six ans quand son père meurt. À 17 ans, il est domestique à Marnes. En 1881, il est domestique chez un meunier.",
+   "En 1901, il cultive sa propre terre."
+  ],
+  "personnes": [
+   {
+    "sosa": 20,
+    "nom": "Gustave Panier"
+   },
+   {
+    "sosa": 40,
+    "nom": "Jean Panier"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Il laisse un fils de six ans",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+   },
+   {
+    "nom": "De domestique à propriétaire",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
+   }
+  ],
+  "image": "recit/grimaudiere.jpg",
+  "legende": "Un calvaire à La Grimaudière, le village des Guillot, près de Marnes",
+  "credit": "FredSeiller, CC0, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Calvaire_(La_Grimaudi%C3%A8re).jpg"
+ },
+ {
+  "chapitre": "Les Panier et les Guillot",
+  "date": "1864 – 1936",
+  "titre": "Les charrons et les cantonniers",
+  "texte": [
+   "À La Grimaudière, les Guillot fabriquent des roues et des charrettes. Ferdinand est charron à 22 ans. Il l'est encore à 72.",
+   "En 1894, il épouse Armance Gilbert. Autour d'elle, trois cantonniers : son père et deux oncles.",
+   "Les mariés signent l'acte. Leurs quatre parents ne savent pas signer."
+  ],
+  "personnes": [
+   {
+    "sosa": 22,
+    "nom": "Ferdinand Guillot"
+   },
+   {
+    "sosa": 23,
+    "nom": "Armance Gilbert"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Une famille de charrons",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+   },
+   {
+    "nom": "Le charron de La Grimaudière",
+    "url": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
+   },
+   {
+    "nom": "Trois cantonniers autour de la mariée",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+   },
+   {
+    "nom": "Les premiers à signer",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+   }
+  ],
+  "image": "recit/charron.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Panier et les Guillot",
+  "date": "1923 – 2025",
+  "titre": "Un mariage le 29 décembre",
+  "texte": [
+   "Lucien Panier et Gabrielle Guillot se marient à La Grimaudière le 29 décembre 1923. Leur fille Odette y naît le 1er septembre suivant.",
+   "En 1926, la famille est inscrite à Paris, au 3, quai de l'Horloge, contre la Conciergerie. Lucien travaille pour le ministère de la Justice.",
+   "Odette meurt le 2 septembre 2025, le lendemain de ses 101 ans."
+  ],
+  "personnes": [
+   {
+    "sosa": 10,
+    "nom": "Lucien Panier"
+   },
+   {
+    "sosa": 11,
+    "nom": "Gabrielle Guillot"
+   },
+   {
+    "sosa": 5,
+    "nom": "Odette Panier"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Mariés l'hiver, parents l'été suivant",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
+   },
+   {
+    "nom": "Une adresse au palais de justice de Paris",
+    "url": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668"
+   },
+   {
+    "nom": "Odette vit cent un ans",
+    "url": "https://deces.matchid.io/id/6CCwGzPpDWQB"
+   }
+  ],
+  "image": "recit/mariage.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Pla de Duilhac",
+  "date": "1830 – 1882",
+  "titre": "Mariés à cinq heures du matin",
+  "texte": [
+   "Claude Pla arrive de Cucugnan et épouse une fille de Duilhac en 1830. La famille y reste.",
+   "Son petit-fils, Claude lui aussi, épouse Rose Loumagne le 12 juin 1882, à cinq heures du matin.",
+   "Rose avait seize jours à la mort de sa mère, une ancienne bergère."
+  ],
+  "personnes": [
+   {
+    "sosa": 96,
+    "nom": "Claude Pla"
+   },
+   {
+    "sosa": 24,
+    "nom": "Claude Pla"
+   },
+   {
+    "sosa": 25,
+    "nom": "Rose Loumagne"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Un Pla venu de Cucugnan",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+   },
+   {
+    "nom": "Un mariage à cinq heures du matin",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+   },
+   {
+    "nom": "Orpheline à seize jours",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+   }
+  ],
+  "image": "recit/duilhac.jpg",
+  "legende": "Duilhac, vu depuis le château de Peyrepertuse",
+  "credit": "Lucas Destrem, CC BY-SA 4.0, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Duilhac-sous-Peyrepertuse,_depuis_Peyrepertuse.jpg"
+ },
+ {
+  "chapitre": "Les Pla de Duilhac",
+  "date": "1914 – 1918",
+  "titre": "Deux frères qui ne reviennent pas",
+  "texte": [
+   "Adolphe Pla, caporal, est tué le 29 août 1914. Il a 22 ans. Il faut attendre 1920 pour qu'un jugement reconnaisse sa mort.",
+   "Son frère Léopold meurt de ses blessures en Belgique, le 11 octobre 1918. L'armistice arrive un mois après.",
+   "Leur frère Paulin, l'arrière-grand-père de Paul-Henri, survit à la guerre."
+  ],
+  "personnes": [
+   {
+    "sosa": 12,
+    "nom": "Paulin Pla"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Son frère Adolphe, tué en août 1914",
+    "url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48ccb86"
+   },
+   {
+    "nom": "Son frère Léopold, mort un mois avant l'armistice",
+    "url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48f15f1"
+   }
+  ],
+  "image": "actes/mort-pour-la-france-adolphe-pla-1914.jpg",
+  "legende": "La fiche d'Adolphe Pla. Ministère des Armées, Mémoire des hommes.",
+  "document": true
+ },
+ {
+  "chapitre": "Les Pla de Duilhac",
+  "date": "1895 – 1930",
+  "titre": "L'autobus de Paulin",
+  "texte": [
+   "En 1895, Paulin Pla est la seule naissance de l'année à Duilhac. En 1915, il est conducteur d'automobile.",
+   "En 1930, il ouvre une ligne d'autobus : Rouffiac, Duilhac, Cucugnan, gare de Maury. 18,7 kilomètres, tous les jours de l'année, dans un Peugeot de 15 places."
+  ],
+  "personnes": [
+   {
+    "sosa": 12,
+    "nom": "Paulin Pla"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "La seule naissance de l'année",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710"
+   },
+   {
+    "nom": "Conducteur d'automobile en 1915",
+    "url": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Fran%C3%A7ois+Sadi&op=Rechercher"
+   },
+   {
+    "nom": "Paulin Pla ouvre une ligne d'autobus",
+    "url": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb"
+   }
+  ],
+  "image": "recit/autocar.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Picard de Padern",
+  "date": "1789 – 1798",
+  "titre": "Le maréchal-ferrant de Padern",
+  "texte": [
+   "Paul Picard ferre les bêtes à Padern dès 1789. En 1798, il est aussi l'agent de la commune : c'est à lui qu'on déclare les naissances.",
+   "Le 14 septembre 1798, il déclare celle de sa propre fille, Marguerite."
+  ],
+  "prudence": "Le maréchal-ferrant de 1789 et l'agent de 1798 sont très probablement le même homme.",
+  "personnes": [
+   {
+    "sosa": 224,
+    "nom": "Paul Picard"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Un maréchal-ferrant lié à Paziols",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+   },
+   {
+    "nom": "L'agent de Padern est bien son ancêtre",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+   }
+  ],
+  "image": "recit/forge.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Les Picard de Padern",
+  "date": "1859 – 1861",
+  "titre": "Deux garçons morts loin de Padern",
+  "texte": [
+   "Pierre Picard est soldat. Il meurt de la typhoïde à Paris, à l'hôpital du Val-de-Grâce, le 2 octobre 1859. Il a 23 ans.",
+   "Antoine Sisquet est matelot. Il meurt à Saïgon le 15 mai 1861, à 27 ans.",
+   "Les deux actes ont été recopiés à Padern."
+  ],
+  "personnes": [
+   {
+    "sosa": 112,
+    "nom": "Paul Picard"
+   },
+   {
+    "sosa": 234,
+    "nom": "Antoine Sisquet"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Un fils soldat, mort au Val-de-Grâce",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+   },
+   {
+    "nom": "Un fils matelot, mort à Saïgon",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+   }
+  ],
+  "image": "recit/padern.jpg",
+  "legende": "Les ruines du château de Padern",
+  "credit": "Liberliger, CC BY-SA 4.0, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Padern_chateau_09.jpg"
+ },
+ {
+  "chapitre": "Les Picard de Padern",
+  "date": "1900 – 1920",
+  "titre": "Stella et Antoinette",
+  "texte": [
+   "Antoinette naît à Padern le 8 août 1900. Six semaines plus tard, sa mère Stella vient la reconnaître à la mairie, et signe. Le père n'est pas nommé.",
+   "Stella meurt en 1903. Antoinette grandit chez ses grands-parents.",
+   "À 19 ans, il lui faut un jugement pour se marier. Elle épouse Marcel Picard le 1er janvier 1920. Ils sont cousins, deux fois."
+  ],
+  "personnes": [
+   {
+    "sosa": 31,
+    "nom": "Stella Bertrand"
+   },
+   {
+    "sosa": 15,
+    "nom": "Antoinette Bertrand"
+   },
+   {
+    "sosa": 14,
+    "nom": "Marcel Picard"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Stella reconnaît sa fille",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+   },
+   {
+    "nom": "Élevée par ses grands-parents",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/549019/546168:554012:559073:549019/1107/1710"
+   },
+   {
+    "nom": "Le tribunal autorise son mariage",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755911/504933:543383:543388:543389:755911/1107/1710"
+   },
+   {
+    "nom": "Marcel et Antoinette étaient cousins",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+   },
+   {
+    "nom": "Cousins une seconde fois",
+    "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+   }
+  ],
+  "image": "recit/berceau.jpg",
+  "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+ },
+ {
+  "chapitre": "Aujourd'hui",
+  "titre": "Ce qui est prouvé, ce qui ne l'est pas",
+  "texte": [
+   "L'arbre compte @total personnes. Pour @acte d'entre elles, un acte a été lu.",
+   "Pour @arbre autres, l'information vient d'arbres d'amateurs et reste à vérifier.",
+   "Il reste à lire le dossier de résistance de Paul, et à remonter les Rallion dans les registres de Gironde."
+  ],
+  "image": "recit/coutras.jpg",
+  "legende": "La Dronne à Coutras, où meurt Hélie Rallion",
+  "credit": "Père Igor, CC BY-SA 3.0, Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Dronne_Coutras.JPG"
+ }
+]

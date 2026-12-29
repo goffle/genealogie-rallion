@@ -3,7 +3,7 @@
  "personnes": [
   {
    "sosa": 1,
-   "prenoms": "Paulo",
+   "prenoms": "Paul-Henri",
    "nom": "Rallion",
    "preuve": "famille",
    "bref": "Point de départ de l'arbre",
@@ -14,7 +14,7 @@
    "prenoms": "Gilles",
    "nom": "Rallion",
    "preuve": "famille",
-   "bref": "Père de Paulo",
+   "bref": "Père de Paul-Henri",
    "sources": []
   },
   {
@@ -22,7 +22,7 @@
    "prenoms": "Claude",
    "nom": "Pla",
    "preuve": "famille",
-   "bref": "Mère de Paulo",
+   "bref": "Mère de Paul-Henri",
    "sources": []
   },
   {
@@ -5175,7 +5175,7 @@
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "metier": "Tisserand",
-   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paulo."
+   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paul-Henri."
   },
   {
    "sosa": 389,
@@ -5200,7 +5200,7 @@
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
-   "note": "Ce couple est deux fois ancêtre de Paulo."
+   "note": "Ce couple est deux fois ancêtre de Paul-Henri."
   },
   {
    "sosa": 390,
@@ -9702,7 +9702,7 @@
    "nom": "Sier",
    "deces": "après 1838",
    "metier": "Propriétaire",
-   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paulo. Son acte de baptême écrit son nom Séguier.",
+   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paul-Henri. Son acte de baptême écrit son nom Séguier.",
    "sources": [
     {
      "nom": "Mariage de Vincent Echenne et Jeanne Sier, Padern, Cote 100NUM/5E270/6, image 58, acte 5",
@@ -9732,7 +9732,7 @@
    "prenoms": "Catherine",
    "nom": "Grazielle",
    "deces": "après 1838",
-   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paulo. Son nom est aussi écrit Grazelles.",
+   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paul-Henri. Son nom est aussi écrit Grazelles.",
    "sources": [
     {
      "nom": "Mariage de Vincent Echenne et Jeanne Sier, Padern, Cote 100NUM/5E270/6, image 58, acte 5",
@@ -9764,7 +9764,7 @@
    "naissance": "10 novembre 1778",
    "deces": "après 1851",
    "metier": "Propriétaire cultivateur",
-   "note": "C'est le même couple que les parents d'Antoine Bertrand : deux frères sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents d'Antoine Bertrand : deux frères sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Noël Bertrand et Élisabeth Sisquet, Padern, Cote 100NUM/5E270/7, image 115 et 116, acte 1",
@@ -9805,7 +9805,7 @@
    "nom": "Bertrand",
    "deces": "27 novembre 1831",
    "lieu_deces": "Padern, Aude",
-   "note": "C'est le même couple que les parents d'Antoine Bertrand : deux frères sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents d'Antoine Bertrand : deux frères sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Noël Bertrand et Élisabeth Sisquet, Padern, Cote 100NUM/5E270/7, image 115 et 116, acte 1",
@@ -9951,7 +9951,7 @@
    "naissance": "10 novembre 1778",
    "deces": "après 1851",
    "metier": "Propriétaire cultivateur",
-   "note": "C'est le même couple que les parents de Noël Bertrand : deux frères sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de Noël Bertrand : deux frères sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Bertrand et Marguerite Sié, Padern, Cote 100NUM/5E270/6, image 120, acte 4",
@@ -9992,7 +9992,7 @@
    "nom": "Bertrand",
    "deces": "27 novembre 1831",
    "lieu_deces": "Padern, Aude",
-   "note": "C'est le même couple que les parents de Noël Bertrand : deux frères sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de Noël Bertrand : deux frères sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Bertrand et Marguerite Sié, Padern, Cote 100NUM/5E270/6, image 120, acte 4",
@@ -10021,7 +10021,7 @@
    "nom": "Sié",
    "deces": "après 1838",
    "metier": "Cultivateur",
-   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paulo. Son acte de baptême écrit son nom Séguier.",
+   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paul-Henri. Son acte de baptême écrit son nom Séguier.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Bertrand et Marguerite Sié, Padern, Cote 100NUM/5E270/6, image 120, acte 4",
@@ -10051,7 +10051,7 @@
    "prenoms": "Catherine",
    "nom": "Grazielle",
    "deces": "après 1838",
-   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paulo. Son nom est aussi écrit Grazelles.",
+   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paul-Henri. Son nom est aussi écrit Grazelles.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Bertrand et Marguerite Sié, Padern, Cote 100NUM/5E270/6, image 120, acte 4",
@@ -10425,7 +10425,7 @@
    "nom": "Sié",
    "deces": "après février 1793",
    "metier": "Brassier",
-   "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10473,7 +10473,7 @@
    "prenoms": "Marie Anne",
    "nom": "Bertrand",
    "deces": "après février 1793",
-   "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10522,7 +10522,7 @@
    "nom": "Sié",
    "deces": "après février 1793",
    "metier": "Brassier",
-   "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10570,7 +10570,7 @@
    "prenoms": "Marie Anne",
    "nom": "Bertrand",
    "deces": "après février 1793",
-   "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10619,7 +10619,7 @@
    "nom": "Grazelles",
    "metier": "Maréchal-ferrant",
    "deces": "entre juillet 1798 et février 1810",
-   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10655,7 +10655,7 @@
    "bref": "",
    "prenoms": "Anne",
    "nom": "Boriès",
-   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10693,7 +10693,7 @@
    "nom": "Grazelles",
    "metier": "Maréchal-ferrant",
    "deces": "entre juillet 1798 et février 1810",
-   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10729,7 +10729,7 @@
    "bref": "",
    "prenoms": "Anne",
    "nom": "Boriès",
-   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
@@ -10784,7 +10784,7 @@
    "deces": "9 mai 1794",
    "lieu_deces": "Padern, Aude",
    "metier": "Brassier",
-   "note": "L'acte lui donne plus de quatre-vingts ans. Ses descendants s'appellent Sié. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "L'acte lui donne plus de quatre-vingts ans. Ses descendants s'appellent Sié. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10818,7 +10818,7 @@
    "deces": "9 mai 1794",
    "lieu_deces": "Padern, Aude",
    "metier": "Brassier",
-   "note": "L'acte lui donne plus de quatre-vingts ans. Ses descendants s'appellent Sié. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "L'acte lui donne plus de quatre-vingts ans. Ses descendants s'appellent Sié. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10851,7 +10851,7 @@
    "naissance": "vers 1709",
    "deces": "4 mars 1769",
    "lieu_deces": "Padern, Aude",
-   "note": "Son nom est aussi écrit Maserm ou Mazer. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "Son nom est aussi écrit Maserm ou Mazer. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10880,7 +10880,7 @@
    "naissance": "vers 1709",
    "deces": "4 mars 1769",
    "lieu_deces": "Padern, Aude",
-   "note": "Son nom est aussi écrit Maserm ou Mazer. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "Son nom est aussi écrit Maserm ou Mazer. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10908,7 +10908,7 @@
    "nom": "Bertrand",
    "deces": "après janvier 1757",
    "metier": "Brassier",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10924,7 +10924,7 @@
    "nom": "Bertrand",
    "deces": "après janvier 1757",
    "metier": "Brassier",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10939,7 +10939,7 @@
    "prenoms": "Geneviève",
    "nom": "…",
    "deces": "avant janvier 1757",
-   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10954,7 +10954,7 @@
    "prenoms": "Geneviève",
    "nom": "…",
    "deces": "avant janvier 1757",
-   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -10970,7 +10970,7 @@
    "nom": "Grazeille",
    "deces": "après septembre 1779",
    "metier": "Cordonnier à Cucugnan",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -10990,7 +10990,7 @@
    "nom": "Grazeille",
    "deces": "après septembre 1779",
    "metier": "Cordonnier à Cucugnan",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -11009,7 +11009,7 @@
    "prenoms": "Catherine",
    "nom": "Yzard",
    "deces": "après septembre 1779",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -11028,7 +11028,7 @@
    "prenoms": "Catherine",
    "nom": "Yzard",
    "deces": "après septembre 1779",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -11048,7 +11048,7 @@
    "nom": "Boriès",
    "deces": "après septembre 1779",
    "metier": "Ménager",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -11072,7 +11072,7 @@
    "nom": "Boriès",
    "deces": "après septembre 1779",
    "metier": "Ménager",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -11094,7 +11094,7 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Darbon",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -11112,7 +11112,7 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Darbon",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -11201,7 +11201,7 @@
    "nom": "Bertrand",
    "deces": "après novembre 1778",
    "metier": "Ménager",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11221,7 +11221,7 @@
    "nom": "Bertrand",
    "deces": "après novembre 1778",
    "metier": "Ménager",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11240,7 +11240,7 @@
    "prenoms": "Marie",
    "nom": "Bertrand",
    "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11259,7 +11259,7 @@
    "prenoms": "Marie",
    "nom": "Bertrand",
    "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11278,7 +11278,7 @@
    "prenoms": "Jean",
    "nom": "Bertrand",
    "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11293,7 +11293,7 @@
    "prenoms": "Jean",
    "nom": "Bertrand",
    "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11309,7 +11309,7 @@
    "nom": "Bertrand",
    "deces": "après janvier 1788",
    "metier": "Ménager",
-   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
@@ -11333,7 +11333,7 @@
    "nom": "Bertrand",
    "deces": "après janvier 1788",
    "metier": "Ménager",
-   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
@@ -11358,7 +11358,7 @@
    "naissance": "vers 1715",
    "deces": "27 janvier 1788",
    "lieu_deces": "Padern, Aude",
-   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11383,7 +11383,7 @@
    "naissance": "vers 1715",
    "deces": "27 janvier 1788",
    "lieu_deces": "Padern, Aude",
-   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -11631,7 +11631,7 @@
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "metier": "Tisserand",
-   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paulo."
+   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paul-Henri."
   },
   {
    "sosa": 397,
@@ -11656,7 +11656,7 @@
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
-   "note": "Ce couple est deux fois ancêtre de Paulo."
+   "note": "Ce couple est deux fois ancêtre de Paul-Henri."
   }
  ],
  "pistes": [
@@ -11708,7 +11708,7 @@
   {
    "sosa": 232,
    "titre": "Le mariage de Jean Martin et Marguerite Bertrand",
-   "texte": "Ce couple est deux fois ancêtre de Paulo. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Il est sans doute dans celui de Tuchan, qui réunit les mariages du canton des ans VII et VIII, cote 100NUM/5E401/4. Ses images ne s'ouvrent pas en ligne : le site indique que sa communication est soumise à conditions. L'acte nommerait les parents de Marguerite, inconnus, et dirait si le baptême de 1778 est bien celui de Jean Martin."
+   "texte": "Ce couple est deux fois ancêtre de Paul-Henri. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Il est sans doute dans celui de Tuchan, qui réunit les mariages du canton des ans VII et VIII, cote 100NUM/5E401/4. Ses images ne s'ouvrent pas en ligne : le site indique que sa communication est soumise à conditions. L'acte nommerait les parents de Marguerite, inconnus, et dirait si le baptême de 1778 est bien celui de Jean Martin."
   },
   {
    "sosa": 224,
@@ -12454,7 +12454,7 @@
    "date": "2 avril 1830",
    "titre": "Décès de Jeanne Mainguenaud, seize ans",
    "commune": "Tugéras",
-   "dit": "Elle meurt célibataire à Chez les Jeans. Elle est fille de Jean Mainguenaud, tonnelier, 50 ans, qui signe. Ce Jean n'est pas l'ancêtre de Paulo, qui vit à Chartuzac : c'est probablement son frère, du même prénom. Cote 2 E 477/5*, vue 105.",
+   "dit": "Elle meurt célibataire à Chez les Jeans. Elle est fille de Jean Mainguenaud, tonnelier, 50 ans, qui signe. Ce Jean n'est pas l'ancêtre de Paul-Henri, qui vit à Chartuzac : c'est probablement son frère, du même prénom. Cote 2 E 477/5*, vue 105.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
   },
   {
@@ -12475,7 +12475,7 @@
    "date": "1846",
    "titre": "Recensement de Padern : Vincent Echenne et sa famille",
    "commune": "Padern",
-   "dit": "Vincent, 38 ans, est voiturier. Il vit avec Jeanne Sier, 37 ans, et trois enfants : Catherine, 11 ans, Joseph, huit ans, et Jeanne, trois ans. Jeanne est Marguerite, l'ancêtre de Paulo. Image lue. Cote 102NUM/6M72/8, image 10.",
+   "dit": "Vincent, 38 ans, est voiturier. Il vit avec Jeanne Sier, 37 ans, et trois enfants : Catherine, 11 ans, Joseph, huit ans, et Jeanne, trois ans. Jeanne est Marguerite, l'ancêtre de Paul-Henri. Image lue. Cote 102NUM/6M72/8, image 10.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548103/546168:554012:554013:548103/1107/1710",
    "fichier": "actes/aude-102num-6m72-8-image-10.webp",
    "credit": "Archives départementales de l'Aude, 102NUM/6M72/8, image 10. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
@@ -13470,7 +13470,7 @@
    "date": "11 novembre 1778",
    "titre": "Baptême de Jean Martin Bertrand",
    "commune": "Padern",
-   "dit": "Il est né la veille. Il est fils d'Antoine Bertrand et de Marie Bertrand. Son parrain est son grand-père paternel Jean Bertrand, sa marraine sa grand-mère maternelle Marguerite Rolland. C'est très probablement l'ancêtre de Paulo. Cote 100NUM/5E270/1, image 126.",
+   "dit": "Il est né la veille. Il est fils d'Antoine Bertrand et de Marie Bertrand. Son parrain est son grand-père paternel Jean Bertrand, sa marraine sa grand-mère maternelle Marguerite Rolland. C'est très probablement l'ancêtre de Paul-Henri. Cote 100NUM/5E270/1, image 126.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
    "fichier": "actes/aude-100num-5e270-1-image-126.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 126. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
@@ -13551,7 +13551,7 @@
    "date": "1896",
    "titre": "Recensement de Montendre : la famille Dubet, 1896",
    "commune": "Montendre",
-   "dit": "Hippolyte Dubet, 34 ans, est cimentier. Il vit route de la Gare avec sa femme Marie Alice Rullier, 27 ans, et ses filles Thérèse, 2 ans, et Marguerite, 1 an. Marguerite est Gabrielle, l'ancêtre de Paulo. Dans la maison d'à côté vivent sa mère Anne Loubet, 65 ans, et sa sœur Marie. Image lue. Cote 8 M 2/74, vue 19.",
+   "dit": "Hippolyte Dubet, 34 ans, est cimentier. Il vit route de la Gare avec sa femme Marie Alice Rullier, 27 ans, et ses filles Thérèse, 2 ans, et Marguerite, 1 an. Marguerite est Gabrielle, l'ancêtre de Paul-Henri. Dans la maison d'à côté vivent sa mère Anne Loubet, 65 ans, et sa sœur Marie. Image lue. Cote 8 M 2/74, vue 19.",
    "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000985"
   },
   {
@@ -14222,7 +14222,7 @@
     {
      "sosa": 76,
      "titre": "Deux frères, un seul prénom",
-     "texte": "Pierre Rullier a un frère aîné qui s'appelle aussi Pierre. Les actes les distinguent par « aîné » et « jeune ». L'aîné est témoin au mariage de 1825 et meurt à Salignac le 21 novembre 1851, à 69 ans. C'est le jeune, l'ancêtre de Paulo, qui déclare sa mort (cote 2 E 441/7, vue 112, acte 5).",
+     "texte": "Pierre Rullier a un frère aîné qui s'appelle aussi Pierre. Les actes les distinguent par « aîné » et « jeune ». L'aîné est témoin au mariage de 1825 et meurt à Salignac le 21 novembre 1851, à 69 ans. C'est le jeune, l'ancêtre de Paul-Henri, qui déclare sa mort (cote 2 E 441/7, vue 112, acte 5).",
      "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
     },
     {
@@ -14288,7 +14288,7 @@
     {
      "sosa": 156,
      "titre": "Une mort subite, un corps examiné",
-     "texte": "Jean Rullier meurt à 40 ans, le 20 janvier 1824, à Chamouillac. L'acte parle d'une mort subite. Son corps est examiné devant témoins, et aucune blessure n'est trouvée. Son fils Jean, l'ancêtre de Paulo, a onze ans.",
+     "texte": "Jean Rullier meurt à 40 ans, le 20 janvier 1824, à Chamouillac. L'acte parle d'une mort subite. Son corps est examiné devant témoins, et aucune blessure n'est trouvée. Son fils Jean, l'ancêtre de Paul-Henri, a onze ans.",
      "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070"
     },
     {
@@ -14324,7 +14324,7 @@
     {
      "sosa": 316,
      "titre": "Deux fils nommés Jean",
-     "texte": "Barnabé Mainguenaud a un fils Jean, boucher puis cultivateur à Chartuzac, l'ancêtre de Paulo. Un autre Jean Mainguenaud, tonnelier, vit au village où Barnabé est mort. C'est probablement un second fils.",
+     "texte": "Barnabé Mainguenaud a un fils Jean, boucher puis cultivateur à Chartuzac, l'ancêtre de Paul-Henri. Un autre Jean Mainguenaud, tonnelier, vit au village où Barnabé est mort. C'est probablement un second fils.",
      "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
     },
     {
@@ -14628,7 +14628,7 @@
     {
      "sosa": 196,
      "titre": "Charles Seguy tient les registres de Duilhac",
-     "texte": "En l'an V, vers la fin de 1796, l'agent municipal qui écrit et signe les décès de Duilhac s'appelle Charles Seguy. C'est sans doute l'ancêtre de Paulo, car il a le même nom et vit au même village. Aucun acte ne le dit expressément (cote 100NUM/5E123/3, images 57 et 58).",
+     "texte": "En l'an V, vers la fin de 1796, l'agent municipal qui écrit et signe les décès de Duilhac s'appelle Charles Seguy. C'est sans doute l'ancêtre de Paul-Henri, car il a le même nom et vit au même village. Aucun acte ne le dit expressément (cote 100NUM/5E123/3, images 57 et 58).",
      "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     },
     {
@@ -14807,7 +14807,7 @@
     {
      "sosa": 227,
      "titre": "Sa sœur épouse un frère de Joseph Sié",
-     "texte": "En février 1793, Jeanne Bertrand, sœur d'Anne, épouse Jean Séguier, frère de Joseph Sié. Anne et Joseph sont tous les deux ancêtres de Paulo (cote 100NUM/5E270/2, images 13, 14 et 48).",
+     "texte": "En février 1793, Jeanne Bertrand, sœur d'Anne, épouse Jean Séguier, frère de Joseph Sié. Anne et Joseph sont tous les deux ancêtres de Paul-Henri (cote 100NUM/5E270/2, images 13, 14 et 48).",
      "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     },
     {
