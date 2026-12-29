@@ -2204,8 +2204,8 @@
    "prenoms": "Pierre Alexandre",
    "nom": "Sergent",
    "naissance": "1804",
-   "deces": "1878",
-   "preuve": "arbre",
+   "deces": "17 mai 1878",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -2215,16 +2215,27 @@
     {
      "nom": "Recensement de Frontenay : Pierre Sergent et Marie Guillon, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2eebb119720090da362a5a485b351fed55e9e383"
+    },
+    {
+     "nom": "Décès de Marie Guillon, Frontenay-sur-Dive, Cote 9 E 125 8, image 88, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Pierre Alexandre Sergent, Frontenay-sur-Dive, Cote 9 E 125 11 1, image 17, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad94618287227ffe5/daogrp/0/17"
     }
-   ]
+   ],
+   "lieu_deces": "Frontenay-sur-Dive, Vienne",
+   "lieu_naissance": "Frontenay-sur-Dive, Vienne",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 83,
    "prenoms": "Marie",
    "nom": "Guillon",
    "naissance": "1804",
-   "deces": "1869",
-   "preuve": "arbre",
+   "deces": "9 avril 1869",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -2234,8 +2245,14 @@
     {
      "nom": "Recensement de Frontenay : Pierre Sergent et Marie Guillon, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2eebb119720090da362a5a485b351fed55e9e383"
+    },
+    {
+     "nom": "Décès de Marie Guillon, Frontenay-sur-Dive, Cote 9 E 125 8, image 88, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/88"
     }
-   ]
+   ],
+   "lieu_deces": "Frontenay-sur-Dive, Vienne",
+   "lieu_naissance": "Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 84,
@@ -2327,7 +2344,7 @@
    "sosa": 89,
    "prenoms": "Jeanne Jeannette",
    "nom": "Méron",
-   "naissance": "1811",
+   "naissance": "23 février 1811",
    "deces": "19 août 1881",
    "preuve": "acte",
    "bref": "",
@@ -2347,6 +2364,10 @@
     {
      "nom": "Décès de Jeanne Méron, La Grimaudière, Cote 9 E 132 11 1, image 24, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
+    },
+    {
+     "nom": "Naissance de Jeannette Méron, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 103, acte 9",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/103"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
@@ -3280,30 +3301,58 @@
    "prenoms": "Louis",
    "nom": "Sergent",
    "naissance": "1761",
-   "deces": "1823",
-   "preuve": "arbre",
+   "deces": "17 mai 1823",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Louis Sergent, Frontenay-sur-Dive, Cote 9 E 125 5 1, image 89, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6cd112e262f770d8/daogrp/0/89"
+    },
+    {
+     "nom": "Décès de Jeanne Thomas, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 20",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/20"
+    },
+    {
+     "nom": "Décès de Pierre Alexandre Sergent, Frontenay-sur-Dive, Cote 9 E 125 11 1, image 17, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad94618287227ffe5/daogrp/0/17"
     }
-   ]
+   ],
+   "lieu_deces": "Frontenay-sur-Dive, Vienne",
+   "lieu_naissance": "Frontenay-sur-Dive, Vienne",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 165,
    "prenoms": "Jeanne",
    "nom": "Thomas",
    "naissance": "1768",
-   "deces": "1831",
-   "preuve": "arbre",
+   "deces": "23 janvier 1831",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Louis Sergent, Frontenay-sur-Dive, Cote 9 E 125 5 1, image 89, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6cd112e262f770d8/daogrp/0/89"
+    },
+    {
+     "nom": "Décès de Jeanne Thomas, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 20",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/20"
+    },
+    {
+     "nom": "Décès de Pierre Alexandre Sergent, Frontenay-sur-Dive, Cote 9 E 125 11 1, image 17, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad94618287227ffe5/daogrp/0/17"
     }
-   ]
+   ],
+   "lieu_deces": "Frontenay-sur-Dive, Vienne"
   },
   {
    "sosa": 166,
@@ -3311,12 +3360,16 @@
    "nom": "Guillon",
    "naissance": "1764",
    "deces": "1811",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Marie Guillon, Frontenay-sur-Dive, Cote 9 E 125 8, image 88, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/88"
     }
    ]
   },
@@ -3326,12 +3379,16 @@
    "nom": "Tacher",
    "naissance": "vers 1764",
    "deces": "1804",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Marie Guillon, Frontenay-sur-Dive, Cote 9 E 125 8, image 88, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/88"
     }
    ]
   },
@@ -3474,6 +3531,14 @@
     {
      "nom": "Décès de Louis Guillot, La Grimaudière, Cote 9 E 132 8, image 2, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
+    },
+    {
+     "nom": "Baptême de Louis Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
+    },
+    {
+     "nom": "Décès de Marie Garnier, La Grimaudière, Cote 9 E 132 5, image 118, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/118"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
@@ -3486,7 +3551,7 @@
    "prenoms": "Marie Louise",
    "nom": "Garnier",
    "naissance": "1772",
-   "deces": "1833",
+   "deces": "4 décembre 1833",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -3501,6 +3566,10 @@
     {
      "nom": "Décès de Louis Guillot, La Grimaudière, Cote 9 E 132 8, image 2, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
+    },
+    {
+     "nom": "Décès de Marie Garnier, La Grimaudière, Cote 9 E 132 5, image 118, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/118"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne"
@@ -3511,7 +3580,7 @@
    "nom": "Méron",
    "naissance": "1770",
    "deces": "1854",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -3521,9 +3590,14 @@
     {
      "nom": "Décès de Jeanne Méron, La Grimaudière, Cote 9 E 132 11 1, image 24, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
+    },
+    {
+     "nom": "Naissance de Jeannette Méron, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 103, acte 9",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/103"
     }
    ],
-   "note": "Un arbre l'appelle Pierre. L'acte de décès de sa fille, en 1881, dit Louis Méron. Rien ne tranche encore."
+   "note": "L'acte de décès de sa fille, en 1881, l'appelle Louis. Mais c'est lui qui la présente à la mairie en 1811, sous le nom de Pierre.",
+   "metier": "Journalier"
   },
   {
    "sosa": 179,
@@ -3541,6 +3615,10 @@
     {
      "nom": "Décès de Jeanne Méron, La Grimaudière, Cote 9 E 132 11 1, image 24, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
+    },
+    {
+     "nom": "Naissance de Jeannette Méron, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 103, acte 9",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/103"
     }
    ],
    "lieu_deces": "Saint-Jean-de-Sauves, Vienne"
@@ -3549,7 +3627,7 @@
    "sosa": 184,
    "prenoms": "Pierre",
    "nom": "Gilbert",
-   "naissance": "1752",
+   "naissance": "vers 1756",
    "deces": "20 avril 1802",
    "preuve": "acte",
    "bref": "",
@@ -3561,15 +3639,26 @@
     {
      "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Pierre Gilbert, laboureur, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+    },
+    {
+     "nom": "Décès de Perrine Gilbert, La Grimaudière, Cote 9 E 132 5, image 124, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/124"
     }
    ],
-   "lieu_deces": "La Grimaudière, Vienne"
+   "lieu_deces": "La Grimaudière, Vienne",
+   "lieu_naissance": "La Grimaudière, Vienne",
+   "metier": "Laboureur",
+   "note": "Un arbre le fait naître en 1752. Son acte de décès lui donne quarante-six ans."
   },
   {
    "sosa": 185,
    "prenoms": "Perrine",
    "nom": "Gilbert",
-   "naissance": "vers 1762",
+   "naissance": "vers 1756",
    "deces": "19 décembre 1835",
    "preuve": "acte",
    "bref": "",
@@ -3581,6 +3670,14 @@
     {
      "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Pierre Gilbert, laboureur, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+    },
+    {
+     "nom": "Décès de Perrine Gilbert, La Grimaudière, Cote 9 E 132 5, image 124, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/124"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne"
@@ -4357,12 +4454,16 @@
    "nom": "Sergent",
    "naissance": "1727",
    "deces": "1773",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Louis Sergent, Frontenay-sur-Dive, Cote 9 E 125 5 1, image 89, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6cd112e262f770d8/daogrp/0/89"
     }
    ]
   },
@@ -4371,12 +4472,16 @@
    "prenoms": "Perrine",
    "nom": "Compin",
    "naissance": "vers 1727",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Louis Sergent, Frontenay-sur-Dive, Cote 9 E 125 5 1, image 89, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6cd112e262f770d8/daogrp/0/89"
     }
    ]
   },
@@ -4385,12 +4490,16 @@
    "prenoms": "Jacques",
    "nom": "Thomas",
    "naissance": "vers 1741",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Jeanne Thomas, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 20",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/20"
     }
    ]
   },
@@ -4400,12 +4509,16 @@
    "nom": "Proust",
    "naissance": "vers 1750",
    "deces": "1830",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Jeanne Thomas, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 20",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/20"
     }
    ]
   },
@@ -4649,7 +4762,7 @@
    "sosa": 352,
    "prenoms": "Louis",
    "nom": "Guillot",
-   "deces": "avant 1793",
+   "deces": "avant mai 1802",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4660,24 +4773,39 @@
     {
      "nom": "Décès de Louis Guillot, La Grimaudière, Cote 9 E 132 8, image 2, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
+    },
+    {
+     "nom": "Baptême de Louis Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
+    },
+    {
+     "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
     }
-   ]
+   ],
+   "metier": "Journalier"
   },
   {
    "sosa": 353,
-   "prenoms": "Marie",
-   "nom": "Jaulin",
-   "naissance": "vers 1727",
-   "deces": "1782",
-   "preuve": "arbre",
+   "prenoms": "Louise",
+   "nom": "Fraudreau",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+     "nom": "Baptême de Louis Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
+    },
+    {
+     "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
     }
    ],
-   "note": "Un arbre l'appelle Marie Jaulin. L'acte de décès de son fils, en 1843, dit Louise Fraudreau. Rien ne tranche encore."
+   "note": "Un arbre l'appelait Marie Jaulin. C'est la femme d'un autre Louis Guillot, qui vivait dans la même paroisse. Le baptême de son fils, en 1765, tranche.",
+   "naissance": "vers 1735",
+   "lieu_naissance": "Assais, Deux-Sèvres",
+   "deces": "27 mai 1802",
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 354,
@@ -4685,14 +4813,19 @@
    "nom": "Garnier",
    "naissance": "1745",
    "deces": "1803",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
     }
-   ]
+   ],
+   "mariage": "4 février 1766"
   },
   {
    "sosa": 355,
@@ -4700,25 +4833,34 @@
    "nom": "Bonneau",
    "naissance": "vers 1743",
    "deces": "1783",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
     }
-   ]
+   ],
+   "mariage": "4 février 1766"
   },
   {
    "sosa": 368,
    "prenoms": "Charles",
    "nom": "Gilbert",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Pierre Gilbert, laboureur, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
     }
    ]
   },
@@ -4727,12 +4869,16 @@
    "prenoms": "Perrine",
    "nom": "Quenault",
    "deces": "1781",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Pierre Gilbert, laboureur, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
     }
    ]
   },
@@ -4741,27 +4887,38 @@
    "prenoms": "René",
    "nom": "Gilbert",
    "naissance": "vers 1723",
-   "deces": "1801",
-   "preuve": "arbre",
+   "deces": "11 décembre 1801",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de René Gilbert, La Grimaudière, Cote 9 E 132 5, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/2"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne",
+   "lieu_naissance": "Assais, Deux-Sèvres",
+   "metier": "Journalier"
   },
   {
    "sosa": 371,
    "prenoms": "Perrine",
    "nom": "Caillault Laillault",
    "deces": "1785",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de René Gilbert, La Grimaudière, Cote 9 E 132 5, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/2"
     }
    ]
   },
@@ -5793,7 +5950,8 @@
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
     }
-   ]
+   ],
+   "note": "À confirmer. Un arbre les donne pour parents du Louis Guillot marié à Marie Jaulin. Or notre Louis Guillot est le mari de Louise Fraudreau. Son mariage, avant 1764, trancherait."
   },
   {
    "sosa": 705,
@@ -5807,33 +5965,34 @@
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
     }
-   ]
+   ],
+   "note": "À confirmer. Un arbre les donne pour parents du Louis Guillot marié à Marie Jaulin. Or notre Louis Guillot est le mari de Louise Fraudreau. Son mariage, avant 1764, trancherait."
   },
   {
    "sosa": 706,
-   "prenoms": "René",
-   "nom": "Jaulin",
-   "naissance": "1699",
-   "deces": "1777",
-   "preuve": "arbre",
+   "prenoms": "Michel",
+   "nom": "Fraudreau",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+     "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
     }
-   ]
+   ],
+   "deces": "avant mai 1802",
+   "metier": "Laboureur"
   },
   {
    "sosa": 707,
-   "prenoms": "Jacquette",
-   "nom": "Bodin",
-   "preuve": "arbre",
+   "prenoms": "Marie",
+   "nom": "Gaudin",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+     "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
     }
    ]
   },
@@ -5842,12 +6001,16 @@
    "prenoms": "Hilaire Charles",
    "nom": "Garnier",
    "deces": "avant 1765",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
     }
    ]
   },
@@ -5857,12 +6020,16 @@
    "nom": "Bergereau",
    "naissance": "vers 1702",
    "deces": "1778",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
     }
    ]
   },
@@ -5871,12 +6038,16 @@
    "prenoms": "Charles",
    "nom": "Bonneau",
    "deces": "avant 1765",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
     }
    ]
   },
@@ -5885,12 +6056,16 @@
    "prenoms": "Perrine",
    "nom": "Métais",
    "deces": "avant 1765",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
     }
    ]
   },
@@ -5900,12 +6075,16 @@
    "nom": "Gilbert",
    "naissance": "vers 1696",
    "deces": "1746",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de René Gilbert, La Grimaudière, Cote 9 E 132 5, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/2"
     }
    ]
   },
@@ -5914,12 +6093,16 @@
    "prenoms": "Louise",
    "nom": "Roy",
    "deces": "avant 1725",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de René Gilbert, La Grimaudière, Cote 9 E 132 5, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/2"
     }
    ]
   },
@@ -6632,62 +6815,6 @@
    ]
   },
   {
-   "sosa": 1412,
-   "prenoms": "René",
-   "nom": "Jaulin",
-   "deces": "1717",
-   "preuve": "arbre",
-   "bref": "",
-   "sources": [
-    {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
-    }
-   ]
-  },
-  {
-   "sosa": 1413,
-   "prenoms": "Marie Perrine",
-   "nom": "Ayrault",
-   "naissance": "vers 1669",
-   "deces": "1709",
-   "preuve": "arbre",
-   "bref": "",
-   "sources": [
-    {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
-    }
-   ]
-  },
-  {
-   "sosa": 1414,
-   "prenoms": "Alexis",
-   "nom": "Bodin",
-   "preuve": "arbre",
-   "bref": "",
-   "sources": [
-    {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
-    }
-   ]
-  },
-  {
-   "sosa": 1415,
-   "prenoms": "Florence",
-   "nom": "Landreau",
-   "deces": "avant 1719",
-   "preuve": "arbre",
-   "bref": "",
-   "sources": [
-    {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
-    }
-   ]
-  },
-  {
    "sosa": 1536,
    "prenoms": "Pierre",
    "nom": "Pla",
@@ -7274,35 +7401,6 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
-    }
-   ]
-  },
-  {
-   "sosa": 2828,
-   "prenoms": "Michel",
-   "nom": "Bodin",
-   "naissance": "vers 1646",
-   "deces": "1718",
-   "preuve": "arbre",
-   "bref": "",
-   "sources": [
-    {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
-    }
-   ]
-  },
-  {
-   "sosa": 2829,
-   "prenoms": "Louise",
-   "nom": "Pain",
-   "deces": "1723",
-   "preuve": "arbre",
-   "bref": "",
-   "sources": [
-    {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
     }
    ]
   },
@@ -11643,9 +11741,9 @@
    "texte": "Baptiste Vié, fils d'Alexis et de Marie Fontanel, est né en 1812 et son acte vient de la mairie de Félines. C'est probablement Félines-Termenès, dans l'Aude. Ses registres sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
   },
   {
-   "sosa": 178,
-   "titre": "Trois noms où l'acte contredit l'arbre",
-   "texte": "Trois actes de décès de La Grimaudière contredisent un arbre. En 1843, la mère de Louis Guillot est Louise Fraudreau, pas Marie Jaulin. En 1881, le père de Jeanne Méron est Louis, pas Pierre. En 1873, la mère de Marie Réau est Marie Recoupé, pas Marie Aguillon. Les baptêmes ou naissances de Jeanne à Saint-Jean-de-Sauves, vers 1810, de Marie au Rochereau, vers 1809, et de Louis à La Grimaudière, en décembre 1765, trancheraient."
+   "sosa": 191,
+   "titre": "Marie Recoupé ou Marie Aguillon",
+   "texte": "En 1873, l'acte de décès de Marie Réau dit que sa mère est Marie Recoupé. Un arbre dit Marie Aguillon. La naissance de Marie, vers 1809, trancherait. Elle serait née au Rochereau. La table des naissances de Champigny-le-Sec, commune voisine, ne montre aucun Réau entre 1802 et 1812."
   },
   {
    "sosa": 384,
@@ -13587,7 +13685,7 @@
    "date": "22 octobre 1843",
    "titre": "Décès de Louis Guillot",
    "commune": "La Grimaudière",
-   "dit": "Louis Guillot, garde champêtre de la commune, meurt chez lui à cinq heures du soir. Il est né à La Grimaudière le 20 décembre 1765. Il est veuf de Marie Garnier et fils de Louis Guillot et de Louise Fraudreau (lecture à confirmer). L'acte lui donne soixante-dix-huit ans. Son fils Jean, menuisier, et son gendre Jean Taffet déclarent sa mort. Cote 9 E 132 8, image 2, acte 6.",
+   "dit": "Louis Guillot, garde champêtre de la commune, meurt chez lui à cinq heures du soir. Il est né à La Grimaudière le 20 décembre 1765. Il est veuf de Marie Garnier et fils de Louis Guillot et de Louise Fraudreau. L'acte lui donne soixante-dix-huit ans. Son fils Jean, menuisier, et son gendre Jean Taffet déclarent sa mort. Cote 9 E 132 8, image 2, acte 6.",
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
   },
   {
@@ -13603,6 +13701,90 @@
    "commune": "La Grimaudière",
    "dit": "Jeanne Sigonneau meurt chez elle à cinq heures du soir, à soixante-quinze ans. Elle est née à Sainte-Radegonde-de-Marconnay, veuve de Louis Mourillon. Son fils Pierre Mourillon, journalier de quarante-deux ans, déclare sa mort. L'âge et le lieu sont ceux du père d'Éléonore Morillon. Cote 9 E 132 8, image 26, acte 2.",
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+  },
+  {
+   "date": "20 décembre 1765",
+   "titre": "Baptême de Louis Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Louis est baptisé à La Grimaudière, « fils légitime de Louis Guillot et de Louise Fraudreau ». Son parrain est Sébastien Bertrand, sa marraine Marie Guillot. Cote E DEPOT 108 GG 2 2, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
+  },
+  {
+   "date": "4 février 1766",
+   "titre": "Mariage de Charles Garnier et Louise Bonneau",
+   "commune": "La Grimaudière",
+   "dit": "Charles Garnier, fils de feu Hilaire Garnier et de Jeanne Bergereau, épouse Louise Bonneau, majeure, fille de feu Charles Bonneau et de feue Perrine Métais. Charles signe. Cote E DEPOT 108 GG 2 2, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
+  },
+  {
+   "date": "11 décembre 1801",
+   "titre": "Décès de René Gilbert",
+   "commune": "La Grimaudière",
+   "dit": "René Gilbert, journalier, meurt à neuf heures du soir, à environ soixante-dix-huit ans. Il est né à Assais, dans les Deux-Sèvres. Il est veuf de Perrine Laillault et fils de feu Joachim Gilbert et d'une mère nommée Roi. Son gendre François Gaudriau déclare sa mort. Cote 9 E 132 5, image 2.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/2"
+  },
+  {
+   "date": "20 avril 1802",
+   "titre": "Décès de Pierre Gilbert, laboureur",
+   "commune": "La Grimaudière",
+   "dit": "Pierre Gilbert, laboureur, meurt à onze heures du matin, à quarante-six ans. Il est né à La Grimaudière. Il est le mari de Perrine Gilbert et le fils de feu Charles Gilbert et de Perrine Quenault. Cote 9 E 132 5, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+  },
+  {
+   "date": "27 mai 1802",
+   "titre": "Décès de Louise Fraudreau",
+   "commune": "La Grimaudière",
+   "dit": "Louise Fraudreau meurt à une heure de l'après-midi, à soixante-sept ans. Elle est née à Assais, fille de feu Michel Fraudreau, laboureur, et de Marie Gaudin. Elle est veuve de Louis Guillot, journalier. Son gendre Louis Moreau déclare sa mort. Cote 9 E 132 5, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+  },
+  {
+   "date": "4 décembre 1833",
+   "titre": "Décès de Marie Garnier",
+   "commune": "La Grimaudière",
+   "dit": "Marie Garnier meurt à neuf heures du matin, à soixante-deux ans. Elle est la femme de Louis Guillot, garde champêtre. Cote 9 E 132 5, image 118, acte 6.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/118"
+  },
+  {
+   "date": "19 décembre 1835",
+   "titre": "Décès de Perrine Gilbert",
+   "commune": "La Grimaudière",
+   "dit": "Perrine Gilbert, veuve de Pierre Gilbert, meurt à dix heures du soir, à soixante-dix-neuf ans. Cote 9 E 132 5, image 124, acte 6.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/124"
+  },
+  {
+   "date": "23 février 1811",
+   "titre": "Naissance de Jeannette Méron",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Pierre Méron, journalier, présente sa fille Jeannette, qu'il a eue de Marie Thomas, son épouse. Cote 9 E 272 4 1, image 103, acte 9.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/103"
+  },
+  {
+   "date": "17 mai 1823",
+   "titre": "Décès de Louis Sergent",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Louis Sergent, cultivateur au bourg de Frontenay, meurt à cinquante-neuf ans. Il est né dans la commune, marié à Jeanne Thomas, fils de feu François Sergent et de feue Perrine Compain. Deux voisins déclarent sa mort. Cote 9 E 125 5 1, image 89, acte 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6cd112e262f770d8/daogrp/0/89"
+  },
+  {
+   "date": "23 janvier 1831",
+   "titre": "Décès de Jeanne Thomas",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Jeanne Thomas, veuve de Louis Sergent, meurt chez elle à quatre heures du matin, à soixante-trois ans. Elle est la fille de feu Jacques Thomas et de Madeleine Proust. Son fils Louis Sergent, cultivateur, déclare sa mort. Cote 9 E 125 5 2, image 20.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/20"
+  },
+  {
+   "date": "9 avril 1869",
+   "titre": "Décès de Marie Guillon",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Marie Guillon meurt chez elle à trois heures du matin, à soixante-quatre ans. Elle est née à Sauves, fille de feu Jean Guillon et de Marie Tacher. Son mari, Pierre Alexandre Sergent, cultivateur, déclare sa mort et ne sait pas signer. Cote 9 E 125 8, image 88, acte 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/88"
+  },
+  {
+   "date": "17 mai 1878",
+   "titre": "Décès de Pierre Alexandre Sergent",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Pierre Alexandre Sergent meurt chez lui à dix heures du matin, à soixante-quinze ans. Il est né à Frontenay, fils de Louis Sergent et de Jeanne Thomas. Son fils Pierre, cultivateur à Marnes, et son gendre Dhérisson déclarent sa mort et signent. Cote 9 E 125 11 1, image 17, acte 6.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad94618287227ffe5/daogrp/0/17"
   }
  ],
  "faits": [
@@ -13937,6 +14119,18 @@
      "titre": "Vingt ans de plus que sa femme",
      "texte": "En 1852, Pierre Gilbert a soixante-quatre ans et sa femme Madeleine Daffy quarante-deux. Leur fils Pierre n'a que six ans quand il perd son père (cote 9 E 132 8, image 26).",
      "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+    },
+    {
+     "sosa": 353,
+     "titre": "Deux Louis Guillot dans la même paroisse",
+     "texte": "En avril 1764, deux petites Marie Guillot sont baptisées à cinq jours d'écart à La Grimaudière. Les deux pères s'appellent Louis Guillot. L'un est marié à Louise Fraudreau, l'autre à Marie Jaulin. Un arbre les avait confondus (cote E DEPOT 108 GG 2 2, image 2).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2"
+    },
+    {
+     "sosa": 176,
+     "titre": "La métairie de La Croix",
+     "texte": "En octobre 1793, un enfant de Louis Guillot et de Marie Garnier naît à La Grimaudière. Louis est alors laboureur et fermier de la métairie de La Croix (collection communale 1611, image 4).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7506a5accb74c13f/daogrp/0/4"
     }
    ]
   },
