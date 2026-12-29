@@ -1442,10 +1442,15 @@
     {
      "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+    },
+    {
+     "nom": "Décès de Jean Panier, Frontenay-sur-Dive, Cote 9 E 125 8, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/76"
     }
    ],
    "metier": "Cultivateur",
-   "lieu_deces": "Frontenay-sur-Dive, Vienne"
+   "lieu_deces": "Frontenay-sur-Dive, Vienne",
+   "lieu_naissance": "Messais, Vienne"
   },
   {
    "sosa": 41,
@@ -1471,6 +1476,10 @@
     {
      "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+    },
+    {
+     "nom": "Décès de Jean Panier, Frontenay-sur-Dive, Cote 9 E 125 8, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/76"
     }
    ],
    "metier": "Cultivatrice",
@@ -2161,9 +2170,9 @@
    "sosa": 80,
    "prenoms": "Martin",
    "nom": "Pannier",
-   "naissance": "1790",
-   "deces": "1875",
-   "preuve": "arbre",
+   "naissance": "vers 1790",
+   "deces": "10 février 1875",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -2177,16 +2186,31 @@
     {
      "nom": "Recensement de Messais : Martin Panier, veuf, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/b7ebb0ceac99448b58becffe1774e5ee928dc790"
+    },
+    {
+     "nom": "Décès de Jean Panier, Frontenay-sur-Dive, Cote 9 E 125 8, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/76"
+    },
+    {
+     "nom": "Décès de Martin Pannier, Messais, Cote 9 E 184 10 1, image 8",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6ab4c7d3da98a14d/daogrp/0/8"
+    },
+    {
+     "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
     }
-   ]
+   ],
+   "lieu_naissance": "Borcq-sur-Airvault, Deux-Sèvres",
+   "lieu_deces": "Messais, Vienne",
+   "metier": "Cultivateur, puis rentier"
   },
   {
    "sosa": 81,
    "prenoms": "Louise",
    "nom": "Proust",
    "naissance": "1793",
-   "deces": "1869",
-   "preuve": "arbre",
+   "deces": "18 mars 1869",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -2196,8 +2220,22 @@
     {
      "nom": "Recensement de Messais : Martin Panier et Louise Proust, page 2 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/a592fc1345c66e263f4ffa100a2757694e640f76"
+    },
+    {
+     "nom": "Décès de Jean Panier, Frontenay-sur-Dive, Cote 9 E 125 8, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/76"
+    },
+    {
+     "nom": "Décès de Martin Pannier, Messais, Cote 9 E 184 10 1, image 8",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6ab4c7d3da98a14d/daogrp/0/8"
+    },
+    {
+     "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
     }
-   ]
+   ],
+   "lieu_naissance": "Messais, Vienne",
+   "lieu_deces": "Messais, Vienne"
   },
   {
    "sosa": 82,
@@ -2259,15 +2297,20 @@
    "prenoms": "Jean",
    "nom": "Moulin",
    "naissance": "1791",
-   "deces": "1820",
-   "preuve": "arbre",
+   "deces": "31 août 1820",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 12, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/22"
     }
-   ]
+   ],
+   "lieu_deces": "Marnes, Deux-Sèvres"
   },
   {
    "sosa": 85,
@@ -2275,12 +2318,16 @@
    "nom": "Clerc",
    "naissance": "1785",
    "deces": "1856",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jean Moulin, Marnes, Cote 4 E 174 12, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/22"
     }
    ]
   },
@@ -3243,12 +3290,16 @@
    "nom": "Pannier",
    "naissance": "vers 1750",
    "deces": "1825",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Martin Pannier, Messais, Cote 9 E 184 10 1, image 8",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6ab4c7d3da98a14d/daogrp/0/8"
     }
    ]
   },
@@ -3258,26 +3309,35 @@
    "nom": "Bedin",
    "naissance": "vers 1755",
    "deces": "1838",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Martin Pannier, Messais, Cote 9 E 184 10 1, image 8",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6ab4c7d3da98a14d/daogrp/0/8"
     }
-   ]
+   ],
+   "note": "L'acte de décès de son fils Martin écrit plutôt Bodin."
   },
   {
    "sosa": 162,
    "prenoms": "Pierre",
    "nom": "Proust",
    "deces": "1803",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
     }
    ]
   },
@@ -3287,12 +3347,16 @@
    "nom": "Aubry",
    "naissance": "vers 1746",
    "deces": "1806",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
     }
    ]
   },
@@ -4500,15 +4564,21 @@
     {
      "nom": "Décès de Jeanne Thomas, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 20",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/20"
+    },
+    {
+     "nom": "Décès de Madeleine Proust, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/17"
     }
-   ]
+   ],
+   "metier": "Cultivateur",
+   "deces": "avant 1830"
   },
   {
    "sosa": 331,
    "prenoms": "Magdeleine",
    "nom": "Proust",
    "naissance": "vers 1750",
-   "deces": "1830",
+   "deces": "10 janvier 1830",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4519,8 +4589,13 @@
     {
      "nom": "Décès de Jeanne Thomas, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 20",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/20"
+    },
+    {
+     "nom": "Décès de Madeleine Proust, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/17"
     }
-   ]
+   ],
+   "lieu_deces": "Frontenay-sur-Dive, Vienne"
   },
   {
    "sosa": 332,
@@ -11657,6 +11732,20 @@
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "note": "Ce couple est deux fois ancêtre de Paul-Henri."
+  },
+  {
+   "sosa": 662,
+   "prenoms": "Jacques",
+   "nom": "Proust",
+   "deces": "avant 1830",
+   "preuve": "acte",
+   "bref": "",
+   "sources": [
+    {
+     "nom": "Décès de Madeleine Proust, Frontenay-sur-Dive, Cote 9 E 125 5 2, image 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/17"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -11896,6 +11985,10 @@
   "Albières": [
    42.9452,
    2.447
+  ],
+  "Borcq-sur-Airvault": [
+   46.8331,
+   -0.0788
   ]
  },
  "actes": [
@@ -14171,6 +14264,51 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad94618287227ffe5/daogrp/0/17",
    "fichier": "actes/vienne-9-e-125-11-1-image-17.webp",
    "credit": "Archives départementales de la Vienne, 9 E 125 11 1, image 17. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "16 novembre 1865",
+   "titre": "Décès de Jean Panier",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Jean Panier, cultivateur, meurt chez lui la veille, à quarante-deux ans. Il est né à Messais. Il est le mari de Théophile Virginie Sergent et le fils de Martin Panier et de Louise Proust, qui vivent à Messais. Son beau-père Pierre Alexandre Sergent et son frère Victor déclarent sa mort. Cote 9 E 125 8, image 76.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/76",
+   "fichier": "actes/vienne-9-e-125-8-image-76.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 125 8, image 76. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "11 février 1875",
+   "titre": "Décès de Martin Pannier",
+   "commune": "Messais",
+   "dit": "Martin Pannier, rentier, meurt chez lui le 10 février à sept heures du soir, à quatre-vingt-quatre ans. Il est né à Borcq, près d'Airvault. Il est veuf de Louise Proust et fils de René Pannier et de Marie Jeanne Bedin. Son fils Victor, cultivateur à Frontenay, déclare sa mort. Cote 9 E 184 10 1, image 8.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6ab4c7d3da98a14d/daogrp/0/8",
+   "fichier": "actes/vienne-9-e-184-10-1-image-8.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 10 1, image 8. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "19 mars 1869",
+   "titre": "Décès de Louise Proust",
+   "commune": "Messais",
+   "dit": "Louise Proust, femme de Martin Panier, meurt la veille à dix heures du soir, à soixante-seize ans. Elle est née à Messais, fille de feu Pierre Proust et de Marie Aubry. Son fils Victor, cultivateur à Frontenay, et l'instituteur Joseph Rabichaud déclarent sa mort. Cote 9 E 184 7, image 77.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77",
+   "fichier": "actes/vienne-9-e-184-7-image-77.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 7, image 77. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "10 janvier 1830",
+   "titre": "Décès de Madeleine Proust",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "Madeleine Proust, veuve de Jacques Thomas, cultivateur, meurt chez elle à soixante-dix-neuf ans. Son père est Jacques Proust. Le maire a laissé en blanc le nom de sa mère. Son neveu Henry Marsault déclare sa mort. Cote 9 E 125 5 2, image 17.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/17",
+   "fichier": "actes/vienne-9-e-125-5-2-image-17.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 125 5 2, image 17. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "31 août 1820",
+   "titre": "Décès de Jean Moulin",
+   "commune": "Marnes",
+   "dit": "Jean Moulin, mari de Renée Clerc, meurt chez lui à quatre heures du matin, à vingt-neuf ans. Son beau-frère Sébastien Clerc, huilier, déclare sa mort. L'acte écrit Clair et ne nomme pas ses parents. Cote 4 E 174 12, image 22.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/22",
+   "fichier": "actes/deux-sevres-4-e-174-12-image-22.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 174 12, image 22. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   }
  ],
  "faits": [
