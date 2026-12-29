@@ -2629,17 +2629,22 @@
     {
      "nom": "Décès de Pierre Gilbert, La Grimaudière, Cote 9 E 132 8, image 26, acte 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
    "metier": "Journalier",
-   "lieu_naissance": "La Grimaudière, Vienne"
+   "lieu_naissance": "La Grimaudière, Vienne",
+   "mariage": "22 juillet 1833 à Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 93,
    "prenoms": "Madeleine",
    "nom": "Daffy",
-   "naissance": "1809",
+   "naissance": "20 août 1809",
    "deces": "8 février 1866",
    "preuve": "acte",
    "bref": "",
@@ -2655,10 +2660,24 @@
     {
      "nom": "Décès de Pierre Gilbert, La Grimaudière, Cote 9 E 132 8, image 26, acte 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+    },
+    {
+     "nom": "Naissance de Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 85, acte 25",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/85"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+    },
+    {
+     "nom": "Décès de Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 15 1, image 28, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26b822ea396c3fc0/daogrp/0/28"
     }
    ],
    "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
-   "note": "L'acte de mariage de son fils écrit Daphy."
+   "note": "Les actes écrivent Daffy, Daphy ou Daffit.",
+   "lieu_naissance": "Saint-Jean-de-Sauves, Vienne",
+   "mariage": "22 juillet 1833 à Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 94,
@@ -2688,6 +2707,14 @@
     {
      "nom": "Décès de Jeanne Sigonneau, La Grimaudière, Cote 9 E 132 8, image 26, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+    },
+    {
+     "nom": "Mariage de Joseph Réau et Antoinette Gendron, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 69, acte 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
     }
    ],
    "metier": "Cantonnier",
@@ -2697,9 +2724,9 @@
   },
   {
    "sosa": 95,
-   "prenoms": "Marie",
+   "prenoms": "Marie Jeanne",
    "nom": "Reau",
-   "naissance": "vers 1809",
+   "naissance": "5 mai 1810",
    "deces": "20 février 1873",
    "preuve": "acte",
    "bref": "",
@@ -2719,10 +2746,15 @@
     {
      "nom": "Décès de Marie Réau, La Grimaudière, Cote 9 E 132 11 1, image 1, acte 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
+    },
+    {
+     "nom": "Naissance de Marie Jeanne Réau, Frozes, Cote 9 E 126 2 1, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
-   "lieu_naissance": "Le Rochereau, Vienne"
+   "lieu_naissance": "Frozes, Vienne",
+   "note": "Elle naît au village du Rochereau, alors dans la commune de Frozes. Son acte de décès lui donne soixante-quatre ans au lieu de soixante-deux et se trompe sur le nom de sa mère."
   },
   {
    "sosa": 96,
@@ -4014,6 +4046,10 @@
     {
      "nom": "Décès de Perrine Gilbert, La Grimaudière, Cote 9 E 132 5, image 124, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/124"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
@@ -4045,6 +4081,10 @@
     {
      "nom": "Décès de Perrine Gilbert, La Grimaudière, Cote 9 E 132 5, image 124, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/124"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne"
@@ -4053,38 +4093,80 @@
    "sosa": 186,
    "prenoms": "Pierre",
    "nom": "Daffy",
-   "naissance": "1776",
-   "deces": "1854",
-   "preuve": "arbre",
+   "naissance": "vers 1776",
+   "deces": "18 décembre 1854",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
+    },
+    {
+     "nom": "Naissance de Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 85, acte 25",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/85"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+    },
+    {
+     "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16"
     }
-   ]
+   ],
+   "lieu_naissance": "Saint-Clair, Vienne",
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
+   "mariage": "10 novembre 1804 à Saint-Jean-de-Sauves, Vienne",
+   "metier": "Journalier"
   },
   {
    "sosa": 187,
    "prenoms": "Madeleine Perrine",
    "nom": "Bonneau",
    "naissance": "vers 1784",
-   "deces": "après 1854",
-   "preuve": "arbre",
+   "deces": "entre 1854 et 1866",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
+    },
+    {
+     "nom": "Naissance de Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 85, acte 25",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/85"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+    },
+    {
+     "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16"
+    },
+    {
+     "nom": "Décès de Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 15 1, image 28, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26b822ea396c3fc0/daogrp/0/28"
     }
-   ]
+   ],
+   "mariage": "10 novembre 1804 à Saint-Jean-de-Sauves, Vienne",
+   "note": "Les actes l'appellent Perrine, Paterne ou Madeleine. Son mari et sa fille sont les mêmes à chaque fois."
   },
   {
    "sosa": 188,
    "prenoms": "Louis",
    "nom": "Mourillon",
    "naissance": "1768",
-   "deces": "1826",
+   "deces": "6 novembre 1826",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4095,14 +4177,19 @@
     {
      "nom": "Décès de Jeanne Sigonneau, La Grimaudière, Cote 9 E 132 8, image 26, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
     }
-   ]
+   ],
+   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne"
   },
   {
    "sosa": 189,
    "prenoms": "Jeanne",
    "nom": "Sigonneau",
-   "naissance": "1778",
+   "naissance": "26 novembre 1778",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4113,6 +4200,10 @@
     {
      "nom": "Décès de Jeanne Sigonneau, La Grimaudière, Cote 9 E 132 8, image 26, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
     }
    ],
    "deces": "12 février 1852",
@@ -4123,7 +4214,7 @@
    "sosa": 190,
    "prenoms": "René",
    "nom": "Reau",
-   "naissance": "1766",
+   "naissance": "23 janvier 1766",
    "deces": "1842",
    "preuve": "acte",
    "bref": "",
@@ -4135,16 +4226,36 @@
     {
      "nom": "Décès de Marie Réau, La Grimaudière, Cote 9 E 132 11 1, image 1, acte 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
+    },
+    {
+     "nom": "Mariage de René Réau et Marie Aguillon, Mazeuil, Cote 9 E 183 4 1, image 25",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25"
+    },
+    {
+     "nom": "Naissance de Marie Jeanne Réau, Frozes, Cote 9 E 126 2 1, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+    },
+    {
+     "nom": "Mariage de Joseph Réau et Antoinette Gendron, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 69, acte 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69"
     }
-   ]
+   ],
+   "lieu_naissance": "Champigny-le-Sec, Vienne",
+   "mariage": "25 juillet 1809 à Mazeuil, Vienne",
+   "metier": "Maçon",
+   "note": "Il se marie trois fois : avec Marie Rousseau, avec Marie Aguillon, puis en 1828 avec Jeanne Sigonneau."
   },
   {
    "sosa": 191,
    "prenoms": "Marie",
    "nom": "Aguillon",
    "naissance": "vers 1787",
-   "deces": "1826",
-   "preuve": "arbre",
+   "deces": "30 juillet 1826",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -4154,9 +4265,32 @@
     {
      "nom": "Décès de Marie Réau, La Grimaudière, Cote 9 E 132 11 1, image 1, acte 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
+    },
+    {
+     "nom": "Mariage de René Réau et Marie Aguillon, Mazeuil, Cote 9 E 183 4 1, image 25",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25"
+    },
+    {
+     "nom": "Naissance de Marie Jeanne Réau, Frozes, Cote 9 E 126 2 1, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77"
+    },
+    {
+     "nom": "Décès de Marie Aguillon, Frozes, Cote 9 E 126 4 3, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4dc78e62acd47e18/daogrp/0/34"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+    },
+    {
+     "nom": "Mariage de Joseph Réau et Antoinette Gendron, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 69, acte 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69"
     }
    ],
-   "note": "Un arbre l'appelle Marie Aguillon. L'acte de décès de sa fille, en 1873, dit Marie Recoupé. Rien ne tranche encore."
+   "note": "L'acte de décès de sa fille, en 1873, l'appelle Marie Recoupé. Cinq actes plus anciens disent Marie Aguillon.",
+   "lieu_naissance": "Cuhon, Vienne",
+   "lieu_deces": "Frozes, Vienne",
+   "mariage": "25 juillet 1809 à Mazeuil, Vienne"
   },
   {
    "sosa": 192,
@@ -5368,30 +5502,49 @@
    "prenoms": "Vincent",
    "nom": "Daffy",
    "naissance": "vers 1734",
-   "deces": "1778",
-   "preuve": "arbre",
+   "deces": "17 juin 1778",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
+    },
+    {
+     "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Clair, Vienne",
+   "metier": "Journalier"
   },
   {
    "sosa": 373,
    "prenoms": "Françoise",
    "nom": "Jouffriault",
    "naissance": "vers 1748",
-   "deces": "1782",
-   "preuve": "arbre",
+   "deces": "10 novembre 1782",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
+    },
+    {
+     "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Clair, Vienne"
   },
   {
    "sosa": 374,
@@ -5399,14 +5552,20 @@
    "nom": "Bonneau",
    "naissance": "vers 1738",
    "deces": "1801",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
     }
-   ]
+   ],
+   "metier": "Cultivateur",
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 375,
@@ -5414,12 +5573,16 @@
    "nom": "Ouvrard",
    "naissance": "vers 1735",
    "deces": "1810",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
     }
    ]
   },
@@ -5456,81 +5619,119 @@
    "sosa": 378,
    "prenoms": "Jean",
    "nom": "Sigogneau",
-   "deces": "1818",
-   "preuve": "arbre",
+   "deces": "novembre 1818",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
     }
-   ]
+   ],
+   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne"
   },
   {
    "sosa": 379,
    "prenoms": "Jeanne",
    "nom": "Auriault",
-   "deces": "1814",
-   "preuve": "arbre",
+   "deces": "4 janvier 1814",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
     }
-   ]
+   ],
+   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne"
   },
   {
    "sosa": 380,
    "prenoms": "Louis",
    "nom": "Reau",
    "deces": "avant 1828",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
     }
-   ]
+   ],
+   "lieu_deces": "Frozes, Vienne"
   },
   {
    "sosa": 381,
    "prenoms": "Florence",
    "nom": "Pouzet",
-   "deces": "1793",
-   "preuve": "arbre",
+   "deces": "12 juillet 1793",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
     }
-   ]
+   ],
+   "lieu_deces": "Champigny-le-Sec, Vienne"
   },
   {
    "sosa": 382,
    "prenoms": "Jean",
    "nom": "Aguillon",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de René Réau et Marie Aguillon, Mazeuil, Cote 9 E 183 4 1, image 25",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25"
+    },
+    {
+     "nom": "Décès de Marie Aguillon, Frozes, Cote 9 E 126 4 3, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4dc78e62acd47e18/daogrp/0/34"
     }
-   ]
+   ],
+   "metier": "Journalier",
+   "deces": "entre 1809 et 1826"
   },
   {
    "sosa": 383,
    "prenoms": "Marguerite",
    "nom": "Blanchard",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de René Réau et Marie Aguillon, Mazeuil, Cote 9 E 183 4 1, image 25",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25"
+    },
+    {
+     "nom": "Décès de Marie Aguillon, Frozes, Cote 9 E 126 4 3, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4dc78e62acd47e18/daogrp/0/34"
     }
    ]
   },
@@ -12363,7 +12564,7 @@
   {
    "sosa": 224,
    "titre": "Les Picard avant Padern",
-   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV. Ceux de Paziols, cotes 100NUM/5E276/1 et 100NUM/AC276/1E4, sont annoncés en ligne, mais leurs images ne se sont pas ouvertes. Un soldat, Marcel Picard, naît à Paziols le 7 février 1793, fils de Joseph Picard et de Claire Cartade (Mémoire des hommes, cote SHD GR 21 YC 941). Son lien avec Paul n'est pas prouvé."
+   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV. Ceux de Paziols, cotes 100NUM/5E276/1 et 100NUM/AC276/1E4, sont annoncés en ligne. Pour le premier, le site répond que sa communication « est soumise à certaine(s) condition(s) » : il n'a pas été ouvert. Un soldat, Marcel Picard, naît à Paziols le 7 février 1793, fils de Joseph Picard et de Claire Cartade (Mémoire des hommes, cote SHD GR 21 YC 941). Son lien avec Paul n'est pas prouvé."
   },
   {
    "sosa": 476,
@@ -12391,9 +12592,9 @@
    "texte": "Baptiste Vié, fils d'Alexis et de Marie Fontanel, est né en 1812 et son acte vient de la mairie de Félines. C'est probablement Félines-Termenès, dans l'Aude. Ses registres sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
   },
   {
-   "sosa": 191,
-   "titre": "Marie Recoupé ou Marie Aguillon",
-   "texte": "En 1873, l'acte de décès de Marie Réau dit que sa mère est Marie Recoupé. Un arbre dit Marie Aguillon. La naissance de Marie, vers 1809, trancherait. Elle serait née au Rochereau. La table des naissances de Champigny-le-Sec, commune voisine, ne montre aucun Réau entre 1802 et 1812."
+   "sosa": 94,
+   "titre": "Le mariage de Pierre Morillon et Marie Réau",
+   "texte": "Il n'est pas dans les tables de Marconnay de 1823 à 1842, ni dans celle de Frozes de 1833 à 1842. La table de Frozes de 1823 à 1832 et les registres de La Grimaudière restent à lire."
   },
   {
    "sosa": 384,
@@ -12554,6 +12755,22 @@
   "Moncontour": [
    46.8818,
    -0.0171
+  ],
+  "Saint-Jean-de-Sauves": [
+   46.8407,
+   0.0923
+  ],
+  "Frozes": [
+   46.66,
+   0.1338
+  ],
+  "Cuhon": [
+   46.7599,
+   0.096
+  ],
+  "Saint-Clair": [
+   46.8801,
+   0.0636
   ]
  },
  "actes": [
@@ -15311,6 +15528,96 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/46",
    "fichier": "actes/deux-sevres-4-e-174-12-image-46.webp",
    "credit": "Archives départementales des Deux-Sèvres, 4 E 174 12, image 46. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "10 novembre 1804",
+   "titre": "Mariage de Pierre Daffy et Perrine Bonneau",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Pierre Daffy, écrit Daphy, domestique laboureur, vingt-huit ans, né à Saint-Clair, épouse Perrine Bonneau, mineure. Les parents du marié sont morts à Saint-Clair : Vincent, journalier, le 17 juin 1778, et Françoise Jouffriault, écrite jouffriau, le 10 novembre 1782. Le père de la mariée, Pierre Bonneau, cultivateur, est mort en l'an X. Sa mère, Louise Ouvrard, est là et consent. L'acte est daté du 19 brumaire an XIII. Image lue. Cote 9 E 272 5 1, image 27.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27",
+   "fichier": "actes/vienne-9-e-272-5-1-image-27.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 5 1, image 27. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "20 août 1809",
+   "titre": "Naissance de Madeleine Daffy",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Pierre Daffy, journalier, présente à la mairie une fille née le jour même, de lui et de sa femme, appelée ici Paterne Bonneau. Il l'appelle Madeleine. L'acte finit en haut de la page suivante. Image lue. Cote 9 E 272 4 1, image 85.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/85",
+   "fichier": "actes/vienne-9-e-272-4-1-image-85.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 4 1, image 85. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "22 juillet 1833",
+   "titre": "Mariage de Pierre Gilbert et Madeleine Daffy",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Pierre Gilbert, domestique à La Grimaudière, quarante-quatre ans, épouse Madeleine Daffy, à huit heures du matin. Il est le fils de feu Pierre Gilbert, laboureur, et de Perrine Gilbert, absente, qui a donné son accord devant un notaire de Sauves. Elle est la fille de Pierre Daffy, cultivateur, cinquante-six ans, présent, et de Madeleine Bonneau, quarante-neuf ans, absente. Les mariés et le père de la mariée ne savent pas signer. Image lue. Cote 9 E 272 8 2, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+   "fichier": "actes/vienne-9-e-272-8-2-image-4.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 8 2, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "18 décembre 1854",
+   "titre": "Décès de Pierre Daffy",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Pierre Daffy, écrit Daphy, journalier, meurt chez lui le soir, à soixante-seize ans. Il est né à Saint-Clair, de Vincent Daphy et de Françoise Jouffriault. Il est le mari de Madeleine Paterne Bonneau. Ses fils Pierre, journalier, et Louis, maçon, déclarent sa mort le lendemain matin. Ils ne savent pas signer. Image lue. Cote 9 E 272 12 2, image 16.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16",
+   "fichier": "actes/vienne-9-e-272-12-2-image-16.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 12 2, image 16. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "8 février 1866",
+   "titre": "Décès de Madeleine Daffy",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Madeleine Daffy, écrite Daffit, veuve de Pierre Gilbert, meurt à trois heures de l'après-midi, à cinquante-sept ans, chez son fils Martin, cantonnier. Elle est née à Saint-Jean-de-Sauves, de feu Pierre Daffy et de feue Madeleine Bonneau. Ses fils Martin et Pierre déclarent sa mort. Martin signe. Image lue. Cote 9 E 272 15 1, image 28.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26b822ea396c3fc0/daogrp/0/28",
+   "fichier": "actes/vienne-9-e-272-15-1-image-28.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 15 1, image 28. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "25 juillet 1809",
+   "titre": "Mariage de René Réau et Marie Aguillon",
+   "commune": "Mazeuil",
+   "dit": "René Réau, maçon à Champigny, veuf de Marie Rousseau, épouse Marie Aguillon, vingt-deux ans. L'acte donne trente-sept ans au marié ; il en a quarante-trois. Elle est la fille de Jean Aguillon, journalier, et de Marguerite Blanchard, de Mazeuil. Le marié et le père de la mariée signent. Image lue. Cote 9 E 183 4 1, image 25.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25",
+   "fichier": "actes/vienne-9-e-183-4-1-image-25.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 183 4 1, image 25. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "5 mai 1810",
+   "titre": "Naissance de Marie Jeanne Réau",
+   "commune": "Frozes",
+   "dit": "Marie Jeanne naît à une heure du matin au village du Rochereau, alors dans la commune de Frozes. Son père, René Réau, maçon, quarante-quatre ans, la présente à la mairie. Sa mère est Marie Aguillon. Image lue. Cote 9 E 126 2 1, image 77.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77",
+   "fichier": "actes/vienne-9-e-126-2-1-image-77.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 126 2 1, image 77. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "30 juillet 1826",
+   "titre": "Décès de Marie Aguillon",
+   "commune": "Frozes",
+   "dit": "Marie Aguillon, femme de René Réau, maçon, meurt au Rochereau à onze heures du matin, à quarante ans. Elle est née à Cuhon, de feu Jean Aguillon et de Marguerite Blanchard. Jean et François Réau, maçons, déclarent sa mort. Deux actes de mariage plus tardifs datent sa mort du 8 juillet ; cet acte, écrit le jour même, dit le 30. Image lue. Cote 9 E 126 4 3, image 34.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4dc78e62acd47e18/daogrp/0/34",
+   "fichier": "actes/vienne-9-e-126-4-3-image-34.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 126 4 3, image 34. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "24 novembre 1828",
+   "titre": "Mariage de René Réau et Jeanne Sigonneau",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "René Réau, maçon au Rochereau, né à Champigny-le-Sec le 23 janvier 1766, se marie pour la troisième fois. Il est veuf de Marie Rousseau, puis de Marie Aguillon. Il est le fils de feu Louis Réau et de feue Florence Pouzet. Jeanne Sigonneau, propriétaire au Verger, née à Marconnay le 26 novembre 1778, est veuve de Louis Mourillon, mort le 6 novembre 1826. Elle est la fille de feu Jean Sigonneau et de feue Jeanne Auriault. Deux fils de René, Jean et François, sont témoins. Image lue. Cote 9 E 340 7, image 25.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25",
+   "fichier": "actes/vienne-9-e-340-7-image-25.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 340 7, image 25. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "30 avril 1839",
+   "titre": "Mariage de Joseph Réau et Antoinette Gendron",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "Joseph Réau, maçon, né à Frozes le 5 août 1817, est le fils de René Réau, soixante-treize ans, maçon au Verger, et de feue Marie Aguillon. C'est un frère de Marie Réau. Un témoin, Pierre Mourillon, journalier, vingt-neuf ans, est dit beau-frère du marié : c'est le mari de Marie. Image lue. Cote 9 E 340 7, image 69.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69",
+   "fichier": "actes/vienne-9-e-340-7-image-69.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 340 7, image 69. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   }
  ],
  "faits": [
@@ -17263,6 +17570,248 @@
        "archives": "Archives départementales des Deux-Sèvres, 4 E 174 6, image 61",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta282e38cc9c210038/daogrp/0/61",
        "passage": "fille majeur de hiacinte claire huillier et de gabrielle olivier domiciliés en cette commune"
+      }
+     ]
+    },
+    {
+     "sosa": 191,
+     "titre": "Marie Aguillon, et non Marie Recoupé",
+     "texte": "En 1873, l'acte de décès de Marie Réau appelle sa mère Marie Recoupé. Son acte de naissance, en 1810, dit Marie Aguillon. Le mariage des parents, neuf mois plus tôt, le dit aussi, comme celui d'un frère en 1839.",
+     "cle": "la-mere-de-marie-reau",
+     "image": "actes/vienne-9-e-126-2-1-image-77.webp",
+     "legende": "Naissance de Marie Jeanne Réau, 5 mai 1810",
+     "credit": "Archives départementales de la Vienne, 9 E 126 2 1, image 77. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77",
+     "confiance": 97,
+     "pourquoi": "L'acte de naissance est lu en entier. Trois autres actes disent la même chose.",
+     "sources": [
+      {
+       "document": "Naissance de Marie Jeanne Réau",
+       "date": "1810-05-05",
+       "archives": "Archives départementales de la Vienne, 9 E 126 2 1, image 77",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77",
+       "passage": "un enfant du sexe feminin né de ce jour a une heure du matin, de lui déclarant et de marie aguillon son épouse et auquel il a declaré vouloir donner les prenoms de marie jeanne"
+      },
+      {
+       "document": "Mariage de René Réau et Marie Aguillon",
+       "date": "1809-07-25",
+       "archives": "Archives départementales de la Vienne, 9 E 183 4 1, image 25",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25",
+       "passage": "marie aguillon agé de vingt deux ans fille mineure de jean aguillon journallier et de marguerite Blanchard"
+      },
+      {
+       "document": "Mariage de Joseph Réau et Antoinette Gendron",
+       "date": "1839-04-30",
+       "archives": "Archives départementales de la Vienne, 9 E 340 7, image 69, acte 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69",
+       "passage": "fils majeur de René Réau, âgé de soixante treize ans, maçon […] et de feue marie aguillon"
+      },
+      {
+       "document": "Décès de Marie Réau",
+       "date": "1873-02-20",
+       "archives": "Archives départementales de la Vienne, 9 E 132 11 1, image 1, acte 1",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
+      }
+     ]
+    },
+    {
+     "sosa": 190,
+     "titre": "Le maçon marié trois fois",
+     "texte": "René Réau perd sa première femme, Marie Rousseau. En 1809, il épouse Marie Aguillon, qui meurt en 1826. En 1828, à soixante-deux ans, il épouse une veuve, Jeanne Sigonneau.",
+     "cle": "marie-trois-fois",
+     "image": "actes/vienne-9-e-340-7-image-25.webp",
+     "legende": "Mariage de René Réau et Jeanne Sigonneau, 24 novembre 1828",
+     "credit": "Archives départementales de la Vienne, 9 E 340 7, image 25. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25",
+     "confiance": 94,
+     "pourquoi": "L'acte de 1828 raconte les trois mariages. La date du premier n'est pas connue.",
+     "sources": [
+      {
+       "document": "Mariage de René Réau et Jeanne Sigonneau",
+       "date": "1828-11-24",
+       "archives": "Archives départementales de la Vienne, 9 E 340 7, image 25, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25",
+       "passage": "veuf en seconde noces de feue marie aguillon décédée au dit lieu du Rochereau"
+      },
+      {
+       "document": "Mariage de René Réau et Marie Aguillon",
+       "date": "1809-07-25",
+       "archives": "Archives départementales de la Vienne, 9 E 183 4 1, image 25",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25",
+       "passage": "René Reau masson agé de trente sept ans veuve de feue marie Rousseau"
+      },
+      {
+       "document": "Décès de Marie Aguillon",
+       "date": "1826-07-30",
+       "archives": "Archives départementales de la Vienne, 9 E 126 4 3, image 34",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4dc78e62acd47e18/daogrp/0/34",
+       "passage": "marie aguillon née commune de Cuhon agée de quarante ans, épouse de rené reau maçon"
+      }
+     ]
+    },
+    {
+     "sosa": 189,
+     "titre": "Son père épouse sa belle-mère",
+     "texte": "En 1828, le père de Marie Réau épouse Jeanne Sigonneau. C'est la mère de Pierre Morillon, le mari de Marie. On ne sait pas quel couple s'est marié en premier : le mariage de Pierre et Marie n'est pas retrouvé.",
+     "cle": "son-pere-epouse-sa-belle-mere",
+     "image": "actes/vienne-9-e-340-7-image-25.webp",
+     "legende": "Mariage de René Réau et Jeanne Sigonneau, 24 novembre 1828",
+     "credit": "Archives départementales de la Vienne, 9 E 340 7, image 25. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25",
+     "confiance": 88,
+     "pourquoi": "Le mariage de 1828 est lu. Que Pierre soit le fils de Jeanne vient de l'acte de décès de Jeanne, en 1852, où l'âge et le lieu concordent.",
+     "sources": [
+      {
+       "document": "Mariage de René Réau et Jeanne Sigonneau",
+       "date": "1828-11-24",
+       "archives": "Archives départementales de la Vienne, 9 E 340 7, image 25, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25",
+       "passage": "veuve de feu louis mourillon décédé le six novembre mil huit cent vingt six"
+      },
+      {
+       "document": "Mariage de Joseph Réau et Antoinette Gendron",
+       "date": "1839-04-30",
+       "archives": "Archives départementales de la Vienne, 9 E 340 7, image 69, acte 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69",
+       "passage": "Pierre Mourillon âgé de vingt neuf ans journalier […] beau frère du futur époux"
+      },
+      {
+       "document": "Décès de Jeanne Sigonneau",
+       "date": "1852-02-12",
+       "archives": "Archives départementales de la Vienne, 9 E 132 8, image 26, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+      }
+     ]
+    },
+    {
+     "sosa": 190,
+     "titre": "Six ans de moins sur l'acte",
+     "texte": "En 1809, René Réau épouse une femme de vingt-deux ans. L'acte lui donne trente-sept ans. Il en a quarante-trois. L'année suivante, à la naissance de sa fille, il en déclare quarante-quatre, son âge exact.",
+     "cle": "six-ans-de-moins-sur-l-acte",
+     "image": "actes/vienne-9-e-183-4-1-image-25.webp",
+     "legende": "Mariage de René Réau et Marie Aguillon, 25 juillet 1809",
+     "credit": "Archives départementales de la Vienne, 9 E 183 4 1, image 25. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25",
+     "confiance": 92,
+     "pourquoi": "Les âges sont écrits en lettres. La date de naissance vient de l'acte de 1828, qui cite son acte de naissance. Rien ne dit s'il a menti ou si le maire s'est trompé.",
+     "sources": [
+      {
+       "document": "Mariage de René Réau et Marie Aguillon",
+       "date": "1809-07-25",
+       "archives": "Archives départementales de la Vienne, 9 E 183 4 1, image 25",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta63784a51dcb8439a/daogrp/0/25",
+       "passage": "René Reau masson agé de trente sept ans"
+      },
+      {
+       "document": "Naissance de Marie Jeanne Réau",
+       "date": "1810-05-05",
+       "archives": "Archives départementales de la Vienne, 9 E 126 2 1, image 77",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77",
+       "passage": "René Reau maçon agé de quarante quatre ans"
+      },
+      {
+       "document": "Mariage de René Réau et Jeanne Sigonneau",
+       "date": "1828-11-24",
+       "archives": "Archives départementales de la Vienne, 9 E 340 7, image 25, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25",
+       "passage": "né à champigny le sec […] le vingt trois janvier mil sept cent soixante six"
+      }
+     ]
+    },
+    {
+     "sosa": 187,
+     "titre": "Perrine, Paterne, Madeleine",
+     "texte": "Elle s'appelle Perrine à son mariage en 1804, Paterne à la naissance de sa fille en 1809, Madeleine au mariage de cette fille en 1833. L'acte de décès de son mari, en 1854, réunit deux prénoms : Madeleine Paterne.",
+     "cle": "perrine-paterne-madeleine",
+     "image": "actes/vienne-9-e-272-5-1-image-27.webp",
+     "legende": "Mariage de Pierre Daffy et Perrine Bonneau, 10 novembre 1804",
+     "credit": "Archives départementales de la Vienne, 9 E 272 5 1, image 27. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27",
+     "confiance": 90,
+     "pourquoi": "Les quatre actes sont lus. C'est la même femme : le mari est toujours Pierre Daffy, et la fille toujours Madeleine.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Daffy et Perrine Bonneau",
+       "date": "1804-11-10",
+       "archives": "Archives départementales de la Vienne, 9 E 272 5 1, image 27, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27",
+       "passage": "pierre daphy et périne Bonneau sont unis par le mariage"
+      },
+      {
+       "document": "Naissance de Madeleine Daffy",
+       "date": "1809-08-20",
+       "archives": "Archives départementales de la Vienne, 9 E 272 4 1, image 85, acte 25",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/85",
+       "passage": "de lui déclarant et de paterne bonneau son épouse"
+      },
+      {
+       "document": "Mariage de Pierre Gilbert et Madeleine Daffy",
+       "date": "1833-07-22",
+       "archives": "Archives départementales de la Vienne, 9 E 272 8 2, image 4, acte 5",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+       "passage": "madeleine Bonneau agée de quarante neuf ans, d'ici absente"
+      },
+      {
+       "document": "Décès de Pierre Daffy",
+       "date": "1854-12-18",
+       "archives": "Archives départementales de la Vienne, 9 E 272 12 2, image 16, acte 34",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16",
+       "passage": "époux de Madeleine Paterne Bonneau"
+      }
+     ]
+    },
+    {
+     "sosa": 186,
+     "titre": "Orphelin vers six ans",
+     "texte": "Pierre Daffy naît vers 1776 à Saint-Clair. Son père, journalier, meurt en juin 1778, sa mère en novembre 1782. En 1804, l'acte le dit « domestique laboureur ».",
+     "cle": "orphelin-vers-six-ans",
+     "image": "actes/vienne-9-e-272-5-1-image-27.webp",
+     "legende": "Mariage de Pierre Daffy et Perrine Bonneau, 10 novembre 1804",
+     "credit": "Archives départementales de la Vienne, 9 E 272 5 1, image 27. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27",
+     "confiance": 87,
+     "pourquoi": "Les deux dates de décès sont écrites dans son acte de mariage. Son année de naissance vient de son âge, et les actes varient de deux ans.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Daffy et Perrine Bonneau",
+       "date": "1804-11-10",
+       "archives": "Archives départementales de la Vienne, 9 E 272 5 1, image 27, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27",
+       "passage": "fils majeur et légitime de feu Vincent daphy journallier décédé à Saint Clair le dix sept juin mil sept cent soixante dix huit"
+      },
+      {
+       "document": "Décès de Pierre Daffy",
+       "date": "1854-12-18",
+       "archives": "Archives départementales de la Vienne, 9 E 272 12 2, image 16, acte 34",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16",
+       "passage": "né dans la commune de Saint Clair fils de Vincent Daphy et de françoise jaufriau décédés commune de Saint Clair"
+      }
+     ]
+    },
+    {
+     "sosa": 92,
+     "titre": "À quarante-quatre ans, l'accord de sa mère",
+     "texte": "Pierre Gilbert se marie en 1833, à quarante-quatre ans. Sa mère a près de quatre-vingts ans et ne vient pas. Elle a donné son accord chez un notaire de Sauves, deux jours avant.",
+     "cle": "le-consentement-devant-notaire",
+     "image": "actes/vienne-9-e-272-8-2-image-4.webp",
+     "legende": "Mariage de Pierre Gilbert et Madeleine Daffy, 22 juillet 1833",
+     "credit": "Archives départementales de la Vienne, 9 E 272 8 2, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+     "confiance": 93,
+     "pourquoi": "L'acte est lu. L'âge de la mère vient de son acte de décès, en 1835.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Gilbert et Madeleine Daffy",
+       "date": "1833-07-22",
+       "archives": "Archives départementales de la Vienne, 9 E 272 8 2, image 4, acte 5",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+       "passage": "garçon majeur agé de quarante quatre ans né en la commune de la grimaudière"
+      },
+      {
+       "document": "Décès de Perrine Gilbert",
+       "date": "1835-12-19",
+       "archives": "Archives départementales de la Vienne, 9 E 132 5, image 124, acte 6",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/124"
       }
      ]
     }
