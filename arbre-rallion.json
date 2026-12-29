@@ -14181,211 +14181,326 @@
      "sosa": 4,
      "titre": "Paul Rallion a un dossier de résistance",
      "texte": "Le Service historique de la Défense, à Vincennes, garde un dossier à son nom parmi ceux des résistants de la Seconde Guerre mondiale. La notice le range dans les forces françaises de l'intérieur, les FFI. La cote est GR 16 P 498418. Il a vingt ans en août 1944.",
-     "lien": "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4275361"
+     "lien": "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4275361",
+     "cle": "paul-rallion-a-un-dossier-de-resistance",
+     "image": "recit/archives.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 4,
      "titre": "Jules et Hippolyte, les prénoms des grands-pères",
      "texte": "Paul Jules Hippolyte porte le prénom de Romain Jules Rallion et celui d'Hippolyte Dubet.",
-     "lien": "https://deces.matchid.io/id/5QyHc7FYvKEC"
+     "lien": "https://deces.matchid.io/id/5QyHc7FYvKEC",
+     "cle": "jules-et-hippolyte-les-prenoms-des-grands-peres",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 32,
      "titre": "Huissiers de père en fils",
      "texte": "Jean Rallion est marchand drapier puis huissier royal. Son fils Joseph est huissier royal. Son petit-fils Pierre Oscar est huissier à Saint-Savin en 1858, puis commissaire de police à Pauillac en 1867.",
-     "lien": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=jean"
+     "lien": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=jean",
+     "cle": "huissiers-de-pere-en-fils",
+     "image": "recit/huissier.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 33,
      "titre": "Mariée à quinze ans",
      "texte": "Marie Hervé, dite Justine, naît le 4 juin 1842. Elle épouse Pierre Oscar Rallion, vingt-sept ans, le 23 novembre 1857 à Laruscade.",
-     "lien": "https://gw.geneanet.org/hcatherine22?lang=fr&n=herve&p=marie+dite+justine"
+     "lien": "https://gw.geneanet.org/hcatherine22?lang=fr&n=herve&p=marie+dite+justine",
+     "cle": "mariee-a-quinze-ans",
+     "image": "recit/mariage.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 4096,
      "titre": "Un tailleur d'habits à Coutras",
      "texte": "Hélie Rallion naît à Porchères vers 1633 et meurt à Coutras en 1708. Il est tailleur d'habits. C'est l'un des plus anciens Rallion connus de cet arbre d'amateur.",
-     "lien": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=helie"
+     "lien": "https://gw.geneanet.org/hcatherine22?lang=fr&n=rallion&p=helie",
+     "cle": "un-tailleur-d-habits-a-coutras",
+     "image": "recit/tailleur.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 38,
      "titre": "Un fils instituteur",
      "texte": "Pierre Alexis Rullier est marchand épicier et son père était laboureur. Son fils Pierre André est instituteur à Courpignac en 1914 (acte de décès de Pierre Alexis, 14 décembre 1914).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170087262",
+     "cle": "un-fils-instituteur",
+     "image": "recit/ecole.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 39,
      "titre": "Rullier par son père et par son mari",
      "texte": "Clémence Eugénie Rullier épouse un Rullier à Chamouillac le 15 juillet 1867. Lui vient de Salignac, elle de Chamouillac. Leurs actes remontent à des couples différents, et aucun lien de famille entre eux n'est établi.",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074",
+     "cle": "rullier-par-son-pere-et-par-son-mari",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 76,
      "titre": "Deux frères, un seul prénom",
      "texte": "Pierre Rullier a un frère aîné qui s'appelle aussi Pierre. Les actes les distinguent par « aîné » et « jeune ». L'aîné est témoin au mariage de 1825 et meurt à Salignac le 21 novembre 1851, à 69 ans. C'est le jeune, l'ancêtre de Paul-Henri, qui déclare sa mort (cote 2 E 441/7, vue 112, acte 5).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029614",
+     "cle": "deux-freres-un-seul-prenom",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 79,
      "titre": "L'épicerie se transmet par les femmes",
      "texte": "Jean Rullier et Jeanne Eugénie Mainguenaud sont marchands épiciers à Chamouillac en 1846. Veuve, elle l'est encore en 1867. Leur gendre Pierre Alexis, fils de cultivateur, est à son tour marchand épicier à Salignac en 1892.",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029619",
+     "cle": "l-epicerie-se-transmet-par-les-femmes",
+     "image": "recit/epicerie.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 16,
      "titre": "Une mère de seize ans",
      "texte": "Romain Rallion naît le 24 août 1858, neuf mois après le mariage de ses parents, que les arbres datent du 23 novembre 1857. Son père a 28 ans, sa mère Justine Hervé en a 16 (acte de naissance, Laruscade).",
-     "lien": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62"
+     "lien": "https://archives.gironde.fr/ark:/25651/vta947a52ff855eff62",
+     "cle": "une-mere-de-seize-ans",
+     "image": "recit/berceau.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 18,
      "titre": "Il écrit l'acte de décès de sa mère",
      "texte": "En 1918, Hippolyte Dubet est conseiller municipal de Montendre, délégué à l'état civil. Le 19 avril, sa mère meurt chez lui : il déclare le décès comme fils et signe l'acte comme officier. La même année, il signe aussi des actes de soldats morts pour la France (cote 2 E 251/17, vues 57 à 64).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638",
+     "cle": "il-ecrit-l-acte-de-deces-de-sa-mere",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 36,
      "titre": "Du cimentier à l'entrepreneur",
      "texte": "Pierre Dubet est cimentier à Mirambeau à sa mort, en 1884. Son fils Hippolyte est entrepreneur de travaux publics à Montendre en 1918.",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170086638",
+     "cle": "du-cimentier-a-l-entrepreneur",
+     "image": "recit/cuves.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 8,
      "titre": "Jean Rallion est de la classe 1909",
      "texte": "Né à La Tour-Blanche, il est recensé à Libourne, en Gironde. Son registre matricule porte la cote 1 R 1425, n° 964 (Grand Mémorial). La fiche, qui dirait sa guerre, n'a pas encore été lue.",
-     "lien": "https://donnees.culture.gouv.fr/?nom=Rallion&prenoms=Jean+Albert&op=Rechercher"
+     "lien": "https://donnees.culture.gouv.fr/?nom=Rallion&prenoms=Jean+Albert&op=Rechercher",
+     "cle": "jean-rallion-est-de-la-classe-1909",
+     "image": "recit/caserne.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 4,
      "titre": "Trois générations côte à côte",
      "texte": "En 1926, à Montendre, Paul a deux ans. Il vit avenue de la République avec ses parents. Sa grand-mère Dubet habite la même maison, ses grands-parents Rallion la maison d'à côté (recensement, cote 8 M 2 210, image 16).",
-     "lien": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+     "lien": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16",
+     "cle": "trois-generations-cote-a-cote",
+     "image": "recit/montendre.jpg",
+     "legende": "Une rue de Montendre aujourd'hui",
+     "credit": "Yzergues, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Montendre_-_rue_du_Minage,_vue_vers_le_ch%C3%A2teau.jpg"
     },
     {
      "sosa": 9,
      "titre": "Cinq filles en huit ans",
      "texte": "Hippolyte Dubet et Marie Alice Rullier ont cinq filles à Montendre entre septembre 1893 et décembre 1901. Gabrielle est la deuxième (tables de Montendre, cote 2 E 251/13, vue 3).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028723"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028723",
+     "cle": "cinq-filles-en-huit-ans",
+     "image": "recit/berceau.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 18,
      "titre": "Cimentier comme son père",
      "texte": "En 1891, Hippolyte Dubet a 29 ans et il est cimentier à Mirambeau, comme l'était son père. Il vit avec sa mère et ses deux sœurs tailleuses (recensement, cote 8 M 2/54, vue 9).",
-     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000629"
+     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140000629",
+     "cle": "cimentier-comme-son-pere",
+     "image": "recit/cuves.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 16,
      "titre": "Négociant à Saint-Savin, avec deux domestiques",
      "texte": "En 1891, Jules Rallion est négociant à Saint-Savin, en Gironde. Il loge sa femme, ses deux enfants, sa belle-mère, un cousin et deux domestiques. En 1901, il se dit propriétaire et sa mère vit chez lui (recensements, transcription automatique).",
-     "lien": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
+     "lien": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8",
+     "cle": "negociant-a-saint-savin-avec-deux-domestiques",
+     "image": "recit/chai.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 79,
      "titre": "Domestique à vingt ans, épicière à vingt-quatre",
      "texte": "À son mariage, en 1842, Jeanne Mainguenaud est domestique à Soumeras. Son père, boucher, est mort quand elle avait neuf ans. En 1846, elle tient une épicerie à Chamouillac avec son mari.",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124",
+     "cle": "domestique-a-vingt-ans-epiciere-a-vingt-quatre",
+     "image": "recit/epicerie.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 156,
      "titre": "Une mort subite, un corps examiné",
      "texte": "Jean Rullier meurt à 40 ans, le 20 janvier 1824, à Chamouillac. L'acte parle d'une mort subite. Son corps est examiné devant témoins, et aucune blessure n'est trouvée. Son fils Jean, l'ancêtre de Paul-Henri, a onze ans.",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028070",
+     "cle": "une-mort-subite-un-corps-examine",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 157,
      "titre": "Deux sœurs épousent deux Rullier le même jour",
      "texte": "Le 30 avril 1805, à Courpignac, Jeanne Héraud épouse Jean Rullier et sa sœur Marie épouse Pierre Rullier. Les deux hommes viennent de Chamouillac et n'ont pas les mêmes parents (cote 2 E 138/2, vue 205).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602",
+     "cle": "deux-soeurs-epousent-deux-rullier-le-meme-jour",
+     "image": "recit/mariage.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 159,
      "titre": "Bouchers des deux côtés",
      "texte": "En 1808, à Chartuzac, le boucher Jean Mainguenaud épouse la fille d'un boucher, Jean Pérotteau. Leur fils Barnabé est boucher à son tour en 1842 (cotes 2 E 97/3, vue 86, et 2 E 97/6*, vue 56).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612",
+     "cle": "bouchers-des-deux-cotes",
+     "image": "recit/boucherie.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 316,
      "titre": "Mort à quatre-vingt-dix ans",
      "texte": "C'est l'âge que donne l'acte de décès de Barnabé Mainguenaud, en 1829 à Tugéras. Son petit-fils, le boucher de Chartuzac, porte son prénom (cote 2 E 477/5*, vue 102).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702",
+     "cle": "mort-a-quatre-vingt-dix-ans",
+     "image": "recit/boucherie.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 34,
      "titre": "Un chapelier de Bordeaux",
      "texte": "Simon Marcon est marchand à Bordeaux en 1856, chapelier en 1872, rentier en 1876. Sa fille Jeanne, née en 1868, épousera Jules Rallion (recensements, transcriptions automatiques).",
-     "lien": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d"
+     "lien": "https://francearchives.gouv.fr/fr/basedenoms/248ff469ae49f6344ff3a5886bcb9926f4c8b12d",
+     "cle": "un-chapelier-de-bordeaux",
+     "image": "recit/chapelier.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 315,
      "titre": "Ses deux gendres déclarent sa mort",
      "texte": "Marguerite Martinière meurt à Courpignac le 24 décembre 1820. Pierre et Jean Rullier, qui avaient épousé ses deux filles le même jour de 1805, viennent ensemble déclarer le décès (cote 2 E 138/4*, vue 128).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028324"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028324",
+     "cle": "ses-deux-gendres-declarent-sa-mort",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 316,
      "titre": "Deux fils nommés Jean",
      "texte": "Barnabé Mainguenaud a un fils Jean, boucher puis cultivateur à Chartuzac, l'ancêtre de Paul-Henri. Un autre Jean Mainguenaud, tonnelier, vit au village où Barnabé est mort. C'est probablement un second fils.",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702",
+     "cle": "deux-fils-nommes-jean",
+     "image": "recit/boucherie.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 18,
      "titre": "Cimentier, patron, entrepreneur",
      "texte": "À Montendre, Hippolyte Dubet est cimentier en 1896. En 1901, il est à son compte, « patron ». En 1921, un an avant sa mort, il est entrepreneur (cotes 8 M 2/74, 8 M 2/92 et 8 M 2/176).",
-     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140001304"
+     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140001304",
+     "cle": "cimentier-patron-entrepreneur",
+     "image": "recit/cuves.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 37,
      "titre": "Trois générations et une domestique",
      "texte": "En 1901, à Montendre, Anne Loubet, 70 ans, vit chez son fils Hippolyte Dubet, avec sa belle-fille, trois petites-filles, sa fille Marie et une domestique de 19 ans (cote 8 M 2/92, vue 21).",
-     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140001304"
+     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140001304",
+     "cle": "trois-generations-et-une-domestique",
+     "image": "recit/montendre.jpg",
+     "legende": "Une rue de Montendre aujourd'hui",
+     "credit": "Yzergues, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Montendre_-_rue_du_Minage,_vue_vers_le_ch%C3%A2teau.jpg"
     },
     {
      "sosa": 37,
      "titre": "Jamais loin de son fils",
      "texte": "Anne Loubet vit avec Hippolyte Dubet à Mirambeau en 1891, dans la maison voisine à Montendre en 1896 et chez lui en 1901. En 1911, son ménage suit le sien sur la liste. Elle meurt chez lui en 1918 (cotes 8 M 2/54, 8 M 2/74, 8 M 2/92, 8 M 2/144 et 2 E 251/17).",
-     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140002125"
+     "lien": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140002125",
+     "cle": "jamais-loin-de-son-fils",
+     "image": "recit/montendre.jpg",
+     "legende": "Une rue de Montendre aujourd'hui",
+     "credit": "Yzergues, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Montendre_-_rue_du_Minage,_vue_vers_le_ch%C3%A2teau.jpg"
     },
     {
      "sosa": 152,
      "titre": "Trois décès, six ancêtres de plus",
      "texte": "Pierre Rullier meurt à Salignac-de-Mirambeau en 1813, Marie Guitreau en 1834, Marie Cathelineau en 1840. Leurs actes nomment leurs parents, nés au XVIIIe siècle (cotes 2 E 441/4*, vue 87, et 2 E 441/6*, vues 79 et 95).",
-     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613",
+     "cle": "trois-deces-six-ancetres-de-plus",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 32,
      "titre": "Un commissaire jugé pour ses propos",
      "texte": "En 1875, le commissaire de police de La Ciotat, très probablement Oscar Rallion, est jugé pour injures envers des conseillers municipaux. Il est acquitté, mais blâmé. L'année suivante, il est envoyé à Aubenas (L'Avenir républicain, 11 mai 1875 ; Le Petit Marseillais, 1er août 1876).",
-     "lien": "https://www.retronews.fr/journal/lavenir-republicain-troyes/11-mai-1875/3/84586bb8-b270-40ea-8b2c-6aed9f769693"
+     "lien": "https://www.retronews.fr/journal/lavenir-republicain-troyes/11-mai-1875/3/84586bb8-b270-40ea-8b2c-6aed9f769693",
+     "cle": "un-commissaire-juge-pour-ses-propos",
+     "image": "recit/ciotat.jpg",
+     "legende": "Le port de La Ciotat, vu plus tard, au XXe siècle",
+     "credit": "auteur inconnu, carte postale, domaine public, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:La_Ciotat.Panorama_du_port.jpg"
     },
     {
      "sosa": 16,
      "titre": "Deux villas perdues à Pontaillac",
      "texte": "En 1910, deux villas de Jules Rallion et de sa femme, près de Royan, sont saisies et vendues par le tribunal de Marennes. Jules est alors courtier en vins à Saint-Savin (Le Conservateur, 24 juillet et 13 novembre 1910).",
-     "lien": "https://www.retronews.fr/journal/le-conservateur/24-juillet-1910/3/207fdfbd-a026-4d09-9cdb-ed64b271941d"
+     "lien": "https://www.retronews.fr/journal/le-conservateur/24-juillet-1910/3/207fdfbd-a026-4d09-9cdb-ed64b271941d",
+     "cle": "deux-villas-perdues-a-pontaillac",
+     "image": "recit/pontaillac.jpg",
+     "legende": "Pontaillac et la station du tramway de Royan, en 1892",
+     "credit": "photographe inconnu, 1892, domaine public, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_Cordonair,_Station_du_Tram,_Pontaillac_-_La_Falaise_-_A_Mallet_locomotive_supplied_by_Tubize-Decauville_to_the_Tramway_of_Royan,_1892.jpg"
     },
     {
      "sosa": 16,
      "titre": "Président de la boulangerie",
      "texte": "À Noël 1896, J. Rallion, très probablement Jules, préside la Boulangerie économique de Saint-Savin. Un sociétaire qui prend son pain ailleurs risque l'exclusion (L'Espérance, 3 octobre 1897).",
-     "lien": "https://www.retronews.fr/journal/lesperance/03-octobre-1897/5/9386863e-79a5-4240-b8fa-00b96e9ca110"
+     "lien": "https://www.retronews.fr/journal/lesperance/03-octobre-1897/5/9386863e-79a5-4240-b8fa-00b96e9ca110",
+     "cle": "president-de-la-boulangerie",
+     "image": "recit/boulangerie.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 18,
      "titre": "Chevalier du Mérite agricole",
      "texte": "En janvier 1910, Hippolyte Dubet est distingué pour ses cuves à vin en ciment, ses laiteries et ses porcheries modèles (Journal officiel du 23 janvier et L'Écho rochelais du 29 janvier 1910).",
-     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/23-janvier-1910/23/01a211be-be4b-743c-9f6a-fadac3f7cc07"
+     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/23-janvier-1910/23/01a211be-be4b-743c-9f6a-fadac3f7cc07",
+     "cle": "chevalier-du-merite-agricole",
+     "image": "recit/cuves.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 4,
      "titre": "Des timbres à échanger",
      "texte": "En juillet 1939, à 14 ans, Paul Rallion passe une annonce dans le journal Bayard. Il cherche des correspondants, en France et à l'étranger, pour échanger des timbres et des images (Bayard, 9 juillet 1939).",
-     "lien": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be"
+     "lien": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be",
+     "cle": "des-timbres-a-echanger",
+     "image": "recit/timbres.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 64,
      "titre": "Joseph Rallion dans les annuaires de la Gironde",
      "texte": "De 1840 à 1842, un « Rallion (J.) » est imprimé dans la liste des huissiers de l'arrondissement de Libourne. Le nom, l'initiale, le métier et les dates vont avec Joseph, mort à Guîtres en 1844. C'est très probablement lui, mais la page ne donne pas son prénom entier.",
-     "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1840/v0062"
+     "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1840/v0062",
+     "cle": "joseph-rallion-dans-les-annuaires-de-la-gironde",
+     "image": "recit/huissier.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     }
    ]
   },
@@ -14396,127 +14511,222 @@
      "sosa": 5,
      "titre": "Odette vit cent un ans",
      "texte": "Elle naît à La Grimaudière le 1er septembre 1924 et meurt à Gattières le 2 septembre 2025, le lendemain de ses cent un ans.",
-     "lien": "https://deces.matchid.io/id/6CCwGzPpDWQB"
+     "lien": "https://deces.matchid.io/id/6CCwGzPpDWQB",
+     "cle": "odette-vit-cent-un-ans",
+     "image": "recit/grimaudiere.jpg",
+     "legende": "Un calvaire à La Grimaudière",
+     "credit": "FredSeiller, CC0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Calvaire_(La_Grimaudi%C3%A8re).jpg"
     },
     {
      "sosa": 10,
      "titre": "Lucien Panier est gardien de prison",
      "texte": "C'est ce que dit l'arbre de Thierry Chestier. Son père Gustave est meunier, domestique puis cultivateur à Marnes.",
-     "lien": "https://gw.geneanet.org/thierrychestier?lang=fr&n=panier&p=lucien+rene+alexis"
+     "lien": "https://gw.geneanet.org/thierrychestier?lang=fr&n=panier&p=lucien+rene+alexis",
+     "cle": "lucien-panier-est-gardien-de-prison",
+     "image": "recit/conciergerie.jpg",
+     "legende": "La Conciergerie, quai de l'Horloge, en 2014",
+     "credit": "Dietmar Rabich, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Paris%2C_Conciergerie_--_2014_--_1320.jpg"
     },
     {
      "sosa": 10,
      "titre": "Lucien Panier est de la classe 1913",
      "texte": "Il a vingt et un ans en août 1914. Il est recensé à Niort et habite Marnes (Grand Mémorial). Sa fiche n'a pas encore été lue.",
-     "lien": "https://donnees.culture.gouv.fr/?nom=Panier&prenoms=Lucien+Ren%C3%A9&op=Rechercher"
+     "lien": "https://donnees.culture.gouv.fr/?nom=Panier&prenoms=Lucien+Ren%C3%A9&op=Rechercher",
+     "cle": "lucien-panier-est-de-la-classe-1913",
+     "image": "recit/caserne.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 5,
      "titre": "Une adresse au palais de justice de Paris",
      "texte": "En 1926, la famille est inscrite au 3, quai de l'Horloge, le quai du palais de justice et de la Conciergerie. Lucien est employé au ministère de la Justice, ce qui va avec le métier de gardien de prison donné par un arbre. Gabrielle et Odette sont notées absentes (cote D2M8 220, image 31).",
-     "lien": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668"
+     "lien": "https://archives.paris.fr/archives-numerisees/sources-genealogiques-complementaires/consulter-les-recensements-de-population?detail=20668",
+     "cle": "une-adresse-au-palais-de-justice-de-paris",
+     "image": "recit/conciergerie.jpg",
+     "legende": "La Conciergerie, quai de l'Horloge, en 2014",
+     "credit": "Dietmar Rabich, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Paris%2C_Conciergerie_--_2014_--_1320.jpg"
     },
     {
      "sosa": 22,
      "titre": "Le charron de La Grimaudière",
      "texte": "Ferdinand Guillot est charron à 22 ans, en 1886, chez ses parents. Il l'est encore en 1936, à 72 ans, et vit seul. En 1896, le recensement l'appelle Alfred (transcriptions automatiques).",
-     "lien": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
+     "lien": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef",
+     "cle": "le-charron-de-la-grimaudiere",
+     "image": "recit/charron.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 20,
      "titre": "De domestique à propriétaire",
      "texte": "Gustave Panier est domestique à Marnes à 17 ans, en 1876, puis domestique meunier en 1881 (transcriptions automatiques). En 1901, il est propriétaire cultivateur (image lue, cote 6 M 224).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10",
+     "cle": "de-domestique-a-proprietaire",
+     "image": "actes/deux-sevres-6-m-224-image-9-et-10.webp",
+     "legende": "Recensement de Marnes : Lucien Panier et ses parents, 1901",
+     "credit": "Archives départementales des Deux-Sèvres, 6 M 224, images 9 et 10. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
     },
     {
      "sosa": 41,
      "titre": "Veuve avec trois enfants",
      "texte": "En 1872, à Frontenay, la mère de Gustave Panier est veuve et cultivatrice. Elle élève trois enfants et emploie un domestique. Gustave a treize ans (recensement, transcription automatique).",
-     "lien": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+     "lien": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9",
+     "cle": "veuve-avec-trois-enfants",
+     "image": "recit/ferme.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 21,
      "titre": "Un acte confirme ses parents",
      "texte": "Un seul arbre donnait à Léonie Moulin ses parents, Jean Moulin et Louise Dubois. L'acte de son mariage, en 1885, le confirme : ils sont là tous les deux et donnent leur accord (cote 4 E 174 9, image 62).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62",
+     "cle": "un-acte-confirme-ses-parents",
+     "image": "actes/deux-sevres-4-e-174-9-image-62.webp",
+     "legende": "Mariage de Gustave Panier et Léonie Moulin, 13 juillet 1885",
+     "credit": "Archives départementales des Deux-Sèvres, 4 E 174 9, image 62. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     },
     {
      "sosa": 40,
      "titre": "Il laisse un fils de six ans",
      "texte": "Jean Panier meurt à Frontenay le 15 novembre 1865. Son fils Gustave a six ans. Vingt ans plus tard, sa veuve assiste au mariage de Gustave (cote 4 E 174 9, image 62).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62",
+     "cle": "il-laisse-un-fils-de-six-ans",
+     "image": "actes/deux-sevres-4-e-174-9-image-62.webp",
+     "legende": "Mariage de Gustave Panier et Léonie Moulin, 13 juillet 1885",
+     "credit": "Archives départementales des Deux-Sèvres, 4 E 174 9, image 62. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     },
     {
      "sosa": 22,
      "titre": "Une famille de charrons",
      "texte": "En 1864, Pierre Guillot est charron à La Grimaudière. En 1894, son fils Ferdinand l'est aussi, et son autre fils Paul également.",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19",
+     "cle": "une-famille-de-charrons",
+     "image": "actes/vienne-9-e-132-10-2-image-19.webp",
+     "legende": "Mariage de Ferdinand Guillot et Armance Gilbert, 29 janvier 1894",
+     "credit": "Archives départementales de la Vienne, 9 E 132 10 2, vue 19. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     },
     {
      "sosa": 23,
      "titre": "Trois cantonniers autour de la mariée",
      "texte": "Au mariage d'Armance Gilbert en 1894, son père Pierre Gilbert et son oncle Martin sont cantonniers. Son oncle François Morillon est chef cantonnier.",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19",
+     "cle": "trois-cantonniers-autour-de-la-mariee",
+     "image": "actes/vienne-9-e-132-10-2-image-19.webp",
+     "legende": "Mariage de Ferdinand Guillot et Armance Gilbert, 29 janvier 1894",
+     "credit": "Archives départementales de la Vienne, 9 E 132 10 2, vue 19. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     },
     {
      "sosa": 22,
      "titre": "Les premiers à signer",
      "texte": "En 1894, Ferdinand et Armance signent leur acte de mariage. Leurs quatre parents déclarent ne pas savoir signer.",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19",
+     "cle": "les-premiers-a-signer",
+     "image": "actes/vienne-9-e-132-10-2-image-19.webp",
+     "legende": "Mariage de Ferdinand Guillot et Armance Gilbert, 29 janvier 1894",
+     "credit": "Archives départementales de la Vienne, 9 E 132 10 2, vue 19. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     },
     {
      "sosa": 94,
      "titre": "Cantonnier dès 1855",
      "texte": "Pierre Morillon est cantonnier à La Grimaudière en 1855. François Morillon, oncle d'Armance Gilbert, y est chef cantonnier en 1894. Ils sont père et fils : les actes de 1869 et de 1873 le montrent (cotes 9 E 132 7, image 88, et 9 E 132 11 1, image 1).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42",
+     "cle": "cantonnier-des-1855",
+     "image": "actes/vienne-9-e-132-6-image-42.webp",
+     "legende": "Naissance de Théophile Morillon, 20 novembre 1855",
+     "credit": "Archives départementales de la Vienne, 9 E 132 6, vue 42. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
     },
     {
      "sosa": 10,
      "titre": "Mariés l'hiver, parents l'été suivant",
      "texte": "Lucien et Gabrielle se marient à La Grimaudière le 29 décembre 1923. Leur fille Odette y naît le 1er septembre 1924, huit mois plus tard. La même table porte les deux dates (cote 11 E 6 2 21, images 3 et 4).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4",
+     "cle": "maries-l-hiver-parents-l-ete-suivant",
+     "image": "recit/mariage.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 46,
      "titre": "Quatre morts dans un acte de mariage",
      "texte": "Pour se marier en 1869, Pierre Gilbert doit prouver que ses parents et ses grands-parents Gilbert sont morts. L'acte donne donc quatre dates de décès, de 1802 à 1866. C'est son oncle par alliance, François Givelet, qui donne son accord (cote 9 E 132 7, image 88).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88",
+     "cle": "quatre-morts-dans-un-acte-de-mariage",
+     "image": "actes/vienne-9-e-132-7-image-88.webp",
+     "legende": "Mariage de Pierre Gilbert et Éléonore Morillon, 25 octobre 1869",
+     "credit": "Archives départementales de la Vienne, 9 E 132 7, image 88. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
     },
     {
      "sosa": 44,
      "titre": "Trois générations de Guillot au bourg",
      "texte": "Le grand-père Louis est journalier, le père Pierre cultivateur, le fils Pierre charron. Les deux fils charrons, Paul et Ferdinand, suivent leur père (décès de 1880 et de 1910).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20",
+     "cle": "trois-generations-de-guillot-au-bourg",
+     "image": "actes/vienne-9-e-132-11-1-image-20.webp",
+     "legende": "Décès de Pierre Guillot, le père, 3 juin 1880",
+     "credit": "Archives départementales de la Vienne, 9 E 132 11 1, image 20. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
     },
     {
      "sosa": 94,
      "titre": "Deux Gilbert, deux Morillon",
      "texte": "Martin Gilbert est le gendre de Pierre Morillon dès 1865. Son frère Pierre épouse à son tour une fille Morillon, Éléonore, en 1869 (cotes 9 E 132 8, image 68, et 9 E 132 7, image 88).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68",
+     "cle": "deux-gilbert-deux-morillon",
+     "image": "actes/vienne-9-e-132-8-image-68.webp",
+     "legende": "Décès de Pierre Morillon, 21 novembre 1865",
+     "credit": "Archives départementales de la Vienne, 9 E 132 8, image 68. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68"
     },
     {
      "sosa": 176,
      "titre": "Le garde champêtre",
      "texte": "Louis Guillot est garde champêtre de La Grimaudière quand il meurt, en octobre 1843. Il est né dans la commune sous Louis XV, en décembre 1765 (cote 9 E 132 8, image 2).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2",
+     "cle": "le-garde-champetre",
+     "image": "actes/vienne-9-e-132-8-image-2.webp",
+     "legende": "Décès de Louis Guillot, 22 octobre 1843",
+     "credit": "Archives départementales de la Vienne, 9 E 132 8, image 2. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/2"
     },
     {
      "sosa": 92,
      "titre": "Vingt ans de plus que sa femme",
      "texte": "En 1852, Pierre Gilbert a soixante-quatre ans et sa femme Madeleine Daffy quarante-deux. Leur fils Pierre n'a que six ans quand il perd son père (cote 9 E 132 8, image 26).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26",
+     "cle": "vingt-ans-de-plus-que-sa-femme",
+     "image": "actes/vienne-9-e-132-8-image-26.webp",
+     "legende": "Décès de Pierre Gilbert, 27 janvier 1852",
+     "credit": "Archives départementales de la Vienne, 9 E 132 8, image 26. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/26"
     },
     {
      "sosa": 353,
      "titre": "Deux Louis Guillot dans la même paroisse",
      "texte": "En avril 1764, deux petites Marie Guillot sont baptisées à cinq jours d'écart à La Grimaudière. Les deux pères s'appellent Louis Guillot. L'un est marié à Louise Fraudreau, l'autre à Marie Jaulin. Un arbre les avait confondus (cote E DEPOT 108 GG 2 2, image 2).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2",
+     "cle": "deux-louis-guillot-dans-la-meme-paroisse",
+     "image": "recit/grimaudiere.jpg",
+     "legende": "Un calvaire à La Grimaudière",
+     "credit": "FredSeiller, CC0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Calvaire_(La_Grimaudi%C3%A8re).jpg"
     },
     {
      "sosa": 176,
      "titre": "La métairie de La Croix",
      "texte": "En octobre 1793, un enfant de Louis Guillot et de Marie Garnier naît à La Grimaudière. Louis est alors laboureur et fermier de la métairie de La Croix (collection communale 1611, image 4).",
-     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7506a5accb74c13f/daogrp/0/4"
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7506a5accb74c13f/daogrp/0/4",
+     "cle": "la-metairie-de-la-croix",
+     "image": "recit/ferme.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     }
    ]
   },
@@ -14527,133 +14737,237 @@
      "sosa": 6,
      "titre": "Paul Pla naît et meurt dans le même village",
      "texte": "Il naît à Duilhac en 1924 et y meurt en 2016. Des Pla vivent au village depuis le XVIIe siècle au moins.",
-     "lien": "https://deces.matchid.io/id/tfNuXvb0AMG6"
+     "lien": "https://deces.matchid.io/id/tfNuXvb0AMG6",
+     "cle": "paul-pla-nait-et-meurt-dans-le-meme-village",
+     "image": "recit/duilhac.jpg",
+     "legende": "Duilhac, vu depuis le château de Peyrepertuse",
+     "credit": "Lucas Destrem, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Duilhac-sous-Peyrepertuse,_depuis_Peyrepertuse.jpg"
     },
     {
      "sosa": 12,
      "titre": "Conducteur d'automobile en 1915",
      "texte": "François Sadi Pla est de la classe 1915. Son registre matricule le dit conducteur d'automobile à Duilhac et sachant lire (Grand Mémorial, cote RW638, n° 789).",
-     "lien": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Fran%C3%A7ois+Sadi&op=Rechercher"
+     "lien": "https://donnees.culture.gouv.fr/?nom=Pla&prenoms=Fran%C3%A7ois+Sadi&op=Rechercher",
+     "cle": "conducteur-d-automobile-en-1915",
+     "image": "recit/autocar.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 12,
      "titre": "Son frère Adolphe, tué en août 1914",
      "texte": "Adolphe Pla, né le 21 décembre 1891, est caporal au 142e régiment d'infanterie. Il est tué à l'ennemi le 29 août 1914, entre Dieuze et Gerbéviller, à vingt-deux ans. Sa mort n'est reconnue par un jugement qu'en 1920 (fiche Mort pour la France, lien dans les Documents).",
-     "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48ccb86"
+     "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48ccb86",
+     "cle": "son-frere-adolphe-tue-en-aout-1914",
+     "image": "actes/mort-pour-la-france-adolphe-pla-1914.jpg",
+     "legende": "Fiche « Mort pour la France » d'Adolphe Pla, 29 août 1914",
+     "credit": "Site Mémoire des hommes, ministère des Armées, base des Morts pour la France de la Première Guerre mondiale, ark:/40699/m005239fc48ccb86. Image copiée le 29 décembre 2026.",
+     "credit_url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48ccb86"
     },
     {
      "sosa": 12,
      "titre": "Son frère Léopold, mort un mois avant l'armistice",
      "texte": "Léopold Pla, né le 12 janvier 1888, est soldat au 167e régiment d'infanterie. Il meurt de ses blessures le 11 octobre 1918 à l'ambulance 242, à Haringhe, en Belgique (fiche Mort pour la France, lien dans les Documents).",
-     "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48f15f1"
+     "lien": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48f15f1",
+     "cle": "son-frere-leopold-mort-un-mois-avant-l-armistice",
+     "image": "actes/mort-pour-la-france-leopold-pla-1918.jpg",
+     "legende": "Fiche « Mort pour la France » de Léopold Pla, 11 octobre 1918",
+     "credit": "Site Mémoire des hommes, ministère des Armées, base des Morts pour la France de la Première Guerre mondiale, ark:/40699/m005239fc48f15f1. Image copiée le 29 décembre 2026.",
+     "credit_url": "https://www.memoiredeshommes.defense.gouv.fr/fr/ark:/40699/m005239fc48f15f1"
     },
     {
      "sosa": 6,
      "titre": "Trois générations de Pla en 1926",
      "texte": "Paul a deux ans. Au recensement de Duilhac, il suit sur la liste ses grands-parents Claude et Rose et ses parents Paulin et Gabrielle (cote 102NUM/6M385/16, image 4).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/747277/546168:553826:749319:747277/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/747277/546168:553826:749319:747277/1107/1710",
+     "cle": "trois-generations-de-pla-en-1926",
+     "image": "recit/duilhac.jpg",
+     "legende": "Duilhac, vu depuis le château de Peyrepertuse",
+     "credit": "Lucas Destrem, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Duilhac-sous-Peyrepertuse,_depuis_Peyrepertuse.jpg"
     },
     {
      "sosa": 13,
      "titre": "Une fille de charretier de Perpignan",
      "texte": "En 1906, Gabrielle Maymil a quatre ans. Son père Henri est charretier à Perpignan. Il a quatre filles à la maison (recensement, transcription automatique).",
-     "lien": "https://francearchives.gouv.fr/fr/basedenoms/ce419bd8250034090e73af51fce94ed5c93e45da"
+     "lien": "https://francearchives.gouv.fr/fr/basedenoms/ce419bd8250034090e73af51fce94ed5c93e45da",
+     "cle": "une-fille-de-charretier-de-perpignan",
+     "image": "recit/charretier.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 96,
      "titre": "Huit personnes sous le toit de Claude Pla",
      "texte": "En 1872, à Duilhac, Claude Pla loge sa femme, son fils, sa belle-fille, deux petits-enfants, une tante et un domestique. Son petit-fils, qui s'appelle aussi Claude, est le grand-père de Paul Pla (recensement, cote 102NUM/6M190/5, image 4).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/550627/546168:553826:557592:550627/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/550627/546168:553826:557592:550627/1107/1710",
+     "cle": "huit-personnes-sous-le-toit-de-claude-pla",
+     "image": "actes/aude-102num-6m190-5-image-4.webp",
+     "legende": "Recensement de Duilhac : trois générations de Pla sous un toit, 1872",
+     "credit": "Archives départementales de l'Aude, 102NUM/6M190/5, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/550627/546168:553826:557592:550627/1107/1710"
     },
     {
      "sosa": 25,
      "titre": "Orpheline à seize jours",
      "texte": "Rose Loumagne naît le 25 janvier 1864. Sa mère Rose Sabouraud meurt le 10 février, seize jours plus tard, à 29 ans. En 1866, l'enfant vit chez son père, veuf, avec sa sœur aînée (cotes 100NUM/5E123/9, image 190, et 102NUM/6M163/23, image 3).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710",
+     "cle": "orpheline-a-seize-jours",
+     "image": "actes/aude-100num-5e123-9-image-190.webp",
+     "legende": "Décès de Rose Sabouraud, 10 février 1864",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/9, image 190. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
     },
     {
      "sosa": 51,
      "titre": "La bergère inscrite juste après",
      "texte": "En 1851, à Duilhac, Joseph Loumagne, 38 ans, est célibataire et vit avec sa mère. La ligne suivante du recensement est Rose Sabouraud, 16 ans, bergère. Ils ont une fille en 1855 et se marient en 1863 (cote 102NUM/6M89/5, images 4 et 5).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548379/546168:553826:555050:548379/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548379/546168:553826:555050:548379/1107/1710",
+     "cle": "la-bergere-inscrite-juste-apres",
+     "image": "actes/aude-102num-6m89-5-image-4-et-5.webp",
+     "legende": "Recensement de Duilhac : Joseph Loumagne et sa mère, 1851",
+     "credit": "Archives départementales de l'Aude, 102NUM/6M89/5, images 4 et 5. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548379/546168:553826:555050:548379/1107/1710"
     },
     {
      "sosa": 12,
      "titre": "La seule naissance de l'année",
      "texte": "En 1895, le registre de Duilhac ne compte qu'une naissance, celle de François Sadi Félix Paulin Pla (cote 100NUM/5E123/14, images 25 à 27).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710",
+     "cle": "la-seule-naissance-de-l-annee",
+     "image": "actes/aude-100num-5e123-14-image-25-et-26.webp",
+     "legende": "Naissance de François Sadi Félix Paulin Pla, 31 mars 1895",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/14, images 25 et 26. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714043/504933:541298:541303:541307:714043/1107/1710"
     },
     {
      "sosa": 24,
      "titre": "Un mariage à cinq heures du matin",
      "texte": "Claude Pla et Rose Loumagne se marient à Duilhac le 12 juin 1882, à cinq heures du matin. Elle a 18 ans, lui 28. Le père de Rose meurt six mois plus tard, et c'est Claude qui déclare le décès (cote 100NUM/5E123/11, images 137 et 140).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710",
+     "cle": "un-mariage-a-cinq-heures-du-matin",
+     "image": "actes/aude-100num-5e123-11-image-137.webp",
+     "legende": "Mariage de Claude Pla et Rose Loumagne, 12 juin 1882",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/11, image 137. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
     },
     {
      "sosa": 50,
      "titre": "Marié à cinquante ans",
      "texte": "Joseph Loumagne épouse Rose Sabouraud le 18 juin 1863. Il a 50 ans, elle 28. Le même acte légitime leur fille Anne Marie Rose, née en 1855. La mère de Joseph était morte deux ans plus tôt (cote 100NUM/5E123/9, images 167 et 168).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710",
+     "cle": "marie-a-cinquante-ans",
+     "image": "actes/aude-100num-5e123-9-image-167-et-168.webp",
+     "legende": "Mariage de Joseph Loumagne et Rose Sabouraud, 18 juin 1863",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/9, images 167 et 168. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
     },
     {
      "sosa": 48,
      "titre": "Trente-deux ans veuf",
      "texte": "Angélique Seguy meurt en 1887. Son mari Jean Pla lui survit jusqu'au 12 janvier 1920 et meurt à 88 ans. C'est son petit-fils François Sadi, 24 ans, qui déclare le décès (cote 100NUM/5E123/16, image 85).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755269/504933:541298:744763:744764:755269/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755269/504933:541298:744763:744764:755269/1107/1710",
+     "cle": "trente-deux-ans-veuf",
+     "image": "actes/aude-100num-5e123-16-image-85.webp",
+     "legende": "Décès de Jean Pla, 12 janvier 1920",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/16, image 85. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755269/504933:541298:744763:744764:755269/1107/1710"
     },
     {
      "sosa": 96,
      "titre": "Un Pla venu de Cucugnan",
      "texte": "Claude Pla naît à Cucugnan le 2 avril 1802. Il épouse une fille de Duilhac en 1830 et s'y installe. Ses descendants y vivent encore en 1926 (cote 100NUM/5E123/6, images 121 et 122).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710",
+     "cle": "un-pla-venu-de-cucugnan",
+     "image": "actes/aude-100num-5e123-6-image-121-et-122.webp",
+     "legende": "Mariage de Jean Claude Pla et Marie Delprat, 2 septembre 1830",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/6, images 121 et 122. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
     },
     {
      "sosa": 99,
      "titre": "Mariés dans la maison du maire",
      "texte": "Le 13 juin 1832, Duilhac n'a pas de mairie. Germain Seguy et Sophie Delprat se marient chez le maire, portes ouvertes. La mère de Sophie est morte moins de deux mois avant (cote 100NUM/5E123/6, images 152 et 153).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710",
+     "cle": "maries-dans-la-maison-du-maire",
+     "image": "actes/aude-100num-5e123-6-image-152-et-153.webp",
+     "legende": "Mariage de Germain Seguy et Marguerite Sophie Delprat, 13 juin 1832",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/6, images 152 et 153. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
     },
     {
      "sosa": 100,
      "titre": "Un père de près de soixante ans",
      "texte": "L'acte de décès de Jean Loumagne, en 1824, lui donne soixante-dix ans. Son fils Joseph a alors onze ans. L'âge de Jean n'est donné que par cet acte (cote 100NUM/5E123/6, image 32).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710",
+     "cle": "un-pere-de-pres-de-soixante-ans",
+     "image": "actes/aude-100num-5e123-6-image-32.webp",
+     "legende": "Décès de Jean Loumagne, 23 septembre 1824",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/6, image 32. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
     },
     {
      "sosa": 97,
      "titre": "Quatre-vingts ans au même village",
      "texte": "Marie Delprat naît à Duilhac le 22 mai 1802 et y meurt le 28 février 1882, cinq ans après son mari (cotes 100NUM/5E123/3, image 127, et 5E123/11, image 140).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710",
+     "cle": "quatre-vingts-ans-au-meme-village",
+     "image": "actes/aude-100num-5e123-3-image-127.webp",
+     "legende": "Naissance de Marie Delprat, 22 mai 1802",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 127. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     },
     {
      "sosa": 196,
      "titre": "Charles Seguy tient les registres de Duilhac",
      "texte": "En l'an V, vers la fin de 1796, l'agent municipal qui écrit et signe les décès de Duilhac s'appelle Charles Seguy. C'est sans doute l'ancêtre de Paul-Henri, car il a le même nom et vit au même village. Aucun acte ne le dit expressément (cote 100NUM/5E123/3, images 57 et 58).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+     "cle": "charles-seguy-tient-les-registres-de-duilhac",
+     "image": "actes/aude-100num-5e123-3-image-60.webp",
+     "legende": "Naissance d'une fille de Charles Seguy, 30 septembre 1797",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 60. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     },
     {
      "sosa": 198,
      "titre": "Un tisserand qui sait signer",
      "texte": "Joseph Delprat est tisserand à 26 ans, en 1797. Il signe « Delprat père » à la naissance de sa fille Catherine. L'autre père inscrit le même jour ne sait pas signer (cote 100NUM/5E123/3, image 61).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+     "cle": "un-tisserand-qui-sait-signer",
+     "image": "actes/aude-100num-5e123-3-image-61.webp",
+     "legende": "Naissance de Catherine Delprat, 2 octobre 1797",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 61. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     },
     {
      "sosa": 12,
      "titre": "Une ligne d'autobus pour Duilhac",
      "texte": "En 1930, Paulin Pla relie Rouffiac, Duilhac et Cucugnan à la gare de Maury, tous les jours de l'année, dans un autobus de 15 places (Journal officiel, 31 janvier 1930).",
-     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb"
+     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb",
+     "cle": "une-ligne-d-autobus-pour-duilhac",
+     "image": "recit/autocar.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     },
     {
      "sosa": 388,
      "titre": "Deux frères Delprat, un seul arbre",
      "texte": "Marie Delprat et Marguerite Sophie Delprat, nées en 1802 et 1809, sont les filles de Pierre et de Joseph. Ces deux hommes seraient frères, fils du tisserand Pierre Delprat. L'acte de 1796 le prouve pour Joseph, l'arbre le dit pour Pierre. Le fils de Marie et la fille de Sophie, Jean Pla et Angélique Seguy, se marient : ils auraient donc les mêmes arrière-grands-parents.",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+     "cle": "deux-freres-delprat-un-seul-arbre",
+     "image": "actes/aude-100num-5e123-3-image-55-et-56.webp",
+     "legende": "Mariage de Joseph Delprat et Paule Burjade, 20 octobre 1796",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, images 55 et 56. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     },
     {
      "sosa": 199,
      "titre": "La mariée change de nom",
      "texte": "En octobre 1796, l'agent municipal de Duilhac marie Joseph Delprat à « Paule Duclot ». Il s'est trompé de nom. Il refait tout l'acte à la fin du registre, à la même date, avec « Paule Burjade ».",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+     "cle": "la-mariee-change-de-nom",
+     "image": "actes/aude-100num-5e123-3-image-55-et-56.webp",
+     "legende": "Mariage de Joseph Delprat et Paule Burjade, 20 octobre 1796",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, images 55 et 56. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
@@ -14664,223 +14978,408 @@
      "sosa": 112,
      "titre": "Une Pla chez les Picard, un siècle plus tôt",
      "texte": "Paul Picard, né en 1802, épouse Cécile Pla, née en 1800, à Padern en 1828. Leur descendante Estelle Picard épouse à son tour un Pla. Aucun lien entre les deux familles Pla n'est établi.",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710",
+     "cle": "une-pla-chez-les-picard-un-siecle-plus-tot",
+     "image": "actes/aude-100num-5e270-5-image-103-et-104.webp",
+     "legende": "Mariage de Paul Picard et Cécile Pla, 19 février 1828",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/5, images 103 et 104. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     },
     {
      "sosa": 14,
      "titre": "Cultivateurs à Padern, de père en fils",
      "texte": "Joseph Picard, né en 1868, sait lire et écrire. Marcel Jean, né en 1894, sait lire. Leurs registres matricules, classes 1888 et 1914, les disent tous deux cultivateurs à Padern (Grand Mémorial, cotes RW366_1 et RW629). Le recensement de 1906 confirme qu'ils sont père et fils.",
-     "lien": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher"
+     "lien": "https://donnees.culture.gouv.fr/?nom=Picard&commune_naissance=Padern&op=Rechercher",
+     "cle": "cultivateurs-a-padern-de-pere-en-fils",
+     "image": "recit/padern.jpg",
+     "legende": "Les ruines du château de Padern",
+     "credit": "Liberliger, CC BY-SA 4.0, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Padern_chateau_09.jpg"
     },
     {
      "sosa": 14,
      "titre": "Trois générations sous un toit",
      "texte": "En 1906, à Padern, Marcel Picard vit chez son grand-père Louis, avec ses parents, son frère et sa sœur (recensement, cote 102NUM/6M344/1, image 5).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548668/546168:554012:559182:548668/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548668/546168:554012:559182:548668/1107/1710",
+     "cle": "trois-generations-sous-un-toit",
+     "image": "actes/aude-102num-6m344-1-image-5.webp",
+     "legende": "Recensement de Padern : Marcel Picard chez ses grands-parents, 1906",
+     "credit": "Archives départementales de l'Aude, 102NUM/6M344/1, image 5. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548668/546168:554012:559182:548668/1107/1710"
     },
     {
      "sosa": 15,
      "titre": "Élevée par ses grands-parents",
      "texte": "Antoinette Bertrand a huit mois en 1901 et vit chez ses grands-parents, Antoine et Joséphine, avec sa mère (cote 102NUM/6M336/1, image 2). Stella meurt en 1903. Antoinette est encore chez ses grands-parents en 1911 (transcription automatique).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/549019/546168:554012:559073:549019/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/549019/546168:554012:559073:549019/1107/1710",
+     "cle": "elevee-par-ses-grands-parents",
+     "image": "actes/aude-102num-6m336-1-image-2.webp",
+     "legende": "Recensement de Padern : Antoinette Bertrand chez ses grands-parents, 1901",
+     "credit": "Archives départementales de l'Aude, 102NUM/6M336/1, image 2. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/549019/546168:554012:559073:549019/1107/1710"
     },
     {
      "sosa": 29,
      "titre": "Un acte corrige l'arbre en ligne",
      "texte": "Un arbre donnait pour parents à la mère de Marcel Picard un couple Jean Pierre Bertrand et Mélanie Darbon. Son acte de naissance, en 1876, et son acte de mariage, en 1893, disent autre chose : elle est fille de Justin Bertrand et de Jeanne Montgaillard.",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710",
+     "cle": "un-acte-corrige-l-arbre-en-ligne",
+     "image": "actes/aude-100num-5e270-13-image-19-et-20.webp",
+     "legende": "Mariage de Joseph Picard et Albanie Philomène Bertrand, 26 avril 1893",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/13, images 19 et 20. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
     },
     {
      "sosa": 31,
      "titre": "Stella reconnaît sa fille",
      "texte": "Antoinette naît le 8 août 1900 chez son grand-père Antoine, qui la déclare. Six semaines plus tard, le 20 septembre, sa mère Stella, 24 ans, vient la reconnaître à la mairie et signe (cote 100NUM/5E270/13, image 147).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710",
+     "cle": "stella-reconnait-sa-fille",
+     "image": "actes/aude-100num-5e270-13-image-147.webp",
+     "legende": "Naissance d'Antoinette Bertrand, 8 août 1900",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/13, image 147. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/715054/504933:543383:543388:543389:715054/1107/1710"
     },
     {
      "sosa": 59,
      "titre": "Mariée à quinze ans, à Padern",
      "texte": "Jeanne Montgaillard naît le 22 décembre 1853. Elle épouse Justin Bertrand, 22 ans, le 21 avril 1869. Ses parents sont présents (cote 100NUM/5E270/9, images 145 et 146).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710",
+     "cle": "mariee-a-quinze-ans-a-padern",
+     "image": "actes/aude-100num-5e270-9-image-145-et-146.webp",
+     "legende": "Mariage de Justin Bertrand et Jeanne Montgaillard, 21 avril 1869",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/9, images 145 et 146. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504756/504933:543383:543388:543390:504756/1107/1710"
     },
     {
      "sosa": 63,
      "titre": "Née après la mort de son père",
      "texte": "Antoine Bertrand meurt à Padern le 18 mars 1850. Sa fille Joséphine naît le 6 août. C'est son grand-père Jean qui la déclare (cote 100NUM/5E270/7, images 190 et 177).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710",
+     "cle": "nee-apres-la-mort-de-son-pere",
+     "image": "actes/aude-100num-5e270-7-image-190.webp",
+     "legende": "Décès d'Antoine Bertrand, 18 mars 1850",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/7, image 190. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
     },
     {
      "sosa": 56,
      "titre": "Deux prénoms chacun",
      "texte": "Louis Picard et Marguerite Echenne se marient en 1861. Sept ans plus tard, à la naissance de leur fils Joseph, l'acte les appelle Jean et Jeanne. Le recensement de 1876 donne la clé : il écrit « Louis dit Jean » et « Jeanne Marguerite ».",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/550032/546168:554012:558150:550032/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/550032/546168:554012:558150:550032/1107/1710",
+     "cle": "deux-prenoms-chacun",
+     "image": "actes/aude-102num-6m214-7-image-3.webp",
+     "legende": "Recensement de Padern : Joseph Picard chez ses parents, 1876",
+     "credit": "Archives départementales de l'Aude, 102NUM/6M214/7, image 3. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/550032/546168:554012:558150:550032/1107/1710"
     },
     {
      "sosa": 57,
      "titre": "Orpheline à sept ans",
      "texte": "Marguerite Echenne perd son père, voiturier, en décembre 1848 et sa mère en avril 1851. À son mariage, en 1861, c'est son oncle et tuteur Jean Sier qui l'assiste (cotes 100NUM/5E270/7, images 149 et 218, et 5E270/8, images 199 et 200).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710",
+     "cle": "orpheline-a-sept-ans",
+     "image": "actes/aude-100num-5e270-7-image-149.webp",
+     "legende": "Décès de Vincent Echenne, 16 décembre 1848",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/7, image 149. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
     },
     {
      "sosa": 15,
      "titre": "Marcel et Antoinette étaient cousins",
      "texte": "Marcel Picard et Antoinette Bertrand, mariés en 1920, ont des ancêtres communs. Le grand-père de la mère de Marcel, Noël Bertrand, et celui de Stella, Antoine Bertrand, étaient frères. Leurs actes de mariage, en 1847 et 1838, nomment les mêmes parents : Jean et Marguerite Bertrand.",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710",
+     "cle": "marcel-et-antoinette-etaient-cousins",
+     "image": "actes/aude-100num-5e270-7-image-115-et-116.webp",
+     "legende": "Mariage de Noël Bertrand et Élisabeth Sisquet, 30 juillet 1847",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/7, images 115 et 116. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
     },
     {
      "sosa": 127,
      "titre": "Cousins une seconde fois",
      "texte": "Jeanne Sier et Marguerite Sié étaient sœurs, filles de Joseph Sier et de Catherine Grazielle. Marcel Picard descend de la première, sa femme Antoinette de la seconde (mariages de 1835 et 1838, cote 100NUM/5E270/6, images 58 et 120).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710",
+     "cle": "cousins-une-seconde-fois",
+     "image": "actes/aude-100num-5e270-6-image-58.webp",
+     "legende": "Mariage de Vincent Echenne et Jeanne Sier, 25 juin 1835",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/6, image 58. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     },
     {
      "sosa": 15,
      "titre": "Le tribunal autorise son mariage",
      "texte": "À 19 ans, Antoinette est mineure. Sa mère est morte quand elle avait trois ans et son père n'est pas nommé. Un jugement de Carcassonne du 10 décembre 1919 l'autorise à épouser Marcel Picard, trois semaines plus tard (cote 100NUM/5E270/15, images 115 et 116).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755911/504933:543383:543388:543389:755911/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755911/504933:543383:543388:543389:755911/1107/1710",
+     "cle": "le-tribunal-autorise-son-mariage",
+     "image": "actes/aude-100num-5e270-15-image-115-et-116.webp",
+     "legende": "Mariage de Marcel Jean Picard et Antoinette Bertrand, 1er janvier 1920",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/15, images 115 et 116. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755911/504933:543383:543388:543389:755911/1107/1710"
     },
     {
      "sosa": 56,
      "titre": "Morts à trois mois d'écart",
      "texte": "Marguerite Echenne meurt le 13 janvier 1910, son mari Louis Picard le 19 avril. Ils étaient mariés depuis quarante-huit ans (cote 100NUM/5E270/14, images 134 et 135).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755910/504933:543383:543388:543389:755910/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755910/504933:543383:543388:543389:755910/1107/1710",
+     "cle": "morts-a-trois-mois-d-ecart",
+     "image": "actes/aude-100num-5e270-14-image-134.webp",
+     "legende": "Décès de Marguerite Echenne, 13 janvier 1910",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/14, image 134. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755910/504933:543383:543388:543389:755910/1107/1710"
     },
     {
      "sosa": 114,
      "titre": "Un voiturier venu d'Ariège",
      "texte": "Vincent Echenne naît à Rimont, en Ariège. En 1835, il habite Padern depuis dix ou douze ans. Il est voiturier, on l'appelle Lamic et il signe « Eychenne » (cote 100NUM/5E270/6, image 58).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710",
+     "cle": "un-voiturier-venu-d-ariege",
+     "image": "actes/aude-100num-5e270-6-image-58.webp",
+     "legende": "Mariage de Vincent Echenne et Jeanne Sier, 25 juin 1835",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/6, image 58. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     },
     {
      "sosa": 58,
      "titre": "Né une semaine après le mariage",
      "texte": "Noël Bertrand et Élisabeth Sisquet se marient le 30 juillet 1847 à sept heures du soir. Leur fils Justin naît le 6 août (cote 100NUM/5E270/7, images 115 et 111).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710",
+     "cle": "ne-une-semaine-apres-le-mariage",
+     "image": "actes/aude-100num-5e270-7-image-115-et-116.webp",
+     "legende": "Mariage de Noël Bertrand et Élisabeth Sisquet, 30 juillet 1847",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/7, images 115 et 116. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
     },
     {
      "sosa": 118,
      "titre": "Reconnu au mariage de ses parents",
      "texte": "Jean Baptiste Montgaillard naît le 12 novembre 1831 de parents non mariés. Ils se marient vingt-cinq jours plus tard et le reconnaissent dans l'acte (cote 100NUM/5E270/5, images 171, 178 et 179).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710",
+     "cle": "reconnu-au-mariage-de-ses-parents",
+     "image": "actes/aude-100num-5e270-5-image-178-et-179.webp",
+     "legende": "Mariage d'Antoine Montgaillard et Marie Anne Bertrand, 7 décembre 1831",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/5, images 178 et 179. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     },
     {
      "sosa": 224,
      "titre": "Il marie les futurs beaux-parents de son fils",
      "texte": "En janvier 1798, l'agent de la commune de Padern s'appelle Paul Picard. Il marie chez lui Louis Pla et Anne Bertrand. Trente ans plus tard, leur fille Cécile épouse Paul Picard fils (cote 100NUM/5E270/2, images 48 et 113).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+     "cle": "il-marie-les-futurs-beaux-parents-de-son-fils",
+     "image": "actes/aude-100num-5e270-2-image-48.webp",
+     "legende": "Mariage de Louis Pla et Anne Bertrand, 15 janvier 1798",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 48. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     },
     {
      "sosa": 230,
      "titre": "Les Sié s'appelaient Séguier",
      "texte": "En 1770, le curé de Padern baptise Joseph sous le nom de Séguier. À son mariage, en 1798, il est devenu Sié. Les actes suivants écrivent Sié, Sier ou Siar (cotes 100NUM/5E270/1, image 84, et 5E270/2, images 51 et 52).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "cle": "les-sie-s-appelaient-seguier",
+     "image": "actes/aude-100num-5e270-1-image-84.webp",
+     "legende": "Baptême de Joseph Sié, 12 mars 1770",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 84. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     },
     {
      "sosa": 224,
      "titre": "L'agent de Padern est bien son ancêtre",
      "texte": "Le 14 septembre 1798, l'agent de la commune déclare la naissance de sa propre fille Marguerite. L'acte le dit agent, maréchal et mari de Louise Alquié. Ce sont les parents de Paul Picard, né en 1802 (cote 100NUM/5E270/2, images 45 et 113).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+     "cle": "l-agent-de-padern-est-bien-son-ancetre",
+     "image": "actes/aude-100num-5e270-2-image-45.webp",
+     "legende": "Naissance de Marguerite Picard, 14 septembre 1798",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 45. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     },
     {
      "sosa": 224,
      "titre": "Un maréchal-ferrant lié à Paziols",
      "texte": "Paul Picard est maréchal-ferrant à Padern dès 1789. Il est alors marié à Marguerite Fabre, et sa sœur Marie habite Paziols. En 1798, sa femme est Louise Alquié. Il s'agit très probablement du même homme, remarié (cotes 100NUM/5E270/1, image 186, et 5E270/2, image 45).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "cle": "un-marechal-ferrant-lie-a-paziols",
+     "image": "actes/aude-100num-5e270-1-image-186.webp",
+     "legende": "Baptême de Jeanne Marie Grazeille, 28 septembre 1789",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 186. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     },
     {
      "sosa": 226,
      "titre": "Remarié vingt-neuf jours après",
      "texte": "Marguerite Bertrand, la première femme de Louis Pla, meurt le 17 décembre 1797. Il épouse Anne Bertrand le 15 janvier 1798. Il avait eu au moins deux enfants du premier mariage (cote 100NUM/5E270/2, images 48 et 57).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+     "cle": "remarie-vingt-neuf-jours-apres",
+     "image": "actes/aude-100num-5e270-2-image-48.webp",
+     "legende": "Mariage de Louis Pla et Anne Bertrand, 15 janvier 1798",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 48. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     },
     {
      "sosa": 910,
      "titre": "Au service de Padern sous le roi et la République",
      "texte": "Jean Gilles Bertrand est bayle de Padern en 1771 et 1772, c'est-à-dire l'officier du seigneur. En 1793, il est procureur de la commune. En 1794, à 69 ans, il en est l'agent national (cotes 100NUM/5E270/1, images 93 et 95, et 5E270/2, images 13 et 14).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "cle": "au-service-de-padern-sous-le-roi-et-la-republique",
+     "image": "actes/aude-100num-5e270-1-image-95.webp",
+     "legende": "Baptême de la seconde Marie Séguier, 20 janvier 1772",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 95. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     },
     {
      "sosa": 454,
      "titre": "Le marié signe son acte",
      "texte": "Le 12 janvier 1768, Louis Bertrand signe « L Bertrand » à son mariage. Son père et sa femme ne savent pas écrire (cote 100NUM/5E270/1, image 73).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "cle": "le-marie-signe-son-acte",
+     "image": "actes/aude-100num-5e270-1-image-73.webp",
+     "legende": "Mariage de Louis Bertrand et Marie Bertrand, 12 janvier 1768",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 73. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     },
     {
      "sosa": 227,
      "titre": "Sa sœur épouse un frère de Joseph Sié",
      "texte": "En février 1793, Jeanne Bertrand, sœur d'Anne, épouse Jean Séguier, frère de Joseph Sié. Anne et Joseph sont tous les deux ancêtres de Paul-Henri (cote 100NUM/5E270/2, images 13, 14 et 48).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+     "cle": "sa-soeur-epouse-un-frere-de-joseph-sie",
+     "image": "actes/aude-100num-5e270-2-image-13-et-14.webp",
+     "legende": "Mariage de Jean Séguier et Jeanne Bertrand, 6 février 1793",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, images 13 et 14. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     },
     {
      "sosa": 921,
      "titre": "« Généralement regrettée »",
      "texte": "Marguerite Mazerm meurt à Padern le 4 mars 1769, vers soixante ans. Le curé écrit qu'elle est « généralement regrettée » (cote 100NUM/5E270/1, image 81).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "cle": "generalement-regrettee",
+     "image": "actes/aude-100num-5e270-1-image-81.webp",
+     "legende": "Enterrement de Marguerite Mazerm, 5 mars 1769",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 81. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     },
     {
      "sosa": 920,
      "titre": "Plus de quatre-vingts ans",
      "texte": "Jean Séguier signe au mariage de son fils Vincent en 1757. Il meurt le 9 mai 1794 à plus de quatre-vingts ans, vingt-cinq ans après sa femme (cotes 100NUM/5E270/1, images 31 et 81, et 5E270/2, image 22).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+     "cle": "plus-de-quatre-vingts-ans",
+     "image": "actes/aude-100num-5e270-2-image-22.webp",
+     "legende": "Décès de Jean Séguier, 10 mai 1794",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 22. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     },
     {
      "sosa": 926,
      "titre": "Deux mariages le même jour",
      "texte": "Le 25 février 1772, Antoine Boriès et Marie Darbon marient leur fils Joseph et leur fille Marguerite (cote 100NUM/5E270/1, image 96).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "cle": "deux-mariages-le-meme-jour",
+     "image": "actes/aude-100num-5e270-1-image-96.webp",
+     "legende": "Mariages de Joseph et de Marguerite Boriès, 25 février 1772",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 96. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     },
     {
      "sosa": 462,
      "titre": "Maréchal, fils de cordonnier",
      "texte": "Joseph Grazeille vient de Cucugnan, où son père Pierre est cordonnier. Il se marie à Padern en 1778 et y travaille comme maréchal-ferrant. Paul Picard y fait le même métier (cote 100NUM/5E270/1, images 125 et 186).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "cle": "marechal-fils-de-cordonnier",
+     "image": "actes/aude-100num-5e270-1-image-125.webp",
+     "legende": "Mariage de Joseph Grazeille et Anne Boriès, 21 octobre 1778",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 125. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     },
     {
      "sosa": 224,
      "titre": "Il inscrit une future belle-mère",
      "texte": "En mars 1812, Paul Picard est adjoint au maire et signe l'acte de naissance de Jeanne Sier. En 1861, son petit-fils Louis épouse la fille de Jeanne (cotes 100NUM/5E270/3, image 166, et 5E270/8, image 199).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710",
+     "cle": "il-inscrit-une-future-belle-mere",
+     "image": "actes/aude-100num-5e270-3-image-166.webp",
+     "legende": "Naissance de Jeanne Sier, 18 mars 1812",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/3, image 166. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     },
     {
      "sosa": 234,
      "titre": "Un Antoine Sisquet maire de Padern",
      "texte": "Le 12 octobre 1840, Antoine Sisquet déclare sa fille Jeanne et signe. Le 17 novembre, le maire signe « Sisquet maire », d'une écriture qui ressemble à la sienne : même grand S, même trait dessous. Il est maire au moins jusqu'en mai 1843. Aucun acte ne dit que le maire et l'ancêtre sont le même homme : seule la signature le fait penser (cotes 100NUM/5E270/6, images 158 et 159, et 5E270/7, image 24).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710",
+     "cle": "un-antoine-sisquet-maire-de-padern",
+     "image": "actes/aude-100num-5e270-6-image-158.webp",
+     "legende": "Naissance de Jeanne Sisquet, 12 octobre 1840",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/6, image 158. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     },
     {
      "sosa": 470,
      "titre": "Une maison sur la place",
      "texte": "Alexis Vié meurt le 25 septembre 1829 dans sa maison de la place publique de Padern, à 65 ans. Sa veuve Marie Fontanel vit encore en 1843, au mariage de leur fils Baptiste (cotes 100NUM/5E270/5, image 127, et 5E270/7, image 16).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710",
+     "cle": "une-maison-sur-la-place",
+     "image": "actes/aude-100num-5e270-5-image-127.webp",
+     "legende": "Décès d'Alexis Vié, 26 septembre 1829",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/5, image 127. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     },
     {
      "sosa": 477,
      "titre": "Orphelin cinq mois avant son mariage",
      "texte": "Jean Sié déclare la mort de sa mère Jeanne Bertrand le 8 septembre 1830. Il a 21 ans et son père est mort depuis 1825. Il se marie à Duilhac le 3 février 1831 (cote 100NUM/5E270/5, images 55 et 153).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710",
+     "cle": "orphelin-cinq-mois-avant-son-mariage",
+     "image": "actes/aude-100num-5e270-5-image-55.webp",
+     "legende": "Décès de Jean Sié, 2 février 1825",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/5, image 55. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
     },
     {
      "sosa": 112,
      "titre": "Un fils soldat, mort au Val-de-Grâce",
      "texte": "Pierre Picard, fils de Paul et de Cécile Pla, est soldat au 57e de ligne. Il entre à l'hôpital du Val-de-Grâce, à Paris, le 24 septembre 1859. Il y meurt de la typhoïde le 2 octobre, à 23 ans (cote 100NUM/5E270/8, images 161 et 204).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710",
+     "cle": "un-fils-soldat-mort-au-val-de-grace",
+     "image": "actes/aude-100num-5e270-8-image-161.webp",
+     "legende": "Décès de Pierre Picard, 2 octobre 1859",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/8, image 161. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     },
     {
      "sosa": 471,
      "titre": "Vingt ans de veuvage chez son fils",
      "texte": "Marie Fontanel perd son mari Alexis Vié en 1829. Elle meurt en novembre 1849, à 75 ans, chez leur fils Baptiste (cote 100NUM/5E270/7, image 167).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710",
+     "cle": "vingt-ans-de-veuvage-chez-son-fils",
+     "image": "actes/aude-100num-5e270-7-image-167.webp",
+     "legende": "Décès de Marie Fontanel, novembre 1849",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/7, image 167. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
     },
     {
      "sosa": 234,
      "titre": "Un fils matelot, mort à Saïgon",
      "texte": "Antoine Sisquet, fils d'Antoine et de Marie Vié, naît à Padern le 1er janvier 1834. Matelot, il meurt à l'ambulance de Saïgon le 15 mai 1861, à 27 ans (cotes 100NUM/5E270/6, image 32, et 5E270/8, image 207).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710",
+     "cle": "un-fils-matelot-mort-a-saigon",
+     "image": "actes/aude-100num-5e270-8-image-207.webp",
+     "legende": "Décès du fils Antoine Sisquet, matelot, 15 mai 1861",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/8, image 207. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
     },
     {
      "sosa": 225,
      "titre": "Six mois après son mari",
      "texte": "Paul Picard, maréchal-ferrant, meurt à Padern le 27 mai 1835, à 76 ans. Sa veuve Louise Alquié meurt le 24 novembre de la même année, à 80 ans (cote 100NUM/5E270/6, images 64 et 65).",
-     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710",
+     "cle": "six-mois-apres-son-mari",
+     "image": "actes/aude-100num-5e270-6-image-64.webp",
+     "legende": "Décès de Paul Picard, époux Alquié, 27 mai 1835",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/6, image 64. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     }
    ]
   }

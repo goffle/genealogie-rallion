@@ -98,12 +98,25 @@ td button:hover { color: var(--c); }
 .faits p { margin: 4px 0; }
 .journaux img { display: block; max-width: 100%; margin: 10px 0; border: 1px solid var(--line); background: #fff; }
 .faits button { color: var(--c); padding: 0; }
-.histoire { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 12px; height: calc(100dvh - 72px); min-height: 460px; }
-main:has(.histoire:not([hidden])) header { display: none; }
-.histoire .tabs { margin: 0; }
+.histoire { max-width: 66ch; margin: 0 auto; padding: 24px 0 64px; font: 1.2rem/1.7 Georgia, "Times New Roman", serif; }
+.histoire h1 { font: 600 clamp(2rem, 5vw, 3.2rem)/1.1 Georgia, "Times New Roman", serif; text-wrap: balance; }
+.histoire .preuve { margin: 20px 0 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.histoire figure { margin: 64px 0 24px; }
+.histoire img { display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 14px; background: var(--soft); }
+.histoire figcaption { margin-top: 6px; font: 12.5px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--muted); }
+.histoire figcaption a { color: inherit; }
+.histoire h2 { margin: 0 0 16px; font-size: 1.8rem; line-height: 1.2; }
+.histoire section p { margin: 0 0 1.1em; }
+.histoire p a { color: inherit; text-decoration: underline; text-decoration-color: var(--c); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.histoire p a:hover, .histoire .ici { background: var(--soft); color: var(--c); }
+.diapos { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 12px; height: calc(100dvh - 72px); min-height: 460px; }
+main:has(.histoire:not([hidden]), .diapos:not([hidden])) header { display: none; }
+.diapos .tabs { margin: 0; }
 .pages { position: relative; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; border: 1px solid var(--line); border-radius: 18px; }
 .pages::-webkit-scrollbar { display: none; }
 .page { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+.page:not(:has(figure)) { grid-template-columns: minmax(0, 1fr); }
+.page figure > a { display: block; min-height: 0; }
 .page figure { margin: 0; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
 .page img { width: 100%; height: 100%; object-fit: cover; background: var(--soft); }
 .page .document { object-fit: contain; padding: 16px; }
@@ -112,11 +125,8 @@ main:has(.histoire:not([hidden])) header { display: none; }
 .texte { min-height: 0; overflow-y: auto; padding: 32px 36px; display: grid; align-content: safe center; gap: 14px; }
 .texte h2 { margin: 0; font: 600 clamp(1.5rem, 2.5vw, 2.4rem)/1.15 Georgia, "Times New Roman", serif; text-wrap: balance; }
 .texte p { margin: 0; font-size: 1.08rem; line-height: 1.55; max-width: 48ch; }
-.texte .epoque { color: var(--c); font-weight: 600; font-size: .95rem; }
-.texte .preuve, .texte .sources { font-size: 13px; line-height: 1.5; }
-.texte .sources { color: var(--muted); }
-.texte .sources a { color: var(--c); }
-.qui { display: flex; flex-wrap: wrap; gap: 8px; }
+.texte a { color: var(--c); }
+.qui { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .qui button { border: 1px solid var(--c); color: var(--c); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
 .qui button:hover { background: var(--soft); }
 .tourne { display: flex; justify-content: center; align-items: center; gap: 18px; color: var(--muted); }
@@ -131,9 +141,12 @@ main:has(.histoire:not([hidden])) header { display: none; }
 }
 @media (max-width: 900px) { .arbre { grid-template-columns: minmax(0, 1fr); } .vue { height: 55vh; min-height: 0; } .fiche { position: static; } .parcours { grid-template-columns: minmax(0, 1fr); } .parcours .carte-geo, .carte-geo { position: static; height: 45vh; min-height: 0; } }
 @media (max-width: 900px) {
-  .histoire { height: calc(100dvh - 108px); gap: 8px; }
-  .histoire .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .histoire .tabs button { flex: none; }
+  .histoire { padding-top: 8px; font-size: 1.1rem; }
+  .histoire figure { margin-top: 44px; }
+  .histoire img { aspect-ratio: 16 / 9; }
+  .diapos { height: calc(100dvh - 108px); gap: 8px; }
+  .diapos .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .diapos .tabs button { flex: none; }
   .page { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 38%) minmax(0, 1fr); }
   .texte { padding: 14px 16px 18px; gap: 10px; align-content: start; }
   .texte p { font-size: 1rem; }
@@ -167,11 +180,7 @@ main:has(.histoire:not([hidden])) header { display: none; }
     
   </header>
   <p id="erreur" hidden>L'arbre n'a pas pu être chargé. Recharge la page.</p>
-  <section id="v-histoire" class="histoire" aria-label="Le récit" hidden>
-    <nav class="tabs" id="chapitres" aria-label="Chapitres"></nav>
-    <div class="pages" id="pages" tabindex="0"></div>
-    <div class="tourne"><button data-tourne="-1" aria-label="Page précédente">←</button><span id="folio" aria-live="polite"></span><button data-tourne="1" aria-label="Page suivante">→</button></div>
-  </section>
+  <article id="v-histoire" class="histoire" hidden></article>
   <section id="v-arbre" class="arbre">
     <div class="cadre">
       <div class="vue" id="vue"><div class="toile" id="toile"></div></div>
@@ -186,7 +195,11 @@ main:has(.histoire:not([hidden])) header { display: none; }
   <section id="v-lieux" hidden><div class="carte-geo" id="carte-lieux"></div></section>
   <section id="v-parcours" class="parcours" hidden><div><nav class="tabs" id="soldats" aria-label="Soldats"></nav><article id="recit"></article></div><div class="carte-geo" id="carte-parcours"></div></section>
   <section id="v-actes" hidden><p id="compte-actes"></p><ul class="actes" id="actes"></ul></section>
-  <section id="v-faits" hidden><div class="faits" id="faits"></div></section>
+  <section id="v-faits" class="diapos" aria-label="Les faits" hidden>
+    <nav class="tabs" id="chapitres" aria-label="Familles"></nav>
+    <div class="pages" id="pages" tabindex="0"></div>
+    <div class="tourne"><button data-tourne="-1" aria-label="Fait précédent">←</button><span id="folio" aria-live="polite"></span><button data-tourne="1" aria-label="Fait suivant">→</button></div>
+  </section>
   <section id="v-journaux" hidden><div class="faits journaux" id="journaux"></div></section>
   <section id="v-pistes" hidden><ul class="pistes" id="pistes"></ul></section>
 </main>
@@ -383,23 +396,42 @@ function montrer(vue) {
     $(`v-${b.dataset.vue}`).hidden = b.dataset.vue !== vue;
   }
   if (vue === "lieux" && !carteLieux) situer();
-  if (vue === "histoire") tourner(page, "instant");
+  if (vue === "faits") tourner(page, "instant");
 }
 
-function relier(xs) {
-  pages = xs;
-  const compte = { total: gens.size };
-  for (const p of gens.values()) compte[p.preuve] = (compte[p.preuve] || 0) + 1;
-  const image = (p) => `<figure><img src="${esc(p.image)}" alt="${esc(p.legende)}"${p.document ? ' class="document"' : ""} loading="lazy"><figcaption>${esc(p.legende)}${p.credit ? ` · <a href="${esc(p.credit_url)}" target="_blank" rel="noreferrer">${esc(p.credit)}</a>` : ""}</figcaption></figure>`;
-  $("pages").innerHTML = pages.map((p, i) => `<article class="page" aria-label="Page ${i + 1}">${image(p)}<div class="texte">${p.date ? `<p class="epoque">${esc(p.date)}</p>` : ""}<h2>${esc(p.titre)}</h2>${p.texte.map((t) => `<p>${esc(t.replace(/@(\w+)/g, (_, k) => compte[k]))}</p>`).join("")}${p.prudence ? `<p class="preuve">${esc(p.prudence)}</p>` : ""}${p.personnes ? `<div class="qui">${p.personnes.map((x) => `<button data-aller="${x.sosa}">${esc(x.nom)}</button>`).join("")}</div>` : ""}${p.sources ? `<p class="sources">Sources : ${p.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.nom)}</a>`).join(" · ")}</p>` : ""}</div></article>`).join("");
-  $("chapitres").innerHTML = [...new Set(pages.map((p) => p.chapitre))].map((c) => `<button data-page="${pages.findIndex((p) => p.chapitre === c)}">${esc(c)}</button>`).join("");
+const figure = (x, image) => `<figure>${image}<figcaption>${esc(x.legende)}${x.credit ? ` · <a href="${esc(x.credit_url)}" target="_blank" rel="noreferrer">${esc(x.credit)}</a>` : ""}</figcaption></figure>`;
+function conter(histoire) {
+  const passage = (t) => esc(t).replace(/ ([:;!?»])/g, "\u00a0$1").replace(/« /g, "«\u00a0").replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="#$2" data-fait="$2">$1</a>');
+  $("v-histoire").innerHTML = `<h1>${esc(histoire.titre)}</h1><p class="preuve">${esc(histoire.prudence)}</p>${histoire.chapitres.map((c) => `<section>${figure(c, `<img src="${esc(c.image)}" alt="${esc(c.legende)}">`)}<h2>${esc(c.titre)}</h2>${c.texte.map((t) => `<p>${passage(t)}</p>`).join("")}</section>`).join("")}`;
+}
+const dansLeRecit = (cle) => document.querySelector(`[data-fait="${cle}"]`);
+const source = (f) => {
+  if (!f.lien) return "Document non retrouvé";
+  if (f.lien.includes("gw.geneanet.org")) return `Pas de document : vient d'un <a href="${esc(f.lien)}" target="_blank" rel="noreferrer">arbre d'amateur</a>`;
+  return `<a href="${esc(f.lien)}" target="_blank" rel="noreferrer">Voir le document</a>`;
+};
+function illustrer(f) {
+  if (!f.image) return "";
+  if (!f.image.startsWith("actes/")) return figure(f, `<img src="${esc(f.image)}" alt="${esc(f.legende)}" loading="lazy">`);
+  return figure(f, `<a href="${esc(f.image)}" target="_blank" aria-label="Agrandir l’image"><img class="document" src="${esc(f.image)}" alt="${esc(f.legende)}" loading="lazy"></a>`);
+}
+function relier(sections) {
+  pages = sections.flatMap((s) => s.faits.map((f) => ({ ...f, section: s.section })));
+  $("pages").innerHTML = pages.map((f) => `<article class="page">${illustrer(f)}<div class="texte"><h2>${esc(f.titre)}</h2><p>${esc(f.texte)}</p><p>${source(f)}</p><div class="qui"><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button><span class="lien">${lien(f.sosa)}</span></div>${dansLeRecit(f.cle) ? `<div class="qui"><button data-passage="${f.cle}">Lire ce moment dans le récit</button></div>` : ""}</div></article>`).join("");
+  $("chapitres").innerHTML = sections.map((s) => `<button data-page="${pages.findIndex((f) => f.section === s.section)}">${esc(s.section)}</button>`).join("");
+}
+function revenir(cle) {
+  montrer("histoire");
+  document.querySelector(".ici")?.classList.remove("ici");
+  dansLeRecit(cle).classList.add("ici");
+  dansLeRecit(cle).scrollIntoView({ block: "center" });
 }
 function numeroter(n) {
   page = n;
   $("folio").textContent = `${n + 1} / ${pages.length}`;
   document.querySelector('[data-tourne="-1"]').disabled = n === 0;
   document.querySelector('[data-tourne="1"]').disabled = n === pages.length - 1;
-  for (const b of $("chapitres").children) b.setAttribute("aria-pressed", b.textContent === pages[n].chapitre);
+  for (const b of $("chapitres").children) b.setAttribute("aria-pressed", b.textContent === pages[n].section);
   const onglet = $("chapitres").querySelector('[aria-pressed="true"]');
   $("chapitres").scrollTo({ left: onglet.offsetLeft - $("chapitres").offsetLeft - 16 });
 }
@@ -420,8 +452,9 @@ function aller(n) {
 }
 
 function cliquer(e) {
-  const b = e.target.closest("button");
+  const b = e.target.closest("button, [data-fait]");
   if (!b) return;
+  if (b.dataset.fait) e.preventDefault();
   if (b.dataset.vue === "parcours") raconter(parcours[0].sosa);
   else if (b.dataset.vue) montrer(b.dataset.vue);
   if (b.dataset.voir) { choisi = Number(b.dataset.voir); dessiner(); if (window.matchMedia("(max-width: 900px)").matches) $("fiche").scrollIntoView({ behavior: "smooth", block: "nearest" }); }
@@ -435,7 +468,9 @@ function cliquer(e) {
     centrer(Number(b.dataset.ouvre));
   }
   if (b.dataset.tourne) tourner(page + Number(b.dataset.tourne));
-  if (b.dataset.page) tourner(Number(b.dataset.page));
+  if (b.dataset.page) tourner(Number(b.dataset.page), "instant");
+  if (b.dataset.fait) { page = pages.findIndex((f) => f.cle === b.dataset.fait); montrer("faits"); }
+  if (b.dataset.passage) revenir(b.dataset.passage);
   if (b.dataset.parcours) raconter(Number(b.dataset.parcours));
   if (b.dataset.aller) aller(Number(b.dataset.aller));
 }
@@ -457,10 +492,10 @@ $("vue").addEventListener("pointerdown", (e) => {
 $("vue").addEventListener("click", (e) => { if ($("vue").classList.contains("tire")) e.stopPropagation(); }, true);
 $("q").addEventListener("input", lister);
 $("pages").addEventListener("scrollend", () => { if ($("pages").clientWidth) numeroter(Math.round($("pages").scrollLeft / $("pages").clientWidth)); });
-window.addEventListener("resize", () => { if (!$("v-histoire").hidden) tourner(page, "instant"); });
+window.addEventListener("resize", () => { if (!$("v-faits").hidden) tourner(page, "instant"); });
 document.addEventListener("keydown", (e) => {
   const sens = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-  if (!sens || $("v-histoire").hidden) return;
+  if (!sens || $("v-faits").hidden) return;
   e.preventDefault();
   tourner(page + sens);
 });
@@ -484,12 +519,12 @@ Promise.all([lire(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre
   $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives</a></p>${a.fichier ? `<a href="${esc(a.fichier)}" target="_blank" aria-label="Agrandir l’image"><img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()"></a><p class="lien">${esc(a.credit)}</p>` : ""}</li>`).join("");
   const faits = data.faits || [];
   document.querySelector('[data-vue="faits"]').hidden = !faits.length;
-  $("faits").innerHTML = faits.map((s) => `<section><h2>${esc(s.section)}</h2>${s.faits.map((f) => `<div><h3>${esc(f.titre)}</h3><p>${esc(f.texte)}</p><p>${!f.lien ? "Document non retrouvé" : f.lien.includes("gw.geneanet.org") ? `Pas de document : vient d'un <a href="${esc(f.lien)}" target="_blank" rel="noreferrer">arbre d'amateur</a>` : `<a href="${esc(f.lien)}" target="_blank" rel="noreferrer">Voir le document</a>`}</p><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button> <span class="lien">${lien(f.sosa)}</span></div>`).join("")}</section>`).join("");
   const journaux = data.journaux || [];
   $("journaux").innerHTML = !journaux.length ? "<p>Aucun article trouvé pour l’instant.</p>" : journaux.map((s) => `<section><h2>${esc(s.section)}</h2>${s.articles.map((a) => `<div><p class="lien">${esc(a.date)} · ${esc(a.journal)}</p><h3>${esc(a.titre)}</h3><p>${esc(a.texte)}</p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy">` : ""}<p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Lire la page</a></p><button data-aller="${a.sosa}">${esc(nomComplet(gens.get(a.sosa)))}</button> <span class="lien">${lien(a.sosa)}</span></div>`).join("")}</section>`).join("");
   $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
   lister();
-  relier(recit);
+  conter(recit);
+  relier(faits);
   montrer("arbre");
   depart();
   montrer("histoire");
