@@ -170,7 +170,7 @@ const [ta, Ton, Ta] = fichier ? ["sa", "Son", "Sa"] : ["ta", "Ton", "Ta"];
 
 const generation = (n) => Math.floor(Math.log2(n));
 const nomComplet = (p) => [p.prenoms, p.nom].filter(Boolean).join(" ");
-const nomCourt = (p) => [p.prenoms?.split(" ")[0], p.nom].filter(Boolean).join(" ");
+const nomCourt = (p) => [p.prenoms?.split(/[ ,]/)[0], p.nom].filter(Boolean).join(" ");
 const annee = (d) => (d ? d.replace(/^.*?((?:vers |avant |après )?)(?:.*\s)?(\d{4})$/, "$1$2") : "");
 const annees = (p) => {
   if (generation(p.sosa) < 2) return annee(p.naissance);
