@@ -711,10 +711,10 @@
    "sosa": 22,
    "prenoms": "Ferdinand",
    "nom": "Guillot",
-   "naissance": "1864",
+   "naissance": "29 mai 1864",
    "deces": "après 1936",
    "preuve": "acte",
-   "bref": "",
+   "bref": "Charron à La Grimaudière",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
@@ -739,19 +739,29 @@
     {
      "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaddc5e99462d7fe3d/daogrp/0/23"
+    },
+    {
+     "nom": "Naissance de Ferdinand Guillot, La Grimaudière, Cote 9 E 132 6, vue 73, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/73"
+    },
+    {
+     "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     }
    ],
    "metier": "Charron",
-   "note": "Le recensement de 1896 l'appelle Alfred. Ceux de 1886, 1906 et 1936 l'appellent Ferdinand."
+   "note": "Le recensement de 1896 l'appelle Alfred. Ceux de 1886, 1906 et 1936 l'appellent Ferdinand.",
+   "lieu_naissance": "La Grimaudière, Vienne",
+   "mariage": "29 janvier 1894 à La Grimaudière, Vienne"
   },
   {
    "sosa": 23,
    "prenoms": "Armance Marie Olinda",
    "nom": "Gilbert",
-   "naissance": "1874",
+   "naissance": "12 juin 1874",
    "deces": "1925",
    "preuve": "acte",
-   "bref": "",
+   "bref": "Lingère, mariée à dix-neuf ans",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
@@ -772,9 +782,16 @@
     {
      "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaddc5e99462d7fe3d/daogrp/0/23"
+    },
+    {
+     "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     }
    ],
-   "metier": "Lingère en 1896"
+   "metier": "Lingère",
+   "lieu_naissance": "La Grimaudière, Vienne",
+   "mariage": "29 janvier 1894 à La Grimaudière, Vienne",
+   "note": "Sa date de naissance vient de son acte de mariage."
   },
   {
    "sosa": 24,
@@ -1379,8 +1396,8 @@
    "nom": "Guillot",
    "naissance": "vers 1836",
    "deces": "1910",
-   "preuve": "recoupe",
-   "bref": "",
+   "preuve": "acte",
+   "bref": "Charron à La Grimaudière",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
@@ -1389,8 +1406,18 @@
     {
      "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+    },
+    {
+     "nom": "Naissance de Ferdinand Guillot, La Grimaudière, Cote 9 E 132 6, vue 73, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/73"
+    },
+    {
+     "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     }
-   ]
+   ],
+   "metier": "Charron",
+   "note": "Il a vingt-huit ans en mai 1864 et cinquante-huit en janvier 1894."
   },
   {
    "sosa": 45,
@@ -1398,7 +1425,7 @@
    "nom": "Pillault",
    "naissance": "vers 1833",
    "deces": "1907",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1408,16 +1435,25 @@
     {
      "nom": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents, Cote 8 M 3/126/11, page 4 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/6c4f19ebef450e96aaa992896f7aac3679759ab4"
+    },
+    {
+     "nom": "Naissance de Ferdinand Guillot, La Grimaudière, Cote 9 E 132 6, vue 73, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/73"
+    },
+    {
+     "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     }
-   ]
+   ],
+   "note": "Elle a trente et un ans en mai 1864 et soixante et un en janvier 1894."
   },
   {
    "sosa": 46,
    "prenoms": "Pierre",
    "nom": "Gilbert",
    "naissance": "1845",
-   "preuve": "recoupe",
-   "bref": "",
+   "preuve": "acte",
+   "bref": "Cantonnier à La Grimaudière",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
@@ -1426,15 +1462,21 @@
     {
      "nom": "Recensement de La Grimaudière : Marie Gilbert chez ses parents, Cote 8 M 3/126/12, page 6 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/e6483898043f84065148eff8d17f73c3f5e4dbf4"
+    },
+    {
+     "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     }
-   ]
+   ],
+   "metier": "Cantonnier",
+   "fratrie": "Martin (né vers 1835), cantonnier à Saint-Jean-de-Sauves"
   },
   {
    "sosa": 47,
    "prenoms": "Eléonore",
    "nom": "Morillon",
    "naissance": "1851",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1444,8 +1486,14 @@
     {
      "nom": "Recensement de La Grimaudière : Marie Gilbert chez ses parents, Cote 8 M 3/126/12, page 6 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/e6483898043f84065148eff8d17f73c3f5e4dbf4"
+    },
+    {
+     "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     }
-   ]
+   ],
+   "fratrie": "François (né vers 1842), chef cantonnier",
+   "note": "Elle a quarante-deux ans au mariage de sa fille, en janvier 1894."
   },
   {
    "sosa": 48,
@@ -10597,6 +10645,11 @@
    "sosa": 224,
    "titre": "Les Picard avant Padern",
    "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV."
+  },
+  {
+   "sosa": 10,
+   "titre": "Le mariage de Lucien Panier et Gabrielle Guillot",
+   "texte": "Sa date n'est pas connue. Il est à chercher à La Grimaudière, dans le registre des mariages de 1913 à 1922, cote 9 E 132 13 2. Ce registre est en ligne, mais ses images ne se sont pas affichées."
   }
  ],
  "parcours": [],
@@ -12104,6 +12157,20 @@
    "commune": "Padern",
    "dit": "Elle est née le jour même à quatre heures du matin. Son père est Paul Picard, « agent de ladite commune » et maréchal. Sa mère est Louise Alquié. L'adjoint reçoit l'acte à la place de l'agent, qui signe « picard agent ». Cote 100NUM/5E270/2, image 45.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "29 mai 1864",
+   "titre": "Naissance de Ferdinand Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Il naît à une heure du matin, chez ses parents. Son père Pierre Guillot, charron, a vingt-huit ans. Sa mère Louise Pillault en a trente et un. Le père le déclare à midi, le jour même, et ne sait pas signer. Cote 9 E 132 6, vue 73, acte 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/73"
+  },
+  {
+   "date": "29 janvier 1894",
+   "titre": "Mariage de Ferdinand Guillot et Armance Gilbert",
+   "commune": "La Grimaudière",
+   "dit": "Il est charron et a vingt-neuf ans. Elle est lingère et en a dix-neuf. Les quatre parents sont présents : Pierre Guillot, charron, et Louise Pillault, Pierre Gilbert, cantonnier, et Éléonore Morillon. Les témoins sont Paul Guillot, charron, frère du marié, Eugène Narcisse Brin, cordonnier, son cousin, et deux oncles de la mariée, François Morillon, chef cantonnier, et Martin Gilbert, cantonnier à Saint-Jean-de-Sauves. Les mariés signent, leurs parents ne savent pas. La marge porte « 29 juin » par erreur. Cote 9 E 132 10 2, vue 19, acte 2.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
   }
  ],
  "faits": [
@@ -12284,6 +12351,21 @@
      "sosa": 40,
      "titre": "Il laisse un fils de six ans",
      "texte": "Jean Panier meurt à Frontenay le 15 novembre 1865. Son fils Gustave a six ans. Vingt ans plus tard, sa veuve assiste au mariage de Gustave (cote 4 E 174 9, image 62)."
+    },
+    {
+     "sosa": 22,
+     "titre": "Une famille de charrons",
+     "texte": "En 1864, Pierre Guillot est charron à La Grimaudière. En 1894, son fils Ferdinand l'est aussi, et son autre fils Paul également."
+    },
+    {
+     "sosa": 23,
+     "titre": "Trois cantonniers autour de la mariée",
+     "texte": "Au mariage d'Armance Gilbert en 1894, son père Pierre Gilbert et son oncle Martin sont cantonniers. Son oncle François Morillon est chef cantonnier."
+    },
+    {
+     "sosa": 22,
+     "titre": "Les premiers à signer",
+     "texte": "En 1894, Ferdinand et Armance signent leur acte de mariage. Leurs quatre parents déclarent ne pas savoir signer."
     }
    ]
   },
