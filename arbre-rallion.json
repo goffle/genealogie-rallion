@@ -213,9 +213,9 @@
    "lieu_naissance": "Marnes, Deux-Sèvres",
    "deces": "19 mars 1974",
    "lieu_deces": "La Grimaudière, Vienne",
-   "preuve": "officiel",
+   "preuve": "acte",
    "bref": "Né à Marnes, mort à La Grimaudière",
-   "note": "Mêmes nom et trois prénoms que le père d'Odette, et mort dans la commune où elle est née. Le recensement de Paris de 1926 le donne avec sa femme Gabrielle et leur fille Odette.",
+   "note": "Son acte de naissance nomme ses parents. Le recensement de Paris de 1926 le donne avec sa femme Gabrielle et leur fille Odette. En marge de sa naissance, sa mort est notée à La Grimaudière en mars 1974.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), La Grimaudière, 19 mars 1974, acte n° 2",
@@ -236,6 +236,10 @@
     {
      "nom": "Recensement de Marnes : Lucien Panier et ses parents, Cote 6 M 224, images 9 et 10",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtafcc4c8581a6e4824/daogrp/0/10"
+    },
+    {
+     "nom": "Naissance de Lucien Panier, Marnes, Cote 4 E 174 5, image 15, acte 9",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta1724a07013e0d9c1/daogrp/0/15"
     }
    ],
    "metier": "Employé au ministère de la Justice en 1926, gardien de prison selon un arbre",
@@ -245,11 +249,11 @@
    "sosa": 11,
    "prenoms": "Gabrielle Marie",
    "nom": "Guillot",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Née à La Grimaudière",
    "naissance": "11 août 1896",
    "lieu_naissance": "La Grimaudière, Vienne",
-   "note": "Son nom vient de la famille. À La Grimaudière, une seule Gabrielle Guillot, née en 1896, figure aux recensements de 1901 à 1921. Celui de Paris, en 1926, donne à la femme de Lucien l'année 1897. Une autre Gabrielle Marie Guillot, née à Tessonnière en 1906, n'est pas elle.",
+   "note": "Son nom vient de la famille. À La Grimaudière, une seule Gabrielle Guillot, née en 1896, figure aux recensements de 1901 à 1921. Son acte de naissance nomme ses parents. Le recensement de Paris de 1926 donne à la femme de Lucien l'année 1897.",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
@@ -262,6 +266,10 @@
     {
      "nom": "Recensement de La Grimaudière : Gabrielle Guillot et ses parents, Cote 8 M 3/126/15, page 6 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/2f07fcd64cac3c950624dfdd97137ccf432e9a55"
+    },
+    {
+     "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaddc5e99462d7fe3d/daogrp/0/23"
     }
    ]
   },
@@ -614,7 +622,7 @@
    "nom": "Panier",
    "naissance": "27 avril 1859",
    "deces": "12 mars 1947",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "Meunier et cultivateur",
    "sources": [
     {
@@ -648,13 +656,21 @@
     {
      "nom": "Recensement de Marnes : Gustave Panier et Léonie Moulin, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/c097a4504899df1bf0de0a37a09b1425674581df"
+    },
+    {
+     "nom": "Naissance de Lucien Panier, Marnes, Cote 4 E 174 5, image 15, acte 9",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta1724a07013e0d9c1/daogrp/0/15"
+    },
+    {
+     "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     }
    ],
    "lieu_naissance": "Frontenay-sur-Dive, Vienne",
    "lieu_deces": "Marnes, Deux-Sèvres",
    "mariage": "13 juillet 1885 à Marnes, Deux-Sèvres",
    "metier": "Meunier, domestique, cultivateur",
-   "note": "Son registre militaire confirme sa naissance. Trois arbres en font le père de Lucien. Un registre militaire de 1913 cite aussi Gustave Panier et Léonie Moulin, de Marnes, comme parents."
+   "note": "Son acte de mariage confirme sa naissance et nomme ses parents. Il signe « Panier Gustave »."
   },
   {
    "sosa": 21,
@@ -662,7 +678,7 @@
    "nom": "Moulin",
    "naissance": "24 mars 1855",
    "deces": "19 février 1940",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -676,12 +692,20 @@
     {
      "nom": "Recensement de Marnes : Gustave Panier et Léonie Moulin, page 5 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/c097a4504899df1bf0de0a37a09b1425674581df"
+    },
+    {
+     "nom": "Naissance de Lucien Panier, Marnes, Cote 4 E 174 5, image 15, acte 9",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta1724a07013e0d9c1/daogrp/0/15"
+    },
+    {
+     "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     }
    ],
    "lieu_naissance": "Marnes, Deux-Sèvres",
    "lieu_deces": "Marnes, Deux-Sèvres",
    "mariage": "13 juillet 1885 à Marnes, Deux-Sèvres",
-   "note": "Un seul arbre la dit fille de Jean Moulin et de Louise Dubois. Aucun recensement ne le confirme : elle n'est pas avec eux à Marnes en 1872. Une Léonie Moulin de dix-sept ans est domestique à Loudun cette année-là, mais ses parents ne sont pas nommés."
+   "note": "Son acte de mariage la dit fille de Jean Moulin et de Louise Dubois, présents et consentants. Elle n'est pas avec eux à Marnes au recensement de 1872."
   },
   {
    "sosa": 22,
@@ -689,7 +713,7 @@
    "nom": "Guillot",
    "naissance": "1864",
    "deces": "après 1936",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -711,6 +735,10 @@
     {
      "nom": "Recensement de La Grimaudière : Ferdinand Guillot seul, Cote 8 M 3/126/20, page 3 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
+    },
+    {
+     "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaddc5e99462d7fe3d/daogrp/0/23"
     }
    ],
    "metier": "Charron",
@@ -722,7 +750,7 @@
    "nom": "Gilbert",
    "naissance": "1874",
    "deces": "1925",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -740,6 +768,10 @@
     {
      "nom": "Recensement de La Grimaudière : le jeune couple Guillot, Cote 8 M 3/126/13, page 2 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
+    },
+    {
+     "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaddc5e99462d7fe3d/daogrp/0/23"
     }
    ],
    "metier": "Lingère en 1896"
@@ -1245,8 +1277,8 @@
    "prenoms": "Jean",
    "nom": "Panier",
    "naissance": "1823",
-   "deces": "1865",
-   "preuve": "recoupe",
+   "deces": "15 novembre 1865",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1256,9 +1288,14 @@
     {
      "nom": "Recensement de Frontenay : Gustave Panier chez ses parents, page 3 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/973b8be86b34ec6a30e86612a29d1a61ea396440"
+    },
+    {
+     "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "lieu_deces": "Frontenay-sur-Dive, Vienne"
   },
   {
    "sosa": 41,
@@ -1266,7 +1303,7 @@
    "nom": "Sergent",
    "naissance": "1829",
    "deces": "1908",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1280,10 +1317,14 @@
     {
      "nom": "Recensement de Frontenay : la veuve Panier et ses enfants, page 3 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/9dc6c39a6e7f67bda200209b14d8c36c9fc653d9"
+    },
+    {
+     "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     }
    ],
    "metier": "Cultivatrice",
-   "note": "Un arbre la nomme Théophile Virginie. Le recensement l'appelle Flavie en 1861 et Désirée en 1872."
+   "note": "Son nom est Théophile Virginie dans l'acte de mariage de son fils. Le recensement l'appelle Flavie en 1861 et Désirée en 1872."
   },
   {
    "sosa": 42,
@@ -1291,7 +1332,7 @@
    "nom": "Moulin",
    "naissance": "1816",
    "deces": "1893",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1301,9 +1342,13 @@
     {
      "nom": "Recensement de Marnes : Jean Moulin et Louise Dubois, 1872 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/b89e728f84aa5c3f8f7694d1afd7c921f14d9d5d"
+    },
+    {
+     "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     }
    ],
-   "note": "Le lien avec Léonie Moulin ne repose que sur un arbre. Aucun recensement ne le confirme."
+   "metier": "Cultivateur"
   },
   {
    "sosa": 43,
@@ -1311,7 +1356,7 @@
    "nom": "Dubois",
    "naissance": "vers 1827",
    "deces": "1907",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -1321,9 +1366,12 @@
     {
      "nom": "Recensement de Marnes : Jean Moulin et Louise Dubois, 1872 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/b89e728f84aa5c3f8f7694d1afd7c921f14d9d5d"
+    },
+    {
+     "nom": "Mariage de Gustave Panier et Léonie Moulin, Marnes, Cote 4 E 174 9, image 62, acte 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
     }
-   ],
-   "note": "Le lien avec Léonie Moulin ne repose que sur un arbre. Aucun recensement ne le confirme."
+   ]
   },
   {
    "sosa": 44,
@@ -2169,6 +2217,10 @@
     {
      "nom": "Décès de Claude Pla, Duilhac, Cote 100NUM/5E123/11, image 72, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Delprat, Duilhac, Cote 100NUM/5E123/11, image 140, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
     }
    ],
    "lieu_naissance": "Cucugnan, Aude",
@@ -2211,11 +2263,20 @@
     {
      "nom": "Décès de Claude Pla, Duilhac, Cote 100NUM/5E123/11, image 72, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Delprat, Duilhac, Cote 100NUM/5E123/11, image 140, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Delprat, Duilhac, Cote 100NUM/5E123/3, image 127",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
-   "deces": "après avril 1877",
-   "mariage": "2 septembre 1830 à Duilhac"
+   "deces": "28 février 1882",
+   "mariage": "2 septembre 1830 à Duilhac",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude"
   },
   {
    "sosa": 98,
@@ -2414,6 +2475,10 @@
     {
      "nom": "Naissance de Louis Picard, Padern, Cote 100NUM/5E270/6, image 132, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Naissance de Paul Picard, Padern, Cote 100NUM/5E270/2, image 113",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ],
    "metier": "Propriétaire",
@@ -2461,6 +2526,10 @@
     {
      "nom": "Naissance de Louis Picard, Padern, Cote 100NUM/5E270/6, image 132, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Naissance de Cécile Pla, Padern, Cote 100NUM/5E270/2, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ],
    "metier": "Propriétaire",
@@ -3243,6 +3312,14 @@
     {
      "nom": "Mariage de Jean Claude Pla et Marie Delprat, Duilhac, Cote 100NUM/5E123/6, image 121 et 122, acte 3",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Delprat, Duilhac, Cote 100NUM/5E123/11, image 140, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Delprat, Duilhac, Cote 100NUM/5E123/3, image 127",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "metier": "Cultivateur"
@@ -3261,6 +3338,14 @@
     {
      "nom": "Mariage de Jean Claude Pla et Marie Delprat, Duilhac, Cote 100NUM/5E123/6, image 121 et 122, acte 3",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Delprat, Duilhac, Cote 100NUM/5E123/11, image 140, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Delprat, Duilhac, Cote 100NUM/5E123/3, image 127",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "naissance": "vers 1766",
@@ -3286,9 +3371,14 @@
     {
      "nom": "Mariage de Germain Seguy et Marguerite Sophie Delprat, Duilhac, Cote 100NUM/5E123/6, image 152 et 153, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Naissance d'une fille de Charles Seguy, Duilhac, Cote 100NUM/5E123/3, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude"
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 197,
@@ -3310,6 +3400,10 @@
     {
      "nom": "Mariage de Germain Seguy et Marguerite Sophie Delprat, Duilhac, Cote 100NUM/5E123/6, image 152 et 153, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Naissance d'une fille de Charles Seguy, Duilhac, Cote 100NUM/5E123/3, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
@@ -3333,9 +3427,17 @@
     {
      "nom": "Décès de Marguerite Sophie Delprat, Duilhac, Cote 100NUM/5E123/10, image 60 et 61, acte 7",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503888/504933:541298:541303:541304:503888/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Pierre Delprat, Duilhac, Cote 100NUM/5E123/3, image 128",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Naissance de Catherine Delprat, Duilhac, Cote 100NUM/5E123/3, image 61",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Tisserand, puis cultivateur"
   },
   {
    "sosa": 199,
@@ -3357,6 +3459,14 @@
     {
      "nom": "Décès de Marguerite Sophie Delprat, Duilhac, Cote 100NUM/5E123/10, image 60 et 61, acte 7",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503888/504933:541298:541303:541304:503888/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Pierre Delprat, Duilhac, Cote 100NUM/5E123/3, image 128",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Naissance de Catherine Delprat, Duilhac, Cote 100NUM/5E123/3, image 61",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude"
@@ -8500,6 +8610,10 @@
     {
      "nom": "Naissance de Joséphine Bertrand, Padern, Cote 100NUM/5E270/7, image 177, acte 11",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Bertrand, Padern, Cote 100NUM/5E270/2, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ],
    "naissance": "31 mai 1801",
@@ -8710,6 +8824,18 @@
     {
      "nom": "Mariage de Paul Picard et Cécile Pla, Padern, Cote 100NUM/5E270/5, image 103 et 104, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Paul Picard, Padern, Cote 100NUM/5E270/2, image 113",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -8729,6 +8855,10 @@
     {
      "nom": "Mariage de Paul Picard et Cécile Pla, Padern, Cote 100NUM/5E270/5, image 103 et 104, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Naissance de Paul Picard, Padern, Cote 100NUM/5E270/2, image 113",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -8744,8 +8874,27 @@
     {
      "nom": "Mariage de Paul Picard et Cécile Pla, Padern, Cote 100NUM/5E270/5, image 103 et 104, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Cécile Pla, Padern, Cote 100NUM/5E270/2, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Pla, Padern, Cote 100NUM/5E270/2, image 112",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Louis Pla, Padern, Cote 100NUM/5E270/1, image 68",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "naissance": "9 février 1767",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "15 janvier 1798 à Padern"
   },
   {
    "sosa": 227,
@@ -8754,13 +8903,31 @@
    "prenoms": "Anne",
    "nom": "Bertrand",
    "deces": "après 1828",
-   "note": "Son prénom se lit mal dans l'acte de mariage de sa fille.",
    "sources": [
     {
      "nom": "Mariage de Paul Picard et Cécile Pla, Padern, Cote 100NUM/5E270/5, image 103 et 104, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Cécile Pla, Padern, Cote 100NUM/5E270/2, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jeanne Pla, Padern, Cote 100NUM/5E270/2, image 112",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Bertrand, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "naissance": "9 août 1770",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "15 janvier 1798 à Padern"
   },
   {
    "sosa": 228,
@@ -8798,13 +8965,24 @@
    "nom": "Sier",
    "deces": "après 1838",
    "metier": "Propriétaire",
-   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paulo. Son acte de baptême écrit son nom Séguier.",
    "sources": [
     {
      "nom": "Mariage de Vincent Echenne et Jeanne Sier, Padern, Cote 100NUM/5E270/6, image 58, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "naissance": "11 mars 1770",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "juillet 1798 à Padern"
   },
   {
    "sosa": 231,
@@ -8813,19 +8991,25 @@
    "prenoms": "Catherine",
    "nom": "Grazielle",
    "deces": "après 1838",
-   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de Marguerite Sié : deux sœurs sont ancêtres de Paulo. Son nom est aussi écrit Grazelles.",
    "sources": [
     {
      "nom": "Mariage de Vincent Echenne et Jeanne Sier, Padern, Cote 100NUM/5E270/6, image 58, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1779",
+   "mariage": "juillet 1798 à Padern"
   },
   {
    "sosa": 232,
    "preuve": "acte",
    "bref": "",
-   "prenoms": "Jean",
+   "prenoms": "Jean Martin",
    "nom": "Bertrand",
    "naissance": "vers 1780",
    "deces": "après 1851",
@@ -8839,6 +9023,14 @@
     {
      "nom": "Recensement de Padern : deux foyers Bertrand voisins, 1851, Cote 102NUM/6M97/7, image 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Bertrand, Padern, Cote 100NUM/5E270/2, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -8855,6 +9047,14 @@
     {
      "nom": "Mariage de Noël Bertrand et Élisabeth Sisquet, Padern, Cote 100NUM/5E270/7, image 115 et 116, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Bertrand, Padern, Cote 100NUM/5E270/2, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -8911,7 +9111,7 @@
    "sosa": 252,
    "preuve": "acte",
    "bref": "",
-   "prenoms": "Jean",
+   "prenoms": "Jean Martin",
    "nom": "Bertrand",
    "naissance": "vers 1780",
    "deces": "après 1851",
@@ -8929,6 +9129,14 @@
     {
      "nom": "Recensement de Padern : deux foyers Bertrand voisins, 1851, Cote 102NUM/6M97/7, image 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/548538/546168:554012:555188:548538/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Bertrand, Padern, Cote 100NUM/5E270/2, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -8945,6 +9153,14 @@
     {
      "nom": "Mariage d'Antoine Bertrand et Marguerite Sié, Padern, Cote 100NUM/5E270/6, image 120, acte 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Antoine Bertrand, Padern, Cote 100NUM/5E270/2, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -8956,13 +9172,24 @@
    "nom": "Sié",
    "deces": "après 1838",
    "metier": "Cultivateur",
-   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paulo. Son acte de baptême écrit son nom Séguier.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Bertrand et Marguerite Sié, Padern, Cote 100NUM/5E270/6, image 120, acte 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "naissance": "11 mars 1770",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "juillet 1798 à Padern"
   },
   {
    "sosa": 255,
@@ -8971,13 +9198,19 @@
    "prenoms": "Catherine",
    "nom": "Grazielle",
    "deces": "après 1838",
-   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paulo.",
+   "note": "C'est le même couple que les parents de Jeanne Sier : deux sœurs sont ancêtres de Paulo. Son nom est aussi écrit Grazelles.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Bertrand et Marguerite Sié, Padern, Cote 100NUM/5E270/6, image 120, acte 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1779",
+   "mariage": "juillet 1798 à Padern"
   },
   {
    "sosa": 472,
@@ -9021,6 +9254,10 @@
     {
      "nom": "Mariage d'Antoine Montgaillard et Marie Anne Bertrand, Padern, Cote 100NUM/5E270/5, image 178 et 179",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 111",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -9036,6 +9273,10 @@
     {
      "nom": "Mariage d'Antoine Montgaillard et Marie Anne Bertrand, Padern, Cote 100NUM/5E270/5, image 178 et 179",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 111",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -9086,6 +9327,10 @@
     {
      "nom": "Décès de Marguerite Pla, Duilhac, Cote 100NUM/5E123/6, image 32, acte 8",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Décès de François Loumagne, Duilhac, Cote 100NUM/5E123/3, image 116",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
@@ -9106,6 +9351,238 @@
     {
      "nom": "Décès de Marguerite Pla, Duilhac, Cote 100NUM/5E123/6, image 32, acte 8",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Décès de François Loumagne, Duilhac, Cote 100NUM/5E123/3, image 116",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 452,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Pla",
+   "deces": "après janvier 1798",
+   "metier": "Brassier",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Louis Pla, Padern, Cote 100NUM/5E270/1, image 68",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 453,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoinette",
+   "nom": "Delpey",
+   "deces": "après janvier 1798",
+   "note": "Son nom est aussi écrit Delpeyt.",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Louis Pla, Padern, Cote 100NUM/5E270/1, image 68",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 454,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Louis",
+   "nom": "Bertrand",
+   "deces": "après janvier 1798",
+   "metier": "Pasteur en 1770, lecture incertaine",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Bertrand, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 455,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Bertrand",
+   "deces": "après août 1770",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Bertrand, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 460,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Vincent",
+   "nom": "Sié",
+   "deces": "après mars 1770",
+   "metier": "Brassier",
+   "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 461,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie Anne",
+   "nom": "Bertrand",
+   "deces": "après mars 1770",
+   "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 508,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Vincent",
+   "nom": "Sié",
+   "deces": "après mars 1770",
+   "metier": "Brassier",
+   "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 509,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie Anne",
+   "nom": "Bertrand",
+   "deces": "après mars 1770",
+   "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 462,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Joseph",
+   "nom": "Grazelles",
+   "metier": "Maréchal-ferrant",
+   "deces": "après juillet 1798",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 463,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Anne",
+   "nom": "Boriès",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 510,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Joseph",
+   "nom": "Grazelles",
+   "metier": "Maréchal-ferrant",
+   "deces": "après juillet 1798",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 511,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Anne",
+   "nom": "Boriès",
+   "note": "C'est le même couple que les parents de l'autre Catherine Grazielle de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 956,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Loumagne",
+   "deces": "après décembre 1800",
+   "metier": "Cultivateur",
+   "sources": [
+    {
+     "nom": "Décès de François Loumagne, Duilhac, Cote 100NUM/5E123/3, image 116",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   }
@@ -9120,11 +9597,6 @@
    "sosa": 13,
    "titre": "Les parents de Gabrielle Maymil",
    "texte": "Le recensement de Perpignan de 1906 lui donne pour parents Henri Maymil et Joséphine Forra. Son acte de naissance, à Perpignan le 3 novembre 1902, donnerait l'orthographe exacte de leurs noms. L'image du recensement n'a pas pu être lue : le site des archives est en maintenance."
-  },
-  {
-   "sosa": 21,
-   "titre": "Les parents de Léonie Moulin",
-   "texte": "Un arbre la dit fille de Jean Moulin et de Louise Dubois, de Marnes. Elle n'est pas chez eux au recensement de 1872. Son acte de mariage avec Gustave Panier, à Marnes le 13 juillet 1885, nommerait ses parents. Le site des archives des Deux-Sèvres n'affichait pas ses images quand il a été essayé."
   },
   {
    "sosa": 11,
@@ -9162,9 +9634,9 @@
    "texte": "Barnabé Mainguenaud et Jeanne Barraud sont nés tous deux à Rouffignac, vers 1739 et 1746. Leurs baptêmes et leur mariage sont à chercher dans les registres de la paroisse. Ils donneraient aussi le nom de la mère de Jeanne, mal lisible sur son acte de décès."
   },
   {
-   "sosa": 97,
-   "titre": "La mort de Marie Delprat",
-   "texte": "Elle est vivante à la mort de son mari, en avril 1877. Son décès n'a pas été trouvé dans les registres de Duilhac jusqu'en 1902. Une page de 1882 reste à lire."
+   "sosa": 232,
+   "titre": "Le mariage de Jean Martin et Marguerite Bertrand",
+   "texte": "Ce couple est deux fois ancêtre de Paulo. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Leur fille Marie, morte en 1801, avait sans doute deux ans : ils se sont donc sans doute mariés avant 1800. Les mariages des ans VII et VIII de tout le canton sont dans le registre de Tuchan, cote 100NUM/5E401/4, qui n'a pas pu être ouvert. L'acte nommerait leurs parents."
   }
  ],
  "parcours": [],
@@ -10294,6 +10766,146 @@
    "commune": "Padern",
    "dit": "Justin Bertrand, cultivateur, vit avec sa femme Jeanne Montgaillard, 23 ans, et une fille de quelques mois. C'est l'âge d'Albanie Philomène, née en février. Image lue. Cote 102NUM/6M214/7, image 2.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/550032/546168:554012:558150:550032/1107/1710"
+  },
+  {
+   "date": "17 juillet 1893",
+   "titre": "Naissance de Lucien Panier",
+   "commune": "Marnes",
+   "dit": "Lucien René Alexis naît à huit heures du matin. Il est fils de Gustave Panier, cultivateur, 34 ans, et de Léonie Moulin, 38 ans. Son père signe. En marge : mort à La Grimaudière en mars 1974. Cote 4 E 174 5, image 15, acte 9.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta1724a07013e0d9c1/daogrp/0/15"
+  },
+  {
+   "date": "13 juillet 1885",
+   "titre": "Mariage de Gustave Panier et Léonie Moulin",
+   "commune": "Marnes",
+   "dit": "Ils se marient à dix heures du matin. Delphin Gustave, 26 ans, est né à Frontenay le 27 avril 1859. Il est fils de Jean Panier, mort à Frontenay le 15 novembre 1865, et de Théophile Virginie Sergent, ménagère. Louise Léonie, 30 ans, est née à Marnes le 24 mars 1855. Elle est fille de Jean Moulin, 68 ans, cultivateur, et de Louise Dubois, 59 ans, ménagère, présents tous les deux. Son frère Eugène Moulin, maçon, est témoin. Cote 4 E 174 9, image 62, acte 5.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa8cbc3aaac38d1c8/daogrp/0/62"
+  },
+  {
+   "date": "11 août 1896",
+   "titre": "Naissance de Gabrielle Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Gabrielle Marie naît à trois heures du soir. Elle est fille de Ferdinand Guillot, charron, 32 ans, et d'Armance Marie Olinda Gilbert, lingère, 22 ans. Son père signe. Cote 9 E 132 9 2, image 23, acte 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaddc5e99462d7fe3d/daogrp/0/23"
+  },
+  {
+   "date": "28 février 1882",
+   "titre": "Décès de Marie Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle meurt à trois heures du soir, à près de 80 ans, veuve de Claude Pla. Elle est fille de Pierre Delprat et de Marie Montolieu. Claude Pla, cultivateur, 28 ans, déclare le décès. Cote 100NUM/5E123/11, image 140, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+  },
+  {
+   "date": "22 mai 1802",
+   "titre": "Naissance de Marie Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle naît le 2 prairial an X, à huit heures du soir. Elle est fille de Pierre Delprat et de Marie Montolieu, cultivateurs à Duilhac. Cote 100NUM/5E123/3, image 127.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "30 juin 1802",
+   "titre": "Naissance de Jean Pierre Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il naît le 11 messidor an X, à dix heures du soir. Il est fils de Joseph Delprat, tisserand, et de Paule Burjade. C'est un frère aîné de Marguerite Sophie. Cote 100NUM/5E123/3, image 128.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "2 octobre 1797",
+   "titre": "Naissance de Catherine Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle naît le 11 vendémiaire an VI, à dix heures du soir. Elle est fille de Joseph Delprat, tisserand, 26 ans, et de Paule Burjade. Son père signe « Delprat père ». Cote 100NUM/5E123/3, image 61.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "30 septembre 1797",
+   "titre": "Naissance d'une fille de Charles Seguy",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle naît le 9 vendémiaire an VI, à neuf heures du soir. Elle est fille de Charles Seguy, agriculteur, 29 ans, et de Véronique Duclot. Son prénom se lit mal. C'est une sœur aînée de Germain Seguy. Cote 100NUM/5E123/3, image 60.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "6 décembre 1800",
+   "titre": "Décès de François Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il meurt à un an, le 15 frimaire an IX, à huit heures du soir. Il est fils d'Antoine Loumagne et de Marguerite Pla. Son grand-père, Antoine Loumagne, cultivateur, déclare le décès. Cote 100NUM/5E123/3, image 116.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "15 janvier 1798",
+   "titre": "Mariage de Louis Pla et Anne Bertrand",
+   "commune": "Padern",
+   "dit": "Ils se marient le 26 nivôse an VI, à dix heures du matin, chez Paul Picard, agent de la commune, faute de maison commune. Louis, cultivateur, 31 ans, est fils de Jean Pla et d'Antoinette Delpey. Anne, 28 ans selon l'acte, est fille de Louis Bertrand et de Marie Bertrand. Cote 100NUM/5E270/2, image 48.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "juillet 1798",
+   "titre": "Mariage de Joseph Sié et Catherine Grazielle",
+   "commune": "Padern",
+   "dit": "Ils se marient à la fin de messidor an VI, chez Paul Picard, agent de la commune. L'encre est très pâle et le jour ne se lit pas avec certitude. Joseph est fils de Vincent Sié et de Marie Anne Bertrand. Catherine, 19 ans, est fille de Joseph Grazelles, maréchal, et d'Anne Boriès. Cote 100NUM/5E270/2, image 51 et 52.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "11 septembre 1800",
+   "titre": "Naissance de Cécile Pla",
+   "commune": "Padern",
+   "dit": "Elle est déclarée le 24 fructidor an VIII, à quatre heures du soir. Elle est fille de Louis Pla, cultivateur, et d'Anne Bertrand. Cote 100NUM/5E270/2, image 77.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "31 mai 1801",
+   "titre": "Naissance d'Antoine Bertrand",
+   "commune": "Padern",
+   "dit": "Il naît le 11 prairial an IX, à quatre heures du soir. Il est fils de Jean Martin Bertrand, cultivateur, et de Marguerite Bertrand. Cote 100NUM/5E270/2, image 92.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "5 septembre 1801",
+   "titre": "Décès de la petite Marie Bertrand",
+   "commune": "Padern",
+   "dit": "Elle meurt à Padern, le 18 fructidor an IX. Son âge se lit mal, sans doute deux ans. Elle est fille de Jean Martin Bertrand et de Marguerite Bertrand. C'est une sœur aînée d'Antoine et de Noël. Cote 100NUM/5E270/2, image 105.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "10 décembre 1801",
+   "titre": "Naissance de Marguerite Bertrand",
+   "commune": "Padern",
+   "dit": "Elle naît le 19 frimaire an X, à trois heures du matin. Elle est fille d'Étienne Bertrand, cultivateur, et de Cécile Bertrand. C'est une sœur aînée de Marie Anne. Cote 100NUM/5E270/2, image 111.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "30 janvier 1802",
+   "titre": "Naissance de Jeanne Pla",
+   "commune": "Padern",
+   "dit": "Elle naît le 10 pluviôse an X, à quatre heures du soir. Elle est fille de Louis Pla, cultivateur, et d'Anne Bertrand. C'est une sœur de Cécile. Cote 100NUM/5E270/2, image 112.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "4 mars 1802",
+   "titre": "Naissance de Paul Picard",
+   "commune": "Padern",
+   "dit": "Il naît le 13 ventôse an X, à dix heures du matin. Il est fils de Paul Picard, maréchal, et de Louise Alquié. Cote 100NUM/5E270/2, image 113.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "10 février 1767",
+   "titre": "Baptême de Louis Pla",
+   "commune": "Padern",
+   "dit": "Il est né la veille. Il est fils de Jean Pla, brassier, et d'Antoinette Delpey. Son parrain est Louis Delpey, sa marraine Françoise Bertrand. Cote 100NUM/5E270/1, image 68.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "12 mars 1770",
+   "titre": "Baptême de Joseph Sié",
+   "commune": "Padern",
+   "dit": "Il est né la veille. Le curé l'inscrit sous le nom de Séguier. Il est fils de Vincent Séguier, brassier, et de Marie Anne Bertrand. Sa marraine est sa tante Marie Séguier. Cote 100NUM/5E270/1, image 84.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "10 août 1770",
+   "titre": "Baptême d'Anne Bertrand",
+   "commune": "Padern",
+   "dit": "Elle est née la veille. Elle est fille de Louis Bertrand et de Marie Bertrand. Son parrain est son oncle maternel Étienne Bertrand, sa marraine sa tante paternelle Anne Bertrand. Cote 100NUM/5E270/1, image 84.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
   }
  ],
  "faits": [
@@ -10464,6 +11076,16 @@
      "sosa": 41,
      "titre": "Veuve avec trois enfants",
      "texte": "En 1872, à Frontenay, la mère de Gustave Panier est veuve et cultivatrice. Elle élève trois enfants et emploie un domestique. Gustave a treize ans (recensement, transcription automatique)."
+    },
+    {
+     "sosa": 21,
+     "titre": "Un acte confirme ses parents",
+     "texte": "Un seul arbre donnait à Léonie Moulin ses parents, Jean Moulin et Louise Dubois. L'acte de son mariage, en 1885, le confirme : ils sont là tous les deux et donnent leur accord (cote 4 E 174 9, image 62)."
+    },
+    {
+     "sosa": 40,
+     "titre": "Il laisse un fils de six ans",
+     "texte": "Jean Panier meurt à Frontenay le 15 novembre 1865. Son fils Gustave a six ans. Vingt ans plus tard, sa veuve assiste au mariage de Gustave (cote 4 E 174 9, image 62)."
     }
    ]
   },
@@ -10549,6 +11171,21 @@
      "sosa": 100,
      "titre": "Un père de près de soixante ans",
      "texte": "L'acte de décès de Jean Loumagne, en 1824, lui donne soixante-dix ans. Son fils Joseph a alors onze ans. L'âge de Jean n'est donné que par cet acte (cote 100NUM/5E123/6, image 32)."
+    },
+    {
+     "sosa": 97,
+     "titre": "Quatre-vingts ans au même village",
+     "texte": "Marie Delprat naît à Duilhac le 22 mai 1802 et y meurt le 28 février 1882, cinq ans après son mari (cotes 100NUM/5E123/3, image 127, et 5E123/11, image 140)."
+    },
+    {
+     "sosa": 196,
+     "titre": "Charles Seguy tient les registres de Duilhac",
+     "texte": "En l'an V, vers la fin de 1796, l'agent municipal qui écrit et signe les décès de Duilhac s'appelle Charles Seguy. C'est sans doute l'ancêtre de Paulo, car il a le même nom et vit au même village. Aucun acte ne le dit expressément (cote 100NUM/5E123/3, images 57 et 58)."
+    },
+    {
+     "sosa": 198,
+     "titre": "Un tisserand qui sait signer",
+     "texte": "Joseph Delprat est tisserand à 26 ans, en 1797. Il signe « Delprat père » à la naissance de sa fille Catherine. L'autre père inscrit le même jour ne sait pas signer (cote 100NUM/5E123/3, image 61)."
     }
    ]
   },
@@ -10639,6 +11276,16 @@
      "sosa": 118,
      "titre": "Reconnu au mariage de ses parents",
      "texte": "Jean Baptiste Montgaillard naît le 12 novembre 1831 de parents non mariés. Ils se marient vingt-cinq jours plus tard et le reconnaissent dans l'acte (cote 100NUM/5E270/5, images 171, 178 et 179)."
+    },
+    {
+     "sosa": 224,
+     "titre": "Il marie les futurs beaux-parents de son fils",
+     "texte": "En janvier 1798, l'agent de la commune de Padern s'appelle Paul Picard. Il marie chez lui Louis Pla et Anne Bertrand. Trente ans plus tard, leur fille Cécile épouse Paul Picard fils. L'agent est sans doute le père, maréchal au village (cote 100NUM/5E270/2, images 48 et 113)."
+    },
+    {
+     "sosa": 230,
+     "titre": "Les Sié s'appelaient Séguier",
+     "texte": "En 1770, le curé de Padern baptise Joseph sous le nom de Séguier. À son mariage, en 1798, il est devenu Sié. Les actes suivants écrivent Sié, Sier ou Siar (cotes 100NUM/5E270/1, image 84, et 5E270/2, images 51 et 52)."
     }
    ]
   }
