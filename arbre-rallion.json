@@ -48,6 +48,10 @@
     {
      "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
      "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
+    },
+    {
+     "nom": "Bayard, 9 juillet 1939 : Paul Rallion cherche des correspondants",
+     "url": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be"
     }
    ],
    "fratrie": "Jeannine (1922), avocate, et Monique (1936), nées aussi à Montendre"
@@ -349,13 +353,17 @@
     {
      "nom": "Jugement de décès d'Adolphe Pla, Duilhac, Cote 100NUM/5E123/16, image 86 et 87, acte 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/755269/504933:541298:744763:744764:755269/1107/1710"
+    },
+    {
+     "nom": "Journal officiel, 31 janvier 1930 : Paulin Pla ouvre une ligne d'autobus",
+     "url": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb"
     }
    ],
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
    "lieu_deces": "Perpignan, Pyrénées-Orientales",
    "fratrie": "Jean Joseph Emmanuel (1883), Léopold (1888-1918), Adolphe (1891-1914)",
    "note": "Son acte de naissance nomme ses parents. Deux arbres et le recensement de Duilhac de 1926 en font le père de Paul. Un arbre le dit mort en novembre 1971, l'INSEE en septembre.",
-   "metier": "Conducteur d'automobile"
+   "metier": "Conducteur d'automobile, puis entrepreneur de transports automobiles"
   },
   {
    "sosa": 13,
@@ -511,13 +519,26 @@
     {
      "nom": "Registre militaire de Romain Jules Rallion, Cote 1 R 1259, n° 1011 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/bf6c57a81646fed605e6b802b5acea232985f49e"
+    },
+    {
+     "nom": "L'Espérance (Blaye), 3 octobre 1897 : la Boulangerie économique de Saint-Savin",
+     "url": "https://www.retronews.fr/journal/lesperance/03-octobre-1897/5/9386863e-79a5-4240-b8fa-00b96e9ca110"
+    },
+    {
+     "nom": "Le Conservateur (Marennes), 24 juillet 1910 : Deux villas vendues aux enchères à Pontaillac",
+     "url": "https://www.retronews.fr/journal/le-conservateur/24-juillet-1910/3/207fdfbd-a026-4d09-9cdb-ed64b271941d"
+    },
+    {
+     "nom": "Le Conservateur (Marennes), 13 novembre 1910 : la villa Marguarita remise en vente",
+     "url": "https://www.retronews.fr/journal/le-conservateur/13-novembre-1910/3/b76a021d-b50a-44ec-9520-65005ea78e41"
     }
    ],
    "lieu_naissance": "Laruscade, Gironde",
    "lieu_deces": "Montendre, Charente-Maritime",
    "mariage": "17 février 1884 à Ribérac, Dordogne",
-   "metier": "Employé des Ponts et Chaussées, négociant en 1891",
-   "note": "Son acte de naissance ne le nomme que Romain. Un arbre donne sa mort au 19 avril 1925, un autre au 19 mai 1925. Le recensement de Montendre le compte pourtant encore en 1926 : la date reste à vérifier."
+   "metier": "Employé des Ponts et Chaussées, négociant en 1891, courtier en vins en 1910",
+   "note": "Son acte de naissance ne le nomme que Romain. Un arbre donne sa mort au 19 avril 1925, un autre au 19 mai 1925. Le recensement de Montendre le compte pourtant encore en 1926 : la date reste à vérifier.",
+   "fratrie": "Camille, son cadet, très probablement"
   },
   {
    "sosa": 17,
@@ -605,6 +626,18 @@
     {
      "nom": "Recensement de Montendre : la famille Dubet, 1921, Cote 8 M 2/176, vue 21",
      "url": "https://www.archinoe.fr/v2/ad17/visualiseur/recensement.html?id=140002607"
+    },
+    {
+     "nom": "L'Indépendant de la Charente-Inférieure, 5 septembre 1896 : Dubet défend les cuves en ciment",
+     "url": "https://www.retronews.fr/journal/lindependant-de-la-charente-inferieure/05-septembre-1896/2/6509f87c-dc83-47e5-92b5-ea9a99976275"
+    },
+    {
+     "nom": "Journal officiel, 23 janvier 1910 : Dubet distingué pour ses cuves en ciment",
+     "url": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/23-janvier-1910/23/01a211be-be4b-743c-9f6a-fadac3f7cc07"
+    },
+    {
+     "nom": "L'Écho rochelais, 29 janvier 1910 : Dubet chevalier du Mérite agricole",
+     "url": "https://www.retronews.fr/journal/lecho-rochelais/29-janvier-1910/2/4e0840fd-c6be-4147-88ee-b37b21c64e67"
     }
    ],
    "metier": "Entrepreneur de travaux publics",
@@ -1078,12 +1111,29 @@
     {
      "nom": "Recensement de Saint-Savin : Pierre Rallion et sa mère, page 2 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/481c79aa6f97b99b5b3307eaaf9e362c5e8934f4"
+    },
+    {
+     "nom": "L'Avenir républicain (Troyes), 11 mai 1875 : le commissaire Rallion devant le tribunal",
+     "url": "https://www.retronews.fr/journal/lavenir-republicain-troyes/11-mai-1875/3/84586bb8-b270-40ea-8b2c-6aed9f769693"
+    },
+    {
+     "nom": "Journal officiel, 29 août 1875 : une souscription à La Ciotat",
+     "url": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/29-aout-1875/15/b1179db0-d049-4c21-bba1-89cd6992d139"
+    },
+    {
+     "nom": "Le Petit Marseillais, 23 juillet 1876 : un drame en wagon entre Cassis et La Ciotat",
+     "url": "https://www.retronews.fr/journal/le-petit-marseillais/23-juillet-1876/2/31f347c4-0d82-49e5-b59c-b968cf3d5121"
+    },
+    {
+     "nom": "Le Petit Marseillais, 1er août 1876 : Rallion quitte La Ciotat",
+     "url": "https://www.retronews.fr/journal/le-petit-marseillais/01-aout-1876/2/96a2f90a-fc72-42d9-852b-0cb31004e795"
     }
    ],
    "lieu_naissance": "Guîtres, Gironde",
    "lieu_deces": "Lussac, Gironde",
    "mariage": "23 novembre 1857 à Laruscade, Gironde",
-   "metier": "Huissier, puis commissaire de police"
+   "metier": "Huissier, puis commissaire de police",
+   "note": "Il est commissaire de police à Pauillac en 1867. Le commissaire Rallion de La Ciotat, en 1875 et 1876, est très probablement lui : ses fils s'appellent Jules et Camille. Aucun acte ne le dit encore."
   },
   {
    "sosa": 33,
@@ -9130,7 +9180,7 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     }
    ],
-   "naissance": "vers 1760",
+   "naissance": "vers 1759",
    "note": "Il est agent municipal de Padern en 1797 et 1798. Il est très probablement veuf de Marguerite Fabre. L'acte de mariage avec Louise Alquié n'est pas retrouvé.",
    "lieu_deces": "Padern, Aude"
   },
@@ -9164,7 +9214,8 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
     }
    ],
-   "lieu_deces": "Padern, Aude"
+   "lieu_deces": "Padern, Aude",
+   "naissance": "vers 1755"
   },
   {
    "sosa": 226,
@@ -9471,7 +9522,7 @@
     }
    ],
    "naissance": "vers 1785",
-   "note": "Il habite Durban avant son mariage. Maire de Padern de 1840 à 1843 : la signature du père, le 12 octobre 1840, ressemble à celle du maire, cinq semaines plus tard, et aucun autre Antoine Sisquet adulte n'a été vu à Padern."
+   "note": "Il habite Durban avant son mariage. Un Antoine Sisquet est maire de Padern de 1840 à 1843. Aucun acte ne dit que c'est lui. On le reconnaît seulement à sa signature : celle du père, le 12 octobre 1840, ressemble à celle du maire, cinq semaines plus tard. Aucun autre Antoine Sisquet adulte n'a été vu à Padern."
   },
   {
    "sosa": 235,
@@ -11218,7 +11269,7 @@
   {
    "sosa": 224,
    "titre": "Les Picard avant Padern",
-   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV. Ceux de Paziols, cotes 100NUM/5E276/1 et 100NUM/AC276/1E4, sont annoncés en ligne, mais leurs images ne se sont pas ouvertes."
+   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV. Ceux de Paziols, cotes 100NUM/5E276/1 et 100NUM/AC276/1E4, sont annoncés en ligne, mais leurs images ne se sont pas ouvertes. Un soldat, Marcel Picard, naît à Paziols le 7 février 1793, fils de Joseph Picard et de Claire Cartade (Mémoire des hommes, cote SHD GR 21 YC 941). Son lien avec Paul n'est pas prouvé."
   },
   {
    "sosa": 10,
@@ -11239,6 +11290,16 @@
    "sosa": 468,
    "titre": "Les Sisquet de Durban",
    "texte": "Antoine Sisquet vient de Durban-Corbières. Son baptême, vers 1785, et les décès de ses parents Pierre Sisquet et Rose Vidal devraient y être. Les registres sont annoncés en ligne (cotes 100NUM/5E124/2, 1780-1799, et 100NUM/5E124/4, 1809-1823), mais les images ne se sont pas ouvertes : le site indique que leur communication est soumise à conditions."
+  },
+  {
+   "sosa": 32,
+   "titre": "Le commissaire Rallion de La Ciotat",
+   "texte": "La presse le montre à La Ciotat en 1875 et 1876, puis envoyé à Aubenas. Elle ne donne jamais son prénom. Son dossier de carrière, s'il existe aux Archives nationales, le donnerait."
+  },
+  {
+   "sosa": 470,
+   "titre": "Les Vié avant Padern",
+   "texte": "Baptiste Vié, fils d'Alexis et de Marie Fontanel, est né en 1812 et son acte vient de la mairie de Félines. C'est probablement Félines-Termenès, dans l'Aude. Ses registres sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
   }
  ],
  "parcours": [],
@@ -13010,14 +13071,14 @@
    "date": "27 mai 1835",
    "titre": "Décès de Paul Picard, époux Alquié",
    "commune": "Padern",
-   "dit": "Il est maréchal à forge. Son fils Paul, 34 ans, déclare le décès. L'acte, très pâle, lui donne 76 ans, à relire. Ses parents ne sont pas nommés. Cote 100NUM/5E270/6, image 64, acte 6.",
+   "dit": "Il est maréchal à forge et meurt à dix heures du matin, à 76 ans. Son fils Paul, 34 ans, déclare le décès. Ses parents ne sont pas nommés. Cote 100NUM/5E270/6, image 64, acte 6.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
   },
   {
    "date": "24 novembre 1835",
    "titre": "Décès de Louise Alquié",
    "commune": "Padern",
-   "dit": "Elle meurt à quatre heures du matin, veuve de Paul Picard, six mois après lui. L'acte, très pâle, lui donne plus de 80 ans. Ses parents ne sont pas nommés. Cote 100NUM/5E270/6, image 65, acte 15.",
+   "dit": "Elle meurt à quatre heures du matin, veuve de Paul Picard, six mois après lui. L'acte, très pâle, lui donne 80 ans. Ses parents ne sont pas nommés. Cote 100NUM/5E270/6, image 65, acte 15.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
   },
   {
@@ -13183,6 +13244,31 @@
      "sosa": 152,
      "titre": "Trois décès, six ancêtres de plus",
      "texte": "Pierre Rullier meurt à Salignac-de-Mirambeau en 1813, Marie Guitreau en 1834, Marie Cathelineau en 1840. Leurs actes nomment leurs parents, nés au XVIIIe siècle (cotes 2 E 441/4*, vue 87, et 2 E 441/6*, vues 79 et 95)."
+    },
+    {
+     "sosa": 32,
+     "titre": "Un commissaire jugé pour ses propos",
+     "texte": "En 1875, le commissaire de police de La Ciotat, très probablement Oscar Rallion, est jugé pour injures envers des conseillers municipaux. Il est acquitté, mais blâmé. L'année suivante, il est envoyé à Aubenas (L'Avenir républicain, 11 mai 1875 ; Le Petit Marseillais, 1er août 1876)."
+    },
+    {
+     "sosa": 16,
+     "titre": "Deux villas perdues à Pontaillac",
+     "texte": "En 1910, deux villas de Jules Rallion et de sa femme, près de Royan, sont saisies et vendues par le tribunal de Marennes. Jules est alors courtier en vins à Saint-Savin (Le Conservateur, 24 juillet et 13 novembre 1910)."
+    },
+    {
+     "sosa": 16,
+     "titre": "Président de la boulangerie",
+     "texte": "À Noël 1896, J. Rallion, très probablement Jules, préside la Boulangerie économique de Saint-Savin. Un sociétaire qui prend son pain ailleurs risque l'exclusion (L'Espérance, 3 octobre 1897)."
+    },
+    {
+     "sosa": 18,
+     "titre": "Chevalier du Mérite agricole",
+     "texte": "En janvier 1910, Hippolyte Dubet est distingué pour ses cuves à vin en ciment, ses laiteries et ses porcheries modèles (Journal officiel du 23 janvier et L'Écho rochelais du 29 janvier 1910)."
+    },
+    {
+     "sosa": 4,
+     "titre": "Des timbres à échanger",
+     "texte": "En juillet 1939, à 14 ans, Paul Rallion passe une annonce dans le journal Bayard. Il cherche des correspondants, en France et à l'étranger, pour échanger des timbres et des images (Bayard, 9 juillet 1939)."
     }
    ]
   },
@@ -13353,6 +13439,11 @@
      "sosa": 198,
      "titre": "Un tisserand qui sait signer",
      "texte": "Joseph Delprat est tisserand à 26 ans, en 1797. Il signe « Delprat père » à la naissance de sa fille Catherine. L'autre père inscrit le même jour ne sait pas signer (cote 100NUM/5E123/3, image 61)."
+    },
+    {
+     "sosa": 12,
+     "titre": "Une ligne d'autobus pour Duilhac",
+     "texte": "En 1930, Paulin Pla relie Rouffiac, Duilhac et Cucugnan à la gare de Maury, tous les jours de l'année, dans un autobus de 15 places (Journal officiel, 31 janvier 1930)."
     }
    ]
   },
@@ -13511,8 +13602,8 @@
     },
     {
      "sosa": 234,
-     "titre": "Antoine Sisquet, maire de Padern",
-     "texte": "Le 12 octobre 1840, Antoine Sisquet déclare sa fille Jeanne et signe. Le 17 novembre, le maire signe « Sisquet maire », d'une écriture qui ressemble à la sienne : même grand S, même trait dessous. Il est maire au moins jusqu'en mai 1843. Aucun acte ne le dit en toutes lettres (cotes 100NUM/5E270/6, images 158 et 159, et 5E270/7, image 24)."
+     "titre": "Un Antoine Sisquet maire de Padern",
+     "texte": "Le 12 octobre 1840, Antoine Sisquet déclare sa fille Jeanne et signe. Le 17 novembre, le maire signe « Sisquet maire », d'une écriture qui ressemble à la sienne : même grand S, même trait dessous. Il est maire au moins jusqu'en mai 1843. Aucun acte ne dit que le maire et l'ancêtre sont le même homme : seule la signature le fait penser (cotes 100NUM/5E270/6, images 158 et 159, et 5E270/7, image 24)."
     },
     {
      "sosa": 470,
@@ -13542,10 +13633,117 @@
     {
      "sosa": 225,
      "titre": "Six mois après son mari",
-     "texte": "Paul Picard, maréchal-ferrant, meurt à Padern le 27 mai 1835. Sa veuve Louise Alquié meurt le 24 novembre de la même année (cote 100NUM/5E270/6, images 64 et 65)."
+     "texte": "Paul Picard, maréchal-ferrant, meurt à Padern le 27 mai 1835, à 76 ans. Sa veuve Louise Alquié meurt le 24 novembre de la même année, à 80 ans (cote 100NUM/5E270/6, images 64 et 65)."
     }
    ]
   }
  ],
- "journaux": []
+ "journaux": [
+  {
+   "section": "Les Rallion et les Dubet",
+   "articles": [
+    {
+     "date": "11 mai 1875",
+     "journal": "L'Avenir républicain (Troyes), page 3",
+     "titre": "Le commissaire Rallion devant le tribunal",
+     "texte": "Rallion, commissaire de police à La Ciotat, est jugé pour injures envers des conseillers municipaux. Après les élections, sur le quai, à minuit, il avait dit : « Si j'étais maire, je balayerais tous les employés de la mairie. » Il est acquitté, mais blâmé. Ce commissaire est très probablement Oscar, le père de Jules.",
+     "lien": "https://www.retronews.fr/journal/lavenir-republicain-troyes/11-mai-1875/3/84586bb8-b270-40ea-8b2c-6aed9f769693",
+     "sosa": 32
+    },
+    {
+     "date": "29 août 1875",
+     "journal": "Journal officiel, page 15",
+     "titre": "Une souscription à La Ciotat",
+     "texte": "Pour les victimes d'inondations, Rallion, commissaire de police, donne 10 francs. Sur la même liste, « Jules Rallion fils aîné » et « Camille Rallion cadet » donnent 1 franc chacun. Oscar était commissaire à Pauillac en 1867 et son fils Jules a alors 17 ans : c'est ce qui le fait reconnaître.",
+     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/29-aout-1875/15/b1179db0-d049-4c21-bba1-89cd6992d139",
+     "sosa": 32
+    },
+    {
+     "date": "23 juillet 1876",
+     "journal": "Le Petit Marseillais, page 2",
+     "titre": "Un drame en wagon entre Cassis et La Ciotat",
+     "texte": "Un jeune homme est trouvé mort dans un train, un autre malade à côté de lui. Rallion, commissaire de police, ouvre aussitôt l'enquête. Le journal compte sur son zèle pour « faire connaître toute la vérité ». Ce commissaire est très probablement Oscar, le père de Jules.",
+     "lien": "https://www.retronews.fr/journal/le-petit-marseillais/23-juillet-1876/2/31f347c4-0d82-49e5-b59c-b968cf3d5121",
+     "sosa": 32
+    },
+    {
+     "date": "1er août 1876",
+     "journal": "Le Petit Marseillais, page 2",
+     "titre": "Rallion quitte La Ciotat",
+     "texte": "Un décret du 15 juillet 1876 nomme un nouveau commissaire de police à La Ciotat, en remplacement de Rallion, appelé à Aubenas, en Ardèche. Ce commissaire est très probablement Oscar, le père de Jules.",
+     "lien": "https://www.retronews.fr/journal/le-petit-marseillais/01-aout-1876/2/96a2f90a-fc72-42d9-852b-0cb31004e795",
+     "sosa": 32
+    },
+    {
+     "date": "5 septembre 1896",
+     "journal": "L'Indépendant de la Charente-Inférieure, page 2",
+     "titre": "Dubet défend les cuves en ciment",
+     "texte": "Le 26 juillet 1896, à Saintes, le syndicat des viticulteurs des Charentes réunit environ 300 personnes. Dubet, cimentier à Montendre, y explique les cuves en fer et en ciment. Il promet « économie, propreté et solidité plus grandes » qu'avec les anciens pressoirs en bois.",
+     "lien": "https://www.retronews.fr/journal/lindependant-de-la-charente-inferieure/05-septembre-1896/2/6509f87c-dc83-47e5-92b5-ea9a99976275",
+     "sosa": 18
+    },
+    {
+     "date": "3 octobre 1897",
+     "journal": "L'Espérance (Blaye), pages 4 et 5",
+     "titre": "La Boulangerie économique de Saint-Savin",
+     "texte": "J. Rallion préside l'assemblée de cette société, tenue le 25 décembre 1896 devant 62 membres. Les sociétaires s'engagent à y prendre tout leur pain, à 1 franc 35 les cinq kilos. Jules Rallion habite Saint-Savin à cette époque : c'est très probablement lui.",
+     "lien": "https://www.retronews.fr/journal/lesperance/03-octobre-1897/5/9386863e-79a5-4240-b8fa-00b96e9ca110",
+     "sosa": 16
+    },
+    {
+     "date": "23 janvier 1910",
+     "journal": "Journal officiel, page 679",
+     "titre": "Dubet distingué pour ses cuves en ciment",
+     "texte": "« Dubet (Hippolyte-Grégoire), entrepreneur de travaux en ciment à Montendre : vulgarisation de l'emploi de vaisseaux vinaires en ciment. Installation de nombreuses laiteries et porcheries modèles. Plusieurs récompenses ; 23 ans de pratique agricole. »",
+     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/23-janvier-1910/23/01a211be-be4b-743c-9f6a-fadac3f7cc07",
+     "sosa": 18
+    },
+    {
+     "date": "29 janvier 1910",
+     "journal": "L'Écho rochelais, page 2",
+     "titre": "Dubet chevalier du Mérite agricole",
+     "texte": "Le journal range Dubet, à Montendre, parmi les nouveaux chevaliers du Mérite agricole. Il reprend les raisons données par le Journal officiel.",
+     "lien": "https://www.retronews.fr/journal/lecho-rochelais/29-janvier-1910/2/4e0840fd-c6be-4147-88ee-b37b21c64e67",
+     "sosa": 18
+    },
+    {
+     "date": "24 juillet 1910",
+     "journal": "Le Conservateur (Marennes), page 3",
+     "titre": "Deux villas vendues aux enchères à Pontaillac",
+     "texte": "Les villas Marguarita et Mathilda, à Pontaillac, près de Royan, sont revendues par le tribunal de Marennes. Jules Romain Rallion, courtier en vins à Saint-Savin, et sa femme Jeanne sont les débiteurs saisis. Camille Romain Rallion, employé aux hospices de Bordeaux, a surenchéri.",
+     "lien": "https://www.retronews.fr/journal/le-conservateur/24-juillet-1910/3/207fdfbd-a026-4d09-9cdb-ed64b271941d",
+     "sosa": 16
+    },
+    {
+     "date": "13 novembre 1910",
+     "journal": "Le Conservateur (Marennes), page 3",
+     "titre": "La villa Marguarita remise en vente",
+     "texte": "Le tribunal avait attribué la villa à Camille Romain Rallion le 10 août 1910. Il n'a pas rempli les conditions de la vente. Elle repart aux enchères, avec une mise à prix de 2 000 francs.",
+     "lien": "https://www.retronews.fr/journal/le-conservateur/13-novembre-1910/3/b76a021d-b50a-44ec-9520-65005ea78e41",
+     "sosa": 16
+    },
+    {
+     "date": "9 juillet 1939",
+     "journal": "Bayard, page 8",
+     "titre": "Paul Rallion cherche des correspondants",
+     "texte": "« Paul Rallion, avenue de la République, Montendre (Charente-Maritime), désirerait correspondre avec Bayards français et étrangers en vue d'échanger des timbres ou images de toutes sortes. » Il a 14 ans. L'adresse est celle de sa famille au recensement de 1926.",
+     "lien": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be",
+     "sosa": 4
+    }
+   ]
+  },
+  {
+   "section": "Les Pla de Duilhac",
+   "articles": [
+    {
+     "date": "31 janvier 1930",
+     "journal": "Journal officiel, pages 1124 et 1125",
+     "titre": "Paulin Pla ouvre une ligne d'autobus",
+     "texte": "Un accord signé à Carcassonne le 3 janvier 1930 confie à Paulin Pla, entrepreneur de transports automobiles à Duilhac, une ligne subventionnée. Elle relie Rouffiac, Duilhac, Cucugnan et la gare de Maury, soit 18,7 kilomètres. Il promet un aller-retour chaque jour de l'année, pendant cinq ans, dans un autobus Peugeot de 15 places.",
+     "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb",
+     "sosa": 12
+    }
+   ]
+  }
+ ]
 }
