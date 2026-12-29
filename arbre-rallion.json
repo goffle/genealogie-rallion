@@ -260,10 +260,15 @@
     {
      "nom": "Naissance de Lucien Panier, Marnes, Cote 4 E 174 5, image 15, acte 9",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta1724a07013e0d9c1/daogrp/0/15"
+    },
+    {
+     "nom": "Mariage de Lucien Panier et Gabrielle Guillot, La Grimaudière, Cote 11 E 6 2 21, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
     }
    ],
    "metier": "Employé au ministère de la Justice en 1926, gardien de prison selon un arbre",
-   "fratrie": "Alix Eugène Gustave (1887-1959)"
+   "fratrie": "Alix Eugène Gustave (1887-1959)",
+   "mariage": "29 décembre 1923 à La Grimaudière, Vienne"
   },
   {
    "sosa": 11,
@@ -290,8 +295,13 @@
     {
      "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaddc5e99462d7fe3d/daogrp/0/23"
+    },
+    {
+     "nom": "Mariage de Lucien Panier et Gabrielle Guillot, La Grimaudière, Cote 11 E 6 2 21, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
     }
-   ]
+   ],
+   "mariage": "29 décembre 1923 à La Grimaudière, Vienne"
   },
   {
    "sosa": 12,
@@ -832,6 +842,10 @@
     {
      "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+    },
+    {
+     "nom": "Décès d'Armance Gilbert, La Grimaudière, Cote 9 E 132 14 3, image 7, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
     }
    ],
    "metier": "Charron",
@@ -844,9 +858,9 @@
    "prenoms": "Armance Marie Olinda",
    "nom": "Gilbert",
    "naissance": "12 juin 1874",
-   "deces": "1925",
+   "deces": "3 juillet 1925",
    "preuve": "acte",
-   "bref": "Lingère, mariée à dix-neuf ans",
+   "bref": "Lingère, morte à cinquante et un ans",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
@@ -871,12 +885,17 @@
     {
      "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+    },
+    {
+     "nom": "Décès d'Armance Gilbert, La Grimaudière, Cote 9 E 132 14 3, image 7, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
     }
    ],
    "metier": "Lingère",
    "lieu_naissance": "La Grimaudière, Vienne",
    "mariage": "29 janvier 1894 à La Grimaudière, Vienne",
-   "note": "Sa date de naissance vient de son acte de mariage."
+   "note": "Sa date de naissance vient de son acte de mariage.",
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 24,
@@ -1509,7 +1528,7 @@
    "prenoms": "Pierre",
    "nom": "Guillot",
    "naissance": "vers 1836",
-   "deces": "1910",
+   "deces": "janvier 1910",
    "preuve": "acte",
    "bref": "Charron à La Grimaudière",
    "sources": [
@@ -1528,17 +1547,22 @@
     {
      "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+    },
+    {
+     "nom": "Décès de Pierre Guillot, La Grimaudière, Cote 11 E 123 1 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
     }
    ],
    "metier": "Charron",
-   "note": "Il a vingt-huit ans en mai 1864 et cinquante-huit en janvier 1894."
+   "note": "Il a vingt-huit ans en mai 1864 et cinquante-huit en janvier 1894.",
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 45,
    "prenoms": "Louise",
    "nom": "Pillault",
    "naissance": "vers 1833",
-   "deces": "1907",
+   "deces": "7 janvier 1907",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -1557,9 +1581,14 @@
     {
      "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+    },
+    {
+     "nom": "Décès de Louise Pillault, La Grimaudière, Cote 11 E 123 1 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
     }
    ],
-   "note": "Elle a trente et un ans en mai 1864 et soixante et un en janvier 1894."
+   "note": "Elle a trente et un ans en mai 1864 et soixante et un en janvier 1894.",
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 46,
@@ -1580,10 +1609,15 @@
     {
      "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+    },
+    {
+     "nom": "Décès d'Armance Gilbert, La Grimaudière, Cote 9 E 132 14 3, image 7, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
     }
    ],
    "metier": "Cantonnier",
-   "fratrie": "Martin (né vers 1835), cantonnier à Saint-Jean-de-Sauves"
+   "fratrie": "Martin (né vers 1835), cantonnier à Saint-Jean-de-Sauves",
+   "deces": "avant juillet 1925"
   },
   {
    "sosa": 47,
@@ -1604,10 +1638,15 @@
     {
      "nom": "Mariage de Ferdinand Guillot et Armance Gilbert, La Grimaudière, Cote 9 E 132 10 2, vue 19, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
+    },
+    {
+     "nom": "Décès d'Armance Gilbert, La Grimaudière, Cote 9 E 132 14 3, image 7, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
     }
    ],
    "fratrie": "François (né vers 1842), chef cantonnier",
-   "note": "Elle a quarante-deux ans au mariage de sa fille, en janvier 1894."
+   "note": "Elle a quarante-deux ans au mariage de sa fille, en janvier 1894.",
+   "deces": "avant juillet 1925"
   },
   {
    "sosa": 48,
@@ -3571,6 +3610,14 @@
     {
      "nom": "Naissance de Marie Delprat, Duilhac, Cote 100NUM/5E123/3, image 127",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 119",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 120",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "metier": "Cultivateur"
@@ -3596,6 +3643,10 @@
     },
     {
      "nom": "Naissance de Marie Delprat, Duilhac, Cote 100NUM/5E123/3, image 127",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 119",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
@@ -3686,9 +3737,14 @@
     {
      "nom": "Naissance de Catherine Delprat, Duilhac, Cote 100NUM/5E123/3, image 61",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "metier": "Tisserand, puis cultivateur"
+   "metier": "Tisserand, puis cultivateur",
+   "mariage": "20 octobre 1796 à Duilhac"
   },
   {
    "sosa": 199,
@@ -3718,9 +3774,14 @@
     {
      "nom": "Naissance de Catherine Delprat, Duilhac, Cote 100NUM/5E123/3, image 61",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude"
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "20 octobre 1796 à Duilhac"
   },
   {
    "sosa": 206,
@@ -4777,44 +4838,74 @@
    "sosa": 388,
    "prenoms": "Pierre",
    "nom": "Delprat",
-   "naissance": "1720",
-   "deces": "1801",
-   "preuve": "arbre",
+   "naissance": "vers 1720",
+   "deces": "19 août 1801",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 120",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
-   ]
+   ],
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "metier": "Tisserand",
+   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paulo."
   },
   {
    "sosa": 389,
    "prenoms": "Marguerite",
    "nom": "Loumagne",
-   "naissance": "1732",
-   "deces": "1811",
-   "preuve": "arbre",
+   "naissance": "vers 1735",
+   "deces": "26 janvier 1811",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/4, image 108, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
     }
-   ]
+   ],
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "note": "Ce couple est deux fois ancêtre de Paulo."
   },
   {
    "sosa": 390,
    "prenoms": "Antoine",
    "nom": "Montolieu",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès d'Antoine Montolieu, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/4, image 108, acte 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1725",
+   "deces": "23 juillet 1811",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "metier": "Maçon",
+   "note": "Aucun acte lu ne le dit père de Marie Montolieu. Mais un Pierre Delprat, le nom de son gendre, déclare sa mort."
   },
   {
    "sosa": 391,
@@ -11229,6 +11320,85 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
     }
    ]
+  },
+  {
+   "sosa": 398,
+   "prenoms": "Joseph",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 399,
+   "prenoms": "Catherine",
+   "nom": "Gaure",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1743",
+   "note": "Son nom est difficile à lire dans l'acte de 1796 : « Gaure » est la lecture la plus probable.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 396,
+   "prenoms": "Pierre",
+   "nom": "Delprat",
+   "naissance": "vers 1720",
+   "deces": "19 août 1801",
+   "preuve": "acte",
+   "bref": "",
+   "sources": [
+    {
+     "nom": "Arbre de pinkie11 (Geneanet)",
+     "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 120",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ],
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "metier": "Tisserand",
+   "note": "Le mariage de Joseph Delprat le nomme comme père. Pour son autre fils, Pierre, le lien vient de l'arbre et de l'acte de décès de 1801, qu'un fils Pierre, cultivateur, déclare. Ce couple est deux fois ancêtre de Paulo."
+  },
+  {
+   "sosa": 397,
+   "prenoms": "Marguerite",
+   "nom": "Loumagne",
+   "naissance": "vers 1735",
+   "deces": "26 janvier 1811",
+   "preuve": "acte",
+   "bref": "",
+   "sources": [
+    {
+     "nom": "Arbre de pinkie11 (Geneanet)",
+     "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/4, image 108, acte 2",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    }
+   ],
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "note": "Ce couple est deux fois ancêtre de Paulo."
   }
  ],
  "pistes": [
@@ -11286,11 +11456,6 @@
    "sosa": 224,
    "titre": "Les Picard avant Padern",
    "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV. Ceux de Paziols, cotes 100NUM/5E276/1 et 100NUM/AC276/1E4, sont annoncés en ligne, mais leurs images ne se sont pas ouvertes. Un soldat, Marcel Picard, naît à Paziols le 7 février 1793, fils de Joseph Picard et de Claire Cartade (Mémoire des hommes, cote SHD GR 21 YC 941). Son lien avec Paul n'est pas prouvé."
-  },
-  {
-   "sosa": 10,
-   "titre": "Le mariage de Lucien Panier et Gabrielle Guillot",
-   "texte": "Sa date n'est pas connue. Il est à chercher à La Grimaudière, dans le registre des mariages de 1913 à 1922, cote 9 E 132 13 2. Ce registre est en ligne, mais ses images ne se sont pas affichées. Le site des archives est en maintenance le 29 décembre 2026."
   },
   {
    "sosa": 476,
@@ -13149,6 +13314,69 @@
    "commune": "Libourne",
    "dit": "« Rallion (J.) » est dans la liste des huissiers de l'arrondissement de Libourne. C'est très probablement Joseph Rallion, huissier, mort à Guîtres en 1844. La page ne donne ni le prénom entier ni la commune. Calendrier judiciaire, administratif et commercial du département de la Gironde, pages 124 et 125, Séléné, bibliothèque de Bordeaux.",
    "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1842/v0063"
+  },
+  {
+   "date": "29 décembre 1923",
+   "titre": "Mariage de Lucien Panier et Gabrielle Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Lu dans la table des mariages de 1923 à 1932 : « Guillot Gabrielle Marie, Panier Lucien René Alexis, 29 décembre 1923 ». Le registre de l'acte lui-même n'est pas encore ouvert au public en ligne. Cote 11 E 6 2 21, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
+  },
+  {
+   "date": "3 juillet 1925",
+   "titre": "Décès d'Armance Gilbert",
+   "commune": "La Grimaudière",
+   "dit": "Armance Marie Olinda Gilbert meurt chez elle à une heure, à cinquante et un ans. Elle est née à La Grimaudière le 12 juin 1874. Ses parents, Pierre Gilbert et Éléonore Morillon, sont déjà morts. Son mari Ferdinand Guillot et Paul Guillot, charrons tous les deux, déclarent sa mort et signent. La marge la dit veuve par erreur. Cote 9 E 132 14 3, image 7, acte 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
+  },
+  {
+   "date": "7 janvier 1907",
+   "titre": "Décès de Louise Pillault",
+   "commune": "La Grimaudière",
+   "dit": "Lu dans la table des décès de 1903 à 1912 : « Guillot, Pillault Louise femme Pierre ». Cote 11 E 123 1 2, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
+  },
+  {
+   "date": "janvier 1910",
+   "titre": "Décès de Pierre Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Lu dans la table des décès de 1903 à 1912, au mois de janvier 1910. Le jour se lit mal : le 14 ou le 16. Cote 11 E 123 1 2, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
+  },
+  {
+   "date": "20 octobre 1796",
+   "titre": "Mariage de Joseph Delprat et Paule Burjade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Le 29 vendémiaire an V. Joseph, tisserand, a environ vingt-deux ans. Il est fils de Pierre Delprat, tisserand, environ quatre-vingts ans, et de Marguerite Loumagne, environ soixante ans. Paule a environ vingt-trois ans. Elle est fille de Joseph Burjade et de Catherine Gaure, nom difficile à lire, environ cinquante-trois ans. Antoine Montolieu, maçon, est témoin. L'agent municipal avait d'abord nommé la mariée « Paule Duclot » : il a refait l'acte à la fin du registre. Cote 100NUM/5E123/3, image 55 et 56.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "4 juin 1801",
+   "titre": "Décès de Jean Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il meurt à sept heures du matin, le 15 prairial an IX, à quinze ans. Il est fils de Pierre Delprat, cultivateur, et de Marie Montolieu. C'est un frère aîné de Marie Delprat. Son père et son cousin Joseph Delprat, berger, déclarent sa mort. Cote 100NUM/5E123/3, image 119.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "19 août 1801",
+   "titre": "Décès de Pierre Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il meurt à quatre heures du soir, le 1er fructidor an IX. Il est tisserand et a environ quatre-vingts ans. Son fils Pierre Delprat, cultivateur, et un voisin, Jean Loumagne, déclarent sa mort. Ils ne savent pas signer. Cote 100NUM/5E123/3, image 120.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+  },
+  {
+   "date": "26 janvier 1811",
+   "titre": "Décès de Marguerite Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle meurt chez elle à huit heures du matin, à environ soixante-quinze ans. La marge la dit veuve Delprat. Pierre Delprat et Jean Loumagne, cultivateurs, déclarent sa mort. Cote 100NUM/5E123/4, image 108, acte 2.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+  },
+  {
+   "date": "23 juillet 1811",
+   "titre": "Décès d'Antoine Montolieu",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il meurt chez lui à quatre heures du matin, maçon, à quatre-vingt-six ans. Son fils Jean déclare sa mort, avec Jean Loumagne et Pierre Delprat, cultivateurs. Cote 100NUM/5E123/4, image 108, acte 7.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
   }
  ],
  "faits": [
@@ -13447,6 +13675,12 @@
      "titre": "Cantonnier dès 1855",
      "texte": "Pierre Morillon est cantonnier à La Grimaudière en 1855. François Morillon, oncle d'Armance Gilbert, y est chef cantonnier en 1894. Un arbre en fait le père et le fils (cotes 9 E 132 6, vue 42, et 9 E 132 10 2, vue 19).",
      "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
+    },
+    {
+     "sosa": 10,
+     "titre": "Mariés l'hiver, parents l'été suivant",
+     "texte": "Lucien et Gabrielle se marient à La Grimaudière le 29 décembre 1923. Leur fille Odette y naît le 1er septembre 1924, huit mois plus tard. La même table porte les deux dates (cote 11 E 6 2 21, images 3 et 4).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
     }
    ]
   },
@@ -13572,6 +13806,18 @@
      "titre": "Une ligne d'autobus pour Duilhac",
      "texte": "En 1930, Paulin Pla relie Rouffiac, Duilhac et Cucugnan à la gare de Maury, tous les jours de l'année, dans un autobus de 15 places (Journal officiel, 31 janvier 1930).",
      "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb"
+    },
+    {
+     "sosa": 388,
+     "titre": "Deux frères Delprat, un seul arbre",
+     "texte": "Marie Delprat et Marguerite Sophie Delprat, nées en 1802 et 1809, sont les filles de Pierre et de Joseph. Ces deux hommes seraient frères, fils du tisserand Pierre Delprat. L'acte de 1796 le prouve pour Joseph, l'arbre le dit pour Pierre. Le fils de Marie et la fille de Sophie, Jean Pla et Angélique Seguy, se marient : ils auraient donc les mêmes arrière-grands-parents.",
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "sosa": 199,
+     "titre": "La mariée change de nom",
+     "texte": "En octobre 1796, l'agent municipal de Duilhac marie Joseph Delprat à « Paule Duclot ». Il s'est trompé de nom. Il refait tout l'acte à la fin du registre, à la même date, avec « Paule Burjade ».",
+     "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
