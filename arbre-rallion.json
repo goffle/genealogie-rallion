@@ -8836,8 +8836,30 @@
     {
      "nom": "Naissance de Paul Picard, Padern, Cote 100NUM/5E270/2, image 113",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Bertrand, première femme de Louis Pla, Padern, Cote 100NUM/5E270/2, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Picard, Padern, Cote 100NUM/5E270/1, image 186",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Loumagne, Padern, Cote 100NUM/5E270/2, image 38",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Picard, Padern, Cote 100NUM/5E270/2, image 45",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1760",
+   "note": "Il est agent municipal de Padern en 1797 et 1798. Il est très probablement veuf de Marguerite Fabre. L'acte de mariage avec Louise Alquié n'est pas retrouvé."
   },
   {
    "sosa": 225,
@@ -8858,6 +8880,10 @@
     },
     {
      "nom": "Naissance de Paul Picard, Padern, Cote 100NUM/5E270/2, image 113",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Picard, Padern, Cote 100NUM/5E270/2, image 45",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
@@ -8890,11 +8916,28 @@
     {
      "nom": "Baptême de Louis Pla, Padern, Cote 100NUM/5E270/1, image 68",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Pla et Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 12 et 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Paschal Pla, Padern, Cote 100NUM/5E270/2, image 9 et 10",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marguerite Pla, Padern, Cote 100NUM/5E270/2, image 28",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Bertrand, première femme de Louis Pla, Padern, Cote 100NUM/5E270/2, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ],
    "naissance": "9 février 1767",
    "lieu_naissance": "Padern, Aude",
-   "mariage": "15 janvier 1798 à Padern"
+   "mariage": "15 janvier 1798 à Padern",
+   "note": "Il s'est marié deux fois. Sa première femme, Marguerite Bertrand, meurt le 17 décembre 1797."
   },
   {
    "sosa": 227,
@@ -9000,10 +9043,15 @@
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ],
-   "naissance": "vers 1779",
-   "mariage": "juillet 1798 à Padern"
+   "naissance": "septembre 1779",
+   "mariage": "juillet 1798 à Padern",
+   "lieu_naissance": "Padern, Aude"
   },
   {
    "sosa": 232,
@@ -9011,7 +9059,7 @@
    "bref": "",
    "prenoms": "Jean Martin",
    "nom": "Bertrand",
-   "naissance": "vers 1780",
+   "naissance": "10 novembre 1778",
    "deces": "après 1851",
    "metier": "Propriétaire cultivateur",
    "note": "C'est le même couple que les parents d'Antoine Bertrand : deux frères sont ancêtres de Paulo.",
@@ -9031,8 +9079,13 @@
     {
      "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "lieu_naissance": "Padern, Aude"
   },
   {
    "sosa": 233,
@@ -9113,7 +9166,7 @@
    "bref": "",
    "prenoms": "Jean Martin",
    "nom": "Bertrand",
-   "naissance": "vers 1780",
+   "naissance": "10 novembre 1778",
    "deces": "après 1851",
    "metier": "Propriétaire cultivateur",
    "note": "C'est le même couple que les parents de Noël Bertrand : deux frères sont ancêtres de Paulo.",
@@ -9137,8 +9190,13 @@
     {
      "nom": "Décès de la petite Marie Bertrand, Padern, Cote 100NUM/5E270/2, image 105",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "lieu_naissance": "Padern, Aude"
   },
   {
    "sosa": 253,
@@ -9207,10 +9265,15 @@
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ],
-   "naissance": "vers 1779",
-   "mariage": "juillet 1798 à Padern"
+   "naissance": "septembre 1779",
+   "mariage": "juillet 1798 à Padern",
+   "lieu_naissance": "Padern, Aude"
   },
   {
    "sosa": 472,
@@ -9364,7 +9427,7 @@
    "bref": "",
    "prenoms": "Jean",
    "nom": "Pla",
-   "deces": "après janvier 1798",
+   "deces": "3 mai 1794",
    "metier": "Brassier",
    "sources": [
     {
@@ -9374,8 +9437,38 @@
     {
      "nom": "Baptême de Louis Pla, Padern, Cote 100NUM/5E270/1, image 68",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla fils, Padern, Cote 100NUM/5E270/1, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Pla, Padern, Cote 100NUM/5E270/1, image 30",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une fille de Jean Pla, Padern, Cote 100NUM/5E270/1, image 54",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême du second Jean Pla, Padern, Cote 100NUM/5E270/1, image 49",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Pla et Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 12 et 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Paschal Pla, Padern, Cote 100NUM/5E270/2, image 9 et 10",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Pla, Padern, Cote 100NUM/5E270/2, image 22",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "lieu_deces": "Padern, Aude",
+   "note": "On l'appelle Rigaille. L'acte de mariage de 1798 le dit encore domicilié à Padern, mais son décès est inscrit en 1794."
   },
   {
    "sosa": 453,
@@ -9393,6 +9486,26 @@
     {
      "nom": "Baptême de Louis Pla, Padern, Cote 100NUM/5E270/1, image 68",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla fils, Padern, Cote 100NUM/5E270/1, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Pla, Padern, Cote 100NUM/5E270/1, image 30",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une fille de Jean Pla, Padern, Cote 100NUM/5E270/1, image 54",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême du second Jean Pla, Padern, Cote 100NUM/5E270/1, image 49",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Pla et Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 12 et 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -9403,7 +9516,7 @@
    "prenoms": "Louis",
    "nom": "Bertrand",
    "deces": "après janvier 1798",
-   "metier": "Pasteur en 1770, lecture incertaine",
+   "metier": "Brassier, puis cultivateur",
    "sources": [
     {
      "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
@@ -9412,8 +9525,23 @@
     {
      "nom": "Baptême d'Anne Bertrand, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "12 janvier 1768 à Padern",
+   "naissance": "vers 1743",
+   "note": "On l'appelle Regachou."
   },
   {
    "sosa": 455,
@@ -9421,7 +9549,7 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Bertrand",
-   "deces": "après août 1770",
+   "deces": "après janvier 1798",
    "sources": [
     {
      "nom": "Mariage de Louis Pla et Anne Bertrand, Padern, Cote 100NUM/5E270/2, image 48",
@@ -9430,8 +9558,22 @@
     {
      "nom": "Baptême d'Anne Bertrand, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "12 janvier 1768 à Padern",
+   "naissance": "vers 1747"
   },
   {
    "sosa": 460,
@@ -9439,7 +9581,7 @@
    "bref": "",
    "prenoms": "Vincent",
    "nom": "Sié",
-   "deces": "après mars 1770",
+   "deces": "après février 1793",
    "metier": "Brassier",
    "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
    "sources": [
@@ -9450,8 +9592,37 @@
     {
      "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Séguier, Padern, Cote 100NUM/5E270/1, image 32",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Ignace Séguier, Padern, Cote 100NUM/5E270/1, image 38",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 94",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de la seconde Marie Séguier, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'André Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "mariage": "10 janvier 1757 à Padern"
   },
   {
    "sosa": 461,
@@ -9459,7 +9630,7 @@
    "bref": "",
    "prenoms": "Marie Anne",
    "nom": "Bertrand",
-   "deces": "après mars 1770",
+   "deces": "après février 1793",
    "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
    "sources": [
     {
@@ -9469,8 +9640,37 @@
     {
      "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Séguier, Padern, Cote 100NUM/5E270/1, image 32",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Ignace Séguier, Padern, Cote 100NUM/5E270/1, image 38",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 94",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de la seconde Marie Séguier, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'André Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "mariage": "10 janvier 1757 à Padern"
   },
   {
    "sosa": 508,
@@ -9478,7 +9678,7 @@
    "bref": "",
    "prenoms": "Vincent",
    "nom": "Sié",
-   "deces": "après mars 1770",
+   "deces": "après février 1793",
    "metier": "Brassier",
    "note": "Le curé écrit son nom Séguier. C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
    "sources": [
@@ -9489,8 +9689,37 @@
     {
      "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Séguier, Padern, Cote 100NUM/5E270/1, image 32",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Ignace Séguier, Padern, Cote 100NUM/5E270/1, image 38",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 94",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de la seconde Marie Séguier, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'André Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "mariage": "10 janvier 1757 à Padern"
   },
   {
    "sosa": 509,
@@ -9498,7 +9727,7 @@
    "bref": "",
    "prenoms": "Marie Anne",
    "nom": "Bertrand",
-   "deces": "après mars 1770",
+   "deces": "après février 1793",
    "note": "C'est le même couple que les parents de l'autre Joseph Sié de l'arbre : deux de leurs petites-filles, sœurs, sont ancêtres de Paulo.",
    "sources": [
     {
@@ -9508,8 +9737,37 @@
     {
      "nom": "Baptême de Joseph Sié, Padern, Cote 100NUM/5E270/1, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Séguier, Padern, Cote 100NUM/5E270/1, image 32",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Ignace Séguier, Padern, Cote 100NUM/5E270/1, image 38",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 94",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de la seconde Marie Séguier, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'André Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "mariage": "10 janvier 1757 à Padern"
   },
   {
    "sosa": 462,
@@ -9524,8 +9782,26 @@
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Grazeille, Padern, Cote 100NUM/5E270/1, image 173",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "21 octobre 1778 à Padern",
+   "lieu_naissance": "Cucugnan, Aude"
   },
   {
    "sosa": 463,
@@ -9538,8 +9814,26 @@
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Grazeille, Padern, Cote 100NUM/5E270/1, image 173",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "21 octobre 1778 à Padern",
+   "deces": "après septembre 1789"
   },
   {
    "sosa": 510,
@@ -9554,8 +9848,26 @@
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Grazeille, Padern, Cote 100NUM/5E270/1, image 173",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "21 octobre 1778 à Padern",
+   "lieu_naissance": "Cucugnan, Aude"
   },
   {
    "sosa": 511,
@@ -9568,8 +9880,26 @@
     {
      "nom": "Mariage de Joseph Sié et Catherine Grazielle, Padern, Cote 100NUM/5E270/2, image 51 et 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Grazeille, Padern, Cote 100NUM/5E270/1, image 173",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Marie Grazeille, Padern, Cote 100NUM/5E270/1, image 186",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "21 octobre 1778 à Padern",
+   "deces": "après septembre 1789"
   },
   {
    "sosa": 956,
@@ -9583,6 +9913,631 @@
     {
      "nom": "Décès de François Loumagne, Duilhac, Cote 100NUM/5E123/3, image 116",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 920,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Séguier",
+   "naissance": "vers 1710",
+   "deces": "9 mai 1794",
+   "lieu_deces": "Padern, Aude",
+   "metier": "Brassier",
+   "note": "L'acte lui donne plus de quatre-vingts ans. Ses descendants s'appellent Sié. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Élisabeth Séguier, Padern, Cote 100NUM/5E270/1, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Mazerm, Padern, Cote 100NUM/5E270/1, image 81",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pierre Fabre et Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Séguier, Padern, Cote 100NUM/5E270/2, image 22",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1016,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Séguier",
+   "naissance": "vers 1710",
+   "deces": "9 mai 1794",
+   "lieu_deces": "Padern, Aude",
+   "metier": "Brassier",
+   "note": "L'acte lui donne plus de quatre-vingts ans. Ses descendants s'appellent Sié. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Élisabeth Séguier, Padern, Cote 100NUM/5E270/1, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Mazerm, Padern, Cote 100NUM/5E270/1, image 81",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pierre Fabre et Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Séguier, Padern, Cote 100NUM/5E270/2, image 22",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 921,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Mazerm",
+   "naissance": "vers 1709",
+   "deces": "4 mars 1769",
+   "lieu_deces": "Padern, Aude",
+   "note": "Son nom est aussi écrit Maserm ou Mazer. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Élisabeth Séguier, Padern, Cote 100NUM/5E270/1, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Mazerm, Padern, Cote 100NUM/5E270/1, image 81",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pierre Fabre et Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1017,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Mazerm",
+   "naissance": "vers 1709",
+   "deces": "4 mars 1769",
+   "lieu_deces": "Padern, Aude",
+   "note": "Son nom est aussi écrit Maserm ou Mazer. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Élisabeth Séguier, Padern, Cote 100NUM/5E270/1, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Mazerm, Padern, Cote 100NUM/5E270/1, image 81",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pierre Fabre et Catherine Séguier, Padern, Cote 100NUM/5E270/1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 922,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Louis",
+   "nom": "Bertrand",
+   "deces": "après janvier 1757",
+   "metier": "Brassier",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1018,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Louis",
+   "nom": "Bertrand",
+   "deces": "après janvier 1757",
+   "metier": "Brassier",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 923,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Geneviève",
+   "nom": "…",
+   "deces": "avant janvier 1757",
+   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1019,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Geneviève",
+   "nom": "…",
+   "deces": "avant janvier 1757",
+   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 924,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Grazeille",
+   "deces": "après septembre 1779",
+   "metier": "Cordonnier à Cucugnan",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1020,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Grazeille",
+   "deces": "après septembre 1779",
+   "metier": "Cordonnier à Cucugnan",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 925,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Catherine",
+   "nom": "Yzard",
+   "deces": "après septembre 1779",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1021,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Catherine",
+   "nom": "Yzard",
+   "deces": "après septembre 1779",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 926,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Boriès",
+   "deces": "après septembre 1779",
+   "metier": "Ménager",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariages de Joseph et de Marguerite Boriès, Padern, Cote 100NUM/5E270/1, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1022,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Boriès",
+   "deces": "après septembre 1779",
+   "metier": "Ménager",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariages de Joseph et de Marguerite Boriès, Padern, Cote 100NUM/5E270/1, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 927,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Darbon",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariages de Joseph et de Marguerite Boriès, Padern, Cote 100NUM/5E270/1, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1023,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Darbon",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariages de Joseph et de Marguerite Boriès, Padern, Cote 100NUM/5E270/1, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 908,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Étienne",
+   "nom": "Bertrand",
+   "deces": "après janvier 1768",
+   "metier": "Brassier",
+   "note": "Les noms des parents du marié sont écrits par-dessus des mots barrés. Ils se lisent avec prudence.",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 909,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Anne",
+   "nom": "Bertrand",
+   "note": "Les noms des parents du marié sont écrits par-dessus des mots barrés. Ils se lisent avec prudence.",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 910,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean Gilles",
+   "nom": "Bertrand",
+   "naissance": "vers 1725",
+   "deces": "après 1798",
+   "metier": "Brassier, puis cultivateur",
+   "note": "Il est remarié avec Marie Poux.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 911,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Françoise",
+   "nom": "Bassas",
+   "deces": "avant janvier 1768",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 464,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Bertrand",
+   "deces": "après novembre 1778",
+   "metier": "Ménager",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 504,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Bertrand",
+   "deces": "après novembre 1778",
+   "metier": "Ménager",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 465,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Bertrand",
+   "deces": "après novembre 1778",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 505,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Bertrand",
+   "deces": "après novembre 1778",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 928,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Bertrand",
+   "deces": "après novembre 1778",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1008,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Bertrand",
+   "deces": "après novembre 1778",
+   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 930,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "André",
+   "nom": "Bertrand",
+   "deces": "après janvier 1788",
+   "metier": "Ménager",
+   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Rolland, Padern, Cote 100NUM/5E270/1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1010,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "André",
+   "nom": "Bertrand",
+   "deces": "après janvier 1788",
+   "metier": "Ménager",
+   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Rolland, Padern, Cote 100NUM/5E270/1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 931,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Rolland",
+   "naissance": "vers 1715",
+   "deces": "27 janvier 1788",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Rolland, Padern, Cote 100NUM/5E270/1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1011,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Rolland",
+   "naissance": "vers 1715",
+   "deces": "27 janvier 1788",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paulo.",
+   "sources": [
+    {
+     "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Marguerite Rolland, Padern, Cote 100NUM/5E270/1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ]
   }
@@ -9636,7 +10591,12 @@
   {
    "sosa": 232,
    "titre": "Le mariage de Jean Martin et Marguerite Bertrand",
-   "texte": "Ce couple est deux fois ancêtre de Paulo. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Leur fille Marie, morte en 1801, avait sans doute deux ans : ils se sont donc sans doute mariés avant 1800. Les mariages des ans VII et VIII de tout le canton sont dans le registre de Tuchan, cote 100NUM/5E401/4, qui n'a pas pu être ouvert. L'acte nommerait leurs parents."
+   "texte": "Ce couple est deux fois ancêtre de Paulo. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Il est sans doute dans celui de Tuchan, qui réunit les mariages du canton des ans VII et VIII, cote 100NUM/5E401/4. Ce registre n'a pas pu être ouvert. L'acte nommerait les parents de Marguerite, inconnus, et dirait si le baptême de 1778 est bien celui de Jean Martin."
+  },
+  {
+   "sosa": 224,
+   "titre": "Les Picard avant Padern",
+   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV."
   }
  ],
  "parcours": [],
@@ -10906,6 +11866,244 @@
    "commune": "Padern",
    "dit": "Elle est née la veille. Elle est fille de Louis Bertrand et de Marie Bertrand. Son parrain est son oncle maternel Étienne Bertrand, sa marraine sa tante paternelle Anne Bertrand. Cote 100NUM/5E270/1, image 84.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "10 janvier 1757",
+   "titre": "Mariage de Vincent Séguier et Marianne Bertrand",
+   "commune": "Padern",
+   "dit": "Il est fils de Jean Séguier, brassier, et de Marguerite Mazerm. Elle est fille de Louis Bertrand, brassier, et de Geneviève, morte, dont le nom est difficile à lire. Jean Séguier signe. Les mariés ne savent pas signer. Cote 100NUM/5E270/1, image 31.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "15 mai 1757",
+   "titre": "Baptême de Marie Séguier",
+   "commune": "Padern",
+   "dit": "Elle est née la veille, quatre mois après le mariage de ses parents, Vincent Séguier et Marianne Bertrand. Son parrain est Jean Séguier, sa marraine Marie Bertrand. Cote 100NUM/5E270/1, image 32.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "juin 1759",
+   "titre": "Baptême d'Ignace Séguier",
+   "commune": "Padern",
+   "dit": "Il est fils de Vincent Séguier et de Marianne Bertrand. Son parrain est Ignace Tournier, de Tuchan. Le jour est mal lisible. Cote 100NUM/5E270/1, image 38.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "4 décembre 1740",
+   "titre": "Baptême d'Élisabeth Séguier",
+   "commune": "Padern",
+   "dit": "Elle est fille de Jean Séguier et de Marguerite Mazerm. Cote 100NUM/5E270/1, image 11.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "5 mars 1769",
+   "titre": "Enterrement de Marguerite Mazerm",
+   "commune": "Padern",
+   "dit": "Elle est morte la veille, à soixante ans environ. Elle est femme de Jean Séguier. Le curé la dit « généralement regrettée ». Cote 100NUM/5E270/1, image 81.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "28 septembre 1771",
+   "titre": "Enterrement de Catherine Séguier",
+   "commune": "Padern",
+   "dit": "Elle est morte la veille, à quatre ans environ. Elle est fille de Vincent Séguier, ménager, et de Marie Anne Bertrand. Cote 100NUM/5E270/1, image 94.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "20 janvier 1772",
+   "titre": "Baptême de la seconde Marie Séguier",
+   "commune": "Padern",
+   "dit": "Elle est née la veille. Elle est fille de Vincent Séguier et de Marie Anne Bertrand. Son parrain est son oncle Pierre Fabre. Elle est enterrée le 20 juillet 1773 (image 104). Cote 100NUM/5E270/1, image 95.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "17 novembre 1774",
+   "titre": "Baptême d'André Séguier",
+   "commune": "Padern",
+   "dit": "Il est né le 15. Il est fils de Vincent Séguier et de Marianne Bertrand. Son parrain est André Bertrand Lacoste. Cote 100NUM/5E270/1, image 107.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "21 novembre 1774",
+   "titre": "Mariage de Jean Pierre Fabre et Catherine Séguier",
+   "commune": "Padern",
+   "dit": "Elle est fille de Jean Séguier et de Marguerite Mazerm, morte. Son père est là et signe. Cote 100NUM/5E270/1, image 107.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "6 février 1793",
+   "titre": "Mariage de Jean Séguier et Jeanne Bertrand",
+   "commune": "Padern",
+   "dit": "Il est fils de Vincent Séguier et de Marianne Bertrand. Elle est fille de Louis Bertrand, dit Regachou, 50 ans, et de Marie Bertrand, 46 ans. Jean Gilles Bertrand, procureur de la commune, est témoin : il est le grand-père maternel de la mariée. Paul Picard, maréchal-ferrant, est témoin aussi et signe. Cote 100NUM/5E270/2, image 13 et 14.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "10 mai 1794",
+   "titre": "Décès de Jean Séguier",
+   "commune": "Padern",
+   "dit": "Il est mort la veille à neuf heures du matin, à plus de quatre-vingts ans. Il est cultivateur. Son fils Pierre et son petit-fils Jean, fils de Vincent, déclarent sa mort. Cote 100NUM/5E270/2, image 22.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "31 décembre 1751",
+   "titre": "Baptême de Jean Pla fils",
+   "commune": "Padern",
+   "dit": "Il est né la veille. Il est fils de Jean Pla et d'Antoinette Delpey. Son parrain est Jean Bertrand, sa marraine Rose Delpey. Cote 100NUM/5E270/1, image 35.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "10 mars 1756",
+   "titre": "Baptême de Pierre Pla",
+   "commune": "Padern",
+   "dit": "Il est né le 8. Il est fils de Jean Pla et d'Antoinette Delpey. Pierre et Marie Bertrand sont parrain et marraine. Cote 100NUM/5E270/1, image 30.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "29 janvier 1760",
+   "titre": "Baptême d'une fille de Jean Pla",
+   "commune": "Padern",
+   "dit": "Elle est née le 27. Son prénom n'est pas lisible. Son père est brassier, sa mère est Antoinette Delpey. Le parrain est François Cartade, meunier, la marraine sa femme Marguerite Delpey. Cote 100NUM/5E270/1, image 54.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "août 1763",
+   "titre": "Baptême du second Jean Pla",
+   "commune": "Padern",
+   "dit": "Il est fils de Jean Pla et d'Antoinette Delpey. Son parrain est Jean Gaillard, sa marraine Mariette Bertrand. Le jour, sans doute le 24, est mal lisible. Cote 100NUM/5E270/1, image 49.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "15 janvier 1793",
+   "titre": "Mariage de Louis Pla et Marguerite Bertrand",
+   "commune": "Padern",
+   "dit": "C'est le premier mariage de Louis. Il a 26 ans et il est fils de Jean Pla, dit Rigaille, brassier, et d'Antoinette Delpey. Elle a 24 ans et ses parents, Jean Bertrand et Françoise Bertrand, sont morts. Vincent Séguier est témoin. Cote 100NUM/5E270/2, image 12 et 13.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "20 avril 1794",
+   "titre": "Naissance de Jean Paschal Pla",
+   "commune": "Padern",
+   "dit": "Il est né la veille à cinq heures du matin. Il est fils de Louis Pla et de sa première femme, Marguerite Bertrand. Son grand-père Jean Pla et sa tante Marguerite Pla sont témoins. Cote 100NUM/5E270/2, image 9 et 10.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "4 mai 1794",
+   "titre": "Décès de Jean Pla",
+   "commune": "Padern",
+   "dit": "On l'appelle Rigaille. Il est mort la veille à trois heures après midi. Son fils Jean déclare sa mort. Cote 100NUM/5E270/2, image 22.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "8 octobre 1796",
+   "titre": "Naissance de Marguerite Pla",
+   "commune": "Padern",
+   "dit": "Elle est née la veille. Elle est fille de Louis Pla et de Marguerite Bertrand. Cote 100NUM/5E270/2, image 28.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "17 décembre 1797",
+   "titre": "Décès de Marguerite Bertrand, première femme de Louis Pla",
+   "commune": "Padern",
+   "dit": "Elle est morte ce jour, à trente ans environ. Paul Picard, agent de la commune, écrit et signe l'acte. Cote 100NUM/5E270/2, image 57.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "12 janvier 1768",
+   "titre": "Mariage de Louis Bertrand et Marie Bertrand",
+   "commune": "Padern",
+   "dit": "Il est fils d'Étienne Bertrand, brassier, et d'Anne Bertrand. Elle est fille de Jean Gilles Bertrand, brassier, et de Françoise Bassas, morte. Le marié et le père de la mariée signent. Cote 100NUM/5E270/1, image 73.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "12 juin 1769",
+   "titre": "Baptême de Jeanne Bertrand",
+   "commune": "Padern",
+   "dit": "Elle est née la veille. Elle est fille de Louis Bertrand, brassier, et de Marie Bertrand. Son parrain est son grand-père Jean Gilles Bertrand. Cote 100NUM/5E270/1, image 80.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "21 octobre 1778",
+   "titre": "Mariage de Joseph Grazeille et Anne Boriès",
+   "commune": "Padern",
+   "dit": "Il est maréchal et vient de Cucugnan. Il est fils de Pierre Grazeille, cordonnier, et de Catherine Yzard. Elle est fille d'Antoine Boriès, ménager, et de Marie Darbon, de Padern. Pierre Grazeille signe. Les mariés ne savent pas signer. Cote 100NUM/5E270/1, image 125.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "septembre 1779",
+   "titre": "Baptême de Catherine Grazielle",
+   "commune": "Padern",
+   "dit": "Elle est née le jour même. Son parrain est son grand-père Antoine Boriès, sa marraine Catherine, femme de Pierre Grazeille, cordonnier de Cucugnan. Le jour est mal lisible. Cote 100NUM/5E270/1, image 130.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "25 février 1772",
+   "titre": "Mariages de Joseph et de Marguerite Boriès",
+   "commune": "Padern",
+   "dit": "Le frère épouse Marie Mazerm, la sœur Pierre Yzard, le même jour. Ils sont enfants d'Antoine Boriès et de Marie Darbon. Cote 100NUM/5E270/1, image 96.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "6 novembre 1786",
+   "titre": "Baptême de Jean Pierre Grazeille",
+   "commune": "Padern",
+   "dit": "Il est fils de Joseph Grazeille et d'Anne Boriès. Son parrain est son oncle Jean Pierre Grazeille, brassier à Cucugnan, sa marraine sa tante Marguerite Boriès. Cote 100NUM/5E270/1, image 173.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "28 septembre 1789",
+   "titre": "Baptême de Jeanne Marie Grazeille",
+   "commune": "Padern",
+   "dit": "Elle est née la veille. Elle est fille de Joseph Grazeille, maréchal-ferrant, et d'Anne Boriès. Sa marraine est sa tante Jeanne Marie Grazeille, de Cucugnan. Cote 100NUM/5E270/1, image 186.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "11 novembre 1778",
+   "titre": "Baptême de Jean Martin Bertrand",
+   "commune": "Padern",
+   "dit": "Il est né la veille. Il est fils d'Antoine Bertrand et de Marie Bertrand. Son parrain est son grand-père paternel Jean Bertrand, sa marraine sa grand-mère maternelle Marguerite Rolland. C'est très probablement l'ancêtre de Paulo. Cote 100NUM/5E270/1, image 126.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "2 janvier 1772",
+   "titre": "Baptême d'André Sauveur Bertrand",
+   "commune": "Padern",
+   "dit": "Ses grands-parents André Bertrand, dit Siré, et Marguerite Rolland sont là. André signe. Cote 100NUM/5E270/1, image 95.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "15 février 1777",
+   "titre": "Baptême de Françoise Bertrand",
+   "commune": "Padern",
+   "dit": "Elle est fille d'Antoine Bertrand, ménager, et de Marie Bertrand. Son parrain est son grand-père maternel André Bertrand. Elle est enterrée neuf jours plus tard (image 121). Cote 100NUM/5E270/1, image 118.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "28 janvier 1788",
+   "titre": "Enterrement de Marguerite Rolland",
+   "commune": "Padern",
+   "dit": "Elle est morte la veille, à un peu plus de soixante-dix ans. Elle vient de Paziols. Elle est femme d'André Bertrand, dit Siré, ménager. Cote 100NUM/5E270/1, image 179.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "27 septembre 1789",
+   "titre": "Baptême de Marie Picard",
+   "commune": "Padern",
+   "dit": "Elle est née le 25. Elle est fille de Paul Picard, maréchal-ferrant, et de Marguerite Fabre. Son parrain est son oncle François Fabre, sa marraine sa tante Marie Picard, de Paziols. Cote 100NUM/5E270/1, image 186.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+  },
+  {
+   "date": "29 avril 1797",
+   "titre": "Décès de Marie Loumagne",
+   "commune": "Padern",
+   "dit": "Veuve de Pierre Fabre, elle est morte la veille, à 65 ans, dans la maison de Paul Picard, son beau-fils. Cote 100NUM/5E270/2, image 38.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+  },
+  {
+   "date": "14 septembre 1798",
+   "titre": "Naissance de Marguerite Picard",
+   "commune": "Padern",
+   "dit": "Elle est née le jour même à quatre heures du matin. Son père est Paul Picard, « agent de ladite commune » et maréchal. Sa mère est Louise Alquié. L'adjoint reçoit l'acte à la place de l'agent, qui signe « picard agent ». Cote 100NUM/5E270/2, image 45.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
   }
  ],
  "faits": [
@@ -11280,12 +12478,62 @@
     {
      "sosa": 224,
      "titre": "Il marie les futurs beaux-parents de son fils",
-     "texte": "En janvier 1798, l'agent de la commune de Padern s'appelle Paul Picard. Il marie chez lui Louis Pla et Anne Bertrand. Trente ans plus tard, leur fille Cécile épouse Paul Picard fils. L'agent est sans doute le père, maréchal au village (cote 100NUM/5E270/2, images 48 et 113)."
+     "texte": "En janvier 1798, l'agent de la commune de Padern s'appelle Paul Picard. Il marie chez lui Louis Pla et Anne Bertrand. Trente ans plus tard, leur fille Cécile épouse Paul Picard fils (cote 100NUM/5E270/2, images 48 et 113)."
     },
     {
      "sosa": 230,
      "titre": "Les Sié s'appelaient Séguier",
      "texte": "En 1770, le curé de Padern baptise Joseph sous le nom de Séguier. À son mariage, en 1798, il est devenu Sié. Les actes suivants écrivent Sié, Sier ou Siar (cotes 100NUM/5E270/1, image 84, et 5E270/2, images 51 et 52)."
+    },
+    {
+     "sosa": 224,
+     "titre": "L'agent de Padern est bien son ancêtre",
+     "texte": "Le 14 septembre 1798, l'agent de la commune déclare la naissance de sa propre fille Marguerite. L'acte le dit agent, maréchal et mari de Louise Alquié. Ce sont les parents de Paul Picard, né en 1802 (cote 100NUM/5E270/2, images 45 et 113)."
+    },
+    {
+     "sosa": 224,
+     "titre": "Un maréchal-ferrant lié à Paziols",
+     "texte": "Paul Picard est maréchal-ferrant à Padern dès 1789. Il est alors marié à Marguerite Fabre, et sa sœur Marie habite Paziols. En 1798, sa femme est Louise Alquié. Il s'agit très probablement du même homme, remarié (cotes 100NUM/5E270/1, image 186, et 5E270/2, image 45)."
+    },
+    {
+     "sosa": 226,
+     "titre": "Remarié vingt-neuf jours après",
+     "texte": "Marguerite Bertrand, la première femme de Louis Pla, meurt le 17 décembre 1797. Il épouse Anne Bertrand le 15 janvier 1798. Il avait eu au moins deux enfants du premier mariage (cote 100NUM/5E270/2, images 48 et 57)."
+    },
+    {
+     "sosa": 910,
+     "titre": "Au service de Padern sous le roi et la République",
+     "texte": "Jean Gilles Bertrand est bayle de Padern en 1771 et 1772, c'est-à-dire l'officier du seigneur. En 1793, il est procureur de la commune. En 1794, à 69 ans, il en est l'agent national (cotes 100NUM/5E270/1, images 93 et 95, et 5E270/2, images 13 et 14)."
+    },
+    {
+     "sosa": 454,
+     "titre": "Le marié signe son acte",
+     "texte": "Le 12 janvier 1768, Louis Bertrand signe « L Bertrand » à son mariage. Son père et sa femme ne savent pas écrire (cote 100NUM/5E270/1, image 73)."
+    },
+    {
+     "sosa": 227,
+     "titre": "Sa sœur épouse un frère de Joseph Sié",
+     "texte": "En février 1793, Jeanne Bertrand, sœur d'Anne, épouse Jean Séguier, frère de Joseph Sié. Anne et Joseph sont tous les deux ancêtres de Paulo (cote 100NUM/5E270/2, images 13, 14 et 48)."
+    },
+    {
+     "sosa": 921,
+     "titre": "« Généralement regrettée »",
+     "texte": "Marguerite Mazerm meurt à Padern le 4 mars 1769, vers soixante ans. Le curé écrit qu'elle est « généralement regrettée » (cote 100NUM/5E270/1, image 81)."
+    },
+    {
+     "sosa": 920,
+     "titre": "Plus de quatre-vingts ans",
+     "texte": "Jean Séguier signe au mariage de son fils Vincent en 1757. Il meurt le 9 mai 1794 à plus de quatre-vingts ans, vingt-cinq ans après sa femme (cotes 100NUM/5E270/1, images 31 et 81, et 5E270/2, image 22)."
+    },
+    {
+     "sosa": 926,
+     "titre": "Deux mariages le même jour",
+     "texte": "Le 25 février 1772, Antoine Boriès et Marie Darbon marient leur fils Joseph et leur fille Marguerite (cote 100NUM/5E270/1, image 96)."
+    },
+    {
+     "sosa": 462,
+     "titre": "Maréchal, fils de cordonnier",
+     "texte": "Joseph Grazeille vient de Cucugnan, où son père Pierre est cordonnier. Il se marie à Padern en 1778 et y travaille comme maréchal-ferrant. Paul Picard y fait le même métier (cote 100NUM/5E270/1, images 125 et 186)."
     }
    ]
   }
