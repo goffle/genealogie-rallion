@@ -42,16 +42,16 @@
      "url": "https://deces.matchid.io/id/5QyHc7FYvKEC"
     },
     {
-     "nom": "Dossier de résistance GR 16 P 498418, Service historique de la Défense (relevé Geneanet)",
-     "url": "https://www.geneanet.org/cercles/view/colgnecmmhtitresre/487803"
-    },
-    {
      "nom": "Recensement de Montendre : trois générations avenue de la République, Cote 8 M 2 210, image 16",
      "url": "https://archives.charente-maritime.fr/ark:/18812/1931754/daoloc/0/16"
     },
     {
      "nom": "Bayard, 9 juillet 1939 : Paul Rallion cherche des correspondants",
      "url": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be"
+    },
+    {
+     "nom": "Notice de résistance, forces françaises de l’intérieur, Mémoire des hommes, cote GR 16 P 498418",
+     "url": "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4275361"
     }
    ],
    "fratrie": "Jeannine (1922), avocate, et Monique (1936), nées aussi à Montendre"
@@ -357,6 +357,10 @@
     {
      "nom": "Journal officiel, 31 janvier 1930 : Paulin Pla ouvre une ligne d'autobus",
      "url": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb"
+    },
+    {
+     "nom": "Livre d'or de Duilhac : ses frères Adolphe et Léopold, Archives nationales, cote 19860711/55, image 3",
+     "url": "https://francearchives.gouv.fr/fr/facomponent/62f30cf170bbb8fae15c8fcda59b35d97072de42"
     }
    ],
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
@@ -11219,7 +11223,7 @@
   {
    "sosa": 4,
    "titre": "Le dossier de résistance de Paul Rallion",
-   "texte": "Le Service historique de la Défense, à Vincennes, garde un dossier à son nom, cote GR 16 P 498418. Son contenu n'est pas en ligne. Il se consulte sur place et dirait ce que Paul a fait et dans quel réseau."
+   "texte": "Le Service historique de la Défense, à Vincennes, garde un dossier à son nom, cote GR 16 P 498418. La notice en ligne dit seulement « forces françaises de l'intérieur ». Le dossier se consulte sur place et pourrait dire ce que Paul a fait et dans quelle unité."
   },
   {
    "sosa": 13,
@@ -13098,6 +13102,20 @@
    "commune": "Padern",
    "dit": "Il meurt à quatre heures du matin à l'ambulance de Saïgon, en Cochinchine. La copie est très pâle. On y lit sa naissance à Padern, le 1er janvier 1834. Cote 100NUM/5E270/8, image 207, acte 18.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+  },
+  {
+   "date": "Sans date",
+   "titre": "Notice de résistance de Paul Rallion",
+   "commune": "Montendre",
+   "dit": "Paul Jules « Hippolythe » Rallion, né le 25 août 1924 à Montendre, figure dans la base des titres, homologations et services pour faits de résistance, avec la mention « forces françaises de l'intérieur (FFI) ». La notice ne donne ni réseau, ni unité, ni grade. Service historique de la Défense, Vincennes, cote GR 16 P 498418.",
+   "lien": "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4275361"
+  },
+  {
+   "date": "Entre 1919 et 1935",
+   "titre": "Livre d'or de Duilhac : Adolphe et Léopold Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "La liste des morts pour la France de la commune porte les deux frères. Adolphe, né le 21 décembre 1891, caporal au 142e régiment d'infanterie, est mort le 29 août 1914 aux environs de Dieuze, en Moselle. Léopold, né le 12 janvier 1888, soldat au 167e, est mort le 11 octobre 1918 à Haringhe, en Belgique. Archives nationales, cote 19860711/55, image 3.",
+   "lien": "https://francearchives.gouv.fr/fr/facomponent/62f30cf170bbb8fae15c8fcda59b35d97072de42"
   }
  ],
  "faits": [
@@ -13107,8 +13125,8 @@
     {
      "sosa": 4,
      "titre": "Paul Rallion a un dossier de résistance",
-     "texte": "Le Service historique de la Défense, à Vincennes, garde un dossier à son nom parmi ceux des résistants de la Seconde Guerre mondiale. La cote est GR 16 P 498418. Il a vingt ans en août 1944.",
-     "lien": "https://www.geneanet.org/cercles/view/colgnecmmhtitresre/487803"
+     "texte": "Le Service historique de la Défense, à Vincennes, garde un dossier à son nom parmi ceux des résistants de la Seconde Guerre mondiale. La notice le range dans les forces françaises de l'intérieur, les FFI. La cote est GR 16 P 498418. Il a vingt ans en août 1944.",
+     "lien": "https://www.memoiredeshommes.defense.gouv.fr/recherche-globale/rechercher-dans-les-bases-nominatives?detail=4275361"
     },
     {
      "sosa": 4,
