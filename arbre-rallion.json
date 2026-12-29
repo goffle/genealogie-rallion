@@ -235,7 +235,7 @@
    "lieu_deces": "La Grimaudière, Vienne",
    "preuve": "acte",
    "bref": "Né à Marnes, mort à La Grimaudière",
-   "note": "Son acte de naissance nomme ses parents. Le recensement de Paris de 1926 le donne avec sa femme Gabrielle et leur fille Odette. En marge de sa naissance, sa mort est notée à La Grimaudière en mars 1974.",
+   "note": "Son acte de naissance nomme ses parents. Le recensement de Paris de 1926 le donne avec sa femme Gabrielle et leur fille Odette. En marge de sa naissance, sa mort est notée à La Grimaudière en mars 1974. Sa fiche militaire suit sa guerre et ses postes dans les prisons jusqu'en 1939.",
    "sources": [
     {
      "nom": "Fichier des décès de l’INSEE (matchID), La Grimaudière, 19 mars 1974, acte n° 2",
@@ -264,9 +264,13 @@
     {
      "nom": "Mariage de Lucien Panier et Gabrielle Guillot, La Grimaudière, Cote 11 E 6 2 21, image 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
+    },
+    {
+     "nom": "Registre matricule de Lucien Panier, Cote R 680, images 289 et 290, n° 695",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/289"
     }
    ],
-   "metier": "Employé au ministère de la Justice en 1926, gardien de prison selon un arbre",
+   "metier": "Ouvrier agricole, artilleur, puis surveillant et surveillant-chef de prison",
    "fratrie": "Alix Eugène Gustave (1887-1959)",
    "mariage": "29 décembre 1923 à La Grimaudière, Vienne"
   },
@@ -1212,8 +1216,8 @@
      "url": "https://gw.geneanet.org/isnela?lang=fr&n=marcon&p=marie+jeanne"
     },
     {
-     "nom": "Recensement de Bordeaux : Simon Marcon et Jeanne Lemoine, page 779 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
+     "nom": "Recensement de Bordeaux : les Marcon, 1856, Cote BORDEAUX 1 F 55, vue 304",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vtaa0c913fd6db61b7a/daoloc/0/304"
     },
     {
      "nom": "Recensement de Bordeaux : les Marcon, 1872, Cote BORDEAUX 1 F 73, vue 129",
@@ -1243,8 +1247,8 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/23b54da56c94af9ac10854c12c39b8a4792e24a8"
     },
     {
-     "nom": "Recensement de Bordeaux : Simon Marcon et Jeanne Lemoine, page 779 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
+     "nom": "Recensement de Bordeaux : les Marcon, 1856, Cote BORDEAUX 1 F 55, vue 304",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vtaa0c913fd6db61b7a/daoloc/0/304"
     },
     {
      "nom": "Recensement de Bordeaux : les Marcon, 1872, Cote BORDEAUX 1 F 73, vue 129",
@@ -12163,7 +12167,7 @@
   {
    "sosa": 8,
    "titre": "La guerre des quatre arrière-grands-pères",
-   "texte": "Les fiches militaires de François Sadi Pla et de Marcel Picard sont lues : l'un est blessé en 1917, l'autre prisonnier de 1915 à 1918. Restent celles de Jean Rallion, en Gironde, et de Lucien Panier, dans les Deux-Sèvres. Leurs images existent, mais les deux visionneuses n'ont pas voulu les ouvrir en décembre 2026."
+   "texte": "Trois fiches militaires sur quatre sont lues. François Sadi Pla est blessé en 1917. Marcel Picard est prisonnier de 1915 à 1918. Lucien Panier est cité en 1917. Reste celle de Jean Rallion, en Gironde, cote 1 R 1425, n° 964 : la visionneuse des archives ne l'ouvre pas en décembre 2026."
   },
   {
    "sosa": 16,
@@ -13036,8 +13040,10 @@
    "date": "1856",
    "titre": "Recensement de Bordeaux : Simon Marcon et Jeanne Lemoine",
    "commune": "Bordeaux",
-   "dit": "Simon Marcon, 42 ans, est marchand. Jeanne Lemoine a 28 ans. Page 779, cote 1 F 55. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/19d7c4e441df65d4fb427c8b3c4e085419c23184"
+   "dit": "Au 30, rue du Parlement-Sainte-Catherine. Simon Marcon, 42 ans, est marchand de fournitures pour la chapellerie. Il vit avec sa femme Jeanne Lemoine, 28 ans, et leurs deux fils, tous deux appelés Jean, 9 ans et 17 mois. L'aîné est en pension. Deux domestiques. Image lue. Cote BORDEAUX 1 F 55, vue 304.",
+   "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vtaa0c913fd6db61b7a/daoloc/0/304",
+   "fichier": "actes/bordeaux-1-f-55-vue-304.webp",
+   "credit": "Archives Bordeaux Métropole, BORDEAUX 1 F 55, vue 304. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1872",
@@ -14955,6 +14961,33 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
    "fichier": "actes/aude-100num-5e123-2-image-100.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 100. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "1913",
+   "titre": "Registre matricule de Lucien Panier",
+   "commune": "Marnes",
+   "dit": "Il est né le 17 juillet 1893 à Marnes, fils de Gustave et de Léonie Moulin. « Ouvrier agricole » est barré et remplacé par « surveillant, maison centrale ». Il s'engage le 6 novembre 1913. Il est aux armées du 2 août 1914 au 5 septembre 1919. Image lue. Cote R 680, image 289, n° 695.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/289",
+   "fichier": "actes/deux-sevres-r-680-image-289-services.webp",
+   "credit": "Archives départementales des Deux-Sèvres, R 680, image 289. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "1939",
+   "titre": "Registre matricule de Lucien Panier : sa carrière dans les prisons",
+   "commune": "Saint-Lô",
+   "dit": "La même fiche suit ses postes jusqu'en 1939 : le dépôt à Paris, Angers, puis Saint-Lô, où il est surveillant-chef. Elle donne aussi ses adresses à Angers, Brest, Nantes et Fresnes. Image lue. Cote R 680, image 289, n° 695.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/289",
+   "fichier": "actes/deux-sevres-r-680-image-289-saint-lo.webp",
+   "credit": "Archives départementales des Deux-Sèvres, R 680, image 289. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "20 juin 1917",
+   "titre": "Citation de Lucien Panier",
+   "commune": "Marnes",
+   "dit": "Cité à l'ordre de l'artillerie de sa division : « Très bon Brigadier, chef de pièce à la Batterie de tir. Le 6 juin 1917, sous un violent bombardement, a fait preuve du plus grand sang froid ». Image lue. Cote R 680, image 290, n° 695.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/290",
+   "fichier": "actes/deux-sevres-r-680-image-290.webp",
+   "credit": "Archives départementales des Deux-Sèvres, R 680, image 290. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   }
  ],
  "faits": [
@@ -15513,13 +15546,20 @@
     {
      "sosa": 34,
      "titre": "Un fournisseur de chapellerie à Bordeaux",
-     "texte": "En 1872, Simon Marcon est fournisseur de chapellerie, rue du Parlement-Sainte-Catherine. Il a cinquante-neuf ans, deux fils, deux filles et deux domestiques. En 1876, il est rentier. Sa plus jeune fille, Jeanne, a quatre ans, puis huit : c'est très probablement la femme de Jules Rallion.",
+     "texte": "En 1856, rue du Parlement-Sainte-Catherine, Simon Marcon vend des fournitures pour la chapellerie. Il y est encore en 1872, à cinquante-neuf ans, avec sa femme, deux fils, deux filles et deux domestiques. En 1876, il est rentier. Sa plus jeune fille, Jeanne, a quatre ans, puis huit : c'est très probablement la femme de Jules Rallion.",
      "cle": "un-chapelier-de-bordeaux",
      "image": "actes/bordeaux-1-f-73-vue-129.webp",
      "legende": "Recensement de Bordeaux : Simon Marcon et sa famille, 1872",
      "confiance": 70,
-     "pourquoi": "Les deux recensements sont lus. Que cette Jeanne soit la femme de Jules Rallion vient de l'âge, de la ville et du prénom : son acte de mariage n'a pas été lu.",
+     "pourquoi": "Les trois recensements sont lus. Que cette Jeanne soit la femme de Jules Rallion vient de l'âge, de la ville et du prénom : son acte de mariage n'a pas été lu.",
      "sources": [
+      {
+       "document": "Recensement de Bordeaux, rue du Parlement-Sainte-Catherine, n° 30 : les Marcon",
+       "date": "1856",
+       "archives": "Archives Bordeaux Métropole, BORDEAUX 1 F 55, vue 304",
+       "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vtaa0c913fd6db61b7a/daoloc/0/304",
+       "passage": "Marcon Simon, md de fres pour la Chapellerie, ch. de mge, 42 ; Lemoine fe Marcon Jeanne, sa femme, 28 ; Marcon Jean, son fils, 9, en pension ; Marcon Jean, son fils, 17 mois"
+      },
       {
        "document": "Recensement de Bordeaux, rue du Parlement-Sainte-Catherine : les Marcon",
        "date": "1872",
@@ -15756,8 +15796,8 @@
      "legende": "Le port de La Ciotat, vu plus tard, au XXe siècle",
      "credit": "auteur inconnu, carte postale, domaine public, Wikimedia Commons",
      "credit_url": "https://commons.wikimedia.org/wiki/File:La_Ciotat.Panorama_du_port.jpg",
-     "confiance": 45,
-     "pourquoi": "Le journal nomme le commissaire, mais rien n'assure que c'est Oscar. Les articles n'ont pas été rouverts.",
+     "confiance": 70,
+     "pourquoi": "Les articles sont relus : le procès et le départ sont sûrs. Que ce soit Oscar se déduit de ses fils, Jules et Camille, cités avec lui. Aucun article ne donne son prénom.",
      "sources": [
       {
        "document": "L'Avenir républicain (Troyes)",
@@ -15772,34 +15812,76 @@
        "archives": "RetroNews, page 2",
        "lien": "https://www.retronews.fr/journal/le-petit-marseillais/01-aout-1876/2/96a2f90a-fc72-42d9-852b-0cb31004e795",
        "passage": "Où regarder : page 2, les nominations de commissaires de police."
+      },
+      {
+       "document": "Journal officiel",
+       "date": "1875-08-29",
+       "archives": "RetroNews, page 7359",
+       "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/29-aout-1875/15/b1179db0-d049-4c21-bba1-89cd6992d139",
+       "passage": "Où regarder : page 7359, deuxième colonne, la liste de La Ciotat, avec Jules, fils aîné, et Camille, cadet."
       }
      ]
     },
     {
      "sosa": 16,
      "titre": "Deux villas perdues à Pontaillac",
-     "texte": "En 1910, deux villas de Jules Rallion et de sa femme, près de Royan, sont saisies et vendues par le tribunal de Marennes. Jules est alors courtier en vins à Saint-Savin.",
+     "texte": "En 1910, deux villas de Jules Rallion et de sa femme, près de Royan, sont saisies et vendues aux enchères. Elles s'appellent Marguarita et Mathilda. Jules est alors courtier en vins à Saint-Savin.",
      "cle": "deux-villas-perdues-a-pontaillac",
      "image": "recit/pontaillac.jpg",
      "legende": "Pontaillac et la station du tramway de Royan, en 1892",
      "credit": "photographe inconnu, 1892, domaine public, Wikimedia Commons",
      "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_Cordonair,_Station_du_Tram,_Pontaillac_-_La_Falaise_-_A_Mallet_locomotive_supplied_by_Tubize-Decauville_to_the_Tramway_of_Royan,_1892.jpg",
-     "confiance": 55,
-     "pourquoi": "Le journal a été lu lors de la première recherche, mais pas rouvert. Aucun acte de vente n'a été lu.",
+     "confiance": 93,
+     "pourquoi": "Les deux annonces légales sont relues. Elles nomment Jules Romain Rallion et sa femme. Le jugement lui-même n'a pas été lu.",
      "sources": [
       {
        "document": "Le Conservateur (Marennes)",
        "date": "1910-07-24",
        "archives": "RetroNews, page 3",
        "lien": "https://www.retronews.fr/journal/le-conservateur/24-juillet-1910/3/207fdfbd-a026-4d09-9cdb-ed64b271941d",
-       "passage": "Où regarder : page 3, la saisie de deux villas à Pontaillac."
+       "passage": "Où regarder : page 3, à droite, « Vente de 2 villas »."
       },
       {
        "document": "Le Conservateur (Marennes)",
        "date": "1910-11-13",
        "archives": "RetroNews, page 3",
        "lien": "https://www.retronews.fr/journal/le-conservateur/13-novembre-1910/3/b76a021d-b50a-44ec-9520-65005ea78e41",
-       "passage": "Où regarder : page 3, la vente au tribunal de Marennes."
+       "passage": "Où regarder : page 3, deuxième colonne, « Vente d'un chalet »."
+      }
+     ]
+    },
+    {
+     "sosa": 16,
+     "titre": "Son frère reprend la villa, sans pouvoir la payer",
+     "texte": "En juillet 1910, Camille Romain Rallion, employé aux hospices de Bordeaux, surenchérit sur les villas saisies à Jules. C'est très probablement son frère. Le 10 août, le tribunal lui attribue Marguarita. Il ne remplit pas les conditions de la vente, et la villa repart aux enchères en décembre.",
+     "cle": "son-frere-reprend-la-villa",
+     "image": "recit/pontaillac.jpg",
+     "legende": "Pontaillac et la station du tramway de Royan, en 1892",
+     "credit": "photographe inconnu, 1892, domaine public, Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_Cordonair,_Station_du_Tram,_Pontaillac_-_La_Falaise_-_A_Mallet_locomotive_supplied_by_Tubize-Decauville_to_the_Tramway_of_Royan,_1892.jpg",
+     "confiance": 78,
+     "pourquoi": "Les annonces nomment Camille, mais ne disent pas qu'il est le frère de Jules. En 1875, une liste imprimée cite ensemble Jules Rallion, fils aîné, et Camille, cadet.",
+     "sources": [
+      {
+       "document": "Le Conservateur (Marennes)",
+       "date": "1910-07-24",
+       "archives": "RetroNews, page 3",
+       "lien": "https://www.retronews.fr/journal/le-conservateur/24-juillet-1910/3/207fdfbd-a026-4d09-9cdb-ed64b271941d",
+       "passage": "Où regarder : page 3, à droite, « Vente de 2 villas », au début de l'annonce."
+      },
+      {
+       "document": "Le Conservateur (Marennes)",
+       "date": "1910-11-13",
+       "archives": "RetroNews, page 3",
+       "lien": "https://www.retronews.fr/journal/le-conservateur/13-novembre-1910/3/b76a021d-b50a-44ec-9520-65005ea78e41",
+       "passage": "Où regarder : page 3, deuxième colonne, « Vente d'un chalet », à la fin de l'annonce."
+      },
+      {
+       "document": "Journal officiel",
+       "date": "1875-08-29",
+       "archives": "RetroNews, page 7359",
+       "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/29-aout-1875/15/b1179db0-d049-4c21-bba1-89cd6992d139",
+       "passage": "Où regarder : page 7359, deuxième colonne, la liste de La Ciotat."
       }
      ]
     },
@@ -15810,8 +15892,8 @@
      "cle": "president-de-la-boulangerie",
      "image": "recit/boulangerie.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 45,
-     "pourquoi": "Le journal n'imprime que l'initiale « J. ». L'article n'a pas été rouvert.",
+     "confiance": 68,
+     "pourquoi": "L'article est relu et signé « J. Rallion ». Que ce soit Jules se déduit : il habite alors Saint-Savin.",
      "sources": [
       {
        "document": "L'Espérance (Blaye)",
@@ -15829,22 +15911,22 @@
      "cle": "chevalier-du-merite-agricole",
      "image": "recit/cuves.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 55,
-     "pourquoi": "Les deux journaux ont été lus lors de la première recherche, mais pas rouverts.",
+     "confiance": 95,
+     "pourquoi": "Les deux journaux sont relus. Le Journal officiel donne ses deux prénoms, son métier et sa ville.",
      "sources": [
       {
        "document": "Journal officiel",
        "date": "1910-01-23",
        "archives": "RetroNews, page 679",
        "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/23-janvier-1910/23/01a211be-be4b-743c-9f6a-fadac3f7cc07",
-       "passage": "Où regarder : page 679, le Mérite agricole."
+       "passage": "Où regarder : page 679, troisième colonne, à Dubet (Hippolyte-Grégoire)."
       },
       {
        "document": "L'Écho rochelais",
        "date": "1910-01-29",
        "archives": "RetroNews, page 2",
        "lien": "https://www.retronews.fr/journal/lecho-rochelais/29-janvier-1910/2/4e0840fd-c6be-4147-88ee-b37b21c64e67",
-       "passage": "Où regarder : page 2, l'article sur Hippolyte Dubet."
+       "passage": "Où regarder : page 2, deuxième colonne, « Mérite agricole »."
       }
      ]
     },
@@ -15855,15 +15937,15 @@
      "cle": "des-timbres-a-echanger",
      "image": "recit/timbres.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 55,
-     "pourquoi": "Le journal a été lu lors de la première recherche, mais pas rouvert.",
+     "confiance": 94,
+     "pourquoi": "L'annonce est relue. Elle donne son nom, sa ville et son avenue, la même qu'au recensement de 1926.",
      "sources": [
       {
        "document": "Bayard",
        "date": "1939-07-09",
        "archives": "RetroNews, page 8",
        "lien": "https://www.retronews.fr/journal/bayard/09-juillet-1939/8/f1af0427-5ff5-41f2-bb71-3000f952f2be",
-       "passage": "Où regarder : page 8, les petites annonces de correspondants."
+       "passage": "Où regarder : page 8, en bas à gauche, la rubrique « Entre Bayards »."
       }
      ]
     },
@@ -16040,15 +16122,22 @@
     {
      "sosa": 10,
      "titre": "Lucien Panier est gardien de prison",
-     "texte": "C'est ce que dit l'arbre de Thierry Chestier. Son père Gustave est meunier, domestique puis cultivateur à Marnes.",
+     "texte": "En septembre 1925, Lucien Panier est surveillant au dépôt, à Paris. En juillet 1926, il est nommé à la maison d'arrêt d'Angers. En 1930, il habite celle du Bouguen, à Brest. Il vit ensuite à Nantes, puis à Fresnes. En 1934, il est commis greffier. En 1939, il est surveillant-chef à la maison d'arrêt de Saint-Lô.",
      "cle": "lucien-panier-est-gardien-de-prison",
-     "image": "recit/conciergerie.jpg",
-     "legende": "La Conciergerie, quai de l'Horloge, en 2014",
-     "credit": "Dietmar Rabich, CC BY-SA 4.0, Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Paris%2C_Conciergerie_--_2014_--_1320.jpg",
-     "confiance": 35,
-     "pourquoi": "Un seul arbre d'amateur le dit. Aucun document n'a été lu.",
+     "image": "actes/deux-sevres-r-680-image-289-saint-lo.webp",
+     "legende": "« Surveillant chef à la Maison d'arrêt de St Lô », 1939",
+     "credit": "Archives départementales des Deux-Sèvres, R 680, image 289. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/289",
+     "confiance": 93,
+     "pourquoi": "Les postes et les adresses sont écrits sur sa fiche militaire, sauf le lieu où il travaille en 1934.",
      "sources": [
+      {
+       "document": "Registre matricule de Lucien René Alexis Panier : emplois et adresses",
+       "date": "1925/1939",
+       "archives": "Archives départementales des Deux-Sèvres, R 680, image 289, n° 695",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/289",
+       "passage": "Classé affecté spécial de l'Administration de police municipale (Prisons) le 1er septembre 1925, en qualité de surveillant au dépôt. Paris […] Nommé à la maison d'arrêt d'Angers, le 16 juillet 1926 […] en qualité de commis greffier le 12 octobre 1934 […] Nommé à la Maison d'arrêt de St Lô le 8 septembre 1938 […] comme surveillant chef à la Maison d'arrêt de St Lô"
+      },
       {
        "document": "Arbre de Thierry Chestier (Geneanet)",
        "lien": "https://gw.geneanet.org/thierrychestier?lang=fr&n=panier&p=lucien+rene+alexis",
@@ -16058,19 +16147,43 @@
     },
     {
      "sosa": 10,
-     "titre": "Lucien Panier est de la classe 1913",
-     "texte": "Il a vingt et un ans en août 1914. Il est recensé à Niort et habite Marnes (Grand Mémorial). Sa fiche n'a pas encore été lue.",
+     "titre": "Engagé volontaire dans l'artillerie",
+     "texte": "Le 6 novembre 1913, à Parthenay, Lucien Panier s'engage pour trois ans. Il a vingt ans. Il passe toute la guerre dans l'artillerie, surtout lourde. Il devient brigadier en mai 1917, puis maréchal des logis en septembre 1918. Il ne rentre à Marnes qu'en septembre 1919.",
      "cle": "lucien-panier-est-de-la-classe-1913",
-     "image": "recit/caserne.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 50,
-     "pourquoi": "Seule la notice du Grand Mémorial est connue. La fiche militaire n'a pas été lue.",
+     "image": "actes/deux-sevres-r-680-image-289-services.webp",
+     "legende": "Les services de Lucien Panier, sur sa fiche militaire",
+     "confiance": 95,
+     "pourquoi": "Tout est écrit sur sa fiche militaire, lue en entier.",
      "sources": [
       {
        "document": "Registre matricule de Lucien René Alexis Panier, classe 1913",
-       "archives": "Grand Mémorial",
-       "lien": "https://donnees.culture.gouv.fr/?nom=Panier&prenoms=Lucien+Ren%C3%A9&op=Rechercher",
-       "passage": "Où regarder : la notice au nom de Lucien René Alexis Panier, classe 1913."
+       "date": "1913-11-06",
+       "archives": "Archives départementales des Deux-Sèvres, R 680, image 289, n° 695",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/289",
+       "passage": "Engagé volontaire pour trois ans le 6 novembre 1913 à la mairie de Parthenay (Deux-Sèvres) […] Nommé Brigadier le 28 mai 1917, nommé Maréchal des Logis le 20 septembre 1918. Aux armées du 2 août 1914 […] Mis en congé illimité, le 6-9-1919 à Marnes"
+      }
+     ],
+     "credit": "Archives départementales des Deux-Sèvres, R 680, image 289. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/289"
+    },
+    {
+     "sosa": 10,
+     "titre": "Cité pour son sang-froid",
+     "texte": "Le 6 juin 1917, la batterie de Lucien Panier est prise sous un violent bombardement. Il commande une pièce. L'armée le cite : il a gardé « le plus grand sang froid » et maintenu l'ordre parmi ses hommes.",
+     "cle": "cite-pour-son-sang-froid-en-1917",
+     "image": "actes/deux-sevres-r-680-image-290.webp",
+     "legende": "La citation de Lucien Panier, 20 juin 1917",
+     "credit": "Archives départementales des Deux-Sèvres, R 680, image 290. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/290",
+     "confiance": 95,
+     "pourquoi": "La citation est lue mot à mot. Seul le numéro de la division est un peu difficile à lire.",
+     "sources": [
+      {
+       "document": "Registre matricule de Lucien René Alexis Panier : citation",
+       "date": "1917-06-20",
+       "archives": "Archives départementales des Deux-Sèvres, R 680, image 290, n° 695",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7b4d87e3f24cc932/daogrp/0/290",
+       "passage": "Très bon Brigadier, chef de pièce à la Batterie de tir. Le 6 juin 1917, sous un violent bombardement, a fait preuve du plus grand sang froid et a par son exemple maintenu l'ordre parmi son personnel"
       }
      ]
     },
@@ -17052,19 +17165,19 @@
     {
      "sosa": 12,
      "titre": "Une ligne d'autobus pour Duilhac",
-     "texte": "En 1930, Paulin Pla relie Rouffiac, Duilhac et Cucugnan à la gare de Maury, tous les jours de l'année, dans un autobus de 15 places.",
+     "texte": "En 1930, Paulin Pla relie Rouffiac, Duilhac et Cucugnan à la gare de Maury, un aller-retour par jour toute l'année, dans un autobus Peugeot de 15 places.",
      "cle": "une-ligne-d-autobus-pour-duilhac",
      "image": "recit/autocar.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 55,
-     "pourquoi": "Le journal a été lu lors de la première recherche, mais pas rouvert.",
+     "confiance": 95,
+     "pourquoi": "Le contrat imprimé est relu en entier. Il nomme Paulin Pla, entrepreneur de transports à Duilhac.",
      "sources": [
       {
        "document": "Journal officiel",
        "date": "1930-01-31",
        "archives": "RetroNews, pages 1124 et 1125",
        "lien": "https://www.retronews.fr/journal/journal-officiel-de-la-republique-francaise/31-janvier-1930/12/40132071-65bd-423e-8785-6c0195b3d9bb",
-       "passage": "Où regarder : pages 1124 et 1125, la ligne d'autobus de Maury."
+       "passage": "Où regarder : page 1124, la convention avec M. Pla ; page 1125, le tableau de la ligne et des voitures."
       }
      ]
     },
