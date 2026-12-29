@@ -1426,7 +1426,7 @@
    "sosa": 40,
    "prenoms": "Jean",
    "nom": "Panier",
-   "naissance": "1823",
+   "naissance": "13 mars 1823",
    "deces": "15 novembre 1865",
    "preuve": "acte",
    "bref": "",
@@ -1446,6 +1446,10 @@
     {
      "nom": "Décès de Jean Panier, Frontenay-sur-Dive, Cote 9 E 125 8, image 76",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/76"
+    },
+    {
+     "nom": "Naissance de Jean Panier, Messais, Cote 9 E 184 2 1, images 74 et 75",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta07ac597525e2bd5e/daogrp/0/74"
     }
    ],
    "metier": "Cultivateur",
@@ -2198,11 +2202,19 @@
     {
      "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
+    },
+    {
+     "nom": "Naissance de Jean Panier, Messais, Cote 9 E 184 2 1, images 74 et 75",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta07ac597525e2bd5e/daogrp/0/74"
+    },
+    {
+     "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
     }
    ],
    "lieu_naissance": "Borcq-sur-Airvault, Deux-Sèvres",
    "lieu_deces": "Messais, Vienne",
-   "metier": "Cultivateur, puis rentier"
+   "metier": "Garçon meunier, journalier, puis rentier"
   },
   {
    "sosa": 81,
@@ -2232,10 +2244,19 @@
     {
      "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
+    },
+    {
+     "nom": "Naissance de Jean Panier, Messais, Cote 9 E 184 2 1, images 74 et 75",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta07ac597525e2bd5e/daogrp/0/74"
+    },
+    {
+     "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
     }
    ],
    "lieu_naissance": "Messais, Vienne",
-   "lieu_deces": "Messais, Vienne"
+   "lieu_deces": "Messais, Vienne",
+   "metier": "Domestique"
   },
   {
    "sosa": 82,
@@ -3300,8 +3321,13 @@
     {
      "nom": "Décès de Martin Pannier, Messais, Cote 9 E 184 10 1, image 8",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6ab4c7d3da98a14d/daogrp/0/8"
+    },
+    {
+     "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
     }
-   ]
+   ],
+   "metier": "Cultivateur"
   },
   {
    "sosa": 161,
@@ -3319,6 +3345,10 @@
     {
      "nom": "Décès de Martin Pannier, Messais, Cote 9 E 184 10 1, image 8",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6ab4c7d3da98a14d/daogrp/0/8"
+    },
+    {
+     "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
     }
    ],
    "note": "L'acte de décès de son fils Martin écrit plutôt Bodin."
@@ -3327,7 +3357,7 @@
    "sosa": 162,
    "prenoms": "Pierre",
    "nom": "Proust",
-   "deces": "1803",
+   "deces": "20 janvier 1803",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -3338,15 +3368,26 @@
     {
      "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
+    },
+    {
+     "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
+    },
+    {
+     "nom": "Décès de Pierre Proust, Messais, Cote 9 E 184 4, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/4"
     }
-   ]
+   ],
+   "naissance": "vers 1751",
+   "lieu_naissance": "Messais, Vienne",
+   "lieu_deces": "Messais, Vienne"
   },
   {
    "sosa": 163,
    "prenoms": "Marie",
    "nom": "Aubry",
-   "naissance": "vers 1746",
-   "deces": "1806",
+   "naissance": "vers 1755",
+   "deces": "26 décembre 1806",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -3357,8 +3398,17 @@
     {
      "nom": "Décès de Louise Proust, Messais, Cote 9 E 184 7, image 77",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta5345540603076edf/daogrp/0/77"
+    },
+    {
+     "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
+    },
+    {
+     "nom": "Décès de Marie Aubry, Messais, Cote 9 E 184 4, image 12",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/12"
     }
-   ]
+   ],
+   "lieu_deces": "Messais, Vienne"
   },
   {
    "sosa": 164,
@@ -4458,30 +4508,34 @@
    "prenoms": "Jean",
    "nom": "Proust",
    "naissance": "1724",
-   "deces": "1778",
-   "preuve": "arbre",
+   "deces": "avant 1803",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Pierre Proust, Messais, Cote 9 E 184 4, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/4"
     }
-   ]
+   ],
+   "note": "Un arbre le dit né en 1724 et mort en 1778. L'acte de décès de son fils dit seulement qu'il est mort avant 1803."
   },
   {
    "sosa": 325,
-   "prenoms": "Catherine",
-   "nom": "Bois",
-   "naissance": "vers 1722",
-   "deces": "1774",
-   "preuve": "arbre",
+   "prenoms": "Marie",
+   "nom": "Thomas",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
-     "nom": "Arbre de Marie Paule Piet (Geneanet)",
-     "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+     "nom": "Décès de Pierre Proust, Messais, Cote 9 E 184 4, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/4"
     }
-   ]
+   ],
+   "note": "Un arbre donne pour mère à Pierre Proust Catherine Bois. Son acte de décès dit Marie Thomas."
   },
   {
    "sosa": 326,
@@ -14309,6 +14363,42 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta05b85b92532a4f52/daogrp/0/22",
    "fichier": "actes/deux-sevres-4-e-174-12-image-22.webp",
    "credit": "Archives départementales des Deux-Sèvres, 4 E 174 12, image 22. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "14 mars 1823",
+   "titre": "Naissance de Jean Panier",
+   "commune": "Messais",
+   "dit": "Jean Panier est né la veille à onze heures du matin. Son père Martin, journalier, trente-deux ans, le déclare. Sa mère est Louise Proust, trente ans. Pierre Proust, cultivateur, et Jacques Hardi, garde champêtre, sont témoins. Aucun ne sait signer. Cote 9 E 184 2 1, images 74 et 75.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta07ac597525e2bd5e/daogrp/0/74",
+   "fichier": "actes/vienne-9-e-184-2-1-image-74.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 2 1, images 74 et 75. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "25 juin 1822",
+   "titre": "Mariage de Martin Pannier et Louise Proust",
+   "commune": "Messais",
+   "dit": "Martin Pannier, garçon meunier à Marnes, trente-deux ans, né à Borcq, épouse Louise Proust, domestique à Marnes, vingt-neuf ans, née à Messais. Les parents de Martin, René Pannier, cultivateur, et Marie Jeanne Bedin, habitent Borcq et sont présents. Ceux de Louise sont morts à Messais : Pierre Proust le 30 nivôse an XI, à cinquante-deux ans, et Marie Aubry le 26 décembre 1806, à cinquante et un ans. Augustin Pannier, frère du marié, est témoin. Cote 9 E 184 3, images 71 et 72.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71",
+   "fichier": "actes/vienne-9-e-184-3-image-71.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 3, images 71 et 72. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "20 janvier 1803",
+   "titre": "Décès de Pierre Proust",
+   "commune": "Messais",
+   "dit": "Pierre Proust meurt à deux heures du matin, le 30 nivôse an XI, à cinquante-deux ans. Il est né à Messais, fils de feu Jean Proust et de Marie Thomas. Jean Proust et Philippe Compain, cultivateurs, déclarent sa mort. Cote 9 E 184 4, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/4",
+   "fichier": "actes/vienne-9-e-184-4-image-4.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 4, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "27 décembre 1806",
+   "titre": "Décès de Marie Aubry",
+   "commune": "Messais",
+   "dit": "Marie Aubry, femme Proust, est morte la veille à dix heures du matin. Jean Proust, journalier, le déclare, en présence de Charles et de François Proust, cultivateurs. Ses parents ne sont pas nommés. Cote 9 E 184 4, image 12.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/12",
+   "fichier": "actes/vienne-9-e-184-4-image-12.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 4, image 12. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   }
  ],
  "faits": [
