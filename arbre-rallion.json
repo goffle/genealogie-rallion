@@ -1527,8 +1527,8 @@
    "sosa": 44,
    "prenoms": "Pierre",
    "nom": "Guillot",
-   "naissance": "vers 1836",
-   "deces": "janvier 1910",
+   "naissance": "20 novembre 1835",
+   "deces": "14 janvier 1910",
    "preuve": "acte",
    "bref": "Charron à La Grimaudière",
    "sources": [
@@ -1549,20 +1549,21 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     },
     {
-     "nom": "Décès de Pierre Guillot, La Grimaudière, Cote 11 E 123 1 2, image 4",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
+     "nom": "Décès de Pierre Guillot, La Grimaudière, Cote 9 E 132 14 1, image 17, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/17"
     }
    ],
    "metier": "Charron",
    "note": "Il a vingt-huit ans en mai 1864 et cinquante-huit en janvier 1894.",
-   "lieu_deces": "La Grimaudière, Vienne"
+   "lieu_deces": "La Grimaudière, Vienne",
+   "lieu_naissance": "Frontenay-sur-Dive, Vienne"
   },
   {
    "sosa": 45,
    "prenoms": "Louise",
    "nom": "Pillault",
    "naissance": "vers 1833",
-   "deces": "7 janvier 1907",
+   "deces": "6 janvier 1907",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -1583,8 +1584,8 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df3fed3c39d4b82/daogrp/0/19"
     },
     {
-     "nom": "Décès de Louise Pillault, La Grimaudière, Cote 11 E 123 1 2, image 4",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
+     "nom": "Décès de Louise Pillault, La Grimaudière, Cote 9 E 132 14 1, image 11, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/11"
     }
    ],
    "note": "Elle a trente et un ans en mai 1864 et soixante et un en janvier 1894.",
@@ -1594,7 +1595,7 @@
    "sosa": 46,
    "prenoms": "Pierre",
    "nom": "Gilbert",
-   "naissance": "1845",
+   "naissance": "26 septembre 1845",
    "preuve": "acte",
    "bref": "Cantonnier à La Grimaudière",
    "sources": [
@@ -1613,17 +1614,23 @@
     {
      "nom": "Décès d'Armance Gilbert, La Grimaudière, Cote 9 E 132 14 3, image 7, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
     }
    ],
    "metier": "Cantonnier",
    "fratrie": "Martin (né vers 1835), cantonnier à Saint-Jean-de-Sauves",
-   "deces": "avant juillet 1925"
+   "deces": "avant juillet 1925",
+   "lieu_naissance": "La Grimaudière, Vienne",
+   "mariage": "25 octobre 1869 à La Grimaudière, Vienne"
   },
   {
    "sosa": 47,
    "prenoms": "Eléonore",
    "nom": "Morillon",
-   "naissance": "1851",
+   "naissance": "12 mai 1851",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -1642,11 +1649,18 @@
     {
      "nom": "Décès d'Armance Gilbert, La Grimaudière, Cote 9 E 132 14 3, image 7, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
     }
    ],
    "fratrie": "François (né vers 1842), chef cantonnier",
    "note": "Elle a quarante-deux ans au mariage de sa fille, en janvier 1894.",
-   "deces": "avant juillet 1925"
+   "deces": "avant juillet 1925",
+   "lieu_naissance": "Marconnay, aujourd'hui Verger-sur-Dive, Vienne",
+   "mariage": "25 octobre 1869 à La Grimaudière, Vienne",
+   "metier": "Couturière"
   },
   {
    "sosa": 48,
@@ -2288,94 +2302,140 @@
    "prenoms": "Pierre",
    "nom": "Guillot",
    "naissance": "1803",
-   "deces": "1880",
-   "preuve": "arbre",
+   "deces": "3 juin 1880",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Pierre Guillot, La Grimaudière, 9 E 132 14 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/17"
+    },
+    {
+     "nom": "Décès de Pierre Guillot, le père, La Grimaudière, Cote 9 E 132 11 1, image 20, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne",
+   "metier": "Cultivateur",
+   "fratrie": "Jean (né vers 1809), menuisier à La Grimaudière"
   },
   {
    "sosa": 89,
    "prenoms": "Jeanne Jeannette",
    "nom": "Méron",
    "naissance": "1811",
-   "deces": "1881",
-   "preuve": "arbre",
+   "deces": "19 août 1881",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Pierre Guillot, La Grimaudière, 9 E 132 14 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/17"
+    },
+    {
+     "nom": "Décès de Pierre Guillot, le père, La Grimaudière, Cote 9 E 132 11 1, image 20, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
+    },
+    {
+     "nom": "Décès de Jeanne Méron, La Grimaudière, Cote 9 E 132 11 1, image 24, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne",
+   "lieu_naissance": "Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 90,
    "prenoms": "Louis",
    "nom": "Pillault",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Louise Pillault, La Grimaudière, 9 E 132 14 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/11"
     }
-   ]
+   ],
+   "lieu_deces": "Verrue, Vienne"
   },
   {
    "sosa": 91,
    "prenoms": "Marguerite",
    "nom": "Boudin",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Louise Pillault, La Grimaudière, 9 E 132 14 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/11"
     }
-   ]
+   ],
+   "lieu_deces": "Verrue, Vienne"
   },
   {
    "sosa": 92,
    "prenoms": "Pierre",
    "nom": "Gilbert",
    "naissance": "1788",
-   "deces": "1852",
-   "preuve": "arbre",
+   "deces": "27 janvier 1852",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 93,
    "prenoms": "Madeleine",
    "nom": "Daffy",
    "naissance": "1809",
-   "deces": "1866",
-   "preuve": "arbre",
+   "deces": "8 février 1866",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
+   "note": "L'acte de mariage de son fils écrit Daphy."
   },
   {
    "sosa": 94,
    "prenoms": "Pierre",
    "nom": "Morillon",
    "naissance": "1810",
-   "deces": "1865",
-   "preuve": "recoupe",
+   "deces": "21 novembre 1865",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -2385,18 +2445,28 @@
     {
      "nom": "Naissance de Théophile Morillon, La Grimaudière, Cote 9 E 132 6, vue 42, acte 10",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Pierre Morillon, La Grimaudière, Cote 9 E 132 8, image 68, acte 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68"
     }
    ],
    "metier": "Cantonnier",
-   "note": "Il a 46 ans et il est cantonnier en novembre 1855. Que lui et Marie Réau soient les parents d'Éléonore vient d'un arbre."
+   "note": "Son acte de décès ne nomme pas ses parents. Ceux qui sont donnés ici viennent d'un arbre.",
+   "lieu_deces": "La Grimaudière, Vienne",
+   "lieu_naissance": "Verger-sur-Dive, Vienne"
   },
   {
    "sosa": 95,
    "prenoms": "Marie",
    "nom": "Reau",
    "naissance": "vers 1809",
-   "deces": "1873",
-   "preuve": "recoupe",
+   "deces": "20 février 1873",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -2406,8 +2476,18 @@
     {
      "nom": "Naissance de Théophile Morillon, La Grimaudière, Cote 9 E 132 6, vue 42, acte 10",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Marie Réau, La Grimaudière, Cote 9 E 132 11 1, image 1, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne",
+   "lieu_naissance": "Le Rochereau, Vienne"
   },
   {
    "sosa": 96,
@@ -3366,14 +3446,20 @@
    "nom": "Guillot",
    "naissance": "1766",
    "deces": "1843",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Pierre Guillot, le père, La Grimaudière, Cote 9 E 132 11 1, image 20, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne",
+   "metier": "Journalier"
   },
   {
    "sosa": 177,
@@ -3381,14 +3467,19 @@
    "nom": "Garnier",
    "naissance": "1772",
    "deces": "1833",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Pierre Guillot, le père, La Grimaudière, Cote 9 E 132 11 1, image 20, acte 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 178,
@@ -3402,8 +3493,13 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Méron, La Grimaudière, Cote 9 E 132 11 1, image 24, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
     }
-   ]
+   ],
+   "note": "Un arbre l'appelle Pierre. L'acte de décès de sa fille, en 1881, dit Louis Méron. Rien ne tranche encore."
   },
   {
    "sosa": 179,
@@ -3411,44 +3507,59 @@
    "nom": "Thomas",
    "naissance": "vers 1767",
    "deces": "1813",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Jeanne Méron, La Grimaudière, Cote 9 E 132 11 1, image 24, acte 6",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 184,
    "prenoms": "Pierre",
    "nom": "Gilbert",
    "naissance": "1752",
-   "deces": "1802",
-   "preuve": "arbre",
+   "deces": "20 avril 1802",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 185,
    "prenoms": "Perrine",
    "nom": "Gilbert",
    "naissance": "vers 1762",
-   "deces": "1835",
-   "preuve": "arbre",
+   "deces": "19 décembre 1835",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Gilbert et Éléonore Morillon, La Grimaudière, Cote 9 E 132 7, image 88, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
     }
-   ]
+   ],
+   "lieu_deces": "La Grimaudière, Vienne"
   },
   {
    "sosa": 186,
@@ -3515,12 +3626,16 @@
    "nom": "Reau",
    "naissance": "1766",
    "deces": "1842",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Marie Réau, La Grimaudière, Cote 9 E 132 11 1, image 1, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
     }
    ]
   },
@@ -3536,8 +3651,13 @@
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Décès de Marie Réau, La Grimaudière, Cote 9 E 132 11 1, image 1, acte 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
     }
-   ]
+   ],
+   "note": "Un arbre l'appelle Marie Aguillon. L'acte de décès de sa fille, en 1873, dit Marie Recoupé. Rien ne tranche encore."
   },
   {
    "sosa": 192,
@@ -11481,6 +11601,16 @@
    "sosa": 470,
    "titre": "Les Vié avant Padern",
    "texte": "Baptiste Vié, fils d'Alexis et de Marie Fontanel, est né en 1812 et son acte vient de la mairie de Félines. C'est probablement Félines-Termenès, dans l'Aude. Ses registres sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
+  },
+  {
+   "sosa": 178,
+   "titre": "Louis ou Pierre Méron, Recoupé ou Aguillon",
+   "texte": "Deux actes de La Grimaudière contredisent un arbre. En 1881, le père de Jeanne Méron est Louis, pas Pierre. En 1873, la mère de Marie Réau est Marie Recoupé, pas Marie Aguillon. Les baptêmes ou naissances de Jeanne à Saint-Jean-de-Sauves, vers 1810, et de Marie au Rochereau, vers 1809, trancheraient."
+  },
+  {
+   "sosa": 384,
+   "titre": "Les Pla à Cucugnan",
+   "texte": "Étienne Pla et Élisabeth Chavannette vivent à Cucugnan. Les décès de leurs parents n'ont pas été trouvés à Duilhac dans les années lues, et sont donc sans doute à Cucugnan. Ses registres (cotes 100NUM/5E113/3, 4 et 6) sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
   }
  ],
  "parcours": [],
@@ -13039,7 +13169,7 @@
    "date": "20 novembre 1855",
    "titre": "Naissance de Théophile Morillon",
    "commune": "La Grimaudière",
-   "dit": "Il est né la veille à quatre heures du matin. Il est fils de Pierre Morillon, cantonnier, 46 ans, et de Marie Réau, 46 ans. C'est le couple que les arbres donnent pour parents à Éléonore Morillon. Aucun acte lu ne le confirme encore. Cote 9 E 132 6, vue 42, acte 10.",
+   "dit": "Il est né la veille à quatre heures du matin. Il est fils de Pierre Morillon, cantonnier, 46 ans, et de Marie Réau, 46 ans. C'est un frère d'Éléonore Morillon : l'acte de mariage de 1869 lui donne les mêmes parents. Cote 9 E 132 6, vue 42, acte 10.",
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
   },
   {
@@ -13330,18 +13460,18 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta752834acf0c1037c/daogrp/0/7"
   },
   {
-   "date": "7 janvier 1907",
+   "date": "6 janvier 1907",
    "titre": "Décès de Louise Pillault",
    "commune": "La Grimaudière",
-   "dit": "Lu dans la table des décès de 1903 à 1912 : « Guillot, Pillault Louise femme Pierre ». Cote 11 E 123 1 2, image 4.",
-   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
+   "dit": "Louise Pillault meurt chez elle, au bourg, à sept heures du soir. Elle a soixante-quatorze ans. Elle est la femme de Pierre Guillot et la fille de Louis Pillault et de Marguerite Boudin, morts tous deux à Verrue. Son fils Alfred Guillot, charron, 42 ans, déclare sa mort le lendemain et signe. Cote 9 E 132 14 1, image 11, acte 1.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/11"
   },
   {
-   "date": "janvier 1910",
+   "date": "14 janvier 1910",
    "titre": "Décès de Pierre Guillot",
    "commune": "La Grimaudière",
-   "dit": "Lu dans la table des décès de 1903 à 1912, au mois de janvier 1910. Le jour se lit mal : le 14 ou le 16. Cote 11 E 123 1 2, image 4.",
-   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf3c170d71367a97a/daogrp/0/4"
+   "dit": "Pierre Guillot, charron, meurt chez lui à six heures du matin, à soixante-quatorze ans. Il est veuf de Louise Pillault. Il est né à Frontenay-sur-Dive le 20 novembre 1835, fils de Pierre Guillot et de Jeanne Méron. Son fils Paul, charron, 48 ans, déclare sa mort. Cote 9 E 132 14 1, image 17, acte 1.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/17"
   },
   {
    "date": "20 octobre 1796",
@@ -13377,6 +13507,41 @@
    "commune": "Duilhac-sous-Peyrepertuse",
    "dit": "Il meurt chez lui à quatre heures du matin, maçon, à quatre-vingt-six ans. Son fils Jean déclare sa mort, avec Jean Loumagne et Pierre Delprat, cultivateurs. Cote 100NUM/5E123/4, image 108, acte 7.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+  },
+  {
+   "date": "25 octobre 1869",
+   "titre": "Mariage de Pierre Gilbert et Éléonore Morillon",
+   "commune": "La Grimaudière",
+   "dit": "Il a vingt-quatre ans, il est domestique à Saint-Chartres. Elle en a dix-huit, elle est couturière. Le père et la mère du marié sont morts, ses grands-parents Gilbert aussi : l'acte donne la date de chaque décès. Le père de la mariée est mort en 1865, sa mère Marie Réau est là et consent. Les témoins sont Martin Gilbert, frère du marié, François Morillon, cantonnier, frère de la mariée, et deux amis. Les mariés ne savent pas signer. Cote 9 E 132 7, image 88, acte 7.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+  },
+  {
+   "date": "21 novembre 1865",
+   "titre": "Décès de Pierre Morillon",
+   "commune": "La Grimaudière",
+   "dit": "Pierre Morillon, cantonnier, meurt chez lui à deux heures du soir, à cinquante-six ans. Il est né à Verger-sur-Dive et marié à Marie Réau. Ses parents ne sont pas nommés : les déclarants ne les connaissent pas. Ce sont son gendre Martin Gilbert, cantonnier, et son neveu Louis Morillon, cultivateur. Cote 9 E 132 8, image 68, acte 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68"
+  },
+  {
+   "date": "20 février 1873",
+   "titre": "Décès de Marie Réau",
+   "commune": "La Grimaudière",
+   "dit": "Marie Réau meurt chez elle à neuf heures du matin, à soixante-quatre ans. Elle est née au Rochereau, veuve de Pierre Morillon. Elle est dite fille de René Réau et de Marie Recoupé. Son fils François Morillon et son gendre Pierre Gilbert déclarent sa mort. Cote 9 E 132 11 1, image 1, acte 1.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/1"
+  },
+  {
+   "date": "3 juin 1880",
+   "titre": "Décès de Pierre Guillot, le père",
+   "commune": "La Grimaudière",
+   "dit": "Pierre Guillot, cultivateur, meurt chez lui à deux heures du matin, à soixante-dix-sept ans. Il est marié à Jeanne Méron et fils de Louis Guillot et de Marie Garnier, journaliers, morts tous deux à La Grimaudière. Son fils Pierre, charron, et son frère Jean, menuisier de 71 ans, déclarent sa mort. Cote 9 E 132 11 1, image 20, acte 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
+  },
+  {
+   "date": "19 août 1881",
+   "titre": "Décès de Jeanne Méron",
+   "commune": "La Grimaudière",
+   "dit": "Jeanne Méron meurt chez elle à cinq heures du soir, à soixante et onze ans. Elle est née à Saint-Jean-de-Sauves, veuve de Pierre Guillot. Elle est dite fille de Louis Méron et de Marie Thomas, morts tous deux à Saint-Jean-de-Sauves. Son gendre Aimé Taffet et son fils Pierre Guillot, charron, déclarent sa mort et signent. Cote 9 E 132 11 1, image 24, acte 6.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/24"
   }
  ],
  "faits": [
@@ -13673,7 +13838,7 @@
     {
      "sosa": 94,
      "titre": "Cantonnier dès 1855",
-     "texte": "Pierre Morillon est cantonnier à La Grimaudière en 1855. François Morillon, oncle d'Armance Gilbert, y est chef cantonnier en 1894. Un arbre en fait le père et le fils (cotes 9 E 132 6, vue 42, et 9 E 132 10 2, vue 19).",
+     "texte": "Pierre Morillon est cantonnier à La Grimaudière en 1855. François Morillon, oncle d'Armance Gilbert, y est chef cantonnier en 1894. Ils sont père et fils : les actes de 1869 et de 1873 le montrent (cotes 9 E 132 7, image 88, et 9 E 132 11 1, image 1).",
      "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3d6f2f23717e78ea/daogrp/0/42"
     },
     {
@@ -13681,6 +13846,24 @@
      "titre": "Mariés l'hiver, parents l'été suivant",
      "texte": "Lucien et Gabrielle se marient à La Grimaudière le 29 décembre 1923. Leur fille Odette y naît le 1er septembre 1924, huit mois plus tard. La même table porte les deux dates (cote 11 E 6 2 21, images 3 et 4).",
      "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta4b14b16739a4ad7f/daogrp/0/4"
+    },
+    {
+     "sosa": 46,
+     "titre": "Quatre morts dans un acte de mariage",
+     "texte": "Pour se marier en 1869, Pierre Gilbert doit prouver que ses parents et ses grands-parents Gilbert sont morts. L'acte donne donc quatre dates de décès, de 1802 à 1866. C'est son oncle par alliance, François Givelet, qui donne son accord (cote 9 E 132 7, image 88).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2c9ef88dec612e57/daogrp/0/88"
+    },
+    {
+     "sosa": 44,
+     "titre": "Trois générations de Guillot au bourg",
+     "texte": "Le grand-père Louis est journalier, le père Pierre cultivateur, le fils Pierre charron. Les deux fils charrons, Paul et Ferdinand, suivent leur père (décès de 1880 et de 1910).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56adbbcfbe768b6f/daogrp/0/20"
+    },
+    {
+     "sosa": 94,
+     "titre": "Deux Gilbert, deux Morillon",
+     "texte": "Martin Gilbert est le gendre de Pierre Morillon dès 1865. Son frère Pierre épouse à son tour une fille Morillon, Éléonore, en 1869 (cotes 9 E 132 8, image 68, et 9 E 132 7, image 88).",
+     "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta888db3f5a1708773/daogrp/0/68"
     }
    ]
   },
