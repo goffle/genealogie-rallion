@@ -572,7 +572,7 @@
    "bref": "",
    "prenoms": "Marie Jeanne",
    "nom": "Marcon",
-   "naissance": "26 février 1868",
+   "naissance": "24 février 1868",
    "lieu_naissance": "Bordeaux, Gironde",
    "deces": "11 avril 1950",
    "lieu_deces": "Montendre, Charente-Maritime",
@@ -597,8 +597,13 @@
     {
      "nom": "Recensement de Bordeaux : les Marcon, 1876, Cote BORDEAUX 1 F 83, vue 330",
      "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330"
+    },
+    {
+     "nom": "Naissance de Marie Jeanne Marcon, Bordeaux, Cote BORDEAUX 1 E 279, image 36, acte 219",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta900b84bb9483b720/daogrp/0/36"
     }
-   ]
+   ],
+   "note": "Un arbre la dit née le 26 février 1868. C'est la date de l'acte : elle est née deux jours plus tôt. La marge de son acte de naissance porte sa mort à Montendre, le 11 avril 1950."
   },
   {
    "sosa": 18,
@@ -836,12 +841,12 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtae8853053af74a423/daogrp/0/4"
     },
     {
-     "nom": "Recensement de La Grimaudière : le jeune couple Guillot, Cote 8 M 3/126/13, page 2 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
+     "nom": "Recensement de La Grimaudière : le jeune couple Guillot, 1896, Cote 8 M 3/126/13, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf616f487833e2604/daogrp/0/3"
     },
     {
-     "nom": "Recensement de La Grimaudière : Ferdinand Guillot seul, Cote 8 M 3/126/20, page 3 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
+     "nom": "Recensement de La Grimaudière : Ferdinand Guillot seul, 1936, Cote 8 M 3/126/20, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta15bd1febff38de06/daogrp/0/3"
     },
     {
      "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
@@ -887,8 +892,8 @@
      "url": "https://francearchives.gouv.fr/fr/basedenoms/e6483898043f84065148eff8d17f73c3f5e4dbf4"
     },
     {
-     "nom": "Recensement de La Grimaudière : le jeune couple Guillot, Cote 8 M 3/126/13, page 2 (transcription automatique)",
-     "url": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
+     "nom": "Recensement de La Grimaudière : le jeune couple Guillot, 1896, Cote 8 M 3/126/13, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf616f487833e2604/daogrp/0/3"
     },
     {
      "nom": "Naissance de Gabrielle Guillot, La Grimaudière, Cote 9 E 132 9 2, image 23, acte 3",
@@ -1206,7 +1211,7 @@
   },
   {
    "sosa": 34,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Simon",
    "nom": "Marcon",
@@ -1226,14 +1231,18 @@
     {
      "nom": "Recensement de Bordeaux : les Marcon, 1876, Cote BORDEAUX 1 F 83, vue 330",
      "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330"
+    },
+    {
+     "nom": "Naissance de Marie Jeanne Marcon, Bordeaux, Cote BORDEAUX 1 E 279, image 36, acte 219",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta900b84bb9483b720/daogrp/0/36"
     }
    ],
    "naissance": "vers 1814",
-   "metier": "Marchand, fournisseur de chapellerie, puis rentier"
+   "metier": "Marchand de fournitures pour la chapellerie, négociant, puis rentier"
   },
   {
    "sosa": 35,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Jeanne",
    "nom": "Lemoine",
@@ -1261,6 +1270,10 @@
     {
      "nom": "Recensement de Saint-Savin : Mélia, veuve Marcon, 1891, page 16 (transcription automatique)",
      "url": "https://francearchives.gouv.fr/fr/basedenoms/dff8649f8cad1d522c3d069094e69059897e3925"
+    },
+    {
+     "nom": "Naissance de Marie Jeanne Marcon, Bordeaux, Cote BORDEAUX 1 E 279, image 36, acte 219",
+     "url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta900b84bb9483b720/daogrp/0/36"
     }
    ],
    "note": "Le recensement de Bordeaux la nomme Jeanne Lemoine en 1872 et Mélia en 1876. En 1891, à Saint-Savin, Mélia, veuve Marcon, 62 ans, vit chez son gendre Jules Rallion : c'est la même personne.",
@@ -12755,15 +12768,19 @@
    "date": "1896",
    "titre": "Recensement de La Grimaudière : le jeune couple Guillot",
    "commune": "La Grimaudière",
-   "dit": "Le mari est inscrit sous le prénom d'Alfred, pas de Ferdinand. Sa femme est Marie Gilbert, 21 ans, lingère. Cote 8 M 3/126/13, page 2. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
+   "dit": "Au lieu-dit La Croix. Le mari est inscrit sous le prénom d'Alfred, pas de Ferdinand : il a 31 ans et il est charron. Sa femme est Marie Gilbert, 21 ans, lingère. Image lue. Cote 8 M 3/126/13, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf616f487833e2604/daogrp/0/3",
+   "fichier": "actes/vienne-8-m-3-126-13-image-3.webp",
+   "credit": "Archives départementales de la Vienne, 8 M 3/126/13, image 3. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1936",
    "titre": "Recensement de La Grimaudière : Ferdinand Guillot seul",
    "commune": "La Grimaudière",
-   "dit": "Ferdinand Guillot, né en 1864, charron, vit seul. Cote 8 M 3/126/20, page 3. Lu dans la transcription automatique de FranceArchives, pas sur l'image : elle peut contenir des erreurs.",
-   "lien": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
+   "dit": "Ferdinand Guillot, né en 1864, est charron et vit seul. Image lue. Cote 8 M 3/126/20, image 3. L'image publiée ici ne montre que sa ligne.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta15bd1febff38de06/daogrp/0/3",
+   "fichier": "actes/vienne-8-m-3-126-20-image-3-ferdinand-guillot.webp",
+   "credit": "Archives départementales de la Vienne, 8 M 3/126/20, image 3. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1881",
@@ -13044,6 +13061,15 @@
    "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vtaa0c913fd6db61b7a/daoloc/0/304",
    "fichier": "actes/bordeaux-1-f-55-vue-304.webp",
    "credit": "Archives Bordeaux Métropole, BORDEAUX 1 F 55, vue 304. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "26 février 1868",
+   "titre": "Naissance de Marie Jeanne Marcon",
+   "commune": "Bordeaux",
+   "dit": "Elle naît le 24 février à neuf heures du soir, au 7, rue du Parlement-Sainte-Catherine. Son père Simon Marcon, négociant, a 54 ans. Sa mère Jeanne Lemoine en a 39. Le père la déclare deux jours plus tard et signe. Un témoin est chapelier au numéro 8 de la même rue. En marge : morte à Montendre le 11 avril 1950. Image lue. Cote BORDEAUX 1 E 279, image 36, acte 219.",
+   "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vta900b84bb9483b720/daogrp/0/36",
+   "fichier": "actes/bordeaux-1-e-279-image-36.webp",
+   "credit": "Archives Bordeaux Métropole, BORDEAUX 1 E 279, image 36. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
   {
    "date": "1872",
@@ -15546,12 +15572,12 @@
     {
      "sosa": 34,
      "titre": "Un fournisseur de chapellerie à Bordeaux",
-     "texte": "En 1856, rue du Parlement-Sainte-Catherine, Simon Marcon vend des fournitures pour la chapellerie. Il y est encore en 1872, à cinquante-neuf ans, avec sa femme, deux fils, deux filles et deux domestiques. En 1876, il est rentier. Sa plus jeune fille, Jeanne, a quatre ans, puis huit : c'est très probablement la femme de Jules Rallion.",
+     "texte": "En 1856, rue du Parlement-Sainte-Catherine, Simon Marcon vend des fournitures pour la chapellerie. Il y est encore en 1872, à cinquante-neuf ans, avec sa femme, deux fils, deux filles et deux domestiques. En 1876, il est rentier. Sa plus jeune fille, Jeanne, est la femme de Jules Rallion.",
      "cle": "un-chapelier-de-bordeaux",
      "image": "actes/bordeaux-1-f-73-vue-129.webp",
      "legende": "Recensement de Bordeaux : Simon Marcon et sa famille, 1872",
-     "confiance": 70,
-     "pourquoi": "Les trois recensements sont lus. Que cette Jeanne soit la femme de Jules Rallion vient de l'âge, de la ville et du prénom : son acte de mariage n'a pas été lu.",
+     "confiance": 94,
+     "pourquoi": "Les trois recensements et l'acte de naissance de Jeanne sont lus. La marge de l'acte la dit morte à Montendre en 1950, comme la femme de Jules Rallion. Leur acte de mariage n'a pas été lu.",
      "sources": [
       {
        "document": "Recensement de Bordeaux, rue du Parlement-Sainte-Catherine, n° 30 : les Marcon",
@@ -15573,10 +15599,38 @@
        "archives": "Archives Bordeaux Métropole, BORDEAUX 1 F 83, vue 330",
        "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vta40913b9bb065e439/daoloc/0/330",
        "passage": "Marcon Simon, rentier, 60 ; Marcon Mélia, sa femme, 48 ; Marcon Ferdinand, 28 ; Marcon Ludovic, 21 ; Marcon Jeanne, 8 ; Vve Bernadin Rose, domestique, 50"
+      },
+      {
+       "document": "Naissance de Marie Jeanne Marcon",
+       "date": "1868-02-26",
+       "archives": "Archives Bordeaux Métropole, BORDEAUX 1 E 279, image 36, acte 219",
+       "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vta900b84bb9483b720/daogrp/0/36",
+       "passage": "a comparu Simon Marcon, âgé de cinquante quatre ans, négociant rue du parlement Ste Catherine 7, lequel nous a présenté un enfant du sexe féminin né dans sa demeure le vingt quatre du courant à neuf heures du soir, de lui déclarant, et de Jeanne Lemoine, âgée de trente neuf ans, sans profession, son épouse […] En marge : Décédée à Montendre le onze avril mil neuf cent cinquante"
       }
      ],
      "credit": "Archives Bordeaux Métropole, BORDEAUX 1 F 73, vue 129. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
      "credit_url": "https://archives.bordeaux-metropole.fr/ark:/75241/vtadfe1f560c2058bce/daoloc/0/129"
+    },
+    {
+     "sosa": 17,
+     "titre": "Un chapelier témoin de sa naissance",
+     "texte": "Marie Jeanne Marcon naît le 24 février 1868, à neuf heures du soir, chez ses parents, au 7 de la rue du Parlement-Sainte-Catherine, à Bordeaux. Son père a cinquante-quatre ans, sa mère trente-neuf. Un témoin de l'acte est chapelier, au numéro 8 de la même rue.",
+     "cle": "un-chapelier-temoin-de-sa-naissance",
+     "image": "actes/bordeaux-1-e-279-image-36.webp",
+     "legende": "Naissance de Marie Jeanne Marcon, acte du 26 février 1868",
+     "credit": "Archives Bordeaux Métropole, BORDEAUX 1 E 279, image 36. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives.bordeaux-metropole.fr/ark:/75241/vta900b84bb9483b720/daogrp/0/36",
+     "confiance": 95,
+     "pourquoi": "La date, l'heure, l'adresse, les âges et le métier du témoin sont écrits dans l'acte.",
+     "sources": [
+      {
+       "document": "Naissance de Marie Jeanne Marcon",
+       "date": "1868-02-26",
+       "archives": "Archives Bordeaux Métropole, BORDEAUX 1 E 279, image 36, acte 219",
+       "lien": "https://archives.bordeaux-metropole.fr/ark:/75241/vta900b84bb9483b720/daogrp/0/36",
+       "passage": "a comparu Simon Marcon, âgé de cinquante quatre ans, négociant rue du parlement Ste Catherine 7, lequel nous a présenté un enfant du sexe féminin né dans sa demeure le vingt quatre du courant à neuf heures du soir, de lui déclarant, et de Jeanne Lemoine, âgée de trente neuf ans, sans profession, son épouse […] trente neuf ans, chapelier rue du Parlement Ste Catherine 8 […] En marge : Décédée à Montendre le onze avril mil neuf cent cinquante"
+      }
+     ]
     },
     {
      "sosa": 315,
@@ -16211,12 +16265,12 @@
     {
      "sosa": 22,
      "titre": "Le charron de La Grimaudière",
-     "texte": "Ferdinand Guillot est charron à 22 ans, en 1886, chez ses parents. Son père est charron aussi, et sa mère tient une auberge. Il l'est encore en 1936, à 72 ans, et vit seul. En 1896, le recensement l'appelle Alfred (transcriptions automatiques pour 1896 et 1936).",
+     "texte": "Ferdinand Guillot est charron à 22 ans, en 1886, chez ses parents. Son père est charron aussi, et sa mère tient une auberge. En 1896, il vit à La Croix avec sa femme, lingère, et le recensement l'appelle Alfred. Il est encore charron en 1936, à 72 ans, et vit seul.",
      "cle": "le-charron-de-la-grimaudiere",
-     "image": "recit/charron.jpg",
-     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
-     "confiance": 58,
-     "pourquoi": "Le recensement de 1886 est lu. Ceux de 1896 et de 1936 ne sont connus que par une transcription automatique.",
+     "image": "actes/vienne-8-m-3-126-20-image-3-ferdinand-guillot.webp",
+     "legende": "Recensement de La Grimaudière : Ferdinand Guillot, 1936",
+     "confiance": 95,
+     "pourquoi": "Les trois recensements sont lus. Alfred et Ferdinand sont le même homme : même femme, même métier, même âge.",
      "sources": [
       {
        "document": "Recensement de La Grimaudière : Ferdinand Guillot chez ses parents",
@@ -16226,18 +16280,22 @@
        "passage": "Le Bourg. Guillot Pierre, 50, charron, chef de famille ; Pillault Louise, 53, aubergiste, sa femme ; Guillot Ferdinand, 22, charron"
       },
       {
-       "document": "Recensement de La Grimaudière : le jeune couple Guillot (transcription automatique)",
+       "document": "Recensement de La Grimaudière : le jeune couple Guillot",
        "date": "1896",
-       "archives": "FranceArchives, 8 M 3/126/13, page 2",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/b326dceb85f5cedc8020f25f49eabd401db37da8"
+       "archives": "Archives départementales de la Vienne, 8 M 3/126/13, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaf616f487833e2604/daogrp/0/3",
+       "passage": "La Croix. Guillot Alfred, 31, charron, chef de ménage ; Gilbert Marie, 21, lingère, femme"
       },
       {
-       "document": "Recensement de La Grimaudière : Ferdinand Guillot seul (transcription automatique)",
+       "document": "Recensement de La Grimaudière : Ferdinand Guillot seul",
        "date": "1936",
-       "archives": "FranceArchives, 8 M 3/126/20, page 3",
-       "lien": "https://francearchives.gouv.fr/fr/basedenoms/5f2d9985b2f8160327bb098f5194429d9834faef"
+       "archives": "Archives départementales de la Vienne, 8 M 3/126/20, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta15bd1febff38de06/daogrp/0/3",
+       "passage": "16. 1. 1. Guillot Ferdinand, 1864, Vienne, Français, chef mén., charron"
       }
-     ]
+     ],
+     "credit": "Archives départementales de la Vienne, 8 M 3/126/20, image 3. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta15bd1febff38de06/daogrp/0/3"
     },
     {
      "sosa": 20,
