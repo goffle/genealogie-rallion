@@ -1374,6 +1374,10 @@
     {
      "nom": "Mariage de Pierre Alexis Rullier et Clémence Eugénie Rullier, Chamouillac, Cote 2 E 85/9*, vue 59",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Décès de Jeanne Mainguenaud, veuve Rullier, Salignac-de-Mirambeau, Cote 2 E 441/12, vue 109, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029622"
     }
    ],
    "metier": "Marchand épicier",
@@ -2138,6 +2142,10 @@
     {
      "nom": "Décès de Jeanne Marie Garnier, Salignac, Cote 2 E 441/10*, vue 78, acte 5",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029620"
+    },
+    {
+     "nom": "Naissance de Pierre Rullier, Salignac-de-Mirambeau, Cote 2 E 441/2, vue 80, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
     }
    ],
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
@@ -2180,6 +2188,10 @@
     {
      "nom": "Décès de Jeanne Marie Garnier, Salignac, Cote 2 E 441/10*, vue 78, acte 5",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029620"
+    },
+    {
+     "nom": "Naissance de Jeanne Garnier, Salignac-de-Mirambeau, Cote 2 E 441/2, vue 98, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
     }
    ],
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
@@ -3238,12 +3250,21 @@
     {
      "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Naissance de Pierre Rullier, Salignac-de-Mirambeau, Cote 2 E 441/2, vue 80, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
    ],
    "naissance": "vers 1744",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
-   "metier": "Propriétaire laboureur"
+   "metier": "Tisserand, puis propriétaire laboureur",
+   "mariage": "1er mai 1782 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 153,
@@ -3272,11 +3293,20 @@
     {
      "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Naissance de Pierre Rullier, Salignac-de-Mirambeau, Cote 2 E 441/2, vue 80, acte 3",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
    ],
    "naissance": "vers 1757",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
-   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
+   "mariage": "1er mai 1782 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 154,
@@ -3285,7 +3315,7 @@
    "prenoms": "François",
    "nom": "Garnier",
    "deces": "29 mars 1848",
-   "metier": "Cultivateur",
+   "metier": "Laboureur à bœufs, cultivateur",
    "sources": [
     {
      "nom": "Mariage de Pierre Rullier et Jeanne Marie Garnier, Salignac-de-Mirambeau, Cote 2 E 441/5, vue 51",
@@ -3302,11 +3332,24 @@
     {
      "nom": "Décès de Jean Garnier, Salignac, Cote 2 E 441/4*, vue 90",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    },
+    {
+     "nom": "Naissance de Jeanne Garnier, Salignac-de-Mirambeau, Cote 2 E 441/2, vue 98, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
+    },
+    {
+     "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Enterrement de Marie et de François Garnier, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 90",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
    ],
    "naissance": "vers 1762",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
-   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
+   "mariage": "17 juin 1788 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 155,
@@ -3331,11 +3374,24 @@
     {
      "nom": "Décès de Jean Garnier, Salignac, Cote 2 E 441/4*, vue 90",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    },
+    {
+     "nom": "Naissance de Jeanne Garnier, Salignac-de-Mirambeau, Cote 2 E 441/2, vue 98, acte 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
+    },
+    {
+     "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Enterrement de Marie et de François Garnier, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 90",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
    ],
    "naissance": "vers 1772",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
-   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
+   "mariage": "17 juin 1788 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 160,
@@ -4451,15 +4507,25 @@
    "sosa": 308,
    "preuve": "acte",
    "bref": "",
-   "prenoms": "Étienne",
+   "prenoms": "Élie",
    "nom": "Garnier",
-   "deces": "avant 1848",
+   "deces": "vers novembre 1791",
    "sources": [
     {
      "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+    },
+    {
+     "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Enterrement d'Élie Garnier, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 85",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
-   ]
+   ],
+   "metier": "Tisserand",
+   "note": "Le mariage de son fils, en 1788, l'appelle Élie. L'acte de décès de ce fils, en 1848, l'appelle Étienne. L'enterrement de 1791 est probablement le sien : l'acte ne nomme pas sa famille."
   },
   {
    "sosa": 309,
@@ -4467,13 +4533,22 @@
    "bref": "",
    "prenoms": "Marguerite",
    "nom": "Gaboriau",
-   "deces": "avant 1848",
+   "deces": "vers décembre 1782",
    "sources": [
     {
      "nom": "Décès de François Garnier, Salignac-de-Mirambeau, Cote 2 E 441/7, vue 100, acte 4",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029617"
+    },
+    {
+     "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Enterrement de Marguerite Gaboriau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 47",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
-   ]
+   ],
+   "note": "Elle est morte avant juin 1788. L'enterrement de décembre 1782 est très probablement le sien : l'acte ne nomme pas sa famille."
   },
   {
    "sosa": 320,
@@ -8374,6 +8449,14 @@
     {
      "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028124"
+    },
+    {
+     "nom": "Décès de Jeanne Mainguenaud, veuve Rullier, Salignac-de-Mirambeau, Cote 2 E 441/12, vue 109, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029622"
+    },
+    {
+     "nom": "Décès de Jeanne Pérotteau, veuve Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 83, acte 8",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
     }
    ],
    "mariage": "25 octobre 1842 à Chartuzac"
@@ -8411,11 +8494,17 @@
     {
      "nom": "Naissance de Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/4*, vue 35",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028122"
+    },
+    {
+     "nom": "Décès de Jeanne Mainguenaud, veuve Rullier, Salignac-de-Mirambeau, Cote 2 E 441/12, vue 109, acte 2",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029622"
     }
    ],
    "mariage": "25 octobre 1842 à Chartuzac",
    "lieu_naissance": "Chartuzac, Charente-Maritime",
-   "fratrie": "Marie (vers 1810-1888), Barnabé (vers 1811), boucher"
+   "fratrie": "Marie (vers 1810-1888), Barnabé (vers 1811), boucher",
+   "deces": "9 janvier 1899",
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 156,
@@ -8449,9 +8538,13 @@
     {
      "nom": "Décès de Marguerite Martinière, Courpignac, Cote 2 E 138/4*, vue 128",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028324"
+    },
+    {
+     "nom": "Baptême de Jean Rullier, Chamouillac, Collection communale 1774-1792, vue 61",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
     }
    ],
-   "naissance": "29 décembre 1783",
+   "naissance": "28 décembre 1783",
    "lieu_naissance": "Chamouillac, Charente-Maritime",
    "lieu_deces": "Chamouillac, Charente-Maritime",
    "mariage": "30 avril 1805 à Courpignac"
@@ -8616,6 +8709,14 @@
     {
      "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    },
+    {
+     "nom": "Décès de Jeanne Pérotteau, veuve Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 83, acte 8",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Baptême de Jean Mainguenaud, Rouffignac, Cote 2 E 317/1, vue 29",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
     }
    ],
    "mariage": "3 mai 1808 à Chartuzac",
@@ -8627,10 +8728,10 @@
    "bref": "",
    "prenoms": "Jeanne",
    "nom": "Pérotteau",
-   "naissance": "11 janvier 1781",
-   "deces": "après 1842",
+   "naissance": "10 janvier 1781",
+   "deces": "20 novembre 1863",
    "metier": "Cultivatrice",
-   "note": "Elle a 62 ans et vit à Chartuzac au mariage de sa fille, en octobre 1842. La Jeanne Pérotteau morte à Chartuzac en janvier 1850 est une autre personne, célibataire de 42 ans.",
+   "note": "La Jeanne Pérotteau morte à Chartuzac en janvier 1850 est une autre personne, célibataire de 42 ans.",
    "sources": [
     {
      "nom": "Mariage de Jean Rullier et Jeanne Mainguenaud, Chartuzac, Cote 2 E 97/6*, vue 56, acte 2",
@@ -8647,10 +8748,19 @@
     {
      "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    },
+    {
+     "nom": "Décès de Jeanne Pérotteau, veuve Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 83, acte 8",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Baptême de Jeanne Pérotteau, Coux, Collection communale 1781-1793, vue 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028346"
     }
    ],
    "lieu_naissance": "Coux, Charente-Maritime",
-   "mariage": "3 mai 1808 à Chartuzac"
+   "mariage": "3 mai 1808 à Chartuzac",
+   "lieu_deces": "Chamouillac, Charente-Maritime"
   },
   {
    "sosa": 312,
@@ -8667,6 +8777,10 @@
     {
      "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    },
+    {
+     "nom": "Baptême de Jean Rullier, Chamouillac, Collection communale 1774-1792, vue 61",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
     }
    ]
   },
@@ -8686,6 +8800,10 @@
     {
      "nom": "Mariage de Jean Rullier et Jeanne Héraud, Courpignac, Cote 2 E 138/2, vue 205",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039602"
+    },
+    {
+     "nom": "Baptême de Jean Rullier, Chamouillac, Collection communale 1774-1792, vue 61",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
     }
    ]
   },
@@ -8764,6 +8882,10 @@
     {
      "nom": "Décès de Jeanne Mainguenaud, seize ans, Tugéras, Cote 2 E 477/5*, vue 105",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    },
+    {
+     "nom": "Baptême de Jean Mainguenaud, Rouffignac, Cote 2 E 317/1, vue 29",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
     }
    ]
   },
@@ -8790,6 +8912,10 @@
     {
      "nom": "Décès de Barnabé Mainguenaud, Tugéras, Cote 2 E 477/5*, vue 102",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029702"
+    },
+    {
+     "nom": "Baptême de Jean Mainguenaud, Rouffignac, Cote 2 E 317/1, vue 29",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
     }
    ]
   },
@@ -8805,6 +8931,14 @@
     {
      "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    },
+    {
+     "nom": "Décès de Jeanne Pérotteau, veuve Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 83, acte 8",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Baptême de Jeanne Pérotteau, Coux, Collection communale 1781-1793, vue 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028346"
     }
    ]
   },
@@ -8819,6 +8953,14 @@
     {
      "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039612"
+    },
+    {
+     "nom": "Décès de Jeanne Pérotteau, veuve Mainguenaud, Chamouillac, Cote 2 E 85/9*, vue 83, acte 8",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+    },
+    {
+     "nom": "Baptême de Jeanne Pérotteau, Coux, Collection communale 1781-1793, vue 5",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028346"
     }
    ]
   },
@@ -11669,8 +11811,13 @@
     {
      "nom": "Décès de Pierre Rullier, époux Guitreau, Salignac, Cote 2 E 441/4*, vue 87",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
-   ]
+   ],
+   "deces": "avant mai 1782"
   },
   {
    "sosa": 305,
@@ -11682,6 +11829,10 @@
     {
      "nom": "Décès de Pierre Rullier, époux Guitreau, Salignac, Cote 2 E 441/4*, vue 87",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029613"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
    ]
   },
@@ -11695,8 +11846,18 @@
     {
      "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Décès de Marie Guérineau, veuve Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 91",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
-   ]
+   ],
+   "deces": "avant décembre 1792",
+   "metier": "Charron"
   },
   {
    "sosa": 307,
@@ -11708,8 +11869,18 @@
     {
      "nom": "Décès de Marie Guitreau, veuve Rullier, Salignac, Cote 2 E 441/6*, vue 79",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Décès de Marie Guérineau, veuve Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 91",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
-   ]
+   ],
+   "deces": "17 décembre 1792",
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 310,
@@ -11722,8 +11893,13 @@
     {
      "nom": "Décès de Marie Cathelineau, Salignac, Cote 2 E 441/6*, vue 95",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
-   ]
+   ],
+   "metier": "Marchand"
   },
   {
    "sosa": 311,
@@ -11737,6 +11913,10 @@
     {
      "nom": "Décès de Marie Cathelineau, Salignac, Cote 2 E 441/6*, vue 95",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029615"
+    },
+    {
+     "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
     }
    ]
   },
@@ -14449,6 +14629,97 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta4cdf63f40e9df608/daogrp/0/18",
    "fichier": "actes/deux-sevres-4-e-174-15-image-18.webp",
    "credit": "Archives départementales des Deux-Sèvres, 4 E 174 15, image 18. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
+  },
+  {
+   "date": "9 janvier 1899",
+   "titre": "Décès de Jeanne Mainguenaud, veuve Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Elle meurt le 9 janvier 1899 au matin, chez son gendre, au village de chez Guédon, à 77 ans. Elle est née à Chartuzac, veuve de Jean Rullier, fille de Jean Mainguenaud et de Jeanne Pérotteau. Le décès est déclaré par son gendre Pierre Alexis Rullier, marchand, 60 ans, qui signe, et par un voisin, Jean-Baptiste Berthelot, instituteur. Cote 2 E 441/12, vue 109, acte 2.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029622"
+  },
+  {
+   "date": "20 novembre 1863",
+   "titre": "Décès de Jeanne Pérotteau, veuve Mainguenaud",
+   "commune": "Chamouillac",
+   "dit": "Elle meurt le 20 novembre 1863 à neuf heures du matin, chez son gendre Jean Rullier, marchand épicier. L'acte lui donne 84 ans ; elle en a 82. Il la dit née à Chartuzac, alors qu'elle est née à Coux. Elle est veuve de Jean Mainguenaud, fille de Jean Pérotteau et de Marguerite Couilleau, écrit ici Couillaud. Son gendre, qui déclare sa mort, meurt deux mois plus tard. Cote 2 E 85/9*, vue 83, acte 8.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074"
+  },
+  {
+   "date": "26 mars 1798",
+   "titre": "Naissance de Pierre Rullier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Le 6 germinal an VI, à huit heures du matin, son père Pierre Rullier, cultivateur, le présente à la maison commune. Sa mère est Marie Guitreau. Les témoins sont Simon Rullier et un tisserand. Ni le père ni les témoins ne savent signer. Cote 2 E 441/2, vue 80, acte 3.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
+  },
+  {
+   "date": "14 mai 1801",
+   "titre": "Naissance de Jeanne Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Elle naît le 24 floréal an IX, à cinq heures du matin. Son père, François Garnier, est cultivateur et signe l'acte. Sa mère est Marie Cathelineau. L'acte ne lui donne que le prénom de Jeanne. Cote 2 E 441/2, vue 98, acte 5.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039969"
+  },
+  {
+   "date": "29 décembre 1783",
+   "titre": "Baptême de Jean Rullier",
+   "commune": "Chamouillac",
+   "dit": "Il est baptisé le 29 décembre 1783, « né de la veille ». Il est fils de Pierre Rullier et de Catherine Cayé, écrit Cayer. Son parrain est Jean Martin, sa marraine Marguerite Rullier. Un frère, Jacques, avait été baptisé en novembre 1781 (vue 50). Collection communale 1774-1792, vue 61.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
+  },
+  {
+   "date": "27 décembre 1781",
+   "titre": "Baptême de Jean Mainguenaud",
+   "commune": "Rouffignac",
+   "dit": "Il est baptisé le 27 décembre 1781, fils de Barnabé Mainguenaud et de Jeanne Barraud, écrits Minguenau et Barros. Son parrain est Jean Pabureau. Sa marraine, Marie Sorin, porte le même nom que la mère de Barnabé. Cote 2 E 317/1, vue 29.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991"
+  },
+  {
+   "date": "11 janvier 1781",
+   "titre": "Baptême de Jeanne Pérotteau",
+   "commune": "Coux",
+   "dit": "Elle est baptisée le 11 janvier 1781, née la veille, fille de Jean Pérotteau et de Marguerite Couilleau. Le curé de Chartuzac la baptise en l'absence de celui de Coux. Collection communale 1781-1793, vue 5.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028346"
+  },
+  {
+   "date": "17 juin 1788",
+   "titre": "Mariage de François Garnier et Marie Cathelineau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "François, laboureur à bœufs, est fils d'Élie Garnier, tisserand, et de feue Marguerite Gaboriau. Marie est fille de Pierre Cathelineau, marchand, et de Marie Guitreau. François signe. Collection communale 1773-1792, vue 72.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+  },
+  {
+   "date": "1er mai 1782",
+   "titre": "Mariage de Pierre Rullier et Marie Guitreau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Pierre, tisserand, est fils de feu Jean Rullier et de Jeanne Huchet. Marie est fille de Jean Guitreau, charron, et de Marie Guérineau. Tous habitent la paroisse. Collection communale 1773-1792, vue 45.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+  },
+  {
+   "date": "17 décembre 1792",
+   "titre": "Décès de Marie Guérineau, veuve Guitreau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Son fils Charles Guitreau, laboureur au village de la Bordrie, déclare sa mort, vers quatre heures de l'après-midi. Elle est veuve de Jean Guitreau, charron. C'est le métier du père de Marie Guitreau au mariage de 1782. Collection communale 1773-1792, vue 91.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+  },
+  {
+   "date": "23 septembre 1792",
+   "titre": "Enterrement de Marie et de François Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Marie, trois ans, est enterrée le 23 septembre 1792. Son frère François, cinq mois, l'est le 9 octobre. Ils sont enfants de François Garnier, laboureur, et de Marie Cathelineau. Le petit François était né le 18 mai (vue 89). Collection communale 1773-1792, vue 90.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+  },
+  {
+   "date": "8 décembre 1782",
+   "titre": "Enterrement de Marguerite Gaboriau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Elle a environ 57 ans. L'acte ne nomme ni mari ni enfants. C'est très probablement la mère de François Garnier, déjà morte quand il se marie en 1788. Collection communale 1773-1792, vue 47.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+  },
+  {
+   "date": "22 novembre 1791",
+   "titre": "Enterrement d'Élie Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Il est laboureur et a environ 65 ans. L'acte ne nomme pas sa famille. C'est probablement le père de François Garnier, qui était tisserand en 1788. Collection communale 1773-1792, vue 85.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
   }
  ],
  "faits": [
@@ -14778,6 +15049,24 @@
      "lien": "https://selene.bordeaux.fr/ark:/27705/330636101_D_41916/1840/v0062",
      "cle": "joseph-rallion-dans-les-annuaires-de-la-gironde",
      "image": "recit/huissier.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+    },
+    {
+     "sosa": 154,
+     "titre": "Deux enfants perdus en seize jours",
+     "texte": "À Salignac, François Garnier et Marie Cathelineau enterrent leur fille Marie, trois ans, le 23 septembre 1792, puis leur fils François, cinq mois, le 9 octobre. Leur fille Jeanne, l'ancêtre de Paul-Henri, naît neuf ans plus tard (collection communale 1773-1792, vue 90).",
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608",
+     "cle": "deux-enfants-perdus-en-seize-jours",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
+    },
+    {
+     "sosa": 159,
+     "titre": "Belle-mère et gendre, à deux mois près",
+     "texte": "Jeanne Pérotteau meurt le 20 novembre 1863 chez son gendre Jean Rullier, l'épicier de Chamouillac. C'est lui qui déclare sa mort. Il meurt à son tour le 25 janvier 1864 (cote 2 E 85/9*, vues 83 et 86).",
+     "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028074",
+     "cle": "belle-mere-et-gendre-a-deux-mois-pres",
+     "image": "recit/registre.jpg",
      "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel."
     }
    ]
