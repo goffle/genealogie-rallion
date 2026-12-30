@@ -4374,7 +4374,7 @@
    "sosa": 192,
    "prenoms": "Etienne",
    "nom": "Pla",
-   "naissance": "29 août 1765",
+   "naissance": "probablement le 29 août 1765",
    "deces": "1842",
    "preuve": "acte",
    "bref": "",
@@ -5982,7 +5982,7 @@
    "nom": "Pla",
    "naissance": "1726",
    "deces": "1797",
-   "preuve": "acte",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
@@ -5998,14 +5998,14 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
    ],
-   "note": "Ses dates viennent d'un arbre. Les baptêmes de ses enfants le nomment."
+   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, le nomment. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Ses dates viennent aussi de cet arbre."
   },
   {
    "sosa": 385,
    "prenoms": "Marianne",
    "nom": "Alquier",
    "deces": "1805",
-   "preuve": "acte",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
@@ -6021,7 +6021,7 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
    ],
-   "note": "Sa date de mort vient d'un arbre. Les baptêmes de ses enfants la nomment."
+   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, la nomment. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Sa date de mort vient aussi de cet arbre."
   },
   {
    "sosa": 386,
@@ -7178,7 +7178,7 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
    ],
-   "note": "Ses dates viennent d'un arbre. En 1765, le registre nomme le grand-père paternel d'Étienne, Jean Pla, dans un ajout difficile à lire."
+   "note": "Ses dates viennent d'un arbre. En 1765, le registre nomme le grand-père paternel d'Étienne, Jean Pla, dans un ajout difficile à lire. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre."
   },
   {
    "sosa": 769,
@@ -13169,12 +13169,12 @@
   },
   {
    "sosa": 770,
-   "preuve": "acte",
+   "preuve": "recoupe",
    "bref": "",
    "prenoms": "Jean",
    "nom": "Alquier",
    "deces": "après mars 1763",
-   "note": "Il est le parrain de sa petite-fille Anne.",
+   "note": "Le baptême d'Anne Pla, en 1763, le dit grand-père maternel et parrain. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
    "sources": [
     {
      "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
@@ -19925,7 +19925,7 @@
      "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
      "confiance": 74,
-     "pourquoi": "Le baptême est lu, mais le nom du grand-père est un ajout difficile à lire. Que cet Étienne soit l'ancêtre de Paul-Henri vient des parents que lui donne un arbre.",
+     "pourquoi": "Le baptême est lu, mais le nom du grand-père est un ajout difficile à lire. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Le nom et le village correspondent.",
      "sources": [
       {
        "document": "Baptême d'Étienne Pla",
