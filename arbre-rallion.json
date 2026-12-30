@@ -13681,7 +13681,7 @@
    "prenoms": "Marc",
    "nom": "Vié",
    "metier": "Brassier, puis négociant",
-   "deces": "après février 1794",
+   "deces": "après avril 1812",
    "sources": [
     {
      "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
@@ -13710,9 +13710,17 @@
     {
      "nom": "Baptême d'Alexis Vié, l'oncle, Félines-Termenès, Cote 100NUM/5E137/1, image 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Décès de Marianne Bernade, Félines-Termenès, Cote 100NUM/5E137/3, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504132/504933:541523:541524:541527:504132/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 44",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
     }
    ],
-   "note": "Son baptême et ses parents sont déduits. En 1766, un Marc Vié, brassier, fils d'Antoine Vié et de Françoise Gaisset, épouse à Félines Marie Cortade, enterrée en juillet 1768. Le baptême d'Alexis, en 1776, donne à notre Marc un frère Alexis et une sœur Marguerite : le même couple a eu ces deux enfants.",
+   "note": "Son baptême et ses parents sont déduits. En 1766, un Marc Vié, brassier, fils d'Antoine Vié et de Françoise Gaisset, épouse à Félines Marie Cortade, enterrée en juillet 1768. Le baptême d'Alexis, en 1776, donne à notre Marc un frère Alexis et une sœur Marguerite : le même couple a eu ces deux enfants. Il est vivant à la mort de sa femme, en avril 1812.",
    "naissance": "5 février 1746",
    "lieu_naissance": "Félines-Termenès, Aude"
   },
@@ -13722,8 +13730,8 @@
    "bref": "",
    "prenoms": "Marianne",
    "nom": "Bernade",
-   "deces": "après février 1794",
-   "note": "Le baptême de 1776 l'appelle Marie.",
+   "deces": "5 avril 1812",
+   "note": "Le baptême de 1776 l'appelle Marie. L'acte de son décès écrit Bernéde.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
@@ -13736,8 +13744,14 @@
     {
      "nom": "Baptême de Jeanne Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 122",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Décès de Marianne Bernade, Félines-Termenès, Cote 100NUM/5E137/3, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504132/504933:541523:541524:541527:504132/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1744",
+   "lieu_deces": "Félines-Termenès, Aude"
   },
   {
    "sosa": 942,
@@ -13746,7 +13760,7 @@
    "prenoms": "Alexis",
    "nom": "Fontanel",
    "metier": "Ménager",
-   "deces": "après février 1794",
+   "deces": "après décembre 1813",
    "sources": [
     {
      "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
@@ -13755,9 +13769,19 @@
     {
      "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 36",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Décès de Rose Lusque, Félines-Termenès, Cote 100NUM/5E137/4, image 19",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504133/504933:541523:541524:541527:504133/1107/1710"
     }
    ],
-   "mariage": "31 janvier 1769 à Termes"
+   "mariage": "31 janvier 1769 à Termes",
+   "naissance": "vers le 9 février 1736",
+   "lieu_naissance": "Félines-Termenès, Aude"
   },
   {
    "sosa": 943,
@@ -13765,7 +13789,7 @@
    "bref": "",
    "prenoms": "Rose",
    "nom": "Lusque",
-   "deces": "après février 1794",
+   "deces": "30 décembre 1813",
    "note": "À Félines, son nom est difficile à lire et ressemble à Lesque. À Termes, où elle se marie, le curé écrit Lusque.",
    "sources": [
     {
@@ -13775,9 +13799,15 @@
     {
      "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    },
+    {
+     "nom": "Décès de Rose Lusque, Félines-Termenès, Cote 100NUM/5E137/4, image 19",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504133/504933:541523:541524:541527:504133/1107/1710"
     }
    ],
-   "mariage": "31 janvier 1769 à Termes"
+   "mariage": "31 janvier 1769 à Termes",
+   "naissance": "vers 1733",
+   "lieu_deces": "Félines-Termenès, Aude"
   },
   {
    "sosa": 1874,
@@ -13899,8 +13929,17 @@
     {
      "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    },
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 36",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
     }
-   ]
+   ],
+   "mariage": "10 février 1733 à Félines-Termenès"
   },
   {
    "sosa": 1885,
@@ -13908,13 +13947,28 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Vié",
-   "note": "Elle habite Félines-Termenès. Son lien avec les Vié de la même famille n'est pas connu.",
+   "note": "Les curés écrivent son nom Vié ou Viguier. Son lien avec Antoine Vié, le père supposé de Marc, n'est pas prouvé.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Viguier, Félines-Termenès, Cote 100NUM/AC137/1E3, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 36",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
     }
-   ]
+   ],
+   "naissance": "30 octobre 1713",
+   "lieu_naissance": "Félines-Termenès, Aude",
+   "mariage": "10 février 1733 à Félines-Termenès"
   },
   {
    "sosa": 1886,
@@ -14065,6 +14119,10 @@
     {
      "nom": "Baptême d'Alexis Vié, l'oncle, Félines-Termenès, Cote 100NUM/5E137/1, image 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 44",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
     }
    ]
   },
@@ -14091,6 +14149,95 @@
     {
      "nom": "Baptême d'Alexis Vié, l'oncle, Félines-Termenès, Cote 100NUM/5E137/1, image 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 44",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3768,
+   "prenoms": "Nicolas",
+   "nom": "Fontanel",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après février 1733",
+   "sources": [
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême de Paul Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 54",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3769,
+   "prenoms": "Antoinette",
+   "nom": "Galine",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1733",
+   "note": "Son nom se lit mal au mariage de son fils. Il est clair au baptême de Paul, en 1708.",
+   "sources": [
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême de Paul Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 54",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3770,
+   "prenoms": "Jean",
+   "nom": "Vié",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1733",
+   "mariage": "11 août 1706 à Félines-Termenès",
+   "note": "Il vient de la paroisse de Vignevieille. Les curés écrivent son nom Viguié, Viguier ou Vié.",
+   "sources": [
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Viguier, Félines-Termenès, Cote 100NUM/AC137/1E3, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Viguié et Louise Barrote, Félines-Termenès, Cote 100NUM/AC137/1E3, image 51",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3771,
+   "prenoms": "Louise",
+   "nom": "Barrot",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après février 1733",
+   "mariage": "11 août 1706 à Félines-Termenès",
+   "note": "Les actes de 1706 et de 1713 l'appellent Barrote.",
+   "sources": [
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Viguier, Félines-Termenès, Cote 100NUM/AC137/1E3, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Viguié et Louise Barrote, Félines-Termenès, Cote 100NUM/AC137/1E3, image 51",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
     }
    ]
   }
@@ -14169,7 +14316,7 @@
   {
    "sosa": 470,
    "titre": "Les Vié et les Fontanel à Félines-Termenès",
-   "texte": "Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes de 1769 à 1779. Le mariage de Marc Vié et Marianne Bernade n'est ni à Félines ni à Termes dans les pages lues. S'il est veuf de Marie Cortade, il se remarie entre juillet 1768 et juin 1771, dans une autre paroisse. Cet acte prouverait ses parents, Antoine Vié et Françoise Gaisset."
+   "texte": "Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes de 1769 à 1779. Le mariage de Marc Vié et Marianne Bernade n'est ni à Félines ni à Termes dans les pages lues. S'il est veuf de Marie Cortade, il se remarie entre juillet 1768 et juin 1771, dans une autre paroisse. Cet acte prouverait ses parents, Antoine Vié et Françoise Gaisset. Le décès de Marc pourrait aussi les nommer : il est vivant en avril 1812 et n'est pas dans les listes de décès de Félines jusqu'en 1822. Le mariage d'Antoine et Françoise n'est pas à Félines dans les pages lues de 1733 à 1743. Davejean, d'où vient le parrain Jean Gaisset, est la première paroisse à voir."
   },
   {
    "sosa": 384,
@@ -14215,6 +14362,11 @@
    "sosa": 745,
    "titre": "Louise Thomas ou Louise Auriau ?",
    "texte": "La mère de Vincent s'appelle Louise Thomas à l'enterrement de son fils, en 1778, et Louise Auriau au mariage de sa fille Jeanne, en 1776. Deux baptêmes de Saint-Clair, en 1731 et 1738, donnent à un François Daphy une femme nommée Marie Auriau. Le nom Auriau en sort renforcé, mais le prénom change et un autre François Daphy vit là. Le baptême de Vincent, vers 1734, est introuvable : il manque les registres de Saint-Clair de mai 1732 à 1736. Le mariage n'est pas dans les pages lues, de juin 1727 à avril 1732."
+  },
+  {
+   "sosa": 706,
+   "titre": "Les Fraudreau et les Gaudin à Assais",
+   "texte": "Le baptême de Michel Fraudreau, celui de Marie Gaudin et les mariages de leurs parents ne sont pas dans les pages lues d'Assais, de décembre 1696 à août 1704. Quelques-unes sont tachées. Restent la fin de 1704 à février 1727, les années avant 1696 et les paroisses voisines. Ces actes fixeraient les noms des deux mères, Muyot et Rajeaux. Des familles Miot vivent dans la paroisse en 1701, mais rien ne les relie à Charlotte."
   }
  ],
  "parcours": [],
@@ -18045,10 +18197,10 @@
    "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 34. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   },
   {
-   "date": "fin 1741",
+   "date": "3 décembre 1741",
    "titre": "Baptême de Marguerite Vié",
    "commune": "Félines-Termenès",
-   "dit": "Marguerite est la fille d'Antoine Vié et de Françoise Gaisset. Son parrain est Jean Gaisset, de Davejean. Le haut de la page est abîmé et la date manque : l'acte suit un baptême de novembre 1741. Cote 100NUM/5E137/1, image 13.",
+   "dit": "Marguerite est la fille d'Antoine Vié et de Françoise Gaisset. Son parrain est Jean Gaisset, de Davejean. Le haut de la page est abîmé : la date se lit dans l'autre exemplaire du registre. Cote 100NUM/5E137/1, image 13.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
    "fichier": "actes/aude-100num-5e137-1-image-13.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 13. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
@@ -18079,6 +18231,78 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
    "fichier": "actes/aude-100num-5e137-1-image-92.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 92. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "11 août 1706",
+   "titre": "Mariage de Jean Viguié et Louise Barrote",
+   "commune": "Félines-Termenès",
+   "dit": "Jean Viguié est de la paroisse de Vignevieille. Louise Barrote est de Félines. L'acte ne nomme pas leurs parents. Cote 100NUM/AC137/1E3, image 51.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e3-image-51.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 51. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "15 avril 1708",
+   "titre": "Baptême de Paul Fontanel",
+   "commune": "Félines-Termenès",
+   "dit": "Paul, né le 12, est le fils de Nicolas Fontanel et d'Antoinette Galine. Cote 100NUM/AC137/1E3, image 54.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e3-image-54.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 54. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1er novembre 1713",
+   "titre": "Baptême de Marie Viguier",
+   "commune": "Félines-Termenès",
+   "dit": "Marie, née le 30 octobre, est la fille de Jean Viguier et de Louise Barrote. Sa marraine est Marie Bérard. Cote 100NUM/AC137/1E3, image 73.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e3-image-73.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 73. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 février 1733",
+   "titre": "Mariage de Marc Fontanel et Marie Vié",
+   "commune": "Félines-Termenès",
+   "dit": "Marc est le fils de Nicolas Fontanel et de feue Antoinette Galine. Marie est la fille de feu Jean Vié et de Louise Barrot. Antoine Vié est témoin. Cote 100NUM/AC137/1E3, image 29.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e3-image-29.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 29. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "12 février 1736",
+   "titre": "Baptême d'Alexis Fontanel",
+   "commune": "Félines-Termenès",
+   "dit": "Alexis, âgé de trois jours, est le fils de Marc Fontanel et de Marie Viguier. Son parrain est Alexis Pla. L'encre a coulé sur une partie de l'acte. Cote 100NUM/AC137/1E3, image 36.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e3-image-36.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 36. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "3 décembre 1741",
+   "titre": "Baptême de Marguerite Vié",
+   "commune": "Félines-Termenès",
+   "dit": "Marguerite est la fille d'Antoine Vié et de Françoise Gaisset. Son parrain est Jean Gaisset, de Davejean, et sa marraine Marguerite Vié. C'est l'autre exemplaire du registre. Cote 100NUM/AC137/1E3, image 44.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e3-image-44.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 44. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "5 avril 1812",
+   "titre": "Décès de Marianne Bernade",
+   "commune": "Félines-Termenès",
+   "dit": "Marianne, ménagère de soixante-huit ans, meurt à cinq heures du matin dans la maison de son mari, Marc Vié, qui déclare le décès et signe. Le maire écrit son nom Bernéde. Cote 100NUM/5E137/3, image 122.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504132/504933:541523:541524:541527:504132/1107/1710",
+   "fichier": "actes/aude-100num-5e137-3-image-122.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/3, image 122. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "31 décembre 1813",
+   "titre": "Décès de Rose Lusque",
+   "commune": "Félines-Termenès",
+   "dit": "Rose, ménagère d'environ quatre-vingts ans, est morte la veille à onze heures du soir. Son mari, Alexis Fontanel, déclare le décès et ne sait pas signer. Cote 100NUM/5E137/4, image 19.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504133/504933:541523:541524:541527:504133/1107/1710",
+   "fichier": "actes/aude-100num-5e137-4-image-19.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/4, image 19. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -23306,8 +23530,8 @@
      "legende": "Baptême de Marc Vié, 6 février 1746",
      "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 19. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
-     "confiance": 78,
-     "pourquoi": "Les baptêmes sont lus, mais aucun acte ne nomme à la fois Marianne Bernade et les parents de Marc. L'année 1744 manque dans le registre. Le mariage le prouverait.",
+     "confiance": 79,
+     "pourquoi": "Les baptêmes sont lus, et l'autre exemplaire du registre, lu pour 1744, ne montre pas de second Marc. Mais aucun acte ne nomme à la fois Marianne Bernade et les parents de Marc. Le mariage le prouverait.",
      "sources": [
       {
        "document": "Baptême de Marc Vié",
@@ -23318,7 +23542,7 @@
       },
       {
        "document": "Baptême de Marguerite Vié",
-       "date": "1741",
+       "date": "1741-12-03",
        "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 13",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
        "passage": "fille d'antoine et de françoise gaysset"
@@ -23336,6 +23560,13 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 128",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
        "passage": "alexis vié fils legitime et naturel de marc vié brassier"
+      },
+      {
+       "document": "Baptême de Marguerite Vié",
+       "date": "1741-12-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 44",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "jean gaysset de davejan"
       }
      ]
     },
@@ -23364,6 +23595,118 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 100",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
        "passage": "marie cortade femme de marc vié brassier morte le jour auparavant agée d'environ trente ans"
+      }
+     ]
+    },
+    {
+     "sosa": 1885,
+     "titre": "Quatre parents nommés en 1733",
+     "texte": "Le 10 février 1733, Marc Fontanel épouse Marie Vié à Félines. L'acte nomme les quatre parents. Le père de Marie, Jean Vié, et la mère de Marc, Antoinette Galine, sont déjà morts. Marie a dix-neuf ans.",
+     "cle": "marc-et-marie-au-mariage-de-1733",
+     "image": "actes/aude-100num-ac137-1e3-image-29.webp",
+     "legende": "Mariage de Marc Fontanel et Marie Vié, 10 février 1733",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 29. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+     "confiance": 85,
+     "pourquoi": "L'acte est lu, mais l'encre a coulé et le nom d'Antoinette y est difficile. Le baptême de Paul, en 1708, le donne clairement.",
+     "sources": [
+      {
+       "document": "Mariage de Marc Fontanel et Marie Vié",
+       "date": "1733-02-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 29",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "et de louise barrot"
+      },
+      {
+       "document": "Baptême de Paul Fontanel",
+       "date": "1708-04-15",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 54",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "fils de nicolas fontanel et de antoinette galine"
+      },
+      {
+       "document": "Baptême de Marie Viguier",
+       "date": "1713-11-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 73",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "marie viguier fille de iean viguier et de louise barrote mariés"
+      }
+     ]
+    },
+    {
+     "sosa": 3770,
+     "titre": "Un marié venu de Vignevieille",
+     "texte": "Le 11 août 1706, Jean Viguié, de la paroisse de Vignevieille, épouse Louise Barrote à Félines. Leur fille Marie naît sept ans plus tard. Quand elle se marie, en 1733, le curé écrit Vié et non plus Viguier.",
+     "cle": "un-marie-de-vignevieille",
+     "image": "actes/aude-100num-ac137-1e3-image-51.webp",
+     "legende": "Mariage de Jean Viguié et Louise Barrote, 11 août 1706",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 51. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+     "confiance": 82,
+     "pourquoi": "Les trois actes sont lus. Que Vié et Viguié soient le même nom se déduit de la mère, Louise Barrot, nommée à chaque fois.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Viguié et Louise Barrote",
+       "date": "1706-08-11",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 51",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "iean viguié de la parroisse de vignevielle et louise barrote de ma parroisse"
+      },
+      {
+       "document": "Baptême de Marie Viguier",
+       "date": "1713-11-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 73",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "marie viguier fille de iean viguier et de louise barrote"
+      },
+      {
+       "document": "Mariage de Marc Fontanel et Marie Vié",
+       "date": "1733-02-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 29",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "et de louise barrot"
+      }
+     ]
+    },
+    {
+     "sosa": 941,
+     "titre": "Marianne meurt chez elle, à Félines",
+     "texte": "Le 5 avril 1812, à cinq heures du matin, Marianne Bernade meurt dans la maison de son mari. Elle a soixante-huit ans. Marc Vié déclare lui-même le décès et signe : il a donc vécu au moins jusque-là.",
+     "cle": "marianne-meurt-chez-elle-en-1812",
+     "image": "actes/aude-100num-5e137-3-image-122.webp",
+     "legende": "Décès de Marianne Bernade, 5 avril 1812",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E137/3, image 122. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504132/504933:541523:541524:541527:504132/1107/1710",
+     "confiance": 88,
+     "pourquoi": "L'acte est lu en entier. Le maire écrit Bernéde au lieu de Bernade ; le prénom, le mari et le village concordent.",
+     "sources": [
+      {
+       "document": "Décès de Marianne Bernade",
+       "date": "1812-04-05",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/3, image 122",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504132/504933:541523:541524:541527:504132/1107/1710",
+       "passage": "marianne bernéde femme vié agée de soixante huit ans"
+      }
+     ]
+    },
+    {
+     "sosa": 943,
+     "titre": "Rose meurt un soir de décembre 1813",
+     "texte": "Rose Lusque meurt à Félines le 30 décembre 1813, à onze heures du soir. Elle a environ quatre-vingts ans. Alexis Fontanel, son mari depuis 1769, déclare le décès le lendemain. Il ne sait pas signer.",
+     "cle": "rose-meurt-a-la-fin-de-1813",
+     "image": "actes/aude-100num-5e137-4-image-19.webp",
+     "legende": "Décès de Rose Lusque, 31 décembre 1813",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E137/4, image 19. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504133/504933:541523:541524:541527:504133/1107/1710",
+     "confiance": 90,
+     "pourquoi": "L'acte est lu en entier et nomme le mari. L'âge est donné à peu près.",
+     "sources": [
+      {
+       "document": "Décès de Rose Lusque",
+       "date": "1813-12-31",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/4, image 19",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504133/504933:541523:541524:541527:504133/1107/1710",
+       "passage": "rose lusque"
       }
      ]
     }
