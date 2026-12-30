@@ -5165,6 +5165,10 @@
     {
      "nom": "Sépulture de Jeanne Aubry, enfant, Moncontour, Cote E DEPOT 161 GG 12 1, image 48",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/48"
+    },
+    {
+     "nom": "Baptême de Gabrielle Marthe Aubry, Moncontour, Cote E DEPOT 161 GG 12 1, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/34"
     }
    ]
   },
@@ -5196,6 +5200,10 @@
     {
      "nom": "Sépulture de Jeanne Aubry, enfant, Moncontour, Cote E DEPOT 161 GG 12 1, image 48",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/48"
+    },
+    {
+     "nom": "Baptême de Gabrielle Marthe Aubry, Moncontour, Cote E DEPOT 161 GG 12 1, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/34"
     }
    ],
    "lieu_deces": "Messais, Vienne",
@@ -7314,10 +7322,15 @@
     {
      "nom": "Baptême de Louise Fraudreau, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 29",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/29"
+    },
+    {
+     "nom": "Mariage de Michel Fraudreau et Marie Gaudin, Assais, Cote E DEPOT 142 2 E 16 3, image 59",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59"
     }
    ],
    "deces": "avant novembre 1761",
-   "metier": "Journalier, puis laboureur"
+   "metier": "Journalier, puis laboureur",
+   "mariage": "25 février 1727 à Assais, Deux-Sèvres"
   },
   {
    "sosa": 707,
@@ -7341,9 +7354,14 @@
     {
      "nom": "Baptême de Louise Fraudreau, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 29",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/29"
+    },
+    {
+     "nom": "Mariage de Michel Fraudreau et Marie Gaudin, Assais, Cote E DEPOT 142 2 E 16 3, image 59",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59"
     }
    ],
-   "deces": "après novembre 1761"
+   "deces": "après novembre 1761",
+   "mariage": "25 février 1727 à Assais, Deux-Sèvres"
   },
   {
    "sosa": 708,
@@ -13676,9 +13694,27 @@
     {
      "nom": "Baptême de Jeanne Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 122",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marc Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 19",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Mariage de Marc Vié et Marie Cortade, Félines-Termenès, Cote 100NUM/5E137/1, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Vié, l'oncle, Félines-Termenès, Cote 100NUM/5E137/1, image 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
     }
    ],
-   "note": "En juillet 1768, un Marc Vié, brassier, enterre à Félines sa femme, Marie Cortade. C'est peut-être lui, avant Marianne Bernade."
+   "note": "Son baptême et ses parents sont déduits. En 1766, un Marc Vié, brassier, fils d'Antoine Vié et de Françoise Gaisset, épouse à Félines Marie Cortade, enterrée en juillet 1768. Le baptême d'Alexis, en 1776, donne à notre Marc un frère Alexis et une sœur Marguerite : le même couple a eu ces deux enfants.",
+   "naissance": "5 février 1746",
+   "lieu_naissance": "Félines-Termenès, Aude"
   },
   {
    "sosa": 941,
@@ -13945,6 +13981,118 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9cffa5765924f283/daogrp/0/10"
     }
    ]
+  },
+  {
+   "sosa": 1412,
+   "prenoms": "Hilaire",
+   "nom": "Fraudreau",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1727",
+   "sources": [
+    {
+     "nom": "Mariage de Michel Fraudreau et Marie Gaudin, Assais, Cote E DEPOT 142 2 E 16 3, image 59",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59"
+    }
+   ]
+  },
+  {
+   "sosa": 1413,
+   "prenoms": "Charlotte",
+   "nom": "Muyot",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après février 1727",
+   "note": "Elle est au mariage de son fils. Son nom se lit mal : Muyot ou Muyet.",
+   "sources": [
+    {
+     "nom": "Mariage de Michel Fraudreau et Marie Gaudin, Assais, Cote E DEPOT 142 2 E 16 3, image 59",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59"
+    }
+   ]
+  },
+  {
+   "sosa": 1414,
+   "prenoms": "René",
+   "nom": "Gaudin",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1727",
+   "sources": [
+    {
+     "nom": "Mariage de Michel Fraudreau et Marie Gaudin, Assais, Cote E DEPOT 142 2 E 16 3, image 59",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59"
+    }
+   ]
+  },
+  {
+   "sosa": 1415,
+   "prenoms": "Marie",
+   "nom": "Rajeaux",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1727",
+   "note": "La première lettre de son nom est difficile : Rajeaux ou Vajeaux. Ses frères Louis et Michel sont au mariage de sa fille.",
+   "sources": [
+    {
+     "nom": "Mariage de Michel Fraudreau et Marie Gaudin, Assais, Cote E DEPOT 142 2 E 16 3, image 59",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59"
+    }
+   ]
+  },
+  {
+   "sosa": 1880,
+   "prenoms": "Antoine",
+   "nom": "Vié",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "après septembre 1766",
+   "metier": "Brassier",
+   "note": "Le lien avec Marc est déduit : ses enfants Marc, Marguerite et Alexis portent les prénoms du père, de la tante et de l'oncle nommés au baptême de 1776. Un autre Antoine Vié, plus vieux, vivait dans la paroisse.",
+   "sources": [
+    {
+     "nom": "Baptême de Marc Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 19",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Mariage de Marc Vié et Marie Cortade, Félines-Termenès, Cote 100NUM/5E137/1, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Vié, l'oncle, Félines-Termenès, Cote 100NUM/5E137/1, image 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1881,
+   "prenoms": "Françoise",
+   "nom": "Gaisset",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le lien avec Marc est déduit : ses enfants Marc, Marguerite et Alexis portent les prénoms du père, de la tante et de l'oncle nommés au baptême de 1776. Son nom s'écrit aussi Gaysset, Gueisset ou Gaichet.",
+   "sources": [
+    {
+     "nom": "Baptême de Marc Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 19",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Mariage de Marc Vié et Marie Cortade, Félines-Termenès, Cote 100NUM/5E137/1, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Vié, l'oncle, Félines-Termenès, Cote 100NUM/5E137/1, image 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -14021,7 +14169,7 @@
   {
    "sosa": 470,
    "titre": "Les Vié et les Fontanel à Félines-Termenès",
-   "texte": "La naissance de leur fille Marie Vié est trouvée, et le mariage d'Alexis Fontanel et Rose Lusque aussi, à Termes en 1769. Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes de 1769 à 1779. Reste le mariage de Marc Vié et Marianne Bernade."
+   "texte": "Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes de 1769 à 1779. Le mariage de Marc Vié et Marianne Bernade n'est ni à Félines ni à Termes dans les pages lues. S'il est veuf de Marie Cortade, il se remarie entre juillet 1768 et juin 1771, dans une autre paroisse. Cet acte prouverait ses parents, Antoine Vié et Françoise Gaisset."
   },
   {
    "sosa": 384,
@@ -14036,12 +14184,12 @@
   {
    "sosa": 162,
    "titre": "Le mariage de Pierre Proust et Marie Aubry",
-   "texte": "Il a eu lieu avant mars 1780 : ce mois-là, le couple baptise puis enterre une petite Marie à Messais. Il n'est ni à Messais de 1768 à 1779, ni à Notre-Dame de Moncontour de 1776 à 1779, ni dans les pages lues de Saint-Nicolas de Moncontour, de 1774 à 1779. Restent Notre-Dame avant 1776 et les paroisses voisines."
+   "texte": "Il a eu lieu avant mars 1780 : ce mois-là, le couple baptise puis enterre une petite Marie à Messais. Il n'est ni à Messais de 1768 à 1779, ni à Notre-Dame de Moncontour de 1771 à 1779, ni dans les pages lues de Saint-Nicolas de Moncontour, de mai 1772 à 1779. En février 1775, un autre Pierre Proust se marie à Notre-Dame, mais ses parents ne sont pas les mêmes. Restent les paroisses voisines."
   },
   {
    "sosa": 344,
    "titre": "Le mariage de Pierre Dubois et Catherine Neveu",
-   "texte": "Il est antérieur à avril 1756. Il n'est pas dans les pages lues des deux paroisses de Moncontour. Il dirait si Catherine est bien la fille de Pierre Neveu et de Jeanne Aubert."
+   "texte": "Il est antérieur à avril 1756. Il n'est ni dans les pages lues de Notre-Dame de Moncontour, ni à Saint-Nicolas de janvier 1753 à mai 1756. Il dirait si Catherine est bien la fille de Pierre Neveu et de Jeanne Aubert."
   },
   {
    "sosa": 704,
@@ -17877,6 +18025,60 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9cffa5765924f283/daogrp/0/10",
    "fichier": "actes/vienne-9-e-263-1-1-image-10.webp",
    "credit": "Archives départementales de la Vienne, 9 E 263 1 1, image 10. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 février 1727",
+   "titre": "Mariage de Michel Fraudreau et Marie Gaudin",
+   "commune": "Assais",
+   "dit": "Michel est le fils de feu Hilaire Fraudreau et de Charlotte Muyot, présente. Marie est la fille de feu René Gaudin et de feue Marie Rajeaux. Le mariage est béni dans la chapelle de Sarzay. Cote E DEPOT 142 2 E 16 3, image 59.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59",
+   "fichier": "actes/deux-sevres-e-depot-142-2-e-16-3-image-59.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 59. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "3 mars 1753",
+   "titre": "Baptême de Gabrielle Marthe Aubry",
+   "commune": "Moncontour",
+   "dit": "Gabrielle Marthe est la fille de Pierre Aubry et de Marthe Girard. Son parrain est Pierre de Lhomme. Cote E DEPOT 161 GG 12 1, image 34.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/34",
+   "fichier": "actes/vienne-e-depot-161-gg-12-1-image-34.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 34. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "fin 1741",
+   "titre": "Baptême de Marguerite Vié",
+   "commune": "Félines-Termenès",
+   "dit": "Marguerite est la fille d'Antoine Vié et de Françoise Gaisset. Son parrain est Jean Gaisset, de Davejean. Le haut de la page est abîmé et la date manque : l'acte suit un baptême de novembre 1741. Cote 100NUM/5E137/1, image 13.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+   "fichier": "actes/aude-100num-5e137-1-image-13.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 13. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "6 février 1746",
+   "titre": "Baptême de Marc Vié",
+   "commune": "Félines-Termenès",
+   "dit": "Marc, né la veille, est le fils d'Antoine Vié, brassier, et de Françoise Gaisset. Son parrain est Marc Fontanel. Cote 100NUM/5E137/1, image 19.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+   "fichier": "actes/aude-100num-5e137-1-image-19.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 19. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 août 1755",
+   "titre": "Baptême d'Alexis Vié, l'oncle",
+   "commune": "Félines-Termenès",
+   "dit": "Alexis, né la veille, est le fils d'Antoine Vié, brassier, et de Françoise Gaisset. Son parrain est Alexis Valent. Cote 100NUM/5E137/1, image 52.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+   "fichier": "actes/aude-100num-5e137-1-image-52.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 52. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "septembre 1766",
+   "titre": "Mariage de Marc Vié et Marie Cortade",
+   "commune": "Félines-Termenès",
+   "dit": "Marc, brassier, est le fils d'Antoine Vié, brassier, et de Françoise Gaisset. Marie est la fille de Jean Cortade. Les deux pères sont là. Le jour se lit mal ; le dernier ban est du 7 septembre. Cote 100NUM/5E137/1, image 92.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+   "fichier": "actes/aude-100num-5e137-1-image-92.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 92. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -20855,6 +21057,48 @@
        "passage": "fils de françois daphid et de marie auriau"
       }
      ]
+    },
+    {
+     "sosa": 706,
+     "titre": "Mariés à la chapelle de Sarzay",
+     "texte": "Le 25 février 1727, Michel Fraudreau épouse Marie Gaudin dans la chapelle de Sarzay, paroisse d'Assais. Il a perdu son père, elle a perdu ses deux parents. La mère de Michel est là, avec des oncles des deux côtés. Aucun parent ne sait signer.",
+     "cle": "maries-a-la-chapelle-de-sarzay",
+     "image": "actes/deux-sevres-e-depot-142-2-e-16-3-image-59.webp",
+     "legende": "Mariage de Michel Fraudreau et Marie Gaudin, 25 février 1727",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 59. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59",
+     "confiance": 85,
+     "pourquoi": "L'acte est lu en entier et nomme les quatre parents. Les noms des deux mères, Muyot et Rajeaux, sont difficiles à lire.",
+     "sources": [
+      {
+       "document": "Mariage de Michel Fraudreau et Marie Gaudin",
+       "date": "1727-02-25",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 59",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/59",
+       "passage": "du futur mariage de michel fraudreau fils de deffunct hilaire fraudreau"
+      }
+     ]
+    },
+    {
+     "sosa": 327,
+     "titre": "Gabrielle, baptisée à Moncontour en 1753",
+     "texte": "Le 3 mars 1753, Pierre Aubry et Marthe Girard font baptiser une fille, Gabrielle Marthe, à Moncontour. Vingt-trois ans plus tard, à Messais, leur fille Gabrielle épouse Jean Proust.",
+     "cle": "gabrielle-baptisee-a-moncontour",
+     "image": "actes/vienne-e-depot-161-gg-12-1-image-34.webp",
+     "legende": "Baptême de Gabrielle Marthe Aubry, 3 mars 1753",
+     "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 34. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/34",
+     "confiance": 85,
+     "pourquoi": "Le baptême est lu et nomme les deux parents. Que ce soit la mariée de 1776 se déduit du prénom et des parents.",
+     "sources": [
+      {
+       "document": "Baptême de Gabrielle Marthe Aubry",
+       "date": "1753-03-03",
+       "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 34",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/34",
+       "passage": "fille legitime de pierre aubry et de marthe girard"
+      }
+     ]
     }
    ]
   },
@@ -23050,6 +23294,76 @@
        "archives": "Archives départementales de l'Aude, 100NUM/AC388/1E1, image 123",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710",
        "passage": "alexis fontanel fils legitime et naturel de feu marc fontanel et de marie vié"
+      }
+     ]
+    },
+    {
+     "sosa": 940,
+     "titre": "Un oncle et une tante pour retrouver les parents",
+     "texte": "En 1776, Marc Vié choisit pour son fils un parrain, son frère Alexis, et une marraine, sa sœur Marguerite. Dans les pages lues à Félines, un seul couple a eu un Marc, une Marguerite et un Alexis : Antoine Vié, brassier, et Françoise Gaisset. Ce Marc est né le 5 février 1746.",
+     "cle": "un-oncle-et-une-tante-au-bapteme",
+     "image": "actes/aude-100num-5e137-1-image-19.webp",
+     "legende": "Baptême de Marc Vié, 6 février 1746",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 19. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+     "confiance": 78,
+     "pourquoi": "Les baptêmes sont lus, mais aucun acte ne nomme à la fois Marianne Bernade et les parents de Marc. L'année 1744 manque dans le registre. Le mariage le prouverait.",
+     "sources": [
+      {
+       "document": "Baptême de Marc Vié",
+       "date": "1746-02-06",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 19",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "fils d'antoine"
+      },
+      {
+       "document": "Baptême de Marguerite Vié",
+       "date": "1741",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 13",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "fille d'antoine et de françoise gaysset"
+      },
+      {
+       "document": "Baptême d'Alexis Vié, l'oncle",
+       "date": "1755-08-26",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 52",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "est né alexis vié"
+      },
+      {
+       "document": "Baptême d'Alexis Vié",
+       "date": "1776-01-28",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 128",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "alexis vié fils legitime et naturel de marc vié brassier"
+      }
+     ]
+    },
+    {
+     "sosa": 940,
+     "titre": "Un premier mariage à vingt ans",
+     "texte": "En septembre 1766, un Marc Vié, brassier, épouse Marie Cortade à Félines. Elle meurt en juillet 1768, à trente ans environ. C'est sans doute le nôtre, avant Marianne Bernade : leur premier enfant connu naît en juin 1771.",
+     "cle": "un-premier-mariage-a-vingt-ans",
+     "image": "actes/aude-100num-5e137-1-image-92.webp",
+     "legende": "Mariage de Marc Vié et Marie Cortade, septembre 1766",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 92. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+     "confiance": 70,
+     "pourquoi": "Le mariage et la sépulture de Marie Cortade sont lus. Qu'il s'agisse du mari de Marianne Bernade est déduit du nom, du métier, du lieu et des dates.",
+     "sources": [
+      {
+       "document": "Mariage de Marc Vié et Marie Cortade",
+       "date": "1766-09",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 92",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "marie cortade"
+      },
+      {
+       "document": "Sépulture de Marie Cortade",
+       "date": "1768-07-07",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 100",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "marie cortade femme de marc vié brassier morte le jour auparavant agée d'environ trente ans"
       }
      ]
     }
