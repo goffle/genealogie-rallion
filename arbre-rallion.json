@@ -2604,14 +2604,18 @@
     {
      "nom": "Décès de Louis Pillault, Verrue, Cote 9 E 343 12, image 77",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77"
+    },
+    {
+     "nom": "Naissance de Louis Pillault, Verrue, Cote 9 E 343 3 4, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/55"
     }
    ],
    "lieu_deces": "Verrue, Vienne",
-   "naissance": "vers 1800",
+   "naissance": "probablement le 7 août 1801",
    "deces": "18 avril 1856",
    "lieu_naissance": "Verrue, Vienne",
    "metier": "Journalier",
-   "note": "Il a trente-deux ans en 1832, mais son acte de décès ne lui en donne que cinquante-trois en 1856. Cet acte nomme sa femme Marie Baudin, et non Marguerite. C'est sans doute le même homme : même nom, même métier, même commune."
+   "note": "Son acte de naissance n'est relié à lui que par son nom, sa commune et son âge. La table des naissances de Verrue de 1792 à 1802 n'a pas d'autre Louis Pillault. L'acte de 1832 lui donne trente-deux ans, celui de son décès cinquante-trois. Ce dernier nomme sa femme Marie Baudin, et non Marguerite. C'est sans doute le même homme : même nom, même métier, même commune."
   },
   {
    "sosa": 91,
@@ -15224,7 +15228,7 @@
    "nom": "Pillault",
    "preuve": "recoupe",
    "bref": "",
-   "note": "L'acte de décès de Louis Pillault le nomme. Le lien est déduit : l'acte de décès de Louis, en 1856, appelle sa femme Marie Baudin et non Marguerite.",
+   "note": "Trois actes le nomment : la naissance de Louis Pillault en 1801, la mort de sa sœur Madeleine la même année, et la mort de Louis en 1856. Le lien reste déduit, car l'acte de 1856 appelle la femme de Louis Marie Baudin et non Marguerite. Le mariage de Louis trancherait.",
    "sources": [
     {
      "nom": "Décès de Louis Pillault, Verrue, Cote 9 E 343 12, image 77",
@@ -15233,6 +15237,14 @@
     {
      "nom": "Naissance de Louise Pillault, Verrue, Cote 9 E 343 7, image 55",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55"
+    },
+    {
+     "nom": "Naissance de Louis Pillault, Verrue, Cote 9 E 343 3 4, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/55"
+    },
+    {
+     "nom": "Décès de Madeleine Pillault, Verrue, Cote 9 E 343 3 4, image 44",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/44"
     }
    ]
   },
@@ -15242,7 +15254,7 @@
    "nom": "Manteau",
    "preuve": "recoupe",
    "bref": "",
-   "note": "L'acte de décès de Louis Pillault la nomme. Le lien est déduit : l'acte de décès de Louis, en 1856, appelle sa femme Marie Baudin et non Marguerite.",
+   "note": "Trois actes la nomment : la naissance de Louis Pillault en 1801, la mort de sa sœur Madeleine la même année, et la mort de Louis en 1856. Le lien reste déduit, car l'acte de 1856 appelle la femme de Louis Marie Baudin et non Marguerite. Le mariage de Louis trancherait.",
    "sources": [
     {
      "nom": "Décès de Louis Pillault, Verrue, Cote 9 E 343 12, image 77",
@@ -15251,6 +15263,14 @@
     {
      "nom": "Naissance de Louise Pillault, Verrue, Cote 9 E 343 7, image 55",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55"
+    },
+    {
+     "nom": "Naissance de Louis Pillault, Verrue, Cote 9 E 343 3 4, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/55"
+    },
+    {
+     "nom": "Décès de Madeleine Pillault, Verrue, Cote 9 E 343 3 4, image 44",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/44"
     }
    ]
   },
@@ -15797,7 +15817,7 @@
   {
    "sosa": 90,
    "titre": "Le mariage de Louis Pillault et Marguerite Baudin",
-   "texte": "Il nommerait les parents des deux époux et dirait si Marguerite et Marie Baudin sont la même femme. Il n'est pas dans la table des mariages de Verrue de 1823 à 1832 (cote 11 E 309 1 1). Restent les communes voisines, comme Guesnes, où vit son frère Vincent."
+   "texte": "Il nommerait les parents des deux époux et dirait si Marguerite et Marie Baudin sont la même femme. Il n'est pas dans les tables de mariages de 1823 à 1832 de Verrue (cote 11 E 309 1 1), de Guesnes (cote 11 E 124 1 1, images 40 et 41) et de Monts-sur-Guesnes (cote 11 E 185 1 1, image 50). Le mariage a peut-être eu lieu dans la commune de Marguerite Baudin, qui n'est pas connue."
   },
   {
    "sosa": 414,
@@ -20296,6 +20316,24 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
    "fichier": "actes/aude-100num-5e123-2-image-123.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 123. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 août 1801",
+   "titre": "Naissance de Louis Pillault",
+   "commune": "Verrue",
+   "dit": "L'acte est daté du 19 thermidor an 9. Louis est né le jour même. Il est fils de Vincent Pillault, propriétaire, et de Marie Manteau. Son père signe avec le témoin René Guillon. Acte 17, sur la page de gauche. Cote 9 E 343 3 4, image 55.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/55",
+   "fichier": "actes/vienne-9-e-343-3-4-image-55.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 343 3 4, image 55. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "12 février 1801",
+   "titre": "Décès de Madeleine Pillault",
+   "commune": "Verrue",
+   "dit": "L'acte est daté du 23 pluviôse an 9. Madeleine est morte la veille au soir, à deux ans et huit mois. Elle est fille de Vincent Pillault, journalier, et de Marie Manteau. Acte 16, sur la page de droite. Cote 9 E 343 3 4, image 44.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/44",
+   "fichier": "actes/vienne-9-e-343-3-4-image-44.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 343 3 4, image 44. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -23553,8 +23591,8 @@
      "legende": "Décès de Louis Pillault, 18 avril 1856",
      "credit": "Archives départementales de la Vienne, 9 E 343 12, image 77. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77",
-     "confiance": 72,
-     "pourquoi": "L'acte est lu et nomme les parents. Mais il appelle la femme de Louis Marie Baudin, alors que celle de 1832 est Marguerite. C'est donc déduit que les deux Louis sont le même homme.",
+     "confiance": 78,
+     "pourquoi": "L'acte est lu et nomme les parents. Une naissance de 1801 à Verrue donne les mêmes. Mais l'acte de 1856 appelle la femme de Louis Marie Baudin, alors que celle de 1832 est Marguerite. C'est donc déduit que les deux Louis sont le même homme.",
      "sources": [
       {
        "document": "Décès de Louis Pillault",
@@ -23576,6 +23614,13 @@
        "archives": "Archives départementales de la Vienne, 9 E 343 12, image 78",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/78",
        "passage": "fille de feu Louis Pillault et de Marie Baudin"
+      },
+      {
+       "document": "Naissance de Louis Pillault",
+       "date": "1801-08-07",
+       "archives": "Archives départementales de la Vienne, 9 E 343 3 4, image 55",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/55",
+       "passage": "vincent pillault propriétaire et de marie manteau"
       }
      ]
     },
@@ -23728,6 +23773,34 @@
        "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 5, image 38",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438647.1438654/daogrp/0/38",
        "passage": "rené, jean, et perrine panier enfans de l'epouse"
+      }
+     ]
+    },
+    {
+     "sosa": 180,
+     "titre": "Une fille perdue, un fils la même année",
+     "texte": "En février 1801, à Verrue, Vincent Pillault déclare la mort de sa fille Madeleine, à deux ans et huit mois. En août de la même année, il déclare la naissance de Louis et signe l'acte. En février, l'acte le dit journalier. En août, il le dit propriétaire.",
+     "cle": "une-fille-perdue-un-fils-la-meme-annee",
+     "image": "actes/vienne-9-e-343-3-4-image-55.webp",
+     "legende": "Naissance de Louis Pillault, 7 août 1801",
+     "credit": "Archives départementales de la Vienne, 9 E 343 3 4, image 55. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/55",
+     "confiance": 86,
+     "pourquoi": "Les deux actes sont lus et nomment les mêmes parents. L'écriture de l'acte de février est serrée. Que ce Louis soit l'ancêtre est déduit de son nom, de sa commune et de son âge.",
+     "sources": [
+      {
+       "document": "Naissance de Louis Pillault",
+       "date": "1801-08-07",
+       "archives": "Archives départementales de la Vienne, 9 E 343 3 4, image 55",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/55",
+       "passage": "vincent pillault propriétaire et de marie manteau"
+      },
+      {
+       "document": "Décès de Madeleine Pillault",
+       "date": "1801-02-12",
+       "archives": "Archives départementales de la Vienne, 9 E 343 3 4, image 44",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/44",
+       "passage": "vincent pillault journallier et de marie manteau"
       }
      ]
     }
