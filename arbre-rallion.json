@@ -12693,10 +12693,15 @@
     {
      "nom": "Publication du mariage de Jean Grazeille et Anne Fabre, Padern, Cote 100NUM/5E270/3, image 125",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
    ],
    "mariage": "21 octobre 1778 à Padern",
-   "lieu_naissance": "Cucugnan, Aude"
+   "lieu_naissance": "Cucugnan, Aude",
+   "naissance": "17 novembre 1753"
   },
   {
    "sosa": 463,
@@ -12767,10 +12772,15 @@
     {
      "nom": "Publication du mariage de Jean Grazeille et Anne Fabre, Padern, Cote 100NUM/5E270/3, image 125",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
    ],
    "mariage": "21 octobre 1778 à Padern",
-   "lieu_naissance": "Cucugnan, Aude"
+   "lieu_naissance": "Cucugnan, Aude",
+   "naissance": "17 novembre 1753"
   },
   {
    "sosa": 511,
@@ -12965,15 +12975,20 @@
    "bref": "",
    "prenoms": "Louis",
    "nom": "Bertrand",
-   "deces": "après janvier 1757",
+   "deces": "probablement le 5 janvier 1772",
    "metier": "Brassier",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. On l'appelle Roussel. Son enterrement est relié à lui par son gendre, le maçon Jean Bertrand, mari de sa fille Mariette.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Louis Bertrand, dit Roussel, Padern, Cote 100NUM/5E270/1, image 98",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1700"
   },
   {
    "sosa": 1018,
@@ -12981,15 +12996,20 @@
    "bref": "",
    "prenoms": "Louis",
    "nom": "Bertrand",
-   "deces": "après janvier 1757",
+   "deces": "probablement le 5 janvier 1772",
    "metier": "Brassier",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. On l'appelle Roussel. Son enterrement est relié à lui par son gendre, le maçon Jean Bertrand, mari de sa fille Mariette.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Louis Bertrand, dit Roussel, Padern, Cote 100NUM/5E270/1, image 98",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1700"
   },
   {
    "sosa": 923,
@@ -12997,8 +13017,8 @@
    "bref": "",
    "prenoms": "Geneviève",
    "nom": "…",
-   "deces": "avant janvier 1757",
-   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "deces": "avant le 5 février 1754",
+   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. Trois mariages de filles de Louis et Geneviève la nomment, chaque fois avec un nom différent : Quittard ou Guittard en 1754, Balent en 1757, Chauffe en 1763.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -13012,8 +13032,8 @@
    "bref": "",
    "prenoms": "Geneviève",
    "nom": "…",
-   "deces": "avant janvier 1757",
-   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "deces": "avant le 5 février 1754",
+   "note": "Son nom de famille est difficile à lire, peut-être Balent. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. Trois mariages de filles de Louis et Geneviève la nomment, chaque fois avec un nom différent : Quittard ou Guittard en 1754, Balent en 1757, Chauffe en 1763.",
    "sources": [
     {
      "nom": "Mariage de Vincent Séguier et Marianne Bertrand, Padern, Cote 100NUM/5E270/1, image 31",
@@ -13038,8 +13058,17 @@
     {
      "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
-   ]
+   ],
+   "mariage": "3 février 1751 à Cucugnan"
   },
   {
    "sosa": 1020,
@@ -13058,8 +13087,17 @@
     {
      "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
-   ]
+   ],
+   "mariage": "3 février 1751 à Cucugnan"
   },
   {
    "sosa": 925,
@@ -13068,7 +13106,7 @@
    "prenoms": "Catherine",
    "nom": "Yzard",
    "deces": "après septembre 1779",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. Son acte de mariage écrit son nom Isard.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -13077,8 +13115,17 @@
     {
      "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
-   ]
+   ],
+   "mariage": "3 février 1751 à Cucugnan"
   },
   {
    "sosa": 1021,
@@ -13087,7 +13134,7 @@
    "prenoms": "Catherine",
    "nom": "Yzard",
    "deces": "après septembre 1779",
-   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "note": "C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. Son acte de mariage écrit son nom Isard.",
    "sources": [
     {
      "nom": "Mariage de Joseph Grazeille et Anne Boriès, Padern, Cote 100NUM/5E270/1, image 125",
@@ -13096,8 +13143,17 @@
     {
      "nom": "Baptême de Catherine Grazielle, Padern, Cote 100NUM/5E270/1, image 130",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
-   ]
+   ],
+   "mariage": "3 février 1751 à Cucugnan"
   },
   {
    "sosa": 926,
@@ -13189,15 +13245,24 @@
    "bref": "",
    "prenoms": "Étienne",
    "nom": "Bertrand",
-   "deces": "après janvier 1768",
+   "deces": "après décembre 1778",
    "metier": "Brassier",
-   "note": "Les noms des parents du marié sont écrits par-dessus des mots barrés. Ils se lisent avec prudence.",
+   "note": "Les noms des parents du marié, en 1768, sont écrits par-dessus des mots barrés. On l'appelle Regachou, comme son fils Louis.",
    "sources": [
     {
      "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Bertrand et Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Cartade, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "probablement le 30 janvier 1741 à Padern"
   },
   {
    "sosa": 909,
@@ -13205,13 +13270,27 @@
    "bref": "",
    "prenoms": "Anne",
    "nom": "Bertrand",
-   "note": "Les noms des parents du marié sont écrits par-dessus des mots barrés. Ils se lisent avec prudence.",
+   "note": "Elle s'appelle sans doute Jeanne, et non Anne. L'acte de 1768, mal lisible, peut se lire Anne. Mais au baptême de sa petite-fille Jeanne, en 1769, la grand-mère et marraine est Jeanne Bertrand.",
    "sources": [
     {
      "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Bertrand et Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Bertrand, sa grand-mère marraine, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de François Cartade, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "deces": "après mars 1777",
+   "mariage": "probablement le 30 janvier 1741 à Padern"
   },
   {
    "sosa": 910,
@@ -13937,7 +14016,7 @@
    "nom": "Bertrand",
    "metier": "Ménager",
    "deces": "après juillet 1776",
-   "note": "Son lien avec les autres Bertrand de Padern n'est pas connu. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "C'est très probablement le même homme que Joseph Bertrand, dit Guignaire, père de Cécile. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
@@ -13946,8 +14025,21 @@
     {
      "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Bertrand, Padern, Cote 100NUM/5E270/1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "décembre 1759 à Padern"
   },
   {
    "sosa": 506,
@@ -13957,7 +14049,7 @@
    "nom": "Bertrand",
    "metier": "Ménager",
    "deces": "après juillet 1776",
-   "note": "Son lien avec les autres Bertrand de Padern n'est pas connu. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "C'est très probablement le même homme que Joseph Bertrand, dit Guignaire, père de Cécile. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
@@ -13966,8 +14058,21 @@
     {
      "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Bertrand, Padern, Cote 100NUM/5E270/1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "décembre 1759 à Padern"
   },
   {
    "sosa": 467,
@@ -13976,7 +14081,7 @@
    "prenoms": "Marie",
    "nom": "Bertrand",
    "deces": "après novembre 1798",
-   "note": "Elle porte le même nom que la mère de Jean Martin. Ce sont deux femmes. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "Elle porte le même nom que la mère de Jean Martin. Ce sont deux femmes. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri. C'est très probablement la même femme que la mère de Cécile Bertrand.",
    "sources": [
     {
      "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
@@ -13985,8 +14090,21 @@
     {
      "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Bertrand, Padern, Cote 100NUM/5E270/1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "décembre 1759 à Padern"
   },
   {
    "sosa": 507,
@@ -13995,7 +14113,7 @@
    "prenoms": "Marie",
    "nom": "Bertrand",
    "deces": "après novembre 1798",
-   "note": "Elle porte le même nom que la mère de Jean Martin. Ce sont deux femmes. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "Elle porte le même nom que la mère de Jean Martin. Ce sont deux femmes. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri. C'est très probablement la même femme que la mère de Cécile Bertrand.",
    "sources": [
     {
      "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
@@ -14004,8 +14122,21 @@
     {
      "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Bertrand, Padern, Cote 100NUM/5E270/1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "décembre 1759 à Padern"
   },
   {
    "sosa": 448,
@@ -14412,6 +14543,10 @@
     {
      "nom": "Baptême d'Anne Boriès, Padern, Cote 100NUM/5E270/1, image 147",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marianne Boriès, Padern, Cote 100NUM/5E270/1, image 124",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ]
   },
@@ -14429,6 +14564,10 @@
     },
     {
      "nom": "Baptême d'Anne Boriès, Padern, Cote 100NUM/5E270/1, image 147",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marianne Boriès, Padern, Cote 100NUM/5E270/1, image 124",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ]
@@ -15554,7 +15693,7 @@
    "bref": "",
    "deces": "avant novembre 1796",
    "metier": "Ménager",
-   "note": "Un Joseph Bertrand, ménager, marié à une Marie Bertrand, est aussi le père de Marguerite, née en 1776. C'est peut-être le même couple, mais aucun acte lu ne le dit.",
+   "note": "On l'appelle Guignaire. C'est très probablement aussi le père de Marguerite, née en 1776. Il était veuf quand il a épousé Marie.",
    "sources": [
     {
      "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
@@ -15563,8 +15702,21 @@
     {
      "nom": "Baptême de Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 90",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Bertrand, Padern, Cote 100NUM/5E270/1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "décembre 1759 à Padern"
   },
   {
    "sosa": 951,
@@ -15574,7 +15726,7 @@
    "bref": "",
    "naissance": "vers 1736",
    "deces": "après novembre 1796",
-   "note": "L'acte de 1796 la dit de la commune de Saint-Louis.",
+   "note": "L'acte de 1796 la dit de la commune de Saint-Louis. C'est très probablement aussi la mère de Marguerite, née en 1776.",
    "sources": [
     {
      "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
@@ -15583,8 +15735,21 @@
     {
      "nom": "Baptême de Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 90",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Bertrand, Padern, Cote 100NUM/5E270/1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "mariage": "décembre 1759 à Padern"
   },
   {
    "sosa": 756,
@@ -15792,6 +15957,452 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 1848,
+   "prenoms": "Jean",
+   "nom": "Grazeille",
+   "preuve": "acte",
+   "bref": "",
+   "metier": "Cordonnier",
+   "naissance": "vers 1680",
+   "deces": "9 octobre 1752",
+   "lieu_deces": "Cucugnan, Aude",
+   "note": "Il signe au mariage de son fils Pierre, en 1751. L'enterrement de 1752 donne son nom et son métier, mais pas sa famille. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1849,
+   "prenoms": "Marie",
+   "nom": "Fontaine",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Son nom est ajouté entre les lignes de l'acte de mariage de son fils, en 1751. Il se lit mal : Fontaine, ou peut-être Fontanel. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1850,
+   "prenoms": "Pierre",
+   "nom": "Isard",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de sa fille Catherine, en 1751, le nomme. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1851,
+   "prenoms": "Catherine",
+   "nom": "Caunelle",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de sa fille Catherine, en 1751, la nomme. Au mariage de deux autres filles, en 1753, le curé écrit aussi Caunaille. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 2040,
+   "prenoms": "Jean",
+   "nom": "Grazeille",
+   "preuve": "acte",
+   "bref": "",
+   "metier": "Cordonnier",
+   "naissance": "vers 1680",
+   "deces": "9 octobre 1752",
+   "lieu_deces": "Cucugnan, Aude",
+   "note": "Il signe au mariage de son fils Pierre, en 1751. L'enterrement de 1752 donne son nom et son métier, mais pas sa famille. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Enterrement de Jean Grazeille, Cucugnan, Cote 100NUM/5E113/2, image 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 2041,
+   "prenoms": "Marie",
+   "nom": "Fontaine",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Son nom est ajouté entre les lignes de l'acte de mariage de son fils, en 1751. Il se lit mal : Fontaine, ou peut-être Fontanel. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 2042,
+   "prenoms": "Pierre",
+   "nom": "Isard",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de sa fille Catherine, en 1751, le nomme. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 2043,
+   "prenoms": "Catherine",
+   "nom": "Caunelle",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de sa fille Catherine, en 1751, la nomme. Au mariage de deux autres filles, en 1753, le curé écrit aussi Caunaille. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1816,
+   "prenoms": "Bernard",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "L'acte de mariage de 1741 le nomme. Le lien entre ce couple et les parents de Louis Bertrand est déduit des prénoms et des baptêmes de leurs petits-enfants.",
+   "sources": [
+    {
+     "nom": "Mariage d'Étienne Bertrand et Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1817,
+   "prenoms": "Jeanne",
+   "nom": "Darbon",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant le 30 janvier 1741",
+   "note": "L'acte de mariage de 1741 la nomme et la dit déjà morte. Le lien entre ce couple et les parents de Louis Bertrand est déduit des prénoms et des baptêmes de leurs petits-enfants.",
+   "sources": [
+    {
+     "nom": "Mariage d'Étienne Bertrand et Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1818,
+   "prenoms": "Étienne",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "L'acte de mariage de 1741 le nomme. Le lien entre ce couple et les parents de Louis Bertrand est déduit des prénoms et des baptêmes de leurs petits-enfants.",
+   "sources": [
+    {
+     "nom": "Mariage d'Étienne Bertrand et Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1819,
+   "prenoms": "Marguerite",
+   "nom": "Guisard",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "L'acte de mariage de 1741 la nomme. Le lien entre ce couple et les parents de Louis Bertrand est déduit des prénoms et des baptêmes de leurs petits-enfants.",
+   "sources": [
+    {
+     "nom": "Mariage d'Étienne Bertrand et Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 5",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1894,
+   "prenoms": "François",
+   "nom": "Cartade",
+   "preuve": "acte",
+   "bref": "",
+   "metier": "Meunier",
+   "deces": "après mai 1778",
+   "note": "Il est le parrain de deux de ses petits-enfants, en 1777 et en 1778.",
+   "sources": [
+    {
+     "nom": "Baptême de Marianne Boriès, Padern, Cote 100NUM/5E270/1, image 124",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de François Cartade, Padern, Cote 100NUM/5E270/1, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Cartade, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1895,
+   "prenoms": "Marguerite",
+   "nom": "Delpey",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "après décembre 1778",
+   "note": "Elle est la femme de François Cartade et la mère de Jean Cartade. Jean est dit oncle maternel d'Anne Boriès : elle est donc très probablement la mère de Catherine.",
+   "sources": [
+    {
+     "nom": "Baptême de Marguerite Cartade, Padern, Cote 100NUM/5E270/1, image 126",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1900,
+   "prenoms": "Pierre",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "metier": "Ménager",
+   "deces": "avant février 1765",
+   "note": "On l'appelle Pierrat. Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1901,
+   "prenoms": "Raymonde",
+   "nom": "Delprat",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1691",
+   "deces": "1er novembre 1756",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle est enterrée à Padern le 2 novembre 1756, comme femme de Pierrat Bertrand (cote 100NUM/5E270/1, image 18). Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1902,
+   "prenoms": "Pierre",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "metier": "Brassier",
+   "deces": "avant décembre 1759",
+   "note": "Ce n'est pas le Pierre Bertrand dit Pierrat, père de Joseph. Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1903,
+   "prenoms": "Antoinette",
+   "nom": "Azaïs",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1699",
+   "deces": "17 janvier 1779",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle est enterrée le 18 janvier 1779, veuve en secondes noces d'Étienne Delpeit (cote 100NUM/5E270/1, image 133). Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 932,
+   "prenoms": "Pierre",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "metier": "Ménager",
+   "deces": "avant février 1765",
+   "note": "On l'appelle Pierrat. Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 933,
+   "prenoms": "Raymonde",
+   "nom": "Delprat",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1691",
+   "deces": "1er novembre 1756",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle est enterrée à Padern le 2 novembre 1756, comme femme de Pierrat Bertrand (cote 100NUM/5E270/1, image 18). Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 934,
+   "prenoms": "Pierre",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "metier": "Brassier",
+   "deces": "avant décembre 1759",
+   "note": "Ce n'est pas le Pierre Bertrand dit Pierrat, père de Joseph. Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 935,
+   "prenoms": "Antoinette",
+   "nom": "Azaïs",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1699",
+   "deces": "17 janvier 1779",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle est enterrée le 18 janvier 1779, veuve en secondes noces d'Étienne Delpeit (cote 100NUM/5E270/1, image 133). Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1012,
+   "prenoms": "Pierre",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "metier": "Ménager",
+   "deces": "avant février 1765",
+   "note": "On l'appelle Pierrat. Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1013,
+   "prenoms": "Raymonde",
+   "nom": "Delprat",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1691",
+   "deces": "1er novembre 1756",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle est enterrée à Padern le 2 novembre 1756, comme femme de Pierrat Bertrand (cote 100NUM/5E270/1, image 18). Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1014,
+   "prenoms": "Pierre",
+   "nom": "Bertrand",
+   "preuve": "recoupe",
+   "bref": "",
+   "metier": "Brassier",
+   "deces": "avant décembre 1759",
+   "note": "Ce n'est pas le Pierre Bertrand dit Pierrat, père de Joseph. Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1015,
+   "prenoms": "Antoinette",
+   "nom": "Azaïs",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1699",
+   "deces": "17 janvier 1779",
+   "lieu_deces": "Padern, Aude",
+   "note": "Elle est enterrée le 18 janvier 1779, veuve en secondes noces d'Étienne Delpeit (cote 100NUM/5E270/1, image 133). Joseph et Marie Bertrand sont très probablement les parents de Cécile et de Marguerite : ces deux filles sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 39",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Bertrand et Catherine Crambes, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -15972,8 +16583,8 @@
   },
   {
    "sosa": 950,
-   "titre": "Joseph et Marie Bertrand : un couple ou deux ?",
-   "texte": "À Padern, un Joseph Bertrand, ménager, et une Marie Bertrand ont Cécile en 1771 et Marguerite en 1776. Les deux filles sont ancêtres de Paul-Henri. Il faudrait lire les autres baptêmes, ou un acte qui dit Cécile et Marguerite sœurs."
+   "titre": "Joseph et Marie Bertrand : l'acte qui le dirait clairement",
+   "texte": "Tout indique un seul couple, marié en décembre 1759. Il manque un acte qui dise Cécile, née en 1771, et Marguerite, née en 1776, sœurs. À ne pas confondre : un Joseph Bertrand et une Marie Montagner ont un fils Jean en septembre 1760. Les actes de Padern de 1761 et de 1764 manquent dans le registre en ligne."
   },
   {
    "sosa": 374,
@@ -16009,6 +16620,36 @@
    "sosa": 1912,
    "titre": "La mort de Jean Loumagne et Isabeau Izard",
    "texte": "Un Jean Loumagne d'environ quatre-vingts ans est enterré à Duilhac en mars 1759, et une Isabeau Isard d'environ soixante-dix ans en septembre 1759 (cote 100NUM/5E123/2, images 87 et 88). Les actes ne nomment ni conjoint ni enfant : rien ne prouve que ce soit eux."
+  },
+  {
+   "sosa": 910,
+   "titre": "Les parents de Jean Gilles Bertrand",
+   "texte": "Il épouse Françoise Bassas avant 1747, puis Marie Pons avant mai 1754. Les deux mariages manquent : le registre en ligne de Padern (cote 100NUM/5E270/1) saute 1742 à 1750, 1752 et 1753. Un Jean Bertrand, fils de Gilles, apparaît en février 1741 (image 6). Rien ne prouve que ce soit lui."
+  },
+  {
+   "sosa": 923,
+   "titre": "Le nom de Geneviève",
+   "texte": "Trois de ses filles se marient à Padern, et le curé écrit trois noms : Quittard ou Guittard en 1754, Balent en 1757, Chauffe en 1763 (cote 100NUM/5E270/1, images 26, 31 et 49). Elle meurt avant février 1754. Le registre en ligne n'a ni les baptêmes de ses enfants ni son mariage."
+  },
+  {
+   "sosa": 926,
+   "titre": "Les parents d'Antoine Boriès et de Marie Darbon",
+   "texte": "Leur fils Joseph est baptisé le 1er septembre 1740 (cote 100NUM/5E270/1, image 9). Leur mariage est plus ancien : le registre en ligne ne garde que 1737 avant cette date, et il n'y est pas. En 1762, Antoine est dit oncle de Joseph, fils de Pierre Boriès (image 43). Il était donc frère de Pierre."
+  },
+  {
+   "sosa": 944,
+   "titre": "Le mariage d'Antoine Montgaillard et Jeanne Poutou",
+   "texte": "Leur fils Jean Baptiste naît à Montgaillard le 2 décembre 1780. Jeanne vient de Cubières. Leur mariage se cherche dans les registres de ces deux villages, avant 1780. Ils n'ont pas encore été lus."
+  },
+  {
+   "sosa": 946,
+   "titre": "Le mariage de Jean Boriès et Catherine Cartade",
+   "texte": "Il nommerait les parents de Jean. Ils se marient entre septembre 1773 et mai 1778. Il n'est pas dans les pages lues de Padern (cote 100NUM/5E270/1). Les baptêmes et mariages de 1775 y manquent : c'est sans doute l'année."
+  },
+  {
+   "sosa": 1848,
+   "titre": "Les Grazeille et les Isard avant 1749",
+   "texte": "Le registre en ligne de Cucugnan (cote 100NUM/5E113/2) commence en 1749. Les mariages de Jean Grazeille et de Pierre Isard sont plus anciens."
   }
  ],
  "parcours": [],
@@ -20525,6 +21166,123 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
    "fichier": "actes/aude-100num-5e123-2-image-84.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 84. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "3 février 1751",
+   "titre": "Mariage de Pierre Grazeille et Catherine Isard",
+   "commune": "Cucugnan",
+   "dit": "Pierre est fils de Jean Graselles, cordonnier, et de Marie Fontaine. Catherine est fille de Pierre Isard et de Catherine Caunelle. Le nom de Marie est ajouté entre les lignes et se lit mal. Le marié et son père signent. Cote 100NUM/5E113/2, image 7.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+   "fichier": "actes/aude-100num-5e113-2-image-7.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 7. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "18 novembre 1753",
+   "titre": "Baptême de Joseph Grazeille",
+   "commune": "Cucugnan",
+   "dit": "Joseph est né la veille. Il est fils de Pierre Graselle, cordonnier, et de Catherine Isard. Son parrain est Joseph Graselle, son oncle paternel. Cote 100NUM/5E113/2, image 15.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+   "fichier": "actes/aude-100num-5e113-2-image-15.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 15. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 octobre 1752",
+   "titre": "Enterrement de Jean Grazeille",
+   "commune": "Cucugnan",
+   "dit": "Jean Graselle, cordonnier, est mort la veille. L'acte lui donne environ soixante-douze ans. Cote 100NUM/5E113/2, image 13.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+   "fichier": "actes/aude-100num-5e113-2-image-13.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 13. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "30 janvier 1741",
+   "titre": "Mariage d'Étienne Bertrand et Jeanne Bertrand",
+   "commune": "Padern",
+   "dit": "Étienne est fils de Bernard Bertrand et de Jeanne Darbon, déjà morte. Jeanne est fille d'Étienne Bertrand et de Marguerite Guisard. Cote 100NUM/5E270/1, image 5.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-5.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 5. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "12 juin 1769",
+   "titre": "Baptême de Jeanne Bertrand, sa grand-mère marraine",
+   "commune": "Padern",
+   "dit": "Jeanne est fille de Louis Bertrand, brassier, et de Marie Bertrand. Le parrain et la marraine sont Jean Gilles Bertrand et Jeanne Bertrand, grand-père et grand-mère de l'enfant. Cote 100NUM/5E270/1, image 80.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-80-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 80. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "23 mars 1777",
+   "titre": "Baptême de François Cartade",
+   "commune": "Padern",
+   "dit": "François est fils de Jean Cartade, brassier, et d'Anne Bertrand. Son parrain est François Cartade, son grand-père paternel. Sa marraine est Jeanne Bertrand, sa grand-mère maternelle. L'acte est en bas de la page. Cote 100NUM/5E270/1, image 118.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-118-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 118. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "6 décembre 1778",
+   "titre": "Baptême de Marguerite Cartade",
+   "commune": "Padern",
+   "dit": "Marguerite est née le 4. Elle est fille de Jean Cartade, ménager, et d'Anne Bertrand. Son parrain est Étienne Bertrand, dit Regachou, son grand-père maternel. Sa marraine est Marguerite Delpey, épouse de François Cartade, sa grand-mère paternelle. Cote 100NUM/5E270/1, image 126.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-126-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 126. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "6 janvier 1772",
+   "titre": "Enterrement de Louis Bertrand, dit Roussel",
+   "commune": "Padern",
+   "dit": "Louis Bertrand, dit Roussel, brassier, est mort la veille, à environ soixante-douze ans. Jean Bertrand, maître maçon, son gendre, est présent et signe. Cote 100NUM/5E270/1, image 98.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-98.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 98. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "17 mai 1778",
+   "titre": "Baptême de Marianne Boriès",
+   "commune": "Padern",
+   "dit": "Marianne est née le 13. Elle est fille de Jean Boriès, maçon, et de Catherine Cartade. Son parrain est François Cartade, son grand-père maternel. Cote 100NUM/5E270/1, image 124.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-124.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 124. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "décembre 1759",
+   "titre": "Mariage de Joseph Bertrand et Marie Bertrand",
+   "commune": "Padern",
+   "dit": "Joseph Bertrand est veuf. Marie est fille de Pierre Bertrand, déjà mort, et d'Antoinette, dont le nom est à demi effacé. Les mariés reconnaissent un garçon, Étienne, déjà baptisé. Cote 100NUM/5E270/1, image 39.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-39.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 39. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "14 novembre 1769",
+   "titre": "Mariage de Pierre Bertrand et Catherine Crambes",
+   "commune": "Padern",
+   "dit": "Pierre Bertrand, environ trente ans, est fils de Pierre Bertrand, brassier, déjà mort, et d'Antoinette Azays. Joseph Bertrand, son beau-frère, est présent. Cote 100NUM/5E270/1, image 80.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-80-3.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 80. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "février 1765",
+   "titre": "Mariage de Pierre Bertrand et Cécile Bertrand",
+   "commune": "Padern",
+   "dit": "Cécile est fille de Pierrat Bertrand, ménager, et de Raymonde Delprat, tous deux déjà morts. Joseph Bertrand, frère de la mariée, est présent. Cote 100NUM/5E270/1, image 60.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-60.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 60. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "18 septembre 1781",
+   "titre": "Enterrement de Jean Bertrand",
+   "commune": "Padern",
+   "dit": "Jean est mort la veille, à environ vingt ans. Il est fils de Joseph Bertrand, dit Guignaire, et de Marie Bertrand. Cote 100NUM/5E270/1, image 145.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-145.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 145. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -26934,6 +27692,175 @@
        "date": "1796-11-02",
        "archives": "Archives départementales de l'Aude, 100NUM/5E270/2, image 33",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 924,
+     "titre": "Cordonniers de père en fils",
+     "texte": "Pierre Grazeille épouse Catherine Isard à Cucugnan le 3 février 1751. Son père Jean est cordonnier, comme lui. Tous les deux signent l'acte. Leur fils Joseph naît en novembre 1753 : il sera maréchal-ferrant à Padern.",
+     "cle": "cordonniers-de-pere-en-fils",
+     "image": "actes/aude-100num-5e113-2-image-7.webp",
+     "legende": "Mariage de Pierre Grazeille et Catherine Isard, 3 février 1751",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 7. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Les deux actes se lisent bien et donnent les mêmes parents que le mariage de Joseph en 1778. Le nom de la mère de Pierre, Marie Fontaine, est ajouté entre les lignes et se lit mal.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Grazeille et Catherine Isard",
+       "date": "1751-02-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E113/2, image 7",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+       "passage": "fils a jean graselles cordonier"
+      },
+      {
+       "document": "Baptême de Joseph Grazeille",
+       "date": "1753-11-18",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E113/2, image 15",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 1848,
+     "titre": "Il voit naître un petit-fils",
+     "texte": "Jean Grazeille, le cordonnier de Cucugnan, est le parrain de son petit-fils Jean en décembre 1751. Il signe. Il meurt le 9 octobre 1752, à environ soixante-douze ans.",
+     "cle": "le-grand-pere-meurt-un-an-apres",
+     "image": "actes/aude-100num-5e113-2-image-13.webp",
+     "legende": "Enterrement de Jean Grazeille, 10 octobre 1752",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 13. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+     "confiance": 78,
+     "pourquoi": "Le baptême de 1751, à l'image 8 du même registre, le dit grand-père paternel. L'enterrement ne nomme pas sa famille : son nom, son métier et son village correspondent. L'âge se lit avec un doute.",
+     "sources": [
+      {
+       "document": "Enterrement de Jean Grazeille",
+       "date": "1752-10-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E113/2, image 13",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+       "passage": "jean graselle, cordonier decedé le jour de devant"
+      }
+     ]
+    },
+    {
+     "sosa": 947,
+     "titre": "Un meunier, parrain deux fois",
+     "texte": "François Cartade est meunier à Padern. En mars 1777, il est le parrain de François, le fils de son fils Jean. En mai 1778, il est celui de Marianne, la fille de sa fille Catherine et du maçon Jean Boriès.",
+     "cle": "francois-cartade-meunier",
+     "image": "actes/aude-100num-5e270-1-image-124.webp",
+     "legende": "Baptême de Marianne Boriès, 17 mai 1778",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 124. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "confiance": 92,
+     "pourquoi": "Le baptême de 1778 se lit très bien et le dit grand-père maternel. Son métier vient du mariage de sa fille Isabeau, en mai 1767, à l'image 69 du même registre.",
+     "sources": [
+      {
+       "document": "Baptême de Marianne Boriès",
+       "date": "1778-05-17",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 124",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "le parrain a eté françois Cartade grand pere maternel"
+      },
+      {
+       "document": "Baptême de François Cartade",
+       "date": "1777-03-23",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 118",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 909,
+     "titre": "Anne, ou plutôt Jeanne ?",
+     "texte": "Au mariage de Louis Bertrand, en 1768, le curé barre et réécrit le nom de sa mère. On peut lire Anne. L'année suivante, la marraine de sa fille est sa grand-mère Jeanne Bertrand. Un Étienne et une Jeanne Bertrand se sont mariés à Padern en janvier 1741.",
+     "cle": "anne-ou-jeanne",
+     "image": "actes/aude-100num-5e270-1-image-80-2.webp",
+     "legende": "Baptême de Jeanne Bertrand, sa grand-mère marraine, 12 juin 1769",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 80. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "confiance": 75,
+     "pourquoi": "Le baptême de 1769 se lit bien. Le lien avec le couple de 1741 est déduit : les noms et l'âge de Louis correspondent, mais beaucoup d'habitants de Padern s'appellent Bertrand.",
+     "sources": [
+      {
+       "document": "Baptême de Jeanne Bertrand, sa grand-mère marraine",
+       "date": "1769-06-12",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 80",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "jean gille bertrand et jeanne bertrand grand pere et grande mere de la baptisée"
+      },
+      {
+       "document": "Mariage d'Étienne Bertrand et Jeanne Bertrand",
+       "date": "1741-01-30",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 5",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+      },
+      {
+       "document": "Baptême de François Cartade",
+       "date": "1777-03-23",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 118",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 922,
+     "titre": "Son gendre signe à son enterrement",
+     "texte": "Louis Bertrand, dit Roussel, est enterré à Padern le 6 janvier 1772. Il avait environ soixante-douze ans. Son gendre Jean Bertrand, maître maçon, est là et signe. Jean avait épousé Mariette, la sœur de Marianne, en 1763.",
+     "cle": "louis-dit-roussel-et-son-gendre",
+     "image": "actes/aude-100num-5e270-1-image-98.webp",
+     "legende": "Enterrement de Louis Bertrand, dit Roussel, 6 janvier 1772",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 98. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "confiance": 72,
+     "pourquoi": "L'enterrement se lit bien. Que ce Louis soit le père de Marianne est déduit : c'est le gendre maçon qui fait le lien.",
+     "sources": [
+      {
+       "document": "Enterrement de Louis Bertrand, dit Roussel",
+       "date": "1772-01-06",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 98",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "jean Bertrand maitre masson du susdit padern et gendre dudit deffunct"
+      }
+     ]
+    },
+    {
+     "sosa": 951,
+     "titre": "Deux couples qui n'en font qu'un",
+     "texte": "Cécile, née en 1771, et Marguerite, née en 1776, ont toutes les deux pour parents Joseph et Marie Bertrand. C'est très probablement un seul couple, marié en décembre 1759. Ils avaient déjà un fils, Étienne. C'est « son frère Étienne » qui est le parrain de Marguerite.",
+     "cle": "un-seul-couple-joseph-et-marie",
+     "image": "actes/aude-100num-5e270-1-image-39.webp",
+     "legende": "Mariage de Joseph Bertrand et Marie Bertrand, décembre 1759",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 39. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "confiance": 70,
+     "pourquoi": "Aucun acte lu ne dit Cécile et Marguerite sœurs. Le lien vient des parrains, des surnoms et des âges. L'acte de 1759 est à demi effacé.",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Bertrand et Marie Bertrand",
+       "date": "1759-12",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 39",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+      },
+      {
+       "document": "Mariage de Pierre Bertrand et Catherine Crambes",
+       "date": "1769-11-14",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 80",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "joseph bertrand beaufrere du marié"
+      },
+      {
+       "document": "Mariage de Pierre Bertrand et Cécile Bertrand",
+       "date": "1765-02",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 60",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+      },
+      {
+       "document": "Enterrement de Jean Bertrand",
+       "date": "1781-09-18",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 145",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "joseph Bertrand dit guignaire et de marie Bertrand"
       }
      ]
     }
