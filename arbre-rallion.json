@@ -2687,7 +2687,7 @@
    "sosa": 94,
    "prenoms": "Pierre",
    "nom": "Morillon",
-   "naissance": "1810",
+   "naissance": "2 septembre 1810",
    "deces": "21 novembre 1865",
    "preuve": "acte",
    "bref": "",
@@ -2723,13 +2723,17 @@
     {
      "nom": "Table des mariages : Pierre Morillon et Marie Réau, Cuhon, Cote 11 E 103 1, image 62",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62"
+    },
+    {
+     "nom": "Mariage de Pierre Morillon et Marie Réau, Cuhon, Cote 9 E 109 7, image 65",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65"
     }
    ],
    "metier": "Cantonnier",
-   "note": "Son acte de décès ne nomme pas ses parents. Mais en 1852, un Pierre Mourillon de 42 ans, de Marconnay, déclare la mort de sa mère Jeanne Sigonneau : même âge, même lieu. La date de son mariage vient de la table de Cuhon : l'acte n'est pas lu.",
+   "note": "Son acte de décès ne nomme pas ses parents. Son acte de mariage les nomme, mais appelle son père Pierre au lieu de Louis. Sa mère, Jeanne Sigonneau, est présente. C'est lui qui déclare sa mort en 1852.",
    "lieu_deces": "La Grimaudière, Vienne",
-   "lieu_naissance": "Verger-sur-Dive, Vienne",
-   "mariage": "20 novembre 1836 à Cuhon, Vienne"
+   "lieu_naissance": "Sainte-Radegonde-de-Marconnay, Vienne",
+   "mariage": "20 septembre 1836 à Cuhon, Vienne"
   },
   {
    "sosa": 95,
@@ -2763,12 +2767,16 @@
     {
      "nom": "Table des mariages : Pierre Morillon et Marie Réau, Cuhon, Cote 11 E 103 1, image 62",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62"
+    },
+    {
+     "nom": "Mariage de Pierre Morillon et Marie Réau, Cuhon, Cote 9 E 109 7, image 65",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
    "lieu_naissance": "Frozes, Vienne",
    "note": "Elle naît au village du Rochereau, alors dans la commune de Frozes. Son acte de décès lui donne soixante-quatre ans au lieu de soixante-deux et se trompe sur le nom de sa mère.",
-   "mariage": "20 novembre 1836 à Cuhon, Vienne"
+   "mariage": "20 septembre 1836 à Cuhon, Vienne"
   },
   {
    "sosa": 96,
@@ -4182,7 +4190,7 @@
    "sosa": 186,
    "prenoms": "Pierre",
    "nom": "Daffy",
-   "naissance": "vers 1776",
+   "naissance": "4 août 1776",
    "deces": "18 décembre 1854",
    "preuve": "acte",
    "bref": "",
@@ -4206,6 +4214,10 @@
     {
      "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16"
+    },
+    {
+     "nom": "Baptême de Pierre Daffy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 40",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40"
     }
    ],
    "lieu_naissance": "Saint-Clair, Vienne",
@@ -4274,10 +4286,15 @@
     {
      "nom": "Baptême de Louis Mourillon, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 22",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/22"
+    },
+    {
+     "nom": "Mariage de Pierre Morillon et Marie Réau, Cuhon, Cote 9 E 109 7, image 65",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65"
     }
    ],
    "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne",
-   "lieu_naissance": "Sainte-Radegonde-de-Marconnay, Vienne"
+   "lieu_naissance": "Sainte-Radegonde-de-Marconnay, Vienne",
+   "note": "L'acte de mariage de son fils Pierre, en 1836, l'appelle Pierre et le dit mort le 7 novembre 1826. Les autres actes disent Louis."
   },
   {
    "sosa": 189,
@@ -4298,11 +4315,16 @@
     {
      "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+    },
+    {
+     "nom": "Mariage de Pierre Morillon et Marie Réau, Cuhon, Cote 9 E 109 7, image 65",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65"
     }
    ],
    "deces": "12 février 1852",
    "lieu_deces": "La Grimaudière, Vienne",
-   "lieu_naissance": "Sainte-Radegonde-de-Marconnay, Vienne"
+   "lieu_naissance": "Sainte-Radegonde-de-Marconnay, Vienne",
+   "note": "Veuve, elle épouse René Réau en 1828. Huit ans plus tard, son fils épouse la fille de René."
   },
   {
    "sosa": 190,
@@ -4336,6 +4358,10 @@
     {
      "nom": "Mariage de Joseph Réau et Antoinette Gendron, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 69, acte 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69"
+    },
+    {
+     "nom": "Mariage de Pierre Morillon et Marie Réau, Cuhon, Cote 9 E 109 7, image 65",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65"
     }
    ],
    "lieu_naissance": "Champigny-le-Sec, Vienne",
@@ -4379,9 +4405,13 @@
     {
      "nom": "Mariage de Joseph Réau et Antoinette Gendron, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 69, acte 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/69"
+    },
+    {
+     "nom": "Mariage de Pierre Morillon et Marie Réau, Cuhon, Cote 9 E 109 7, image 65",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65"
     }
    ],
-   "note": "L'acte de décès de sa fille, en 1873, l'appelle Marie Recoupé. Cinq actes plus anciens disent Marie Aguillon.",
+   "note": "L'acte de décès de sa fille, en 1873, l'appelle Marie Recoupé. Six actes plus anciens disent Marie Aguillon. L'acte de mariage de 1836 la dit morte le 8 juillet 1826, mais son acte de décès est du 30.",
    "lieu_naissance": "Cuhon, Vienne",
    "lieu_deces": "Frozes, Vienne",
    "mariage": "25 juillet 1809 à Mazeuil, Vienne"
@@ -5685,10 +5715,15 @@
     {
      "nom": "Baptêmes des deux Marie Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
     }
    ],
    "metier": "Journalier",
-   "note": "Deux Louis Guillot vivaient à La Grimaudière. Le nôtre est le mari de Louise Fraudreau, l'autre celui de Marie Jaulin."
+   "note": "Deux Louis Guillot vivaient à La Grimaudière. Le nôtre est le mari de Louise Fraudreau, l'autre celui de Marie Jaulin. Son acte de mariage nomme ses parents : Luc Guillot et Marie Bironneau.",
+   "mariage": "24 novembre 1761 à Assais, Deux-Sèvres"
   },
   {
    "sosa": 353,
@@ -5708,13 +5743,18 @@
     {
      "nom": "Baptêmes des deux Marie Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
     }
    ],
    "note": "Un arbre l'appelait Marie Jaulin. C'est la femme d'un autre Louis Guillot, qui vivait dans la même paroisse. Le baptême de son fils, en 1765, tranche.",
    "naissance": "vers 1735",
    "lieu_naissance": "Assais, Deux-Sèvres",
    "deces": "27 mai 1802",
-   "lieu_deces": "La Grimaudière, Vienne"
+   "lieu_deces": "La Grimaudière, Vienne",
+   "mariage": "24 novembre 1761 à Assais, Deux-Sèvres"
   },
   {
    "sosa": 354,
@@ -5851,10 +5891,28 @@
     {
      "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16"
+    },
+    {
+     "nom": "Sépulture de Louise Piguard, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 28",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/28"
+    },
+    {
+     "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
+    },
+    {
+     "nom": "Baptême de Pierre Daffy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 40",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40"
+    },
+    {
+     "nom": "Sépulture de Vincent Daffy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 53",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/53"
     }
    ],
    "lieu_deces": "Saint-Clair, Vienne",
-   "metier": "Journalier"
+   "metier": "Journalier",
+   "mariage": "21 novembre 1775 à Saint-Clair, Vienne",
+   "note": "Il est veuf de Louise Piguard quand il épouse Françoise Jouffriault. L'acte de sa sépulture l'appelle Vincent Cajetan."
   },
   {
    "sosa": 373,
@@ -5876,9 +5934,22 @@
     {
      "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/16"
+    },
+    {
+     "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
+    },
+    {
+     "nom": "Baptême de Pierre Daffy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 40",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40"
+    },
+    {
+     "nom": "Sépulture de Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 95",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/95"
     }
    ],
-   "lieu_deces": "Saint-Clair, Vienne"
+   "lieu_deces": "Saint-Clair, Vienne",
+   "mariage": "21 novembre 1775 à Saint-Clair, Vienne"
   },
   {
    "sosa": 374,
@@ -7152,9 +7223,13 @@
     {
      "nom": "Mariage de Louis Guillot et Marie Jaulin, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/1"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
     }
    ],
-   "note": "Probablement pas un ancêtre de Paul-Henri. Un arbre fait de ce couple les parents de notre Louis Guillot. Mais les actes de 1762 et 1763 montrent que leur fils Louis est le mari de Marie Dubois, puis de Marie Jaulin. Le nôtre est le mari de Louise Fraudreau. Cette place est à revoir."
+   "note": "Ce n'est pas un ancêtre de Paul-Henri. Un arbre fait de ce couple les parents de notre Louis Guillot. Mais l'acte de mariage du nôtre, en 1761 à Assais, nomme Luc Guillot et Marie Bironneau. Le fils de ce couple-ci est l'autre Louis, mari de Marie Dubois puis de Marie Jaulin. Cette place est à corriger."
   },
   {
    "sosa": 705,
@@ -7179,9 +7254,13 @@
     {
      "nom": "Mariage de Louis Guillot et Marie Jaulin, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/1"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
     }
    ],
-   "note": "Probablement pas un ancêtre de Paul-Henri. Un arbre fait de ce couple les parents de notre Louis Guillot. Mais les actes de 1762 et 1763 montrent que leur fils Louis est le mari de Marie Dubois, puis de Marie Jaulin. Le nôtre est le mari de Louise Fraudreau. Cette place est à revoir."
+   "note": "Ce n'est pas un ancêtre de Paul-Henri. Un arbre fait de ce couple les parents de notre Louis Guillot. Mais l'acte de mariage du nôtre, en 1761 à Assais, nomme Luc Guillot et Marie Bironneau. Le fils de ce couple-ci est l'autre Louis, mari de Marie Dubois puis de Marie Jaulin. Cette place est à corriger."
   },
   {
    "sosa": 706,
@@ -7193,9 +7272,13 @@
     {
      "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
     }
    ],
-   "deces": "avant mai 1802",
+   "deces": "avant novembre 1761",
    "metier": "Laboureur"
   },
   {
@@ -7208,8 +7291,13 @@
     {
      "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
     }
-   ]
+   ],
+   "deces": "après novembre 1761"
   },
   {
    "sosa": 708,
@@ -7358,41 +7446,59 @@
    "sosa": 745,
    "prenoms": "Louise",
    "nom": "Thomas",
-   "deces": "après 1778",
-   "preuve": "arbre",
+   "deces": "après juin 1778",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Vincent Daffy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 53",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/53"
+    },
+    {
+     "nom": "Mariage de François Rebecheau et Jeanne Daphy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 40",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40"
     }
-   ]
+   ],
+   "note": "La sépulture de son fils Vincent la nomme Louise Thomas. Le mariage de sa fille Jeanne, deux ans plus tôt, écrit Louise Auriau. Un des deux noms est peut-être une erreur du curé."
   },
   {
    "sosa": 746,
    "prenoms": "André",
    "nom": "Jouffriault",
-   "deces": "avant 1774",
-   "preuve": "arbre",
+   "deces": "avant novembre 1775",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
     }
-   ]
+   ],
+   "metier": "Journalier"
   },
   {
    "sosa": 747,
    "prenoms": "Magdeleine",
    "nom": "Jubinet",
-   "deces": "avant 1774",
-   "preuve": "arbre",
+   "deces": "avant novembre 1775",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
     }
    ]
   },
@@ -13731,6 +13837,10 @@
     {
      "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Marguerite Segui, Termes, Cote 100NUM/AC388/1E1, image 144",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
     }
    ]
   },
@@ -13745,6 +13855,32 @@
     {
      "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Marguerite Segui, Termes, Cote 100NUM/AC388/1E1, image 144",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    }
+   ],
+   "naissance": "vers 1702",
+   "deces": "7 décembre 1772",
+   "lieu_deces": "Termes, Aude"
+  },
+  {
+   "sosa": 744,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "François",
+   "nom": "Daffy",
+   "deces": "avant novembre 1776",
+   "note": "Aucun acte ne le dit père de Vincent. Il est le père de Jeanne Daphy, et le mariage de Jeanne nomme Vincent parmi ses frères.",
+   "sources": [
+    {
+     "nom": "Mariage de François Rebecheau et Jeanne Daphy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 40",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40"
+    },
+    {
+     "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
     }
    ]
   }
@@ -13823,12 +13959,7 @@
   {
    "sosa": 470,
    "titre": "Les Vié et les Fontanel à Félines-Termenès",
-   "texte": "La naissance de leur fille Marie Vié est trouvée, et le mariage d'Alexis Fontanel et Rose Lusque aussi, à Termes en 1769. Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes en 1769 et de 1774 à 1778. Restent Termes de 1770 à 1773, et le mariage de Marc Vié et Marianne Bernade."
-  },
-  {
-   "sosa": 94,
-   "titre": "Le mariage de Pierre Morillon et Marie Réau",
-   "texte": "La table des mariages de Cuhon donne Pierre Mourillon et Marie Reau, le 20 novembre 1836. Reste à lire l'acte lui-même : il dirait les parents de Pierre et confirmerait que c'est bien lui."
+   "texte": "La naissance de leur fille Marie Vié est trouvée, et le mariage d'Alexis Fontanel et Rose Lusque aussi, à Termes en 1769. Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes de 1769 à 1779. Reste le mariage de Marc Vié et Marianne Bernade."
   },
   {
    "sosa": 384,
@@ -13852,8 +13983,8 @@
   },
   {
    "sosa": 704,
-   "titre": "Les parents de Louis Guillot",
-   "texte": "Un arbre donne Louis Guillot et Marie Descarte. Les actes de La Grimaudière disent autre chose : leur fils Louis épouse Marie Dubois en janvier 1762, puis Marie Jaulin en juin 1763. Notre Louis est le mari de Louise Fraudreau. En avril 1764, les deux couples font baptiser chacun une fille. Le mariage de Louis Guillot et Louise Fraudreau, avant avril 1764, nommerait ses vrais parents. Il n'est pas à La Grimaudière de septembre 1757 à avril 1764. Louise est née à Assais : il faut chercher là."
+   "titre": "Luc Guillot et Marie Bironneau",
+   "texte": "Ce sont les vrais parents de Louis Guillot, d'après son acte de mariage du 24 novembre 1761 à Assais. Ils vivent à La Grimaudière et Luc est encore là en 1761. Louis Guillot et Marie Descarte, donnés par un arbre, sont les parents d'un autre Louis. Restent à chercher le mariage de Luc et Marie, et le baptême de Louis."
   },
   {
    "sosa": 320,
@@ -13871,9 +14002,9 @@
    "texte": "Il nommerait les parents de Perrine. Il n'est ni à Assais en 1746, ni à La Grimaudière dans les pages lues de 1742 à 1747. Un André Laillault vit alors à La Grimaudière, mais avec d'autres femmes que Perrine Dérisson."
   },
   {
-   "sosa": 746,
-   "titre": "Le mariage de Vincent Daffy et Françoise Jouffriault",
-   "texte": "Il nommerait leurs quatre parents, qui ne viennent que d'un arbre. Il n'est pas à Saint-Clair en 1774. Restent 1773 et les années d'après 1774."
+   "sosa": 745,
+   "titre": "Louise Thomas ou Louise Auriau ?",
+   "texte": "Le mariage de Vincent Daffy et Françoise Jouffriault est trouvé à Saint-Clair, en 1775. La mère de Vincent s'appelle Louise Thomas à l'enterrement de son fils, en 1778, et Louise Auriau au mariage de sa fille Jeanne, en 1776. Le mariage de François Daffy, avant 1734, ou le baptême de Vincent trancherait."
   }
  ],
  "parcours": [],
@@ -14077,6 +14208,10 @@
   "Assais": [
    46.7846,
    -0.0692
+  ],
+  "Termes": [
+   43.0052,
+   2.5673
   ]
  },
  "actes": [
@@ -17466,10 +17601,10 @@
    "credit": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 151. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   },
   {
-   "date": "20 novembre 1836",
+   "date": "20 septembre 1836",
    "titre": "Table des mariages : Pierre Morillon et Marie Réau",
    "commune": "Cuhon",
-   "dit": "La table des mariages de 1833 à 1842 porte : Mourillon Pierre et Reau Marie. L'acte lui-même n'est pas lu. Cote 11 E 103 1, image 62.",
+   "dit": "La table des mariages de 1833 à 1842 porte : Mourillon Pierre et Reau Marie. La date est écrite 20 7bre 1836, c'est-à-dire septembre. Cote 11 E 103 1, image 62.",
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62",
    "fichier": "actes/vienne-11-e-103-1-image-62.webp",
    "credit": "Archives départementales de la Vienne, 11 E 103 1, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
@@ -17518,6 +17653,87 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2",
    "fichier": "actes/vienne-e-depot-108-gg-2-2-image-2.webp",
    "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 2, image 2. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "20 septembre 1836",
+   "titre": "Mariage de Pierre Morillon et Marie Réau",
+   "commune": "Cuhon",
+   "dit": "Pierre et Marie ont vingt-six ans et sont domestiques. L'acte nomme leurs quatre parents. Pour le père de Pierre, il écrit Pierre au lieu de Louis. Acte 5. Cote 9 E 109 7, image 65.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65",
+   "fichier": "actes/vienne-9-e-109-7-image-65.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 109 7, image 65. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 décembre 1772",
+   "titre": "Sépulture de Marguerite Segui",
+   "commune": "Termes",
+   "dit": "Marguerite Segui, veuve d'Antoine Lusque, meurt à environ soixante-dix ans. Elle est enterrée le lendemain. Simon Segui est témoin. Cote 100NUM/AC388/1E1, image 144.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710",
+   "fichier": "actes/aude-100num-ac388-1e1-image-144.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC388/1E1, image 144. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "24 novembre 1761",
+   "titre": "Mariage de Louis Guillot et Louise Fraudreau",
+   "commune": "Assais",
+   "dit": "Louis est le fils de Luc Guillot et de Marie Bironneau, de La Grimaudière. Louise est la fille de feu Michel Fraudreau et de Marie Gaudin, d'Assais. Luc Guillot est là. Cote E DEPOT 142 2 E 16 3, image 267.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267",
+   "fichier": "actes/deux-sevres-e-depot-142-2-e-16-3-image-267.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 267. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "2 juillet 1775",
+   "titre": "Sépulture de Louise Piguard",
+   "commune": "Saint-Clair",
+   "dit": "Louise Piguard meurt à quarante-six ans. L'acte appelle son mari François Cajetan Daphi. C'est probablement Vincent Daffy, qu'un autre acte nomme Vincent Cajetan. Cote E DEPOT 218 GG 5 2, image 28.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/28",
+   "fichier": "actes/vienne-e-depot-218-gg-5-2-image-28.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 28. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "21 novembre 1775",
+   "titre": "Mariage de Vincent Daffy et Françoise Jouffriault",
+   "commune": "Saint-Clair",
+   "dit": "Vincent est veuf de Louise Piguard. Françoise a vingt-sept ans. Elle est la fille de feu André Jouffriau, journalier, et de feue Magdeleine Jubinet. Cote E DEPOT 218 GG 5 2, image 32.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32",
+   "fichier": "actes/vienne-e-depot-218-gg-5-2-image-32.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 32. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "4 août 1776",
+   "titre": "Baptême de Pierre Daffy",
+   "commune": "Saint-Clair",
+   "dit": "Pierre, né le jour même à huit heures du matin, est le fils de Vincent Daphy, journalier, et de Françoise Joufriau. L'acte est écrit après un autre du 20 août. Cote E DEPOT 218 GG 5 2, image 40.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40",
+   "fichier": "actes/vienne-e-depot-218-gg-5-2-image-40.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "5 novembre 1776",
+   "titre": "Mariage de François Rebecheau et Jeanne Daphy",
+   "commune": "Saint-Clair",
+   "dit": "Jeanne, sœur de Vincent Daffy, est la fille de feu François Daphy et de Louise Auriau. Vincent est témoin. La fin de l'acte est sur l'image 41. Cote E DEPOT 218 GG 5 2, image 40.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40",
+   "fichier": "actes/vienne-e-depot-218-gg-5-2-image-40-2.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "18 juin 1778",
+   "titre": "Sépulture de Vincent Daffy",
+   "commune": "Saint-Clair",
+   "dit": "Vincent Cajetan Daphy, mort la veille à quarante-quatre ans, est enterré devant sa femme, sa mère Louise Thomas, sa sœur Jeanne et ses fils Michel et François. Cote E DEPOT 218 GG 5 2, image 53.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/53",
+   "fichier": "actes/vienne-e-depot-218-gg-5-2-image-53.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 53. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 novembre 1782",
+   "titre": "Sépulture de Françoise Jouffriault",
+   "commune": "Saint-Clair",
+   "dit": "Françoise Jaufriau, veuve de Vincent Daphy, est enterrée. L'acte ne donne pas son âge. Cote E DEPOT 218 GG 5 2, image 95.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/95",
+   "fichier": "actes/vienne-e-depot-218-gg-5-2-image-95.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 95. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -19662,16 +19878,37 @@
     },
     {
      "sosa": 186,
-     "titre": "Orphelin vers six ans",
-     "texte": "Pierre Daffy naît vers 1776 à Saint-Clair. Son père, journalier, meurt en juin 1778, sa mère en novembre 1782. En 1804, l'acte le dit « domestique laboureur ».",
+     "titre": "Orphelin à six ans",
+     "texte": "Pierre Daffy naît à Saint-Clair le 4 août 1776, à huit heures du matin. Il a un an quand son père est enterré, le 18 juin 1778, et six ans quand sa mère l'est, le 10 novembre 1782. En 1804, l'acte le dit « domestique laboureur ».",
      "cle": "orphelin-vers-six-ans",
-     "image": "actes/vienne-9-e-272-5-1-image-27.webp",
-     "legende": "Mariage de Pierre Daffy et Perrine Bonneau, 10 novembre 1804",
-     "credit": "Archives départementales de la Vienne, 9 E 272 5 1, image 27. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
-     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27",
-     "confiance": 87,
-     "pourquoi": "Les deux dates de décès sont écrites dans son acte de mariage. Son année de naissance vient de son âge, et les actes varient de deux ans.",
+     "image": "actes/vienne-e-depot-218-gg-5-2-image-40.webp",
+     "legende": "Baptême de Pierre Daffy, 4 août 1776",
+     "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40",
+     "confiance": 92,
+     "pourquoi": "Le baptême et les deux sépultures sont lus. Le baptême du 4 août est écrit après un acte du 20 août : le jour peut être faux.",
      "sources": [
+      {
+       "document": "Baptême de Pierre Daffy",
+       "date": "1776-08-04",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 40",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40",
+       "passage": "pierre, né d'aujourdhuy a huit heures du matin, du Legitime mariage de Vincent Daphy journalier"
+      },
+      {
+       "document": "Sépulture de Vincent Daffy",
+       "date": "1778-06-18",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 53",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/53",
+       "passage": "Le Corps de Vincent Cajetan Daphy epoux de francoise Jouffriault"
+      },
+      {
+       "document": "Sépulture de Françoise Jouffriault",
+       "date": "1782-11-10",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 95",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/95",
+       "passage": "francoise jaufriau epousse de deffunt vincent daphy"
+      },
       {
        "document": "Mariage de Pierre Daffy et Perrine Bonneau",
        "date": "1804-11-10",
@@ -20276,22 +20513,112 @@
     },
     {
      "sosa": 94,
-     "titre": "Une ligne dans une table",
-     "texte": "Le mariage de Pierre Morillon et Marie Réau manquait. Il n'est ni à Marconnay, ni à Frozes, ni à La Grimaudière. La table de Cuhon le donne : 20 novembre 1836.",
+     "titre": "Leurs parents sont déjà mariés",
+     "texte": "Pierre Morillon épouse Marie Réau à Cuhon le 20 septembre 1836. Ils ont vingt-six ans et sont domestiques. La mère de Pierre et le père de Marie, veufs tous les deux, se sont mariés ensemble en 1828.",
      "cle": "une-ligne-dans-une-table",
-     "image": "actes/vienne-11-e-103-1-image-62.webp",
-     "legende": "Table des mariages : Pierre Morillon et Marie Réau, 20 novembre 1836",
-     "credit": "Archives départementales de la Vienne, 11 E 103 1, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
-     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62",
-     "confiance": 59,
-     "pourquoi": "Seule la table est lue, pas l'acte. Les deux noms correspondent, mais la table ne donne ni âge ni parents.",
+     "image": "actes/vienne-9-e-109-7-image-65.webp",
+     "legende": "Mariage de Pierre Morillon et Marie Réau, 20 septembre 1836",
+     "credit": "Archives départementales de la Vienne, 9 E 109 7, image 65. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65",
+     "confiance": 90,
+     "pourquoi": "L'acte nomme les quatre parents, l'âge et les dates de naissance. Il se trompe sur le prénom du père de Pierre. Le mariage de 1828 est lu dans un autre acte.",
      "sources": [
       {
+       "document": "Mariage de Pierre Morillon et Marie Réau",
+       "date": "1836-09-20",
+       "archives": "Archives départementales de la Vienne, 9 E 109 7, image 65",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65",
+       "passage": "marie Reau fille majeur"
+      },
+      {
        "document": "Table des mariages : Pierre Morillon et Marie Réau",
-       "date": "1836-11-20",
+       "date": "1836-09-20",
        "archives": "Archives départementales de la Vienne, 11 E 103 1, image 62",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62",
        "passage": "Mourillon pierre"
+      },
+      {
+       "document": "Mariage de René Réau et Jeanne Sigonneau",
+       "date": "1828",
+       "archives": "Archives départementales de la Vienne, 9 E 340 7, image 25, acte 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+      }
+     ]
+    },
+    {
+     "sosa": 352,
+     "titre": "Le bon père",
+     "texte": "Louis Guillot épouse Louise Fraudreau à Assais le 24 novembre 1761. Son père est là. Il s'appelle Luc Guillot, et sa mère Marie Bironneau. Un arbre lui donnait les parents d'un autre Louis Guillot.",
+     "cle": "les-vrais-parents-de-louis-guillot",
+     "image": "actes/deux-sevres-e-depot-142-2-e-16-3-image-267.webp",
+     "legende": "Mariage de Louis Guillot et Louise Fraudreau, 24 novembre 1761",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 267. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267",
+     "confiance": 90,
+     "pourquoi": "L'acte est lu et nomme les quatre parents. Ceux de Louise sont les mêmes que dans son acte de décès. L'écriture est difficile, surtout pour Bironneau.",
+     "sources": [
+      {
+       "document": "Mariage de Louis Guillot et Louise Fraudreau",
+       "date": "1761-11-24",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 267",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267",
+       "passage": "loüis guillot fils de luc guillot"
+      }
+     ]
+    },
+    {
+     "sosa": 372,
+     "titre": "Veuf en juillet, remarié en novembre",
+     "texte": "Louise Piguard, la première femme de Vincent Daffy, est enterrée à Saint-Clair le 2 juillet 1775. Le 21 novembre, il épouse Françoise Jouffriault, domestique à Frontenay. Elle a vingt-sept ans.",
+     "cle": "veuf-en-juillet-remarie-en-novembre",
+     "image": "actes/vienne-e-depot-218-gg-5-2-image-32.webp",
+     "legende": "Mariage de Vincent Daffy et Françoise Jouffriault, 21 novembre 1775",
+     "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 32. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32",
+     "confiance": 82,
+     "pourquoi": "Les deux actes sont lus. Celui de juillet appelle le mari François Cajetan. La sépulture de 1778 dit Vincent Cajetan : c'est probablement le même homme.",
+     "sources": [
+      {
+       "document": "Mariage de Vincent Daffy et Françoise Jouffriault",
+       "date": "1775-11-21",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 32",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32",
+       "passage": "Vincent Daphi veuf de Louise piguard"
+      },
+      {
+       "document": "Sépulture de Louise Piguard",
+       "date": "1775-07-02",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 28",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/28",
+       "passage": "Louise piguard Epouse de françois Cajetan Daphi"
+      }
+     ]
+    },
+    {
+     "sosa": 744,
+     "titre": "Trouvé par sa fille",
+     "texte": "Aucun acte lu ne nomme le père de Vincent Daffy. Mais en 1776, sa sœur Jeanne se marie. L'acte la dit fille de feu François Daphy, et Vincent est là, comme frère.",
+     "cle": "le-frere-de-jeanne",
+     "image": "actes/vienne-e-depot-218-gg-5-2-image-40-2.webp",
+     "legende": "Mariage de François Rebecheau et Jeanne Daphy, 5 novembre 1776",
+     "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40",
+     "confiance": 75,
+     "pourquoi": "Le lien se déduit de deux actes. Le mariage de Jeanne et celui de Vincent citent le même oncle François et les mêmes beaux-frères.",
+     "sources": [
+      {
+       "document": "Mariage de François Rebecheau et Jeanne Daphy",
+       "date": "1776-11-05",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 40",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40",
+       "passage": "jeanne daphy fille majeure de Deffunt françois daphy"
+      },
+      {
+       "document": "Mariage de Vincent Daffy et Françoise Jouffriault",
+       "date": "1775-11-21",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 32",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32",
+       "passage": "françois Daphy Son oncle"
       }
      ]
     }
