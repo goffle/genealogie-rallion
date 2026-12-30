@@ -3450,13 +3450,18 @@
     {
      "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Baptême de Pierre et Marie Rullier, jumeaux, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 16",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
-   "naissance": "vers 1744",
+   "naissance": "19 juin 1744",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
    "metier": "Tisserand, puis propriétaire laboureur",
-   "mariage": "1er mai 1782 à Salignac-de-Mirambeau, Charente-Maritime"
+   "mariage": "1er mai 1782 à Salignac-de-Mirambeau, Charente-Maritime",
+   "note": "Il a une sœur jumelle, Marie."
   },
   {
    "sosa": 153,
@@ -3493,9 +3498,13 @@
     {
      "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Baptême de Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
-   "naissance": "vers 1757",
+   "naissance": "19 mai 1758",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
    "mariage": "1er mai 1782 à Salignac-de-Mirambeau, Charente-Maritime"
@@ -3536,9 +3545,13 @@
     {
      "nom": "Enterrement de Marie et de François Garnier, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 90",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Baptême de François Garnier, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
-   "naissance": "vers 1762",
+   "naissance": "29 mars 1763",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
    "mariage": "17 juin 1788 à Salignac-de-Mirambeau, Charente-Maritime"
@@ -3578,9 +3591,13 @@
     {
      "nom": "Enterrement de Marie et de François Garnier, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 90",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Baptême de Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 106",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
-   "naissance": "vers 1772",
+   "naissance": "8 juin 1772",
    "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
    "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
    "mariage": "17 juin 1788 à Salignac-de-Mirambeau, Charente-Maritime"
@@ -5105,10 +5122,19 @@
     {
      "nom": "Enterrement d'Élie Garnier, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 85",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage d'Élie Garnier et Marguerite Gaboriau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    },
+    {
+     "nom": "Baptême de François Garnier, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
    "metier": "Tisserand",
-   "note": "Le mariage de son fils, en 1788, l'appelle Élie. L'acte de décès de ce fils, en 1848, l'appelle Étienne. L'enterrement de 1791 est probablement le sien : l'acte ne nomme pas sa famille."
+   "note": "Le mariage de son fils, en 1788, l'appelle Élie. L'acte de décès de ce fils, en 1848, l'appelle Étienne. L'enterrement de 1791 est probablement le sien : l'acte ne nomme pas sa famille.",
+   "mariage": "23 février 1756 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 309,
@@ -5129,9 +5155,18 @@
     {
      "nom": "Enterrement de Marguerite Gaboriau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 47",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage d'Élie Garnier et Marguerite Gaboriau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 51",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    },
+    {
+     "nom": "Baptême de François Garnier, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 72",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
-   "note": "Elle est morte avant juin 1788. L'enterrement de décembre 1782 est très probablement le sien : l'acte ne nomme pas sa famille."
+   "note": "Elle est morte avant juin 1788. L'enterrement de décembre 1782 est très probablement le sien : l'acte ne nomme pas sa famille.",
+   "mariage": "23 février 1756 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 320,
@@ -10089,6 +10124,10 @@
     {
      "nom": "Baptême de Jean Rullier, Chamouillac, Collection communale 1774-1792, vue 61",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
+    },
+    {
+     "nom": "Baptême et enterrement de Marie Rullier, Chamouillac, Collection communale 1774-1792, vue 42",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
     }
    ]
   },
@@ -10111,6 +10150,10 @@
     },
     {
      "nom": "Baptême de Jean Rullier, Chamouillac, Collection communale 1774-1792, vue 61",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
+    },
+    {
+     "nom": "Baptême et enterrement de Marie Rullier, Chamouillac, Collection communale 1774-1792, vue 42",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
     }
    ]
@@ -10278,6 +10321,14 @@
     {
      "nom": "Baptême de Jeanne Pérotteau, Coux, Collection communale 1781-1793, vue 5",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028346"
+    },
+    {
+     "nom": "Baptême de Marie Pérotteau, Coux, Collection communale 1743-1772, vue 145",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028344"
+    },
+    {
+     "nom": "Enterrement de Marie Pérotteau, Coux, Collection communale 1773-1780, vue 32",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028345"
     }
    ]
   },
@@ -10300,6 +10351,14 @@
     {
      "nom": "Baptême de Jeanne Pérotteau, Coux, Collection communale 1781-1793, vue 5",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028346"
+    },
+    {
+     "nom": "Baptême de Marie Pérotteau, Coux, Collection communale 1743-1772, vue 145",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028344"
+    },
+    {
+     "nom": "Enterrement de Marie Pérotteau, Coux, Collection communale 1773-1780, vue 32",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028345"
     }
    ]
   },
@@ -13376,9 +13435,18 @@
     {
      "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Huchet, Salignac-de-Mirambeau, Collection communale 1702-1742, vue 49",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+    },
+    {
+     "nom": "Baptême de Pierre et Marie Rullier, jumeaux, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 16",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
-   "deces": "avant mai 1782"
+   "deces": "avant mai 1782",
+   "mariage": "20 février 1730 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 305,
@@ -13394,8 +13462,17 @@
     {
      "nom": "Mariage de Pierre Rullier et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 45",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage de Jean Rullier et Jeanne Huchet, Salignac-de-Mirambeau, Collection communale 1702-1742, vue 49",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+    },
+    {
+     "nom": "Baptême de Pierre et Marie Rullier, jumeaux, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 16",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
-   ]
+   ],
+   "mariage": "20 février 1730 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 306,
@@ -13415,10 +13492,19 @@
     {
      "nom": "Décès de Marie Guérineau, veuve Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 91",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage de Jean Guitreau et Marie Guérineau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 47",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    },
+    {
+     "nom": "Baptême de Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
    "deces": "avant décembre 1792",
-   "metier": "Charron"
+   "metier": "Charron",
+   "mariage": "20 février 1754 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 307,
@@ -13438,10 +13524,30 @@
     {
      "nom": "Décès de Marie Guérineau, veuve Guitreau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 91",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage de Jean Guitreau et Marie Guérineau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 47",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    },
+    {
+     "nom": "Baptême de Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 57",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    },
+    {
+     "nom": "Baptême de Marie Garineau, Salignac-de-Mirambeau, Collection communale 1702-1742, vue 56",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+    },
+    {
+     "nom": "Baptême de Simon Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 52",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
    "deces": "17 décembre 1792",
-   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime"
+   "lieu_deces": "Salignac-de-Mirambeau, Charente-Maritime",
+   "mariage": "20 février 1754 à Salignac-de-Mirambeau, Charente-Maritime",
+   "naissance": "probablement 26 septembre 1732",
+   "lieu_naissance": "Salignac-de-Mirambeau, Charente-Maritime",
+   "note": "Son nom est écrit Garineau au baptême de 1732, qui est très probablement le sien."
   },
   {
    "sosa": 310,
@@ -13458,9 +13564,19 @@
     {
      "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage de Pierre Cathelineau et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 97",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    },
+    {
+     "nom": "Baptême de Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 106",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
    ],
-   "metier": "Marchand"
+   "metier": "Marchand",
+   "mariage": "22 janvier 1771 à Salignac-de-Mirambeau, Charente-Maritime",
+   "note": "Il se marie mineur, avec l'accord de son curateur Jean Guitreau."
   },
   {
    "sosa": 311,
@@ -13469,7 +13585,7 @@
    "prenoms": "Marie",
    "nom": "Guitreau",
    "deces": "avant août 1840",
-   "note": "Elle porte le même nom que Marie Guitreau, femme de Pierre Rullier. Aucun acte lu ne dit si elles sont parentes.",
+   "note": "Elle porte le même nom que Marie Guitreau, femme de Pierre Rullier. Aucun acte lu ne dit si elles sont parentes. Quand elle épouse Pierre, elle est déjà veuve de Jacques Boucheau.",
    "sources": [
     {
      "nom": "Décès de Marie Cathelineau, Salignac, Cote 2 E 441/6*, vue 95",
@@ -13478,8 +13594,17 @@
     {
      "nom": "Mariage de François Garnier et Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1773-1792, vue 72",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029608"
+    },
+    {
+     "nom": "Mariage de Pierre Cathelineau et Marie Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 97",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    },
+    {
+     "nom": "Baptême de Marie Cathelineau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 106",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
     }
-   ]
+   ],
+   "mariage": "22 janvier 1771 à Salignac-de-Mirambeau, Charente-Maritime"
   },
   {
    "sosa": 398,
@@ -14977,6 +15102,58 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/7"
     }
    ]
+  },
+  {
+   "sosa": 614,
+   "prenoms": "Simon",
+   "nom": "Guérineau",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "après septembre 1736",
+   "note": "Son nom est écrit Garineau en 1732. Le lien est déduit : c'est le seul baptême d'une Marie de ce nom trouvé à Salignac entre 1728 et 1742, et un Simon Guérineau est parrain du fils de Marie en 1756.",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Garineau, Salignac-de-Mirambeau, Collection communale 1702-1742, vue 56",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+    },
+    {
+     "nom": "Baptême de Simon Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 52",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    }
+   ]
+  },
+  {
+   "sosa": 615,
+   "prenoms": "Anne",
+   "nom": "Balieau",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le lien est déduit, comme pour son mari.",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Garineau, Salignac-de-Mirambeau, Collection communale 1702-1742, vue 56",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+    },
+    {
+     "nom": "Baptême de Simon Guitreau, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 52",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+    }
+   ]
+  },
+  {
+   "sosa": 624,
+   "prenoms": "Jean",
+   "nom": "Rullier",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après avril 1780",
+   "note": "Il est le grand-père et le parrain de Marie, fille de Pierre Rullier et de Catherine Cayé. Il porte le nom de Pierre : c'est donc son père. Aucun acte lu ne le relie au Jean Rullier de Salignac.",
+   "sources": [
+    {
+     "nom": "Baptême et enterrement de Marie Rullier, Chamouillac, Collection communale 1774-1792, vue 42",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -15134,6 +15311,21 @@
    "sosa": 414,
    "titre": "La mort de Joseph Gravere",
    "texte": "Un arbre le fait mourir en 1791. Sa sépulture n'est pas à Albières dans les pages lues de 1791 (cote 100NUM/5E7/1, images 179 à 181). Aucun acte lu ne confirme encore qu'il est, avec Marie Barthes, le parent de Marguerite Gravère."
+  },
+  {
+   "sosa": 306,
+   "titre": "Les parents de Jean Guitreau et des Garnier",
+   "texte": "À Salignac-de-Mirambeau, les mariages de 1754 et de 1756 ne nomment aucun parent. Plusieurs Jean Guitreau y vivent en même temps, et le baptême d'Élie Garnier n'a pas été trouvé entre 1728 et 1742. Marguerite Gaboriau est peut-être la fille de Nicolas Gaboriau et de Madeleine Roux, qui baptisent Pierre en 1735 et François en 1738 : un Pierre Gaboriau se marie dans le même acte qu'elle, et un François est parrain de son fils. Elle serait née vers 1725, avant les pages lues. Restent les années avant 1728 du registre 1702-1742."
+  },
+  {
+   "sosa": 312,
+   "titre": "Le mariage de Pierre Rullier et Catherine Cayé",
+   "texte": "Il a eu lieu avant avril 1780, quand ils baptisent une fille. Il n'est pas à Chamouillac entre février 1775 et 1781. Il a pu avoir lieu avant, ou dans la paroisse de Catherine."
+  },
+  {
+   "sosa": 318,
+   "titre": "Le mariage de Jean Pérotteau et Marguerite Couilleau",
+   "texte": "Il a eu lieu avant février 1772, quand leur fille Marie est baptisée à Coux. Il n'a pas été vu à Coux entre 1768 et 1772. Certaines pages de 1768 y sont tachées et se lisent mal."
   }
  ],
  "parcours": [],
@@ -19316,6 +19508,97 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/78",
    "fichier": "actes/vienne-9-e-343-12-image-78.webp",
    "credit": "Archives départementales de la Vienne, 9 E 343 12, image 78. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "20 février 1730",
+   "titre": "Mariage de Jean Rullier et Jeanne Huchet",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Ils sont parents au quatrième degré. Le grand vicaire les en a dispensés trois jours plus tôt, ainsi que de deux des trois annonces. Pierre et Jacques Rullier, Blaise et Jean Huchet sont témoins. L'acte ne nomme pas les parents des mariés. Collection communale 1702-1742, vue 49.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+  },
+  {
+   "date": "28 septembre 1732",
+   "titre": "Baptême de Marie Garineau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Marie est née le 26. Elle est la fille de Simon Garineau et d'Anne Balieau. C'est très probablement Marie Guérineau, la femme de Jean Guitreau. Collection communale 1702-1742, vue 56.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+  },
+  {
+   "date": "19 juin 1744",
+   "titre": "Baptême de Pierre et Marie Rullier, jumeaux",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Pierre et Marie sont nés le jour même. Ils sont enfants de Jean Rullier et de Jeanne Huchet. Pierre a pour parrain Pierre Rullier et pour marraine Marie Rullier. Collection communale 1742-1773, vue 16.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "20 février 1754",
+   "titre": "Mariage de Jean Guitreau et Marie Guérineau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Tous deux sont de la paroisse. Jean Prevost, Jean Bourdejeau, Jacques Careau, Jacques Rullier et Nicolas Huchet sont témoins. L'acte ne nomme pas les parents. Collection communale 1742-1773, vue 47.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "23 février 1756",
+   "titre": "Mariage d'Élie Garnier et Marguerite Gaboriau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Deux couples se marient dans le même acte : Élie Garnier avec Marguerite Gaboriau, et Pierre Gaboriau avec Jeanne Garnier. L'acte ne nomme pas les parents. Collection communale 1742-1773, vue 51.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "23 septembre 1756",
+   "titre": "Baptême de Simon Guitreau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "C'est un enfant de Jean Guitreau et de Marie Guérineau. Son parrain s'appelle Simon Guérineau, sa marraine Jeanne Boitelle. Collection communale 1742-1773, vue 52.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "20 mai 1758",
+   "titre": "Baptême de Marie Guitreau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Marie est née la veille. Elle est la fille de Jean Guitreau et de Marie Guérineau. Son parrain est Antoine Garnier, sa marraine Marie Bourdejeau. Collection communale 1742-1773, vue 57.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "29 mars 1763",
+   "titre": "Baptême de François Garnier",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "François est né le jour même. Il est le fils d'Élie Garnier et de Marguerite Gaboriau. Son parrain est François Gaboriaud, sa marraine Françoise Belot. Collection communale 1742-1773, vue 72.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "22 janvier 1771",
+   "titre": "Mariage de Pierre Cathelineau et Marie Guitreau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Pierre est mineur. Jean Guitreau, son curateur, l'autorise à se marier. Marie est veuve de Jacques Boucheau. L'acte ne nomme pas leurs parents. Collection communale 1742-1773, vue 97.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "9 juin 1772",
+   "titre": "Baptême de Marie Cathelineau",
+   "commune": "Salignac-de-Mirambeau",
+   "dit": "Marie est née la veille. Elle est la fille de Pierre Cathelineau et de Marie Guitreau. Son parrain est Jacques Danglade. Collection communale 1742-1773, vue 106.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+  },
+  {
+   "date": "16 avril 1780",
+   "titre": "Baptême et enterrement de Marie Rullier",
+   "commune": "Chamouillac",
+   "dit": "Marie est baptisée le 8 avril 1780 et meurt le 16. Elle est la fille de Pierre Rullier et de Catherine Cayer. Jean Rullier, son grand-père et son parrain, est à l'enterrement. Collection communale 1774-1792, vue 42.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
+  },
+  {
+   "date": "18 février 1772",
+   "titre": "Baptême de Marie Pérotteau",
+   "commune": "Coux",
+   "dit": "Elle est née le matin même. Son père est Jean Pérotteau. Le curé nomme la mère Marie Couilleau, sans doute pour Marguerite. Un autre Jean Pérotteau, l'oncle, est parrain. Collection communale 1743-1772, vue 145.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028344"
+  },
+  {
+   "date": "6 juillet 1779",
+   "titre": "Enterrement de Marie Pérotteau",
+   "commune": "Coux",
+   "dit": "Marie, sept ans, est la fille de Jean Pérotteau et de Marguerite Couilleau. Ils sont donc mariés avant 1772. Collection communale 1773-1780, vue 32.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028345"
   }
  ],
  "faits": [
@@ -20448,6 +20731,142 @@
        "archives": "Archives départementales de la Charente-Maritime, 2 E 317/1 (1777-1792), vue 9",
        "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028991",
        "passage": "le corps d'Étienne Maugueneau décédé le jour précédent"
+      }
+     ]
+    },
+    {
+     "sosa": 304,
+     "titre": "Cousins, avec une dispense",
+     "texte": "Jean Rullier et Jeanne Huchet se marient à Salignac le 20 février 1730. Ils sont parents au quatrième degré. Il leur faut une dispense, accordée trois jours avant. Au moins six enfants suivent, dont Pierre.",
+     "cle": "cousins-et-dispenses-en-1730",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 90,
+     "pourquoi": "L'acte se lit bien, mais il ne nomme pas les parents des mariés. Le lien avec Pierre vient de son baptême et de son acte de décès.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Rullier et Jeanne Huchet",
+       "date": "1730-02-20",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1702-1742, vue 49",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606",
+       "passage": "quatrième degré de parenté"
+      },
+      {
+       "document": "Baptême de Pierre et Marie Rullier, jumeaux",
+       "date": "1744-06-19",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 16",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+      }
+     ]
+    },
+    {
+     "sosa": 152,
+     "titre": "Pierre et Marie, les jumeaux",
+     "texte": "Le 19 juin 1744, Jean Rullier et Jeanne Huchet font baptiser deux enfants nés le jour même : Pierre et Marie. Pierre meurt au bourg de Salignac en février 1813. L'acte lui donne soixante-neuf ans, à quelques mois près.",
+     "cle": "pierre-et-marie-les-jumeaux-de-1744",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 94,
+     "pourquoi": "Les deux baptêmes se suivent sur la même page et nomment les mêmes parents.",
+     "sources": [
+      {
+       "document": "Baptême de Pierre et Marie Rullier, jumeaux",
+       "date": "1744-06-19",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 16",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+      }
+     ]
+    },
+    {
+     "sosa": 308,
+     "titre": "Deux mariages dans un seul acte",
+     "texte": "Le 23 février 1756, deux couples se marient ensemble à Salignac. Élie Garnier épouse Marguerite Gaboriau. Pierre Gaboriau épouse Jeanne Garnier. Sept ans plus tard, François Garnier a pour parrain un François Gaboriaud.",
+     "cle": "deux-mariages-dans-un-seul-acte",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 92,
+     "pourquoi": "L'acte est lu. Il ne dit pas comment les deux couples sont parents, même si leurs noms se croisent.",
+     "sources": [
+      {
+       "document": "Mariage d'Élie Garnier et Marguerite Gaboriau",
+       "date": "1756-02-23",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 51",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+      },
+      {
+       "document": "Baptême de François Garnier",
+       "date": "1763-03-29",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 72",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607",
+       "passage": "né le même jour"
+      }
+     ]
+    },
+    {
+     "sosa": 310,
+     "titre": "Un mineur épouse une veuve",
+     "texte": "Le 22 janvier 1771, Pierre Cathelineau épouse Marie Guitreau. Il est mineur et son curateur, Jean Guitreau, donne son accord. Elle est déjà veuve de Jacques Boucheau. Leur fille Marie naît l'année suivante, le 8 juin 1772.",
+     "cle": "un-mineur-epouse-une-veuve",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 91,
+     "pourquoi": "L'acte se lit bien. Il ne dit pas si le curateur est parent de la mariée, dont il porte le nom.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Cathelineau et Marie Guitreau",
+       "date": "1771-01-22",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 97",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607",
+       "passage": "mineur authorisé par jean guytreau son curateur"
+      },
+      {
+       "document": "Baptême de Marie Cathelineau",
+       "date": "1772-06-09",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 106",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+      }
+     ]
+    },
+    {
+     "sosa": 624,
+     "titre": "Un grand-père au cimetière",
+     "texte": "Marie Rullier naît à Chamouillac le 8 avril 1780. Son grand-père Jean Rullier est son parrain. Elle meurt huit jours plus tard. Il est là aussi à l'enterrement, et le curé écrit qu'il est son grand-père.",
+     "cle": "un-grand-pere-a-l-enterrement",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 92,
+     "pourquoi": "Les deux actes se suivent sur la même page. Jean porte le nom du père de l'enfant : c'est donc le grand-père paternel.",
+     "sources": [
+      {
+       "document": "Baptême et enterrement de Marie Rullier",
+       "date": "1780-04-16",
+       "archives": "Archives départementales de la Charente-Maritime, Chamouillac, Collection communale 1774-1792, vue 42",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470",
+       "passage": "En présence de jean Rulier grand pere et parrain"
+      }
+     ]
+    },
+    {
+     "sosa": 614,
+     "titre": "Le parrain Simon mène aux parents",
+     "texte": "Marie Guérineau appelle un fils Simon, en 1756. Le parrain est Simon Guérineau. En 1732, un Simon Garineau et sa femme Anne Balieau avaient fait baptiser une Marie à Salignac. Ce sont probablement les parents de Marie Guérineau.",
+     "cle": "le-parrain-simon-mene-aux-parents-de-marie",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 65,
+     "pourquoi": "Aucun acte lu ne nomme les parents de Marie. Le lien vient du nom, de l'âge et du parrain. Le nom de Garineau est pris pour Guérineau, et celui de Balieau est difficile à lire.",
+     "sources": [
+      {
+       "document": "Baptême de Marie Garineau",
+       "date": "1732-09-28",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1702-1742, vue 56",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029606"
+      },
+      {
+       "document": "Baptême de Simon Guitreau",
+       "date": "1756-09-23",
+       "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 52",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
       }
      ]
     }
