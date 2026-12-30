@@ -3634,6 +3634,14 @@
     {
      "nom": "Décès de Pierre Proust, Messais, Cote 9 E 184 4, image 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/4"
+    },
+    {
+     "nom": "Baptême de Marie Proust, Messais, Cote 9 E 184 1 2, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16"
+    },
+    {
+     "nom": "Sépulture de Marie Proust, enfant, Messais, Cote 9 E 184 1 2, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16"
     }
    ],
    "naissance": "vers 1751",
@@ -3668,6 +3676,14 @@
     {
      "nom": "Sépulture de Marthe Girard, Messais, Cote 9 E 184 1 2, image 51",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/51"
+    },
+    {
+     "nom": "Baptême de Marie Proust, Messais, Cote 9 E 184 1 2, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16"
+    },
+    {
+     "nom": "Sépulture de Marie Proust, enfant, Messais, Cote 9 E 184 1 2, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16"
     }
    ],
    "lieu_deces": "Messais, Vienne"
@@ -5719,11 +5735,21 @@
     {
      "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
+    },
+    {
+     "nom": "Baptême de Louis Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 33",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/33"
+    },
+    {
+     "nom": "Baptême de Marie Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 28",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/28"
     }
    ],
    "metier": "Journalier",
    "note": "Deux Louis Guillot vivaient à La Grimaudière. Le nôtre est le mari de Louise Fraudreau, l'autre celui de Marie Jaulin. Son acte de mariage nomme ses parents : Luc Guillot et Marie Bironneau.",
-   "mariage": "24 novembre 1761 à Assais, Deux-Sèvres"
+   "mariage": "24 novembre 1761 à Assais, Deux-Sèvres",
+   "naissance": "baptisé le 28 septembre 1735",
+   "lieu_naissance": "La Grimaudière, Vienne"
   },
   {
    "sosa": 353,
@@ -5747,10 +5773,14 @@
     {
      "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
+    },
+    {
+     "nom": "Baptême de Louise Fraudreau, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 29",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/29"
     }
    ],
-   "note": "Un arbre l'appelait Marie Jaulin. C'est la femme d'un autre Louis Guillot, qui vivait dans la même paroisse. Le baptême de son fils, en 1765, tranche.",
-   "naissance": "vers 1735",
+   "note": "Un arbre l'appelait Marie Jaulin. C'est la femme d'un autre Louis Guillot, qui vivait dans la même paroisse. Le baptême de son fils, en 1765, tranche. Sa famille vit à Sarzay, paroisse d'Assais, mais elle est baptisée à La Grimaudière.",
+   "naissance": "baptisée le 15 février 1734",
    "lieu_naissance": "Assais, Deux-Sèvres",
    "deces": "27 mai 1802",
    "lieu_deces": "La Grimaudière, Vienne",
@@ -7276,10 +7306,18 @@
     {
      "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
+    },
+    {
+     "nom": "Baptême de Marie Fraudreau, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/17"
+    },
+    {
+     "nom": "Baptême de Louise Fraudreau, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 29",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/29"
     }
    ],
    "deces": "avant novembre 1761",
-   "metier": "Laboureur"
+   "metier": "Journalier, puis laboureur"
   },
   {
    "sosa": 707,
@@ -7295,6 +7333,14 @@
     {
      "nom": "Mariage de Louis Guillot et Louise Fraudreau, Assais, Cote E DEPOT 142 2 E 16 3, image 267",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267"
+    },
+    {
+     "nom": "Baptême de Marie Fraudreau, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 17",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/17"
+    },
+    {
+     "nom": "Baptême de Louise Fraudreau, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 29",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/29"
     }
    ],
    "deces": "après novembre 1761"
@@ -7461,9 +7507,17 @@
     {
      "nom": "Mariage de François Rebecheau et Jeanne Daphy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 40",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40"
+    },
+    {
+     "nom": "Baptême de François Daphy, Saint-Clair, Cote E DEPOT 218 GG 3 2, image 51",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/51"
+    },
+    {
+     "nom": "Baptême d’un fils de François Daphy, Saint-Clair, Cote 9 E 263 1 1, image 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9cffa5765924f283/daogrp/0/10"
     }
    ],
-   "note": "La sépulture de son fils Vincent la nomme Louise Thomas. Le mariage de sa fille Jeanne, deux ans plus tôt, écrit Louise Auriau. Un des deux noms est peut-être une erreur du curé."
+   "note": "La sépulture de son fils Vincent la nomme Louise Thomas. Le mariage de sa fille Jeanne, deux ans plus tôt, écrit Louise Auriau. Un des deux noms est peut-être une erreur du curé. À Saint-Clair, deux baptêmes de 1731 et 1738 donnent pour femme à un François Daphy une Marie Auriau. C'est peut-être elle."
   },
   {
    "sosa": 746,
@@ -13881,6 +13935,14 @@
     {
      "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
+    },
+    {
+     "nom": "Baptême de François Daphy, Saint-Clair, Cote E DEPOT 218 GG 3 2, image 51",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/51"
+    },
+    {
+     "nom": "Baptême d’un fils de François Daphy, Saint-Clair, Cote 9 E 263 1 1, image 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9cffa5765924f283/daogrp/0/10"
     }
    ]
   }
@@ -13974,7 +14036,7 @@
   {
    "sosa": 162,
    "titre": "Le mariage de Pierre Proust et Marie Aubry",
-   "texte": "Il n'est ni à Messais de 1775 à 1779, ni dans les pages lues de Saint-Nicolas de Moncontour, de 1774 à 1779. Restent Messais avant 1775 et Notre-Dame de Moncontour."
+   "texte": "Il a eu lieu avant mars 1780 : ce mois-là, le couple baptise puis enterre une petite Marie à Messais. Il n'est ni à Messais de 1768 à 1779, ni à Notre-Dame de Moncontour de 1776 à 1779, ni dans les pages lues de Saint-Nicolas de Moncontour, de 1774 à 1779. Restent Notre-Dame avant 1776 et les paroisses voisines."
   },
   {
    "sosa": 344,
@@ -13984,7 +14046,7 @@
   {
    "sosa": 704,
    "titre": "Luc Guillot et Marie Bironneau",
-   "texte": "Ce sont les vrais parents de Louis Guillot, d'après son acte de mariage du 24 novembre 1761 à Assais. Ils vivent à La Grimaudière et Luc est encore là en 1761. Louis Guillot et Marie Descarte, donnés par un arbre, sont les parents d'un autre Louis. Restent à chercher le mariage de Luc et Marie, et le baptême de Louis."
+   "texte": "Ce sont les vrais parents de Louis Guillot, d'après son baptême du 28 septembre 1735 et son mariage du 24 novembre 1761. Leur fille Marie est baptisée le 10 octobre 1733. Louis Guillot et Marie Descarte, donnés par un arbre, sont les parents d'un autre Louis. Le mariage de Luc et Marie n'est ni dans les pages lues de La Grimaudière, de 1726 à début 1736, ni dans la liste des mariages de Frontenay, de 1726 à 1760. La fin de 1727 à La Grimaudière ne s'affiche pas."
   },
   {
    "sosa": 320,
@@ -14004,7 +14066,7 @@
   {
    "sosa": 745,
    "titre": "Louise Thomas ou Louise Auriau ?",
-   "texte": "Le mariage de Vincent Daffy et Françoise Jouffriault est trouvé à Saint-Clair, en 1775. La mère de Vincent s'appelle Louise Thomas à l'enterrement de son fils, en 1778, et Louise Auriau au mariage de sa fille Jeanne, en 1776. Le mariage de François Daffy, avant 1734, ou le baptême de Vincent trancherait."
+   "texte": "La mère de Vincent s'appelle Louise Thomas à l'enterrement de son fils, en 1778, et Louise Auriau au mariage de sa fille Jeanne, en 1776. Deux baptêmes de Saint-Clair, en 1731 et 1738, donnent à un François Daphy une femme nommée Marie Auriau. Le nom Auriau en sort renforcé, mais le prénom change et un autre François Daphy vit là. Le baptême de Vincent, vers 1734, est introuvable : il manque les registres de Saint-Clair de mai 1732 à 1736. Le mariage n'est pas dans les pages lues, de juin 1727 à avril 1732."
   }
  ],
  "parcours": [],
@@ -17734,6 +17796,87 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/95",
    "fichier": "actes/vienne-e-depot-218-gg-5-2-image-95.webp",
    "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 95. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "22 février 1730",
+   "titre": "Baptême de Marie Fraudreau",
+   "commune": "La Grimaudière",
+   "dit": "Marie, sœur aînée de Louise, est la fille de Michel, journalier, et de Marie Gaudin. Ils vivent au village de Sarzay, paroisse d'Assais. Cote E DEPOT 108 GG 2 1, image 17.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/17",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-17.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 17. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 octobre 1733",
+   "titre": "Baptême de Marie Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Marie est la fille de Luc Guillot et de Marie Bironneau, et la sœur aînée de Louis. Le prêtre a oublié « trente » dans la date ; l'année 1733 est écrite au-dessus. Cote E DEPOT 108 GG 2 1, image 28.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/28",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-28.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 28. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "15 février 1734",
+   "titre": "Baptême de Louise Fraudreau",
+   "commune": "La Grimaudière",
+   "dit": "Louise est la fille de Michel Fraudreau et de Marie Gaudin, de Sarzay, paroisse d'Assais. Elle est pourtant baptisée à La Grimaudière, par le vicaire d'Assais. Cote E DEPOT 108 GG 2 1, image 29.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/29",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-29.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 29. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "28 septembre 1735",
+   "titre": "Baptême de Louis Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Louis est le fils de Luc Guillot et de Marie Bironneau. Son parrain est Louis Roy, sa marraine Marie Brottier. Cote E DEPOT 108 GG 2 1, image 33.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/33",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-33.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 33. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "début mars 1780",
+   "titre": "Baptême de Marie Proust",
+   "commune": "Messais",
+   "dit": "Marie, née du jour, est la fille de Pierre Proust et de Marie Aubry. Le jour du mois est difficile à lire, sans doute le 6. Cote 9 E 184 1 2, image 16.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16",
+   "fichier": "actes/vienne-9-e-184-1-2-image-16.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 1 2, image 16. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "12 mars 1780",
+   "titre": "Sépulture de Marie Proust, enfant",
+   "commune": "Messais",
+   "dit": "Marie, fille de Pierre Proust et de Marie Aubry, est enterrée devant ses parents. L'acte lui donne un mois environ, ce qui ne va pas avec son baptême, quelques jours plus tôt. Cote 9 E 184 1 2, image 16.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16",
+   "fichier": "actes/vienne-9-e-184-1-2-image-16-2.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 1 2, image 16. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "24 avril 1728",
+   "titre": "Baptême de Jean Pierre Daphy",
+   "commune": "Saint-Clair",
+   "dit": "Jean Pierre est le fils de François Daphy et de Marie Coutance. C'est peut-être un autre François Daphy que celui des actes suivants. Cote E DEPOT 218 GG 3 2, image 38.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/38",
+   "fichier": "actes/vienne-e-depot-218-gg-3-2-image-38.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 3 2, image 38. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "31 mai 1731",
+   "titre": "Baptême de François Daphy",
+   "commune": "Saint-Clair",
+   "dit": "François est le fils de François Daphy et de Marie Auriau. Son parrain s'appelle aussi François Daphy. Cote E DEPOT 218 GG 3 2, image 51.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/51",
+   "fichier": "actes/vienne-e-depot-218-gg-3-2-image-51.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 3 2, image 51. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "14 juillet 1738",
+   "titre": "Baptême d’un fils de François Daphy",
+   "commune": "Saint-Clair",
+   "dit": "L'enfant est le fils de François Daphy et de Marie Auriau. Son prénom se lit mal, peut-être Cyprien. Cote 9 E 263 1 1, image 10.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9cffa5765924f283/daogrp/0/10",
+   "fichier": "actes/vienne-9-e-263-1-1-image-10.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 263 1 1, image 10. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -20548,14 +20691,14 @@
     {
      "sosa": 352,
      "titre": "Le bon père",
-     "texte": "Louis Guillot épouse Louise Fraudreau à Assais le 24 novembre 1761. Son père est là. Il s'appelle Luc Guillot, et sa mère Marie Bironneau. Un arbre lui donnait les parents d'un autre Louis Guillot.",
+     "texte": "Louis Guillot épouse Louise Fraudreau à Assais le 24 novembre 1761. Son père est là. Il s'appelle Luc Guillot, et sa mère Marie Bironneau. Son baptême, en 1735, donne les mêmes noms. Un arbre lui donnait les parents d'un autre Louis Guillot.",
      "cle": "les-vrais-parents-de-louis-guillot",
      "image": "actes/deux-sevres-e-depot-142-2-e-16-3-image-267.webp",
      "legende": "Mariage de Louis Guillot et Louise Fraudreau, 24 novembre 1761",
      "credit": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 267. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267",
-     "confiance": 90,
-     "pourquoi": "L'acte est lu et nomme les quatre parents. Ceux de Louise sont les mêmes que dans son acte de décès. L'écriture est difficile, surtout pour Bironneau.",
+     "confiance": 95,
+     "pourquoi": "Le mariage et le baptême sont lus. Les deux nomment Luc Guillot et Marie Bironneau. L'écriture du mariage est difficile, celle du baptême est claire.",
      "sources": [
       {
        "document": "Mariage de Louis Guillot et Louise Fraudreau",
@@ -20563,6 +20706,13 @@
        "archives": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 267",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/267",
        "passage": "loüis guillot fils de luc guillot"
+      },
+      {
+       "document": "Baptême de Louis Guillot",
+       "date": "1735-09-28",
+       "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 33",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/33",
+       "passage": "louis fils de luc guillot et de marie bironneau"
       }
      ]
     },
@@ -20619,6 +20769,90 @@
        "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 5 2, image 32",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32",
        "passage": "françois Daphy Son oncle"
+      }
+     ]
+    },
+    {
+     "sosa": 352,
+     "titre": "Baptisés dans la même église",
+     "texte": "Louise Fraudreau est baptisée à La Grimaudière le 15 février 1734. Louis Guillot l'est au même endroit le 28 septembre 1735. Elle habite pourtant Sarzay, dans la paroisse d'Assais. Ils se marient vingt-six ans plus tard.",
+     "cle": "baptises-dans-la-meme-eglise",
+     "image": "actes/vienne-e-depot-108-gg-2-1-image-33.webp",
+     "legende": "Baptême de Louis Guillot, 28 septembre 1735",
+     "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 33. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/33",
+     "confiance": 94,
+     "pourquoi": "Les deux baptêmes sont lus et nomment les mêmes parents que l'acte de mariage de 1761.",
+     "sources": [
+      {
+       "document": "Baptême de Louis Guillot",
+       "date": "1735-09-28",
+       "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 33",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/33",
+       "passage": "le 28 septembre 1735 a été baptisé louis fils de luc guillot et de marie bironneau"
+      },
+      {
+       "document": "Baptême de Louise Fraudreau",
+       "date": "1734-02-15",
+       "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 29",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/29",
+       "passage": "Louise fille de michel fraudreau et marie gaudin de Sarzay paroisse d'assay"
+      }
+     ]
+    },
+    {
+     "sosa": 163,
+     "titre": "Une petite Marie, quelques jours en mars",
+     "texte": "En mars 1780, Pierre Proust et Marie Aubry font baptiser une fille, Marie, à Messais. Le 12 mars, ils l'enterrent. Les deux actes sont sur la même double page.",
+     "cle": "une-petite-marie-en-mars-1780",
+     "image": "actes/vienne-9-e-184-1-2-image-16.webp",
+     "legende": "Baptême de Marie Proust, début mars 1780",
+     "credit": "Archives départementales de la Vienne, 9 E 184 1 2, image 16. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16",
+     "confiance": 80,
+     "pourquoi": "Les deux actes sont lus. Le jour du baptême est difficile à lire. La sépulture donne un mois à l'enfant, le baptême la dit née du jour : l'âge est sans doute approximatif.",
+     "sources": [
+      {
+       "document": "Baptême de Marie Proust",
+       "date": "1780-03",
+       "archives": "Archives départementales de la Vienne, 9 E 184 1 2, image 16",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16",
+       "passage": "fille legitime de pierre proust"
+      },
+      {
+       "document": "Sépulture de Marie Proust, enfant",
+       "date": "1780-03-12",
+       "archives": "Archives départementales de la Vienne, 9 E 184 1 2, image 16",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/16",
+       "passage": "fille de pierre proust, et de marie aubry"
+      }
+     ]
+    },
+    {
+     "sosa": 745,
+     "titre": "Et si elle s'appelait Marie ?",
+     "texte": "La mère de Vincent Daffy est nommée Louise Thomas dans un acte, Louise Auriau dans un autre. À Saint-Clair, en 1731 et en 1738, un François Daphy a des enfants avec Marie Auriau. Vincent est né entre les deux.",
+     "cle": "et-si-elle-s-appelait-marie",
+     "image": "actes/vienne-e-depot-218-gg-3-2-image-51.webp",
+     "legende": "Baptême de François Daphy, 31 mai 1731",
+     "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 3 2, image 51. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/51",
+     "confiance": 45,
+     "pourquoi": "Les deux baptêmes sont lus. Mais aucun ne parle de Vincent, et il y avait deux François Daphy dans la paroisse. C'est une piste, pas une preuve.",
+     "sources": [
+      {
+       "document": "Baptême de François Daphy",
+       "date": "1731-05-31",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 3 2, image 51",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/51",
+       "passage": "françois fils de françois daphid et de marie auriau"
+      },
+      {
+       "document": "Baptême d’un fils de François Daphy",
+       "date": "1738-07-14",
+       "archives": "Archives départementales de la Vienne, 9 E 263 1 1, image 10",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9cffa5765924f283/daogrp/0/10",
+       "passage": "fils de françois daphid et de marie auriau"
       }
      ]
     }
