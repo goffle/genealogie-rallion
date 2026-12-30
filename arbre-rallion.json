@@ -4885,17 +4885,22 @@
     {
      "nom": "Baptême de Jean Pierre Mir, Albières, Cote 100NUM/5E7/1, image 41",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Mir et Marguerite Gravère, Mouthoumet, Cote 100NUM/AC260/1E1, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710"
     }
    ],
    "metier": "Cultivateur",
-   "note": "Son baptême l'appelle Jean Pierre, tous les autres actes lus disent Pierre. Aucun acte ne nomme les parents de Pierre adulte. Mais Alexis Mir, fils du même couple, est l'oncle paternel d'un de ses enfants. L'acte de décès de sa fille, le 9 mars 1838, le dit déjà mort. Un Pierre Mir marié, de soixante-deux ans environ, meurt à Albières le 22 septembre 1830. Mais son âge et son état ne vont pas avec ceux du mari de Marguerite, veuf depuis 1829.",
-   "lieu_naissance": "Albières, Aude"
+   "note": "Son baptême l'appelle Jean Pierre, tous les autres actes lus disent Pierre. Son acte de mariage nomme ses parents, Antoine Mir et Jeanne Calvet. Il lui donne environ vingt ans, alors qu'il en aurait vingt-sept. Mais aucun autre Pierre, fils du même couple, n'est baptisé à Albières de 1760 à 1765. L'acte de décès de sa fille, le 9 mars 1838, le dit déjà mort. Un Pierre Mir marié, de soixante-deux ans environ, meurt à Albières le 22 septembre 1830. Mais son âge et son état ne vont pas avec ceux du mari de Marguerite, veuf depuis 1829.",
+   "lieu_naissance": "Albières, Aude",
+   "mariage": "21 mai 1782 à Mouthoumet, Aude"
   },
   {
    "sosa": 207,
    "prenoms": "Marguerite",
    "nom": "Gravere",
-   "naissance": "1758",
+   "naissance": "27 octobre 1758",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4922,12 +4927,21 @@
     {
      "nom": "Baptême d'Antoine Michel Mir, Albières, Cote 100NUM/5E7/1, image 159",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Mir et Marguerite Gravère, Mouthoumet, Cote 100NUM/AC260/1E1, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Gravère, Mouthoumet, Cote 100NUM/5E260/1, image 69",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
     }
    ],
    "deces": "2 juin 1829",
-   "note": "Son nom est aussi écrit Gravié.",
+   "note": "Son nom est aussi écrit Gravié. Son acte de décès la dit née à Albières. Son baptême est à Mouthoumet, le village voisin.",
    "lieu_deces": "Albières, Aude",
-   "lieu_naissance": "Albières, Aude"
+   "lieu_naissance": "Mouthoumet, Aude",
+   "mariage": "21 mai 1782 à Mouthoumet, Aude"
   },
   {
    "sosa": 256,
@@ -6687,30 +6701,63 @@
    "sosa": 414,
    "prenoms": "Joseph",
    "nom": "Gravere",
-   "naissance": "1712",
-   "deces": "1791",
-   "preuve": "arbre",
+   "naissance": "vers 1712",
+   "deces": "4 mars 1791",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Mir et Marguerite Gravère, Mouthoumet, Cote 100NUM/AC260/1E1, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Gravère, Mouthoumet, Cote 100NUM/5E260/1, image 69",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Joseph Gravère, Mouthoumet, Cote 100NUM/5E260/1, image 191",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
     }
-   ]
+   ],
+   "lieu_deces": "Mouthoumet, Aude",
+   "mariage": "21 novembre 1741 à Mouthoumet, Aude",
+   "note": "Il est témoin au mariage de sa fille Marguerite, en 1782. Il ne sait pas signer. Sa sépulture ne nomme ni femme ni enfant, mais l'âge et l'année conviennent."
   },
   {
    "sosa": 415,
    "prenoms": "Marie",
    "nom": "Barthes",
-   "naissance": "1716",
-   "preuve": "arbre",
+   "naissance": "vers 1716",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Mir et Marguerite Gravère, Mouthoumet, Cote 100NUM/AC260/1E1, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Gravère, Mouthoumet, Cote 100NUM/5E260/1, image 69",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
     }
-   ]
+   ],
+   "mariage": "21 novembre 1741 à Mouthoumet, Aude",
+   "note": "Son acte de mariage lui donne vingt-cinq ans. Il la rattache à la paroisse d'Auriac."
   },
   {
    "sosa": 512,
@@ -8016,28 +8063,39 @@
    "nom": "Gravere",
    "naissance": "1679",
    "deces": "1757",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
     }
-   ]
+   ],
+   "metier": "Laboureur",
+   "note": "L'acte de mariage de son fils Joseph, en 1741, le nomme. Il donne son accord. Les dates de naissance et de mort viennent d'un arbre."
   },
   {
    "sosa": 829,
    "prenoms": "Jeanne",
    "nom": "Raynaud",
    "deces": "1747",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
     }
-   ]
+   ],
+   "note": "L'acte de mariage de son fils Joseph, en 1741, la nomme. Elle donne son accord. L'année de sa mort vient d'un arbre."
   },
   {
    "sosa": 830,
@@ -8045,28 +8103,39 @@
    "nom": "Barthes",
    "naissance": "1682",
    "deces": "1732",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
     }
-   ]
+   ],
+   "metier": "Brassier",
+   "note": "L'acte de mariage de sa fille Marie, en 1741, le nomme. Il est déjà mort. Un brassier loue ses bras chez les autres. Les dates viennent d'un arbre."
   },
   {
    "sosa": 831,
    "prenoms": "Jeanne",
    "nom": "Frances",
    "deces": "1739",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre d’Evelyne Not (Geneanet)",
      "url": "https://gw.geneanet.org/coubidats?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
     }
-   ]
+   ],
+   "note": "L'acte de mariage de sa fille Marie, en 1741, la nomme et la dit d'Auriac. Elle est déjà morte. L'année vient d'un arbre."
   },
   {
    "sosa": 1024,
@@ -15415,11 +15484,11 @@
    "sosa": 412,
    "prenoms": "Antoine",
    "nom": "Mir",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "deces": "avant mai 1822",
    "metier": "Cultivateur",
-   "note": "Le baptême de Jean Pierre Mir, en 1755, et le mariage d'Alexis Mir le nomment comme père. Le lien avec Pierre Mir adulte est déduit : Alexis est l'oncle paternel d'un enfant de Pierre.",
+   "note": "L'acte de mariage de son fils Pierre, en 1782, le nomme. Trois autres enfants du même couple sont lus : Alexis, Marie, et Élisabeth en 1764. Un Antoine Mir dit Saurine, mort en 1762 à quatre-vingts ans, est un autre homme.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Mir et Françoise Barbaza, Albières, Cote 100NUM/5E7/4, image 104",
@@ -15431,6 +15500,18 @@
     },
     {
      "nom": "Baptême de Jean Pierre Mir, Albières, Cote 100NUM/5E7/1, image 41",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Mir et Marguerite Gravère, Mouthoumet, Cote 100NUM/AC260/1E1, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Mir, Albières, Cote 100NUM/5E7/1, image 65",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Busquet et Marie Mir, Albières, Cote 100NUM/5E7/1, image 120",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
    ]
@@ -15439,10 +15520,10 @@
    "sosa": 413,
    "prenoms": "Jeanne",
    "nom": "Calvet",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "deces": "avant mai 1822",
-   "note": "Le baptême de Jean Pierre Mir, en 1755, et le mariage d'Alexis Mir la nomment comme mère. Le baptême écrit Cauvet. Le lien avec Pierre Mir adulte est déduit : Alexis est l'oncle paternel d'un enfant de Pierre.",
+   "note": "L'acte de mariage de son fils Pierre, en 1782, la nomme. Le baptême de 1755 écrit Cauvet, celui d'Alexis, en 1761, écrit Calvet.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Mir et Françoise Barbaza, Albières, Cote 100NUM/5E7/4, image 104",
@@ -15454,6 +15535,18 @@
     },
     {
      "nom": "Baptême de Jean Pierre Mir, Albières, Cote 100NUM/5E7/1, image 41",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Mir et Marguerite Gravère, Mouthoumet, Cote 100NUM/AC260/1E1, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Mir, Albières, Cote 100NUM/5E7/1, image 65",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Busquet et Marie Mir, Albières, Cote 100NUM/5E7/1, image 120",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
    ]
@@ -16902,8 +16995,8 @@
   },
   {
    "sosa": 206,
-   "titre": "Le mariage de Pierre Mir et Marguerite Gravère",
-   "texte": "Leur mariage nommerait leurs parents. Il n'est pas à Albières dans les pages lues de 1777 à 1791, alors que leur fils Jean y naît en avril 1784. Restent les années avant 1777 et les paroisses voisines. Les actes de décès ne nomment pas leurs parents."
+   "titre": "La mort de Pierre Mir",
+   "texte": "Son mariage est trouvé à Mouthoumet, le 21 mai 1782. Reste sa mort. Sa femme meurt en juin 1829 dans sa maison, et l'acte de décès de leur fille, en mars 1838, le dit mort. Un Pierre Mir meurt à Albières le 22 septembre 1830, mais il est marié et trop jeune."
   },
   {
    "sosa": 225,
@@ -16927,8 +17020,8 @@
   },
   {
    "sosa": 414,
-   "titre": "La mort de Joseph Gravere",
-   "texte": "Un arbre le fait mourir en 1791. Sa sépulture n'est pas à Albières dans les pages lues de 1791 (cote 100NUM/5E7/1, images 179 à 181). Le baptême de Marguerite, vers 1758, n'y est pas non plus : aucun enfant Gravère n'apparaît de 1754 à 1759 (images 37 à 60). La famille vient donc peut-être d'une autre paroisse. Aucun acte lu ne confirme encore qu'il est, avec Marie Barthes, le parent de Marguerite."
+   "titre": "Les parents de Barthélemi Gravère et Jeanne Raynaud",
+   "texte": "Leur fils Joseph est né vers 1712 et se marie à Mouthoumet en 1741. Le registre en ligne de Mouthoumet ne commence qu'en 1737 (cote 100NUM/5E260/1). Leur mariage est donc plus ancien que ce registre. Un arbre fait mourir Jeanne en 1747 et Barthélemi en 1757. Leurs sépultures ne sont pas encore cherchées."
   },
   {
    "sosa": 306,
@@ -17039,6 +17132,11 @@
    "sosa": 758,
    "titre": "Les parents de François Auriault et de Marie Ayrault",
    "texte": "Leur mariage de 1735 dit que leurs parents sont là, mais ne donne pas leurs noms. Le registre a été lu de septembre 1723 à décembre 1735 (cote E DEPOT 283 GG 2 1, images 56 à 95). Plusieurs familles Auriault et Ayrault y vivent et rien ne dit laquelle est la bonne. À chercher : le baptême de François, vers 1701, dans un registre plus ancien."
+  },
+  {
+   "sosa": 830,
+   "titre": "Pierre Barthès et Jeanne Frances à Auriac",
+   "texte": "Un arbre les fait mourir en 1732 et en 1739. L'acte de 1741 dit seulement qu'ils sont déjà morts. Leur fille Marie est née vers 1716. Le registre d'Auriac en ligne commence en 1717 (cote 100NUM/AC20/1E1) : leurs sépultures peuvent y être. Il n'est pas encore lu pour ces années."
   }
  ],
  "parcours": [],
@@ -17262,6 +17360,10 @@
   "Pressigny": [
    46.751,
    -0.0834
+  ],
+  "Mouthoumet": [
+   42.9606,
+   2.5306
   ]
  },
  "actes": [
@@ -21847,6 +21949,60 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/52",
    "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-52.webp",
    "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 52. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "21 mai 1782",
+   "titre": "Mariage de Pierre Mir et Marguerite Gravère",
+   "commune": "Mouthoumet",
+   "dit": "Pierre Mir est fils d'Antoine Mir et de Jeanne Calvet, de la paroisse d'Albières. Marguerite Gravère est fille de Joseph Gravère et de Marie Barthès, de Mouthoumet. Le curé donne environ vingt-cinq ans à la mariée, et environ vingt ans au marié. Joseph Gravère et Jean Mir sont témoins. Un second exemplaire porte la cote 100NUM/5E260/1, image 159. Cote 100NUM/AC260/1E1, image 149.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710",
+   "fichier": "actes/aude-100num-ac260-1e1-image-149.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC260/1E1, image 149. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "29 octobre 1758",
+   "titre": "Baptême de Marguerite Gravère",
+   "commune": "Mouthoumet",
+   "dit": "Marguerite est née le 27 octobre. Elle est fille de Joseph Gravère et de Marie Barthès. Son parrain est Jean François Mialhe, baile. Sa marraine est Marguerite Mialhe. L'acte est sur la page de droite. Cote 100NUM/5E260/1, image 69.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710",
+   "fichier": "actes/aude-100num-5e260-1-image-69.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E260/1, image 69. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "21 novembre 1741",
+   "titre": "Mariage de Joseph Gravère et Marie Barthès",
+   "commune": "Mouthoumet",
+   "dit": "Joseph a vingt-neuf ans. Il est fils de Barthélemi Gravère, laboureur, et de Jeanne Raynaud. Marie a vingt-cinq ans. Elle est fille de Pierre Barthès, brassier, et de Jeanne Frances, d'Auriac, tous deux morts. L'acte finit à l'image 16. Cote 100NUM/5E260/1, image 15.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710",
+   "fichier": "actes/aude-100num-5e260-1-image-15.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E260/1, image 15. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "5 mars 1791",
+   "titre": "Sépulture de Joseph Gravère",
+   "commune": "Mouthoumet",
+   "dit": "Joseph est mort la veille, à quatre-vingts ans environ. L'acte ne nomme ni sa femme ni ses enfants. Cote 100NUM/5E260/1, image 191.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710",
+   "fichier": "actes/aude-100num-5e260-1-image-191.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E260/1, image 191. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "31 juillet 1761",
+   "titre": "Baptême d'Alexis Mir",
+   "commune": "Albières",
+   "dit": "Alexis est né la veille. Il est fils d'Antoine Mir et de Jeanne Calvet. Sa marraine est Marie Anne Mir, sa tante paternelle. Cote 100NUM/5E7/1, image 65.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+   "fichier": "actes/aude-100num-5e7-1-image-65.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 65. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "23 janvier 1776",
+   "titre": "Mariage de Pierre Busquet et Marie Mir",
+   "commune": "Albières",
+   "dit": "Marie est fille d'Antoine Mir et de Jeanne, dont le nom se lit mal : sans doute Calvet. Le marié est fils de Pierre Busquet et de Gabrielle Jean, d'Auriac. L'acte est en haut de la page de droite. Cote 100NUM/5E7/1, image 120.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+   "fichier": "actes/aude-100num-5e7-1-image-120.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 120. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -26386,15 +26542,15 @@
     },
     {
      "sosa": 207,
-     "titre": "Née et morte à Albières",
-     "texte": "Marguerite Gravère meurt à Albières, son village natal, le 2 juin 1829 à six heures du matin. Elle a soixante-douze ans. Son mari Pierre Mir est encore en vie. Leur fils Jean y était né en avril 1784.",
+     "titre": "Née à Mouthoumet, quoi qu'en dise son acte de décès",
+     "texte": "Marguerite Gravère meurt à Albières le 2 juin 1829. Son acte de décès lui donne soixante-douze ans et la dit née au village. Son baptême dit autre chose : elle est née à Mouthoumet, la paroisse voisine, le 27 octobre 1758. Elle avait donc soixante-dix ans.",
      "cle": "marguerite-nee-et-morte-a-albieres",
      "image": "actes/aude-100num-5e7-5-image-77.webp",
      "legende": "Décès de Marguerite Gravère, 2 juin 1829",
      "credit": "Archives départementales de l'Aude, 100NUM/5E7/5, image 77. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503425/504933:539262:539267:539268:503425/1107/1710",
-     "confiance": 90,
-     "pourquoi": "Les deux actes sont lus. L'acte de décès ne nomme pas les parents de Marguerite, et ne dit pas en toutes lettres que son mari est vivant.",
+     "confiance": 93,
+     "pourquoi": "Les deux actes sont lus. Le baptême et le mariage nomment les mêmes parents, Joseph Gravère et Marie Barthès.",
      "sources": [
       {
        "document": "Décès de Marguerite Gravère",
@@ -26409,20 +26565,27 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E7/1, image 151",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
        "passage": "est né jean mir fils de pierre mir et de marguerite gravere mariés"
+      },
+      {
+       "document": "Baptême de Marguerite Gravère",
+       "date": "1758-10-29",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E260/1, image 69",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710",
+       "passage": "marguerite née le vingt sept du meme mois fille a joseph gravere et a marie barthes mariés"
       }
      ]
     },
     {
      "sosa": 412,
      "titre": "L'oncle Alexis mène aux parents Mir",
-     "texte": "En 1786, Alexis Mir est le parrain d'un fils de Pierre Mir, et l'acte le dit oncle paternel. Il serait donc le frère de Pierre. En 1822, son remariage nomme ses parents : Antoine Mir et Jeanne Calvet.",
+     "texte": "En 1786, Alexis Mir est le parrain d'un fils de Pierre Mir, et l'acte le dit oncle paternel. En 1822, son remariage nomme ses parents : Antoine Mir et Jeanne Calvet. Pierre devait donc avoir les mêmes. Son propre mariage, retrouvé à Mouthoumet, le confirme en toutes lettres.",
      "cle": "l-oncle-alexis-donne-les-parents-mir",
      "image": "actes/aude-100num-5e7-4-image-104.webp",
      "legende": "Mariage d'Alexis Mir et Françoise Barbaza, 20 mai 1822",
      "credit": "Archives départementales de l'Aude, 100NUM/5E7/4, image 104. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
-     "confiance": 78,
-     "pourquoi": "Les actes sont lus. Le baptême d'un Jean Pierre Mir, fils du même couple, en 1755, renforce la déduction. Mais aucun acte ne nomme les parents de Pierre adulte.",
+     "confiance": 94,
+     "pourquoi": "Les actes sont lus. Le mariage de Pierre, en 1782, nomme les mêmes parents que celui d'Alexis.",
      "sources": [
       {
        "document": "Mariage d'Alexis Mir et Françoise Barbaza",
@@ -26444,6 +26607,13 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E7/1, image 41",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
        "passage": "jean Pierre Mir fils d'antoine mir et de jeanne cauvet"
+      },
+      {
+       "document": "Mariage de Pierre Mir et Marguerite Gravère",
+       "date": "1782-05-21",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC260/1E1, image 149",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506963/504933:539906:543230:543231:506963/1107/1710",
+       "passage": "pierre mir fils legitime d'antoine, et de jeanne calvet"
       }
      ]
     },
@@ -26478,7 +26648,7 @@
      "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 41. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
      "confiance": 78,
-     "pourquoi": "L'acte est lu et raconte la scène. Que cet enfant soit Pierre Mir adulte est déduit de son prénom, de l'arbre et de son frère Alexis.",
+     "pourquoi": "L'acte est lu et raconte la scène. Pierre Mir adulte a bien ces deux parents, son mariage le dit. Mais cet acte lui donne environ vingt ans en 1782, au lieu de vingt-sept. Aucun autre fils Pierre n'est baptisé à Albières de 1760 à 1765.",
      "sources": [
       {
        "document": "Baptême de Jean Pierre Mir",
