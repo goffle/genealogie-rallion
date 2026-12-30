@@ -2719,12 +2719,17 @@
     {
      "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+    },
+    {
+     "nom": "Table des mariages : Pierre Morillon et Marie Réau, Cuhon, Cote 11 E 103 1, image 62",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62"
     }
    ],
    "metier": "Cantonnier",
-   "note": "Son acte de décès ne nomme pas ses parents. Mais en 1852, un Pierre Mourillon de 42 ans, de Marconnay, déclare la mort de sa mère Jeanne Sigonneau : même âge, même lieu.",
+   "note": "Son acte de décès ne nomme pas ses parents. Mais en 1852, un Pierre Mourillon de 42 ans, de Marconnay, déclare la mort de sa mère Jeanne Sigonneau : même âge, même lieu. La date de son mariage vient de la table de Cuhon : l'acte n'est pas lu.",
    "lieu_deces": "La Grimaudière, Vienne",
-   "lieu_naissance": "Verger-sur-Dive, Vienne"
+   "lieu_naissance": "Verger-sur-Dive, Vienne",
+   "mariage": "20 novembre 1836 à Cuhon, Vienne"
   },
   {
    "sosa": 95,
@@ -2754,11 +2759,16 @@
     {
      "nom": "Naissance de Marie Jeanne Réau, Frozes, Cote 9 E 126 2 1, image 77",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta412b4c6235779558/daogrp/0/77"
+    },
+    {
+     "nom": "Table des mariages : Pierre Morillon et Marie Réau, Cuhon, Cote 11 E 103 1, image 62",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
    "lieu_naissance": "Frozes, Vienne",
-   "note": "Elle naît au village du Rochereau, alors dans la commune de Frozes. Son acte de décès lui donne soixante-quatre ans au lieu de soixante-deux et se trompe sur le nom de sa mère."
+   "note": "Elle naît au village du Rochereau, alors dans la commune de Frozes. Son acte de décès lui donne soixante-quatre ans au lieu de soixante-deux et se trompe sur le nom de sa mère.",
+   "mariage": "20 novembre 1836 à Cuhon, Vienne"
   },
   {
    "sosa": 96,
@@ -3521,7 +3531,7 @@
    "sosa": 160,
    "prenoms": "René",
    "nom": "Pannier",
-   "naissance": "vers 1750",
+   "naissance": "30 novembre 1752",
    "deces": "1825",
    "preuve": "acte",
    "bref": "",
@@ -3549,9 +3559,15 @@
     {
      "nom": "Décès de Marie Jeanne Bedin, Borcq-sur-Airvault, Cote 4 E 43 10, image 9, acte 7",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf78916c986b9a415/daogrp/0/9"
+    },
+    {
+     "nom": "Baptême de René Pannier, le fils, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/34"
     }
    ],
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "lieu_naissance": "Borcq-sur-Airvault, Deux-Sèvres",
+   "note": "La date de naissance est celle de son baptême."
   },
   {
    "sosa": 161,
@@ -4951,8 +4967,8 @@
    "sosa": 320,
    "prenoms": "René",
    "nom": "Pannier",
-   "naissance": "1709",
-   "deces": "1763",
+   "naissance": "15 octobre 1709",
+   "deces": "mai 1763",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4963,9 +4979,24 @@
     {
      "nom": "Sépulture de Marianne Rigault, Borcq-sur-Airvault, Cote 6 E 41 1, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3"
+    },
+    {
+     "nom": "Baptême de René Pannier, le père, Borcq-sur-Airvault, Cote 12 NUM 10 2, image 62",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/62"
+    },
+    {
+     "nom": "Sépulture de René Pannier, le père, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 72",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/72"
+    },
+    {
+     "nom": "Baptême de René Pannier, le fils, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/34"
     }
    ],
-   "metier": "Journalier"
+   "metier": "Journalier",
+   "lieu_naissance": "Borcq-sur-Airvault, Deux-Sèvres",
+   "lieu_deces": "Borcq-sur-Airvault, Deux-Sèvres",
+   "note": "La date de naissance est celle de son baptême."
   },
   {
    "sosa": 321,
@@ -4983,6 +5014,10 @@
     {
      "nom": "Sépulture de Marianne Rigault, Borcq-sur-Airvault, Cote 6 E 41 1, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3"
+    },
+    {
+     "nom": "Baptême de René Pannier, le fils, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 34",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/34"
     }
    ],
    "lieu_deces": "Borcq-sur-Airvault, Deux-Sèvres",
@@ -5305,7 +5340,7 @@
    "sosa": 338,
    "prenoms": "Philippe",
    "nom": "Sureau",
-   "naissance": "1699",
+   "naissance": "27 mai 1699",
    "deces": "1772",
    "preuve": "acte",
    "bref": "",
@@ -5317,9 +5352,24 @@
     {
      "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
+    },
+    {
+     "nom": "Baptême de Philippe Sureau, Borcq-sur-Airvault, Cote 12 NUM 10 2, image 33",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/33"
+    },
+    {
+     "nom": "Mariage de Philippe Sureau et Jeanne Delavault, Borcq-sur-Airvault, Cote 12 NUM 10 3, image 68",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/68"
+    },
+    {
+     "nom": "Mariage de Louis Sureau et Jacquette Jaulin, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 26",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/26"
     }
    ],
-   "metier": "Journalier"
+   "metier": "Journalier",
+   "lieu_naissance": "Borcq-sur-Airvault, Deux-Sèvres",
+   "mariage": "15 janvier 1743 à Borcq-sur-Airvault, Deux-Sèvres",
+   "note": "La date de naissance est celle de son baptême. Son année de mort vient d'un arbre."
   },
   {
    "sosa": 339,
@@ -5337,8 +5387,13 @@
     {
      "nom": "Mariage de Jean Moulin et Geneviève Sureau, Marnes, Cote E DEPOT 33 2 E 162 9, image 354",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354"
+    },
+    {
+     "nom": "Mariage de Philippe Sureau et Jeanne Delavault, Borcq-sur-Airvault, Cote 12 NUM 10 3, image 68",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/68"
     }
-   ]
+   ],
+   "mariage": "15 janvier 1743 à Borcq-sur-Airvault, Deux-Sèvres"
   },
   {
    "sosa": 340,
@@ -5422,11 +5477,15 @@
     {
      "nom": "Mariage de Généroux Olivier et Renée Jaulin, Irais, Cote E DEPOT 75 2 E 137 2, image 11",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11"
+    },
+    {
+     "nom": "Mariage de Généroux Olivier et Jeanne de la Vau, Irais, Cote E DEPOT 75 2 E 137 1, image 180",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/180"
     }
    ],
    "metier": "Journalier",
    "mariage": "16 août 1740 à Irais, Deux-Sèvres",
-   "note": "Il est veuf de Jeanne de la Vau, enterrée à Irais le 2 juillet 1740."
+   "note": "Il épouse d'abord Jeanne de la Vau, en juillet 1736. Elle est enterrée à Irais le 2 juillet 1740."
   },
   {
    "sosa": 343,
@@ -5622,9 +5681,14 @@
     {
      "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+    },
+    {
+     "nom": "Baptêmes des deux Marie Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2"
     }
    ],
-   "metier": "Journalier"
+   "metier": "Journalier",
+   "note": "Deux Louis Guillot vivaient à La Grimaudière. Le nôtre est le mari de Louise Fraudreau, l'autre celui de Marie Jaulin."
   },
   {
    "sosa": 353,
@@ -5640,6 +5704,10 @@
     {
      "nom": "Décès de Louise Fraudreau, La Grimaudière, Cote 9 E 132 5, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/3"
+    },
+    {
+     "nom": "Baptêmes des deux Marie Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2"
     }
    ],
    "note": "Un arbre l'appelait Marie Jaulin. C'est la femme d'un autre Louis Guillot, qui vivait dans la même paroisse. Le baptême de son fils, en 1765, tranche.",
@@ -6478,27 +6546,43 @@
    "sosa": 640,
    "prenoms": "Jacques",
    "nom": "Pannier",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Baptême de René Pannier, le père, Borcq-sur-Airvault, Cote 12 NUM 10 2, image 62",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/62"
+    },
+    {
+     "nom": "Sépulture de Jacques Pannier, Borcq-sur-Airvault, Cote 12 NUM 10 3, image 78",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/78"
     }
-   ]
+   ],
+   "deces": "décembre 1745",
+   "lieu_deces": "Borcq-sur-Airvault, Deux-Sèvres",
+   "note": "Le baptême de son fils René, en 1709, le nomme. L'enterrement de 1745 est probablement le sien : même nom, même village, mais l'acte ne nomme aucun parent."
   },
   {
    "sosa": 641,
    "prenoms": "Honorée",
    "nom": "Parent",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Baptême de René Pannier, le père, Borcq-sur-Airvault, Cote 12 NUM 10 2, image 62",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/62"
     }
-   ]
+   ],
+   "deces": "après octobre 1709"
   },
   {
    "sosa": 644,
@@ -6663,13 +6747,21 @@
    "sosa": 676,
    "prenoms": "Jacques",
    "nom": "Sureau",
-   "deces": "avant 1750",
-   "preuve": "arbre",
+   "deces": "avant octobre 1750",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême de Philippe Sureau, Borcq-sur-Airvault, Cote 12 NUM 10 2, image 33",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/33"
+    },
+    {
+     "nom": "Mariage de Louis Sureau et Jacquette Jaulin, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 26",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/26"
     }
    ]
   },
@@ -6678,15 +6770,28 @@
    "prenoms": "Jeanne",
    "nom": "Gally",
    "naissance": "vers 1668",
-   "deces": "1739",
-   "preuve": "arbre",
+   "deces": "novembre 1739",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême de Philippe Sureau, Borcq-sur-Airvault, Cote 12 NUM 10 2, image 33",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/33"
+    },
+    {
+     "nom": "Sépulture de Jeanne Gally, Borcq-sur-Airvault, Cote 12 NUM 10 3, image 57",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/57"
+    },
+    {
+     "nom": "Mariage de Louis Sureau et Jacquette Jaulin, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 26",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/26"
     }
-   ]
+   ],
+   "lieu_deces": "Borcq-sur-Airvault, Deux-Sèvres"
   },
   {
    "sosa": 680,
@@ -6777,29 +6882,50 @@
    "prenoms": "Pierre",
    "nom": "Olivier",
    "naissance": "vers 1676",
-   "deces": "1750",
-   "preuve": "arbre",
+   "deces": "mars 1750",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Généroux Olivier et Jeanne de la Vau, Irais, Cote E DEPOT 75 2 E 137 1, image 180",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/180"
+    },
+    {
+     "nom": "Sépulture de Pierre Olivier, Irais, Cote E DEPOT 75 2 E 137 2, image 47",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/47"
     }
-   ]
+   ],
+   "metier": "Journalier",
+   "lieu_deces": "Irais, Deux-Sèvres",
+   "note": "Le mariage de son fils Généroux, en 1736, le nomme. L'enterrement de 1750 est probablement le sien : même nom, même village, mais l'acte ne nomme aucun parent."
   },
   {
    "sosa": 685,
    "prenoms": "Jeanne",
    "nom": "Depoix",
-   "deces": "avant 1736",
-   "preuve": "arbre",
+   "deces": "mars 1736",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Généroux Olivier et Jeanne de la Vau, Irais, Cote E DEPOT 75 2 E 137 1, image 180",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/180"
+    },
+    {
+     "nom": "Sépulture de Jeanne de Poy, Irais, Cote E DEPOT 75 2 E 137 1, image 179",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/179"
     }
-   ]
+   ],
+   "lieu_deces": "Irais, Deux-Sèvres",
+   "note": "Les actes écrivent de Poy. L'enterrement ne nomme pas son mari, mais il est à Irais quatre mois avant le mariage de son fils, qui la dit morte."
   },
   {
    "sosa": 686,
@@ -7007,31 +7133,55 @@
    "sosa": 704,
    "prenoms": "Louis",
    "nom": "Guillot",
-   "deces": "avant 1761",
+   "deces": "avant novembre 1760",
    "preuve": "arbre",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Michel Bironneau et Marie Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 69",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/69"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Marie Dubois, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 70",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/70"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Marie Jaulin, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/1"
     }
    ],
-   "note": "À confirmer. Un arbre les donne pour parents du Louis Guillot marié à Marie Jaulin. Or notre Louis Guillot est le mari de Louise Fraudreau. Son mariage, avant 1764, trancherait."
+   "note": "Probablement pas un ancêtre de Paul-Henri. Un arbre fait de ce couple les parents de notre Louis Guillot. Mais les actes de 1762 et 1763 montrent que leur fils Louis est le mari de Marie Dubois, puis de Marie Jaulin. Le nôtre est le mari de Louise Fraudreau. Cette place est à revoir."
   },
   {
    "sosa": 705,
    "prenoms": "Marie",
    "nom": "Descartes",
-   "deces": "avant 1763",
+   "deces": "avant janvier 1762",
    "preuve": "arbre",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Michel Bironneau et Marie Guillot, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 69",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/69"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Marie Dubois, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 70",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/70"
+    },
+    {
+     "nom": "Mariage de Louis Guillot et Marie Jaulin, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 1",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/1"
     }
    ],
-   "note": "À confirmer. Un arbre les donne pour parents du Louis Guillot marié à Marie Jaulin. Or notre Louis Guillot est le mari de Louise Fraudreau. Son mariage, avant 1764, trancherait."
+   "note": "Probablement pas un ancêtre de Paul-Henri. Un arbre fait de ce couple les parents de notre Louis Guillot. Mais les actes de 1762 et 1763 montrent que leur fils Louis est le mari de Marie Dubois, puis de Marie Jaulin. Le nôtre est le mari de Louise Fraudreau. Cette place est à revoir."
   },
   {
    "sosa": 706,
@@ -7139,7 +7289,7 @@
    "prenoms": "Joachim",
    "nom": "Gilbert",
    "naissance": "vers 1696",
-   "deces": "1746",
+   "deces": "27 septembre 1746",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -7150,8 +7300,14 @@
     {
      "nom": "Décès de René Gilbert, La Grimaudière, Cote 9 E 132 5, image 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8cc246c426bb45c0/daogrp/0/2"
+    },
+    {
+     "nom": "Sépulture de Joachim Gilbert, Assais, Cote E DEPOT 142 2 E 16 3, image 151",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/151"
     }
-   ]
+   ],
+   "lieu_deces": "Assais, Deux-Sèvres",
+   "note": "Le décès de son fils René le nomme. L'enterrement de 1746 est probablement le sien : même nom et même village, mais l'acte ne nomme aucun parent."
   },
   {
    "sosa": 741,
@@ -13399,23 +13555,33 @@
     {
      "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
     }
-   ]
+   ],
+   "mariage": "31 janvier 1769 à Termes"
   },
   {
    "sosa": 943,
    "preuve": "acte",
    "bref": "",
    "prenoms": "Rose",
-   "nom": "Lesque",
+   "nom": "Lusque",
    "deces": "après février 1794",
-   "note": "L'orthographe de son nom est difficile à lire.",
+   "note": "À Félines, son nom est difficile à lire et ressemble à Lesque. À Termes, où elle se marie, le curé écrit Lusque.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
     }
-   ]
+   ],
+   "mariage": "31 janvier 1769 à Termes"
   },
   {
    "sosa": 1874,
@@ -13525,6 +13691,62 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 1884,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marc",
+   "nom": "Fontanel",
+   "deces": "avant janvier 1769",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1885,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Vié",
+   "note": "Elle habite Félines-Termenès. Son lien avec les Vié de la même famille n'est pas connu.",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1886,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Lusque",
+   "deces": "avant janvier 1769",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1887,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marguerite",
+   "nom": "Segui",
+   "note": "Sa fille Rose est de la paroisse de Termes.",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -13601,12 +13823,12 @@
   {
    "sosa": 470,
    "titre": "Les Vié et les Fontanel à Félines-Termenès",
-   "texte": "La naissance de leur fille Marie Vié est trouvée. Le baptême de Marie Fontanel n'est pas dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue. Les mariages de Marc Vié et Marianne Bernade, et d'Alexis Fontanel et Rose Lesque, n'y sont pas non plus. Le parrain d'un fils Fontanel vient de Termes : les registres de Termes sont à lire."
+   "texte": "La naissance de leur fille Marie Vié est trouvée, et le mariage d'Alexis Fontanel et Rose Lusque aussi, à Termes en 1769. Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes en 1769 et de 1774 à 1778. Restent Termes de 1770 à 1773, et le mariage de Marc Vié et Marianne Bernade."
   },
   {
    "sosa": 94,
    "titre": "Le mariage de Pierre Morillon et Marie Réau",
-   "texte": "Il n'est pas dans les tables de Marconnay de 1823 à 1842, ni dans celles de Frozes de 1823 à 1842, ni dans les mariages de La Grimaudière de 1829 à 1842. Restent Verger-sur-Dive, où Pierre est né, Mazeuil et Cuhon."
+   "texte": "La table des mariages de Cuhon donne Pierre Mourillon et Marie Reau, le 20 novembre 1836. Reste à lire l'acte lui-même : il dirait les parents de Pierre et confirmerait que c'est bien lui."
   },
   {
    "sosa": 384,
@@ -13616,7 +13838,7 @@
   {
    "sosa": 323,
    "titre": "La mère de Marie Jeanne Bedin",
-   "texte": "Un arbre la nomme Marie Blanchard, morte en 1764. L'acte de décès de sa fille laisse la place vide. À Airvault, une Marie Blanchard meurt en octobre 1755, mais elle est la veuve de Jacques Bedin : c'est un autre couple. Les listes de baptêmes d'Airvault de 1754 à 1756 ne montrent pas Marie Jeanne. Les registres de Borcq d'avant 1790 ne sont pas en ligne."
+   "texte": "Un arbre la nomme Marie Blanchard, morte en 1764. L'acte de décès de sa fille laisse la place vide. À Airvault, une Marie Blanchard meurt en octobre 1755, mais elle est la veuve de Jacques Bedin : c'est un autre couple. Les listes de baptêmes d'Airvault de 1754 à 1756 ne montrent pas Marie Jeanne. Les registres de Borcq d'avant 1790 sont en ligne. Aucun Bedin n'y est trouvé dans les pages lues de 1747 à 1755 et en 1764. La mort de Marie Riboutet, en 1741 selon l'arbre, n'est ni à Borcq ni à Airvault. Restent Borcq de 1756 à 1762 et en 1766."
   },
   {
    "sosa": 162,
@@ -13627,6 +13849,31 @@
    "sosa": 344,
    "titre": "Le mariage de Pierre Dubois et Catherine Neveu",
    "texte": "Il est antérieur à avril 1756. Il n'est pas dans les pages lues des deux paroisses de Moncontour. Il dirait si Catherine est bien la fille de Pierre Neveu et de Jeanne Aubert."
+  },
+  {
+   "sosa": 704,
+   "titre": "Les parents de Louis Guillot",
+   "texte": "Un arbre donne Louis Guillot et Marie Descarte. Les actes de La Grimaudière disent autre chose : leur fils Louis épouse Marie Dubois en janvier 1762, puis Marie Jaulin en juin 1763. Notre Louis est le mari de Louise Fraudreau. En avril 1764, les deux couples font baptiser chacun une fille. Le mariage de Louis Guillot et Louise Fraudreau, avant avril 1764, nommerait ses vrais parents. Il n'est pas à La Grimaudière de septembre 1757 à avril 1764. Louise est née à Assais : il faut chercher là."
+  },
+  {
+   "sosa": 320,
+   "titre": "Le mariage de René Pannier et Marianne Rigault",
+   "texte": "Leur fils Jacques est baptisé à Borcq en mars 1751. Leur mariage n'est pas à Borcq dans les pages lues de 1742 à 1750. Il est peut-être dans la paroisse de Marianne, qui n'est pas connue."
+  },
+  {
+   "sosa": 654,
+   "titre": "Jacques Girard et Françoise Morin",
+   "texte": "Un arbre les donne pour parents de Marthe Girard, et fait mourir Françoise en 1741. Elle n'est ni à Messais de 1738 à 1745, ni dans les pages lues des deux paroisses de Moncontour en 1741."
+  },
+  {
+   "sosa": 742,
+   "titre": "Le mariage de René Gilbert et Perrine Caillault",
+   "texte": "Il nommerait les parents de Perrine. Il n'est ni à Assais en 1746, ni à La Grimaudière dans les pages lues de 1742 à 1747. Un André Laillault vit alors à La Grimaudière, mais avec d'autres femmes que Perrine Dérisson."
+  },
+  {
+   "sosa": 746,
+   "titre": "Le mariage de Vincent Daffy et Françoise Jouffriault",
+   "texte": "Il nommerait leurs quatre parents, qui ne viennent que d'un arbre. Il n'est pas à Saint-Clair en 1774. Restent 1773 et les années d'après 1774."
   }
  ],
  "parcours": [],
@@ -13822,6 +14069,14 @@
   "Montgaillard": [
    42.9093,
    2.6249
+  ],
+  "Irais": [
+   46.8751,
+   -0.0916
+  ],
+  "Assais": [
+   46.7846,
+   -0.0692
   ]
  },
  "actes": [
@@ -17101,6 +17356,168 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11",
    "fichier": "actes/deux-sevres-e-depot-75-2-e-137-2-image-11.webp",
    "credit": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 2, image 11. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "15 octobre 1709",
+   "titre": "Baptême de René Pannier, le père",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "René est le fils de Jacques Pannier et d'Honorée Parent. Le parrain est René Proust, la marraine Renée Parent. Cote 12 NUM 10 2, image 62.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/62",
+   "fichier": "actes/deux-sevres-12-num-10-2-image-62.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 2, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "14 mai 1763",
+   "titre": "Sépulture de René Pannier, le père",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "René Pannier, écrit Penier, est enterré à environ cinquante-quatre ans. L'acte ne nomme pas sa femme. Cote 12 NUM 10 4, image 72.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/72",
+   "fichier": "actes/deux-sevres-12-num-10-4-image-72.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 4, image 72. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "30 novembre 1752",
+   "titre": "Baptême de René Pannier, le fils",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "René est le fils de René Pannier et de Marianne Rigault. L'encre est très pâle. Le curé écrit : dernier novembre. Cote 12 NUM 10 4, image 34.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/34",
+   "fichier": "actes/deux-sevres-12-num-10-4-image-34.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 4, image 34. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "23 décembre 1745",
+   "titre": "Sépulture de Jacques Pannier",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Un Jacques Panier est enterré à plus de quatre-vingts ans. L'acte ne nomme aucun parent. Cote 12 NUM 10 3, image 78.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/78",
+   "fichier": "actes/deux-sevres-12-num-10-3-image-78.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 3, image 78. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "27 mai 1699",
+   "titre": "Baptême de Philippe Sureau",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Philippe est le fils de Jacques Sureau et de Jeanne Gally. Le parrain s'appelle aussi Philippe Sureau. La marraine est Marie Poyrault. Cote 12 NUM 10 2, image 33.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/33",
+   "fichier": "actes/deux-sevres-12-num-10-2-image-33.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 2, image 33. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "15 janvier 1743",
+   "titre": "Mariage de Philippe Sureau et Jeanne Delavault",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Ses frères Louis et Martin Sureau et son oncle Martin Sureau sont là, avec Jeanne Jollain, mère, et Louis Delavault. Cote 12 NUM 10 3, image 68.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/68",
+   "fichier": "actes/deux-sevres-12-num-10-3-image-68.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 3, image 68. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "22 novembre 1739",
+   "titre": "Sépulture de Jeanne Gally",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Jeanne Gally, écrit Gallé, est la femme de Jacques Sureau. Elle a soixante et onze ans. Cote 12 NUM 10 3, image 57.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/57",
+   "fichier": "actes/deux-sevres-12-num-10-3-image-57.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 3, image 57. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "6 octobre 1750",
+   "titre": "Mariage de Louis Sureau et Jacquette Jaulin",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Louis est le fils de feu Jacques Sureau et de feue Jeanne Gally. Ses frères Philippe et Martin l'assistent. Cote 12 NUM 10 4, image 26.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/26",
+   "fichier": "actes/deux-sevres-12-num-10-4-image-26.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 4, image 26. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "23 mars 1750",
+   "titre": "Sépulture de Pierre Olivier",
+   "commune": "Irais",
+   "dit": "Un Pierre Olivier, journalier, est enterré à environ soixante-quinze ans. L'acte ne nomme aucun parent. Cote E DEPOT 75 2 E 137 2, image 47.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/47",
+   "fichier": "actes/deux-sevres-e-depot-75-2-e-137-2-image-47.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 2, image 47. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "9 mars 1736",
+   "titre": "Sépulture de Jeanne de Poy",
+   "commune": "Irais",
+   "dit": "Jeanne de Poy est enterrée à environ soixante ans. L'acte ne nomme pas son mari. Cote E DEPOT 75 2 E 137 1, image 179.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/179",
+   "fichier": "actes/deux-sevres-e-depot-75-2-e-137-1-image-179.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 1, image 179. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "juillet 1736",
+   "titre": "Mariage de Généroux Olivier et Jeanne de la Vau",
+   "commune": "Irais",
+   "dit": "Généroux est le fils de Pierre Olivier et de feue Jeanne de Poy. Jeanne est la fille de feu Louis de la Vau et de Françoise Chauveau, de Saint-Jouin. Cote E DEPOT 75 2 E 137 1, image 180.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/180",
+   "fichier": "actes/deux-sevres-e-depot-75-2-e-137-1-image-180.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 1, image 180. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "28 septembre 1746",
+   "titre": "Sépulture de Joachim Gilbert",
+   "commune": "Assais",
+   "dit": "Un Joachim Gilbert, mort la veille, est enterré à environ cinquante ans. L'acte ne nomme aucun parent. Cote E DEPOT 142 2 E 16 3, image 151.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta3d63c35a9ecfa2cc/daogrp/0/151",
+   "fichier": "actes/deux-sevres-e-depot-142-2-e-16-3-image-151.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 142 2 E 16 3, image 151. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "20 novembre 1836",
+   "titre": "Table des mariages : Pierre Morillon et Marie Réau",
+   "commune": "Cuhon",
+   "dit": "La table des mariages de 1833 à 1842 porte : Mourillon Pierre et Reau Marie. L'acte lui-même n'est pas lu. Cote 11 E 103 1, image 62.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62",
+   "fichier": "actes/vienne-11-e-103-1-image-62.webp",
+   "credit": "Archives départementales de la Vienne, 11 E 103 1, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "31 janvier 1769",
+   "titre": "Mariage d'Alexis Fontanel et Rose Lusque",
+   "commune": "Termes",
+   "dit": "Alexis est le fils de feu Marc Fontanel et de Marie Vié, de Félines. Rose est la fille de feu Antoine Lusque et de Marguerite Segui, de Termes. Cote 100NUM/AC388/1E1, image 123.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710",
+   "fichier": "actes/aude-100num-ac388-1e1-image-123.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC388/1E1, image 123. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 novembre 1760",
+   "titre": "Mariage de Michel Bironneau et Marie Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Marie est la fille de feu Louis Guillot et de Marie Descarte. Ses frères Louis et Jean Guillot sont là. Cote E DEPOT 108 GG 2 1, image 69.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/69",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-69.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 69. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "janvier 1762",
+   "titre": "Mariage de Louis Guillot et Marie Dubois",
+   "commune": "La Grimaudière",
+   "dit": "Louis est le fils de feu Louis Guillot et de feue Marie Descarte. Son frère Jean est là. Ce n'est probablement pas notre Louis Guillot. Cote E DEPOT 108 GG 2 1, image 70.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/70",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-70.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 70. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "27 juin 1763",
+   "titre": "Mariage de Louis Guillot et Marie Jaulin",
+   "commune": "La Grimaudière",
+   "dit": "Louis, veuf de Marie Dubois, est le fils de feu Louis Guillot et de feue Marie Descarte. Ce n'est probablement pas notre Louis Guillot, qui est le mari de Louise Fraudreau. Cote E DEPOT 108 GG 2 2, image 1.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/1",
+   "fichier": "actes/vienne-e-depot-108-gg-2-2-image-1.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 2, image 1. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "22 et 27 avril 1764",
+   "titre": "Baptêmes des deux Marie Guillot",
+   "commune": "La Grimaudière",
+   "dit": "Le 22 avril, une Marie, fille de Louis Guillot et de Louise Fraudreau. Le 27, une autre Marie, fille de Louis Guillot et de Marie Jaulin. Cote E DEPOT 108 GG 2 2, image 2.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2",
+   "fichier": "actes/vienne-e-depot-108-gg-2-2-image-2.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 2, image 2. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -19731,6 +20148,152 @@
        "passage": "Marie Roy fille mineure de René Roy journallier"
       }
      ]
+    },
+    {
+     "sosa": 352,
+     "titre": "Deux Louis Guillot, deux petites Marie",
+     "texte": "Le 22 avril 1764, Louis Guillot et Louise Fraudreau font baptiser une fille, Marie. Cinq jours plus tard, un autre Louis Guillot et sa femme Marie Jaulin font baptiser la leur : encore une Marie. Un arbre avait confondu les deux pères.",
+     "cle": "deux-louis-guillot",
+     "image": "actes/vienne-e-depot-108-gg-2-2-image-2.webp",
+     "legende": "Baptêmes des deux Marie Guillot, 22 et 27 avril 1764",
+     "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 2, image 2. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2",
+     "confiance": 92,
+     "pourquoi": "Les deux baptêmes sont lus, sur la même page. Le mariage de l'autre Louis avec Marie Jaulin est lu aussi.",
+     "sources": [
+      {
+       "document": "Baptêmes des deux Marie Guillot",
+       "date": "1764-04-22",
+       "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 2, image 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/2",
+       "passage": "marie fille legitime de Loüis guillot, et de marie jaulin"
+      },
+      {
+       "document": "Mariage de Louis Guillot et Marie Jaulin",
+       "date": "1763-06-27",
+       "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 2, image 1",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/1",
+       "passage": "louis guillot veuf de marie dubois"
+      }
+     ]
+    },
+    {
+     "sosa": 320,
+     "titre": "De Borcq à Borcq",
+     "texte": "René Pannier est baptisé à Borcq le 15 octobre 1709. Il y fait baptiser son fils René le 30 novembre 1752. Il y est enterré le 14 mai 1763, à environ cinquante-quatre ans.",
+     "cle": "toute-une-vie-a-borcq",
+     "image": "actes/deux-sevres-12-num-10-2-image-62.webp",
+     "legende": "Baptême de René Pannier, le père, 15 octobre 1709",
+     "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 2, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/62",
+     "confiance": 85,
+     "pourquoi": "Les trois actes sont lus. Celui de 1752 est très pâle. L'enterrement ne nomme pas sa femme, mais l'âge correspond.",
+     "sources": [
+      {
+       "document": "Baptême de René Pannier, le père",
+       "date": "1709-10-15",
+       "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 2, image 62",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/62",
+       "passage": "rené fils de Jacque pannier"
+      },
+      {
+       "document": "Sépulture de René Pannier, le père",
+       "date": "1763-05-14",
+       "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 4, image 72",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/72",
+       "passage": "agé d'environ cinquante quatre ans"
+      },
+      {
+       "document": "Baptême de René Pannier, le fils",
+       "date": "1752-11-30",
+       "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 4, image 34",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/34"
+      }
+     ]
+    },
+    {
+     "sosa": 338,
+     "titre": "Marié à quarante-trois ans",
+     "texte": "Philippe Sureau est baptisé à Borcq le 27 mai 1699. Il épouse Jeanne Delavault le 15 janvier 1743, dans la même paroisse. Il a quarante-trois ans. Ses frères Louis et Martin sont là.",
+     "cle": "marie-a-quarante-trois-ans",
+     "image": "actes/deux-sevres-12-num-10-3-image-68.webp",
+     "legende": "Mariage de Philippe Sureau et Jeanne Delavault, 15 janvier 1743",
+     "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 3, image 68. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/68",
+     "confiance": 87,
+     "pourquoi": "Les deux actes sont lus. Le mariage ne donne pas l'âge ni les parents. Les mêmes frères reviennent dans un acte de 1750, qui nomme Jacques Sureau et Jeanne Gally.",
+     "sources": [
+      {
+       "document": "Mariage de Philippe Sureau et Jeanne Delavault",
+       "date": "1743-01-15",
+       "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 3, image 68",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438594.1438606/daogrp/0/68",
+       "passage": "philipe Sureau avec Jeanne Delavaute en presence de louis et martin Sureau freres"
+      },
+      {
+       "document": "Baptême de Philippe Sureau",
+       "date": "1699-05-27",
+       "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 2, image 33",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438563.1438584/daogrp/0/33",
+       "passage": "philippe fils de Jacque sureau et de Jeanne gally"
+      },
+      {
+       "document": "Mariage de Louis Sureau et Jacquette Jaulin",
+       "date": "1750-10-06",
+       "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 4, image 26",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/26",
+       "passage": "loüis sureau fils de feu jacque sureau"
+      }
+     ]
+    },
+    {
+     "sosa": 685,
+     "titre": "Quatre mois avant la noce",
+     "texte": "Jeanne de Poy est enterrée à Irais le 9 mars 1736, à environ soixante ans. En juillet, son fils Généroux Olivier épouse Jeanne de la Vau dans la même église. L'acte dit que sa mère est morte.",
+     "cle": "quatre-mois-avant-la-noce",
+     "image": "actes/deux-sevres-e-depot-75-2-e-137-1-image-179.webp",
+     "legende": "Sépulture de Jeanne de Poy, 9 mars 1736",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 1, image 179. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/179",
+     "confiance": 78,
+     "pourquoi": "Les deux actes sont lus. L'enterrement ne nomme ni mari ni enfant : le lien se déduit du nom, du village et de la date.",
+     "sources": [
+      {
+       "document": "Sépulture de Jeanne de Poy",
+       "date": "1736-03-09",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 1, image 179",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/179",
+       "passage": "Jeanne de poy"
+      },
+      {
+       "document": "Mariage de Généroux Olivier et Jeanne de la Vau",
+       "date": "1736-07",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 1, image 180",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf57dcd43a1a644d3/daogrp/0/180",
+       "passage": "generoux olivier fils de pierre olivier et de feu jeanne de poy"
+      }
+     ]
+    },
+    {
+     "sosa": 94,
+     "titre": "Une ligne dans une table",
+     "texte": "Le mariage de Pierre Morillon et Marie Réau manquait. Il n'est ni à Marconnay, ni à Frozes, ni à La Grimaudière. La table de Cuhon le donne : 20 novembre 1836.",
+     "cle": "une-ligne-dans-une-table",
+     "image": "actes/vienne-11-e-103-1-image-62.webp",
+     "legende": "Table des mariages : Pierre Morillon et Marie Réau, 20 novembre 1836",
+     "credit": "Archives départementales de la Vienne, 11 E 103 1, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62",
+     "confiance": 59,
+     "pourquoi": "Seule la table est lue, pas l'acte. Les deux noms correspondent, mais la table ne donne ni âge ni parents.",
+     "sources": [
+      {
+       "document": "Table des mariages : Pierre Morillon et Marie Réau",
+       "date": "1836-11-20",
+       "archives": "Archives départementales de la Vienne, 11 E 103 1, image 62",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtabc791a91b91acb09/daogrp/0/62",
+       "passage": "Mourillon pierre"
+      }
+     ]
     }
    ]
   },
@@ -21905,6 +22468,27 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E270/3, image 15",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710",
        "passage": "fille de Jean Bories maçon demeurant à Padern"
+      }
+     ]
+    },
+    {
+     "sosa": 942,
+     "titre": "Le marié vient de Félines",
+     "texte": "Alexis Fontanel, de Félines, épouse Rose Lusque à Termes le 31 janvier 1769. Leurs deux pères sont morts. Antoine Vié et Alexis Baillot sont venus de Félines comme témoins. Ni le marié ni la mariée ne savent signer.",
+     "cle": "une-noce-a-termes",
+     "image": "actes/aude-100num-ac388-1e1-image-123.webp",
+     "legende": "Mariage d'Alexis Fontanel et Rose Lusque, 31 janvier 1769",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC388/1E1, image 123. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710",
+     "confiance": 92,
+     "pourquoi": "L'acte est lu et nomme les quatre parents. Le nom de la mariée s'écrit autrement à Félines, mais le couple est le même.",
+     "sources": [
+      {
+       "document": "Mariage d'Alexis Fontanel et Rose Lusque",
+       "date": "1769-01-31",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC388/1E1, image 123",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/527501/504933:541544:544649:544650:527501/1107/1710",
+       "passage": "alexis fontanel fils legitime et naturel de feu marc fontanel et de marie vié"
       }
      ]
     }
