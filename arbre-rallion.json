@@ -7684,8 +7684,18 @@
     {
      "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
+    },
+    {
+     "nom": "Baptême de Marguerite Garnier, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/16"
+    },
+    {
+     "nom": "Baptême de Michelle Garnier, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 31",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/31"
     }
-   ]
+   ],
+   "mariage": "avant septembre 1729",
+   "note": "Les baptêmes de ses filles, en 1729 et 1734, l'appellent seulement Hilaire."
   },
   {
    "sosa": 709,
@@ -7703,8 +7713,17 @@
     {
      "nom": "Mariage de Charles Garnier et Louise Bonneau, La Grimaudière, Cote E DEPOT 108 GG 2 2, image 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad341adffea391d26/daogrp/0/4"
+    },
+    {
+     "nom": "Baptême de Marguerite Garnier, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/16"
+    },
+    {
+     "nom": "Baptême de Michelle Garnier, La Grimaudière, Cote E DEPOT 108 GG 2 1, image 31",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/31"
     }
-   ]
+   ],
+   "mariage": "avant septembre 1729"
   },
   {
    "sosa": 710,
@@ -7858,9 +7877,18 @@
     {
      "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
+    },
+    {
+     "nom": "Baptême de Pierre Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 3 2, image 57",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/57"
+    },
+    {
+     "nom": "Baptême de Marie Magdeleine, fille d'André et de Magdeleine Jubinet, Saint-Clair, Cote E DEPOT 218 GG 4 2, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtab4cb0ca1d5e3a02f/daogrp/0/3"
     }
    ],
-   "metier": "Journalier"
+   "metier": "Journalier",
+   "mariage": "avant septembre 1740"
   },
   {
    "sosa": 747,
@@ -7877,8 +7905,17 @@
     {
      "nom": "Mariage de Vincent Daffy et Françoise Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 32",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/32"
+    },
+    {
+     "nom": "Baptême de Pierre Jouffriault, Saint-Clair, Cote E DEPOT 218 GG 3 2, image 57",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/57"
+    },
+    {
+     "nom": "Baptême de Marie Magdeleine, fille d'André et de Magdeleine Jubinet, Saint-Clair, Cote E DEPOT 218 GG 4 2, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtab4cb0ca1d5e3a02f/daogrp/0/3"
     }
-   ]
+   ],
+   "mariage": "avant septembre 1740"
   },
   {
    "sosa": 768,
@@ -15763,8 +15800,13 @@
     {
      "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    },
+    {
+     "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
     }
-   ]
+   ],
+   "mariage": "25 octobre 1729 à Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 757,
@@ -15772,13 +15814,18 @@
    "nom": "Brotier",
    "preuve": "acte",
    "bref": "",
-   "note": "Son nom se lit un peu difficilement : Brotier ou Brother.",
+   "note": "Son nom se lit nettement Brottier dans son acte de mariage, en 1729.",
    "sources": [
     {
      "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    },
+    {
+     "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
     }
-   ]
+   ],
+   "mariage": "25 octobre 1729 à Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 758,
@@ -15803,8 +15850,13 @@
     {
      "nom": "Sépulture de Pierre Sigogneau, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 43",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/43"
+    },
+    {
+     "nom": "Mariage de François Auriault et Marie Ayrault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 2 1, image 94",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35ce51e829678174/daogrp/0/94"
     }
-   ]
+   ],
+   "mariage": "1er février 1735 à Sainte-Radegonde-de-Marconnay"
   },
   {
    "sosa": 759,
@@ -15821,8 +15873,13 @@
     {
      "nom": "Sépulture de François Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 46",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46"
+    },
+    {
+     "nom": "Mariage de François Auriault et Marie Ayrault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 2 1, image 94",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35ce51e829678174/daogrp/0/94"
     }
-   ]
+   ],
+   "mariage": "1er février 1735 à Sainte-Radegonde-de-Marconnay"
   },
   {
    "sosa": 774,
@@ -16403,6 +16460,64 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 1512,
+   "prenoms": "Jean",
+   "nom": "Sigogneau",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après le 25 octobre 1729",
+   "note": "Il est présent au mariage de son fils Charles, à Pressigny, et il signe.",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
+    }
+   ]
+  },
+  {
+   "sosa": 1513,
+   "prenoms": "Anne",
+   "nom": "Guilbault",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de son fils Charles, en 1729, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
+    }
+   ]
+  },
+  {
+   "sosa": 1514,
+   "prenoms": "Pierre",
+   "nom": "Brottier",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant le 25 octobre 1729",
+   "note": "Il est déjà mort au mariage de sa fille Jeanne.",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
+    }
+   ]
+  },
+  {
+   "sosa": 1515,
+   "prenoms": "Marie",
+   "nom": "Aubour",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Son nom se lit mal dans l'acte de 1729 : Aubour, ou peut-être Aubouin.",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -16594,7 +16709,7 @@
   {
    "sosa": 756,
    "titre": "Les Sigogneau de Pressigny",
-   "texte": "Le mariage de 1769 dit Charles Sigogneau et Jeanne Brotier de la paroisse de Pressigny. Les registres de cette paroisse n'ont pas été lus. Leur fils Jean naît vers 1740."
+   "texte": "Le mariage de 1729 est trouvé et nomme les quatre parents. Leurs mariages et leurs baptêmes, avant 1729, n'ont pas été cherchés. Le baptême de Jean, vers 1740, non plus : il devrait être dans la cote E DEPOT 232 2 E 213 5, images 15 à 33."
   },
   {
    "sosa": 691,
@@ -16650,6 +16765,26 @@
    "sosa": 1848,
    "titre": "Les Grazeille et les Isard avant 1749",
    "texte": "Le registre en ligne de Cucugnan (cote 100NUM/5E113/2) commence en 1749. Les mariages de Jean Grazeille et de Pierre Isard sont plus anciens."
+  },
+  {
+   "sosa": 708,
+   "titre": "Le mariage d'Hilaire Garnier et Jeanne Bergereau",
+   "texte": "Ils ont une fille baptisée à La Grimaudière en septembre 1729. Leur mariage n'y a pas été trouvé entre juillet 1723 et 1740 (cotes E DEPOT 108 GG 1, images 100 à 115, et GG 2 1, images 1 à 44 ; l'image 17 n'a pas été lue et l'image 107 s'affichait mal). À lire : Notre-Dame-d'Or, juste à côté, 1715-1743. D'autres Bergereau vivent à La Grimaudière, mais aucun acte ne les relie à Jeanne."
+  },
+  {
+   "sosa": 710,
+   "titre": "Le mariage de Charles Bonneau et Perrine Métais",
+   "texte": "Leur mariage n'a pas été trouvé à La Grimaudière entre juillet 1723 et 1740, dans les mêmes images que pour les Garnier. Leur fille Louise naît vers 1743. À lire : les années 1741 à 1743, puis les paroisses voisines."
+  },
+  {
+   "sosa": 746,
+   "titre": "Le mariage d'André Jouffriault et Magdeleine Jubinet",
+   "texte": "Ils sont mariés avant septembre 1740. Leur mariage n'est pas à Saint-Clair entre février 1737 et 1739 (cote 9 E 263 1 1, images 2 à 16), ni en 1740 (cote E DEPOT 218 GG 3 2, images 54 à 58). À lire : les images 1 à 53 de cette même cote, pour 1721 à 1736. Le site ne les affichait plus le 30 décembre 2026. Une famille Jubinet vit à Saint-Clair à la même époque, sans lien prouvé."
+  },
+  {
+   "sosa": 758,
+   "titre": "Les parents de François Auriault et de Marie Ayrault",
+   "texte": "Leur mariage de 1735 dit que leurs parents sont là, mais ne donne pas leurs noms. Le registre a été lu de septembre 1723 à décembre 1735 (cote E DEPOT 283 GG 2 1, images 56 à 95). Plusieurs familles Auriault et Ayrault y vivent et rien ne dit laquelle est la bonne. À chercher : le baptême de François, vers 1701, dans un registre plus ancien."
   }
  ],
  "parcours": [],
@@ -21283,6 +21418,60 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
    "fichier": "actes/aude-100num-5e270-1-image-145.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 145. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 octobre 1729",
+   "titre": "Mariage de Charles Sigogneau et Jeanne Brottier",
+   "commune": "Pressigny",
+   "dit": "Charles est fils de Jean Sigonneau et d'Anne Guilbault. Jeanne est fille de Pierre Brottier, déjà mort, et de Marie Aubour. Le père du marié est présent et signe. Cote E DEPOT 232 2 E 213 4, image 48.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-4-image-48.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 4, image 48. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1er février 1735",
+   "titre": "Mariage de François Auriault et Marie Ayrault",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "François est majeur. L'acte dit « en présence de leur père et mère », sans donner les noms des parents. Cote E DEPOT 283 GG 2 1, image 94.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35ce51e829678174/daogrp/0/94",
+   "fichier": "actes/vienne-e-depot-283-gg-2-1-image-94.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 2 1, image 94. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "20 septembre 1740",
+   "titre": "Baptême de Pierre Jouffriault",
+   "commune": "Saint-Clair",
+   "dit": "Pierre est fils d'André Jouffriault et de Magdeleine Jubinet. Cote E DEPOT 218 GG 3 2, image 57.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/57",
+   "fichier": "actes/vienne-e-depot-218-gg-3-2-image-57.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 3 2, image 57. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "21 mai 1745",
+   "titre": "Baptême de Marie Magdeleine, fille d'André et de Magdeleine Jubinet",
+   "commune": "Saint-Clair",
+   "dit": "Marie Magdeleine est fille d'André et de Magdeleine Jubinet. Le nom du père se lit Gaubriau : c'est très probablement Jouffriault mal écrit. Cote E DEPOT 218 GG 4 2, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtab4cb0ca1d5e3a02f/daogrp/0/3",
+   "fichier": "actes/vienne-e-depot-218-gg-4-2-image-3.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 4 2, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 septembre 1729",
+   "titre": "Baptême de Marguerite Garnier",
+   "commune": "La Grimaudière",
+   "dit": "Marguerite est fille d'Hilaire Garnier et de Jeanne Bergereau. Cote E DEPOT 108 GG 2 1, image 16.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/16",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-16.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 16. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "18 juillet 1734",
+   "titre": "Baptême de Michelle Garnier",
+   "commune": "La Grimaudière",
+   "dit": "Michelle est fille d'Hilaire Garnier et de Jeanne Bergereau. Cote E DEPOT 108 GG 2 1, image 31.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/31",
+   "fichier": "actes/vienne-e-depot-108-gg-2-1-image-31.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 31. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -24750,6 +24939,101 @@
        "archives": "Archives départementales de la Vienne, 9 E 343 3 4, image 44",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa90d071c85fd39e3/daogrp/0/44",
        "passage": "vincent pillault journallier et de marie manteau"
+      }
+     ]
+    },
+    {
+     "sosa": 756,
+     "titre": "Mariés à Pressigny, le père signe",
+     "texte": "Charles Sigogneau épouse Jeanne Brottier à Pressigny le 25 octobre 1729. Il est fils de Jean Sigogneau et d'Anne Guilbault. Elle est fille de Pierre Brottier, déjà mort, et de Marie Aubour. Jean Sigogneau est là et signe.",
+     "cle": "mariage-a-pressigny-1729",
+     "image": "actes/deux-sevres-e-depot-232-2-e-213-4-image-48.webp",
+     "legende": "Mariage de Charles Sigogneau et Jeanne Brottier, 25 octobre 1729",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 4, image 48. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48",
+     "confiance": 92,
+     "pourquoi": "L'acte se lit bien et donne les mêmes époux que le mariage de leur fils Jean, en 1769, qui les dit de Pressigny. Seul le nom Aubour est difficile.",
+     "sources": [
+      {
+       "document": "Mariage de Charles Sigogneau et Jeanne Brottier",
+       "date": "1729-10-25",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 4, image 48",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48",
+       "passage": "charles Sigonneau fils de jean Sigonneau et d'anne guilbault avec jeanne brottier"
+      }
+     ]
+    },
+    {
+     "sosa": 758,
+     "titre": "Leurs parents sont là, mais sans nom",
+     "texte": "François Auriault et Marie Ayrault se marient à Sainte-Radegonde-de-Marconnay le 1er février 1735. Le curé écrit que leurs parents sont présents. Il oublie de dire comment ils s'appellent.",
+     "cle": "mariage-auriault-ayrault-1735",
+     "image": "actes/vienne-e-depot-283-gg-2-1-image-94.webp",
+     "legende": "Mariage de François Auriault et Marie Ayrault, 1er février 1735",
+     "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 2 1, image 94. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35ce51e829678174/daogrp/0/94",
+     "confiance": 88,
+     "pourquoi": "Les noms des mariés se lisent bien. C'est la paroisse où leur fille Jeanne se marie en 1769. L'acte lui-même ne donne aucun autre détail pour les reconnaître.",
+     "sources": [
+      {
+       "document": "Mariage de François Auriault et Marie Ayrault",
+       "date": "1735-02-01",
+       "archives": "Archives départementales de la Vienne, E DEPOT 283 GG 2 1, image 94",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta35ce51e829678174/daogrp/0/94",
+       "passage": "en presence de leur pere et mere parens et amis"
+      }
+     ]
+    },
+    {
+     "sosa": 746,
+     "titre": "Un fils mort à cinq semaines",
+     "texte": "André Jouffriault et Magdeleine Jubinet font baptiser un fils, Pierre, à Saint-Clair le 20 septembre 1740. L'enfant est enterré le 25 octobre. Une fille, Marie Magdeleine, est très probablement la leur en mai 1745.",
+     "cle": "un-fils-de-cinq-semaines",
+     "image": "actes/vienne-e-depot-218-gg-3-2-image-57.webp",
+     "legende": "Baptême de Pierre Jouffriault, 20 septembre 1740",
+     "credit": "Archives départementales de la Vienne, E DEPOT 218 GG 3 2, image 57. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/57",
+     "confiance": 80,
+     "pourquoi": "Le baptême de 1740 donne clairement les deux noms, dans la paroisse où leur fille Françoise se marie en 1775. L'enterrement est à l'image 58 du même registre. En 1745, le nom du père est mal écrit.",
+     "sources": [
+      {
+       "document": "Baptême de Pierre Jouffriault",
+       "date": "1740-09-20",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 3 2, image 57",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtacb4d3b815505f1c5/daogrp/0/57",
+       "passage": "fils d'andré Jouffriault et de magdeleine Jubinet"
+      },
+      {
+       "document": "Baptême de Marie Magdeleine, fille d'André et de Magdeleine Jubinet",
+       "date": "1745-05-21",
+       "archives": "Archives départementales de la Vienne, E DEPOT 218 GG 4 2, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtab4cb0ca1d5e3a02f/daogrp/0/3"
+      }
+     ]
+    },
+    {
+     "sosa": 708,
+     "titre": "Deux filles à La Grimaudière",
+     "texte": "Hilaire Garnier et Jeanne Bergereau vivent déjà à La Grimaudière en 1729. Ils y font baptiser Marguerite le 10 septembre 1729, puis Michelle le 18 juillet 1734. Leur fils Charles naît vers 1745.",
+     "cle": "deux-filles-a-la-grimaudiere",
+     "image": "actes/vienne-e-depot-108-gg-2-1-image-16.webp",
+     "legende": "Baptême de Marguerite Garnier, 10 septembre 1729",
+     "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 16. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/16",
+     "confiance": 85,
+     "pourquoi": "Les deux baptêmes nomment les deux parents. Le père y est appelé Hilaire, et non Hilaire Charles : c'est la même paroisse et la même épouse.",
+     "sources": [
+      {
+       "document": "Baptême de Marguerite Garnier",
+       "date": "1729-09-10",
+       "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 16",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/16"
+      },
+      {
+       "document": "Baptême de Michelle Garnier",
+       "date": "1734-07-18",
+       "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 31",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/31"
       }
      ]
     }
