@@ -6667,6 +6667,10 @@
     {
      "nom": "Décès de Jeanne Loumagne, femme d'Antoine Montolieu, Duilhac-sous-Peyrepertuse, 26 octobre 1762, Cote 100NUM/5E123/2, image 100",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Payri et Marie Burgat, Rouffiac-des-Corbières, Cote 100NUM/5E326/1, image 61",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/526201/504933:544032:544033:544034:526201/1107/1710"
     }
    ],
    "naissance": "vers 1725",
@@ -17041,7 +17045,7 @@
   {
    "sosa": 391,
    "titre": "Le mariage d'Antoine Montolieu et Jeanne Chavanette",
-   "texte": "Il nommerait sans doute leurs parents. Il a lieu entre octobre 1762 et mars 1764. Il n'est pas à Duilhac dans les pages de 1763 et du début de 1764 (cote 100NUM/5E123/2, images 101 à 104). Restent les paroisses voisines."
+   "texte": "Il nommerait sans doute leurs parents. Il a lieu entre octobre 1762 et mars 1764. Il n'est pas à Duilhac dans les pages de 1763 et du début de 1764 (cote 100NUM/5E123/2, images 101 à 104). Il n'est pas non plus à Rouffiac (cote 100NUM/5E326/1, images 60 à 68), ni à Soulatgé (cote 100NUM/5E384/3, images 40 à 50). À Cucugnan, un mariage de février 1763 ne se lit pas : l'encre a traversé la page (cote 100NUM/5E113/2, image 33). La seconde copie est abîmée par l'eau (cote 100NUM/AC113/1E2, images 36 à 39). Il faudrait voir le registre papier."
   },
   {
    "sosa": 950,
@@ -22003,6 +22007,15 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
    "fichier": "actes/aude-100num-5e7-1-image-120.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 120. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "Septembre 1762",
+   "titre": "Mariage de Jean Payri et Marie Burgat",
+   "commune": "Rouffiac-des-Corbières",
+   "dit": "Antoine Montolieu, de Duilhac, est témoin et signe « montoliu ». Le seigneur du lieu, Louis de Casamajor de Para, signe aussi. Le haut de la page est taché : le jour ne se lit pas, et le mois se lit mal. L'acte suivant est du 27 octobre 1762. Cote 100NUM/5E326/1, image 61.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/526201/504933:544032:544033:544034:526201/1107/1710",
+   "fichier": "actes/aude-100num-5e326-1-image-61.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E326/1, image 61. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -28819,6 +28832,27 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 145",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
        "passage": "joseph Bertrand dit guignaire et de marie Bertrand"
+      }
+     ]
+    },
+    {
+     "sosa": 390,
+     "titre": "Le maçon signe à côté du seigneur",
+     "texte": "À l'automne 1762, Jean Payri épouse Marie Burgat à Rouffiac. Quatre hommes sont témoins. Le premier est Louis de Casamajor de Para, seigneur du lieu. Le deuxième est Antoine Montolieu, le maçon de Duilhac. Tous deux signent. Sa femme, Jeanne Loumagne, meurt le 26 octobre de la même année.",
+     "cle": "le-macon-signe-avec-le-seigneur",
+     "image": "actes/aude-100num-5e326-1-image-61.webp",
+     "legende": "Mariage de Jean Payri et Marie Burgat, Septembre 1762",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E326/1, image 61. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/526201/504933:544032:544033:544034:526201/1107/1710",
+     "confiance": 82,
+     "pourquoi": "L'acte est lu : il nomme Antoine Montolieu, de Duilhac, et porte la signature « montoliu », la même qu'en 1787. La date est en partie tachée. Le mois se lit mal, l'année vient du registre.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Payri et Marie Burgat",
+       "date": "1762-09",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E326/1, image 61",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/526201/504933:544032:544033:544034:526201/1107/1710",
+       "passage": "en presence de […] louis de cazamajour de para seigneur dud. lieu, antoine montoulieu de duilhac, de jean tysseire marchand et jean isard munier de rouffiac"
       }
      ]
     }
