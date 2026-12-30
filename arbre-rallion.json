@@ -4320,6 +4320,10 @@
     {
      "nom": "Baptême de Pierre Daffy, Saint-Clair, Cote E DEPOT 218 GG 5 2, image 40",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac342c982a44813b5/daogrp/0/40"
+    },
+    {
+     "nom": "Décès de Louise Ouvrard, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 66",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/66"
     }
    ],
    "lieu_naissance": "Saint-Clair, Vienne",
@@ -4392,6 +4396,14 @@
     {
      "nom": "Mariage de Pierre Morillon et Marie Réau, Cuhon, Cote 9 E 109 7, image 65",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta943b8e91ce7a6730/daogrp/0/65"
+    },
+    {
+     "nom": "Décès de Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 5, image 49",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/49"
+    },
+    {
+     "nom": "Décès de Jean Sigogneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 5, image 69",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/69"
     }
    ],
    "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne",
@@ -6163,7 +6175,7 @@
    "prenoms": "Pierre",
    "nom": "Bonneau",
    "naissance": "vers 1738",
-   "deces": "1801",
+   "deces": "25 octobre 1801",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -6174,17 +6186,22 @@
     {
      "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
+    },
+    {
+     "nom": "Décès de Pierre Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
     }
    ],
-   "metier": "Cultivateur",
-   "lieu_deces": "Saint-Jean-de-Sauves, Vienne"
+   "metier": "Laboureur",
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
+   "lieu_naissance": "Assais, Deux-Sèvres"
   },
   {
    "sosa": 375,
    "prenoms": "Louise",
    "nom": "Ouvrard",
    "naissance": "vers 1735",
-   "deces": "1810",
+   "deces": "31 janvier 1810",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -6195,8 +6212,17 @@
     {
      "nom": "Mariage de Pierre Daffy et Perrine Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 5 1, image 27, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta26d531843a4cedad/daogrp/0/27"
+    },
+    {
+     "nom": "Décès de Louise Ouvrard, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 66",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/66"
+    },
+    {
+     "nom": "Décès de Pierre Bonneau, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 376,
@@ -6239,7 +6265,7 @@
    "sosa": 378,
    "prenoms": "Jean",
    "nom": "Sigogneau",
-   "deces": "novembre 1818",
+   "deces": "6 novembre 1818",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -6250,9 +6276,25 @@
     {
      "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+    },
+    {
+     "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    },
+    {
+     "nom": "Décès de Jean Sigogneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 5, image 69",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/69"
+    },
+    {
+     "nom": "Sépulture de Pierre Sigogneau, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 43",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/43"
     }
    ],
-   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne"
+   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne",
+   "naissance": "vers 1740",
+   "mariage": "30 mai 1769 à Sainte-Radegonde-de-Marconnay",
+   "metier": "Journalier",
+   "note": "À son mariage, il est de la paroisse de Pressigny. Les actes écrivent aussi Sigonneau ou Sigounaut."
   },
   {
    "sosa": 379,
@@ -6269,9 +6311,23 @@
     {
      "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+    },
+    {
+     "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    },
+    {
+     "nom": "Décès de Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 5, image 49",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/49"
+    },
+    {
+     "nom": "Sépulture de Pierre Sigogneau, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 43",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/43"
     }
    ],
-   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne"
+   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne",
+   "mariage": "30 mai 1769 à Sainte-Radegonde-de-Marconnay",
+   "note": "Les actes écrivent souvent son nom Auriau."
   },
   {
    "sosa": 380,
@@ -15383,6 +15439,79 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 756,
+   "prenoms": "Charles",
+   "nom": "Sigogneau",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après mai 1769",
+   "note": "Il est de la paroisse de Pressigny. Il donne son accord au mariage de son fils Jean.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    }
+   ]
+  },
+  {
+   "sosa": 757,
+   "prenoms": "Jeanne",
+   "nom": "Brotier",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Son nom se lit un peu difficilement : Brotier ou Brother.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    }
+   ]
+  },
+  {
+   "sosa": 758,
+   "prenoms": "François",
+   "nom": "Auriault",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1701",
+   "deces": "24 novembre 1774",
+   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne",
+   "metier": "Journalier",
+   "note": "Il vit au village du Verger.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    },
+    {
+     "nom": "Sépulture de François Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 46",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46"
+    },
+    {
+     "nom": "Sépulture de Pierre Sigogneau, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 43",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/43"
+    }
+   ]
+  },
+  {
+   "sosa": 759,
+   "prenoms": "Marie",
+   "nom": "Ayrault",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après novembre 1774",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigogneau et Jeanne Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 23",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23"
+    },
+    {
+     "nom": "Sépulture de François Auriault, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 46",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -15565,6 +15694,16 @@
    "sosa": 950,
    "titre": "Joseph et Marie Bertrand : un couple ou deux ?",
    "texte": "À Padern, un Joseph Bertrand, ménager, et une Marie Bertrand ont Cécile en 1771 et Marguerite en 1776. Les deux filles sont ancêtres de Paul-Henri. Il faudrait lire les autres baptêmes, ou un acte qui dit Cécile et Marguerite sœurs."
+  },
+  {
+   "sosa": 374,
+   "titre": "Le baptême de Pierre Bonneau à Assais",
+   "texte": "Son acte de décès le dit né à Assais, vers 1738. Il n'est pas dans les baptêmes lus de janvier 1737 à début septembre 1739, ni de février à avril 1740 (cote E DEPOT 142 2 E 16 3). Restent les années voisines et les autres paroisses. Son mariage avec Louise Ouvrard nommerait sans doute leurs parents."
+  },
+  {
+   "sosa": 756,
+   "titre": "Les Sigogneau de Pressigny",
+   "texte": "Le mariage de 1769 dit Charles Sigogneau et Jeanne Brotier de la paroisse de Pressigny. Les registres de cette paroisse n'ont pas été lus. Leur fils Jean naît vers 1740."
   }
  ],
  "parcours": [],
@@ -19892,6 +20031,69 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
    "fichier": "actes/aude-100num-5e270-1-image-90.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 90. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "30 mai 1769",
+   "titre": "Mariage de Jean Sigogneau et Jeanne Auriault",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "Jean est fils de Charles Sigogneau et de Jeanne Brotier, de la paroisse de Pressigny. Jeanne est fille de François Auriault et de Marie Ayrault, de la paroisse. Charles donne son accord. Deux frères du marié, Pierre et Louis, sont là, ainsi que le père de la mariée. L'acte est sur la page de gauche. Cote E DEPOT 283 GG 3 1, image 23.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23",
+   "fichier": "actes/vienne-e-depot-283-gg-3-1-image-23.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 23. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "11 novembre 1774",
+   "titre": "Sépulture de Pierre Sigogneau",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "Pierre est mort la veille au village du Verger, à environ trois semaines. Il est fils de Jean Sigogneau, journalier, et de Jeanne Auriault. Son grand-père François Auriault est présent. L'acte est sur la page de droite. Cote E DEPOT 283 GG 3 1, image 43.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/43",
+   "fichier": "actes/vienne-e-depot-283-gg-3-1-image-43.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 43. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 novembre 1774",
+   "titre": "Sépulture de François Auriault",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "François, journalier au village du Verger, est mort la veille à soixante-treize ans. Sa femme Marie Ayrault est présente, avec ses gendres Jean Sigogneau et Jean Tassin. L'acte est au milieu de la page de gauche. Cote E DEPOT 283 GG 3 1, image 46.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46",
+   "fichier": "actes/vienne-e-depot-283-gg-3-1-image-46.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 46. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 octobre 1801",
+   "titre": "Décès de Pierre Bonneau",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Pierre, laboureur, est mort la veille vers trois heures du soir, à soixante-trois ans. Il est né à Assais. Sa femme Louise Ouvrard déclare sa mort. L'acte est daté du 4 brumaire an X. Il commence en bas de la page de gauche. Cote 9 E 272 6 1, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
+   "fichier": "actes/vienne-9-e-272-6-1-image-3-2.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1er février 1810",
+   "titre": "Décès de Louise Ouvrard",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Louise est morte la veille dans sa maison du bourg, à soixante-quinze ans. Elle est veuve de Pierre Bonneau. Son gendre Pierre Daffy et son neveu Pierre Bonneau déclarent sa mort. Acte 2. Cote 9 E 272 6 1, image 66.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/66",
+   "fichier": "actes/vienne-9-e-272-6-1-image-66.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 66. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "4 janvier 1814",
+   "titre": "Décès de Jeanne Auriault",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "Jeanne meurt vers dix heures. Son mari Jean Sigogneau et son gendre Louis Mourillon déclarent sa mort. L'acte ne donne ni son âge ni ses parents. Il est en haut de la page de droite. Cote 9 E 340 5, image 49.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/49",
+   "fichier": "actes/vienne-9-e-340-5-image-49.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 340 5, image 49. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 novembre 1818",
+   "titre": "Décès de Jean Sigogneau",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "Jean est mort la veille au soir au village du Verger, à soixante-dix-huit ans. Son gendre Louis Mourillon, cultivateur, cinquante ans, déclare sa mort et signe. Acte 14. Cote 9 E 340 5, image 69.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/69",
+   "fichier": "actes/vienne-9-e-340-5-image-69.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 340 5, image 69. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -23165,6 +23367,116 @@
        "archives": "Archives départementales de la Vienne, 9 E 343 12, image 78",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/78",
        "passage": "fille de feu Louis Pillault et de Marie Baudin"
+      }
+     ]
+    },
+    {
+     "sosa": 378,
+     "titre": "Le marié vient de Pressigny",
+     "texte": "Le 30 mai 1769, Jean Sigogneau épouse Jeanne Auriault à Sainte-Radegonde-de-Marconnay. Il est de la paroisse de Pressigny. Son père Charles donne son accord, et deux de ses frères, Pierre et Louis, assistent au mariage.",
+     "cle": "jean-sigogneau-vient-de-pressigny-se-marier",
+     "image": "actes/vienne-e-depot-283-gg-3-1-image-23.webp",
+     "legende": "Mariage de Jean Sigogneau et Jeanne Auriault, 30 mai 1769",
+     "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 23. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23",
+     "confiance": 88,
+     "pourquoi": "L'acte nomme les parents des deux époux. L'écriture est serrée et le nom de la mère du marié, Brotier, se lit avec un peu d'hésitation. Les deux sépultures de 1774 confirment le père et la mère de Jeanne.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Sigogneau et Jeanne Auriault",
+       "date": "1769-05-30",
+       "archives": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 23",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/23",
+       "passage": "fille de francois auriau"
+      },
+      {
+       "document": "Sépulture de François Auriault",
+       "date": "1774-11-25",
+       "archives": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 46",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46"
+      }
+     ]
+    },
+    {
+     "sosa": 758,
+     "titre": "Deux enterrements en deux semaines",
+     "texte": "Le 11 novembre 1774, François Auriault est à l'enterrement de son petit-fils Pierre, mort à environ trois semaines. François meurt treize jours plus tard, le 24 novembre, à soixante-treize ans. Le grand-père et l'enfant vivaient au village du Verger.",
+     "cle": "francois-auriault-enterre-son-petit-fils-puis-meurt",
+     "image": "actes/vienne-e-depot-283-gg-3-1-image-46.webp",
+     "legende": "Sépulture de François Auriault, 25 novembre 1774",
+     "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 46. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46",
+     "confiance": 92,
+     "pourquoi": "Les deux actes se lisent bien et sont dans le même registre. Le premier appelle François le grand-père de l'enfant, le second nomme Jean Sigogneau parmi ses gendres.",
+     "sources": [
+      {
+       "document": "Sépulture de François Auriault",
+       "date": "1774-11-25",
+       "archives": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 46",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46",
+       "passage": "jean sigonneau et jean tassin ses gendres"
+      },
+      {
+       "document": "Sépulture de Pierre Sigogneau",
+       "date": "1774-11-11",
+       "archives": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 43",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/43",
+       "passage": "mort d'hier, agé aux environs trois semaines"
+      }
+     ]
+    },
+    {
+     "sosa": 188,
+     "titre": "Il déclare la mort de ses deux beaux-parents",
+     "texte": "En janvier 1814, Louis Mourillon va déclarer la mort de sa belle-mère Jeanne Auriault, avec son beau-père. En novembre 1818, il revient pour ce beau-père, Jean Sigogneau. Il signe les deux actes.",
+     "cle": "louis-mourillon-declare-ses-beaux-parents",
+     "image": "actes/vienne-9-e-340-5-image-69.webp",
+     "legende": "Décès de Jean Sigogneau, 7 novembre 1818",
+     "credit": "Archives départementales de la Vienne, 9 E 340 5, image 69. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/69",
+     "confiance": 92,
+     "pourquoi": "Les deux actes le nomment comme gendre et portent sa signature.",
+     "sources": [
+      {
+       "document": "Décès de Jean Sigogneau",
+       "date": "1818-11-07",
+       "archives": "Archives départementales de la Vienne, 9 E 340 5, image 69",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/69",
+       "passage": "son beau pere est decedé hier au soir"
+      },
+      {
+       "document": "Décès de Jeanne Auriault",
+       "date": "1814-01-04",
+       "archives": "Archives départementales de la Vienne, 9 E 340 5, image 49",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/49",
+       "passage": "jeanne auriau femme dudit jean sigonneau"
+      }
+     ]
+    },
+    {
+     "sosa": 374,
+     "titre": "Un laboureur né à Assais",
+     "texte": "Pierre Bonneau meurt à Saint-Jean-de-Sauves le 25 octobre 1801, vers trois heures du soir. Il a soixante-trois ans et il est laboureur. Son acte de décès dit qu'il est né à Assais. Sa femme Louise lui survit huit ans.",
+     "cle": "pierre-bonneau-ne-a-assais",
+     "image": "actes/vienne-9-e-272-6-1-image-3-2.webp",
+     "legende": "Décès de Pierre Bonneau, 26 octobre 1801",
+     "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
+     "confiance": 90,
+     "pourquoi": "L'acte de décès est lu et nomme sa femme. Le lieu de naissance vient de cet acte seul : son baptême n'est pas trouvé à Assais dans les années lues.",
+     "sources": [
+      {
+       "document": "Décès de Pierre Bonneau",
+       "date": "1801-10-26",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 1, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
+       "passage": "né a assés"
+      },
+      {
+       "document": "Décès de Louise Ouvrard",
+       "date": "1810-02-01",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 1, image 66",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/66"
       }
      ]
     }
