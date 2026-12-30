@@ -10332,8 +10332,13 @@
     {
      "nom": "Baptême et enterrement de Marie Rullier, Chamouillac, Collection communale 1774-1792, vue 42",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Catherine Cayer, Tugéras, Collection communale 1762-1792, vue 61",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170036230"
     }
-   ]
+   ],
+   "mariage": "20 avril 1779 à Tugéras"
   },
   {
    "sosa": 313,
@@ -10342,7 +10347,7 @@
    "prenoms": "Catherine",
    "nom": "Cayé",
    "deces": "avant 1805",
-   "note": "L'acte de mariage de son fils écrit Cayer.",
+   "note": "Son acte de mariage et celui de son fils écrivent Cayer.",
    "sources": [
     {
      "nom": "Décès de Jean Rullier, époux Héraud, Chamouillac, Cote 2 E 85/5*, vue 92",
@@ -10359,8 +10364,13 @@
     {
      "nom": "Baptême et enterrement de Marie Rullier, Chamouillac, Collection communale 1774-1792, vue 42",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
+    },
+    {
+     "nom": "Mariage de Pierre Rullier et Catherine Cayer, Tugéras, Collection communale 1762-1792, vue 61",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170036230"
     }
-   ]
+   ],
+   "mariage": "20 avril 1779 à Tugéras"
   },
   {
    "sosa": 314,
@@ -10512,7 +10522,7 @@
    "prenoms": "Jean",
    "nom": "Pérotteau",
    "deces": "après 1808",
-   "metier": "Boucher",
+   "metier": "Laboureur, puis boucher",
    "sources": [
     {
      "nom": "Mariage de Jean Mainguenaud et Jeanne Pérotteau, Chartuzac, Cote 2 E 97/3, vue 86",
@@ -10533,8 +10543,18 @@
     {
      "nom": "Enterrement de Marie Pérotteau, Coux, Collection communale 1773-1780, vue 32",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028345"
+    },
+    {
+     "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    },
+    {
+     "nom": "Baptême de Jean Pérotteau, fils, Coux, Collection communale 1743-1772, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028344"
     }
-   ]
+   ],
+   "naissance": "vers 1736",
+   "mariage": "28 avril 1766 à Chartuzac"
   },
   {
    "sosa": 319,
@@ -10563,8 +10583,19 @@
     {
      "nom": "Enterrement de Marie Pérotteau, Coux, Collection communale 1773-1780, vue 32",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028345"
+    },
+    {
+     "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    },
+    {
+     "nom": "Baptême de Jean Pérotteau, fils, Coux, Collection communale 1743-1772, vue 125",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028344"
     }
-   ]
+   ],
+   "naissance": "vers 1746",
+   "mariage": "28 avril 1766 à Chartuzac",
+   "note": "Son acte de mariage écrit Couillaud."
   },
   {
    "sosa": 632,
@@ -16518,6 +16549,62 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
     }
    ]
+  },
+  {
+   "sosa": 636,
+   "prenoms": "Jacques",
+   "nom": "Pérotteau",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de son fils Jean le dit de la paroisse de Coux.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    }
+   ]
+  },
+  {
+   "sosa": 637,
+   "prenoms": "Catherine",
+   "nom": "Rainier",
+   "preuve": "acte",
+   "bref": "",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    }
+   ]
+  },
+  {
+   "sosa": 638,
+   "prenoms": "Jean",
+   "nom": "Couillaud",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant le 28 avril 1766",
+   "note": "Les actes de sa fille écrivent aussi Couilleau.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    }
+   ]
+  },
+  {
+   "sosa": 639,
+   "prenoms": "Anne",
+   "nom": "Diet",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de sa fille Marguerite nomme la paroisse de Villexavier, où vit un grand-père.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -16564,7 +16651,7 @@
   {
    "sosa": 316,
    "titre": "Les Mainguenaud de Rouffignac",
-   "texte": "Le mariage de Barnabé Mainguenaud et de Jeanne Barraud est antérieur à avril 1774, date du baptême de leur fils Pierre. Il n'apparaît pas dans les registres de Rouffignac conservés de 1761 à 1767, ni à partir de juin 1772. Il tombe probablement entre les deux, là où la paroisse n'a plus de registre en ligne, ou dans une paroisse voisine. Il n'y a pas non plus de registre entre 1715 et 1745, où chercher un baptême de Barnabé vers 1739."
+   "texte": "Le mariage de Barnabé Mainguenaud et de Jeanne Barraud est antérieur à avril 1774, date du baptême de leur fils Pierre. Il n'apparaît pas dans les registres de Rouffignac conservés de 1761 à 1767, ni à partir de juin 1772. Il n'a pas été vu non plus à Chamouillac de 1760 à 1774, à Chartuzac de 1762 à 1774, ni à Tugéras de mai 1762 à 1774. Il tombe probablement entre 1767 et 1772, là où Rouffignac n'a plus de registre en ligne. Il n'y a pas non plus de registre entre 1715 et 1745, où chercher un baptême de Barnabé vers 1739."
   },
   {
    "sosa": 224,
@@ -16683,13 +16770,13 @@
   },
   {
    "sosa": 312,
-   "titre": "Le mariage de Pierre Rullier et Catherine Cayé",
-   "texte": "Il a eu lieu avant avril 1780, quand ils baptisent une fille. Il n'est pas à Chamouillac entre février 1775 et 1781. Il a pu avoir lieu avant, ou dans la paroisse de Catherine."
+   "titre": "Les parents de Catherine Cayé",
+   "texte": "Le mariage est trouvé : le 20 avril 1779 à Tugéras. L'acte ne nomme pas les parents. Catherine est de la paroisse de Tugéras, où vivent plusieurs familles Cayer : la sienne reste à identifier. Un Pierre Rullier a des enfants avec Marguerite Chauvin à Chamouillac en 1773 et 1774. Aucun acte lu ne dit si c'est le même homme, marié une première fois, ou un homonyme."
   },
   {
    "sosa": 318,
-   "titre": "Le mariage de Jean Pérotteau et Marguerite Couilleau",
-   "texte": "Il a eu lieu avant février 1772, quand leur fille Marie est baptisée à Coux. Il n'a pas été vu à Coux entre 1768 et 1772. Certaines pages de 1768 y sont tachées et se lisent mal."
+   "titre": "Les Pérotteau de Coux et les Couillaud de Villexavier",
+   "texte": "Le mariage est trouvé : le 28 avril 1766 à Chartuzac. Il nomme les quatre parents. Restent à chercher le baptême de Jean, vers 1736 à Coux, celui de Marguerite, vers 1746, et le mariage de Jean Couillaud et d'Anne Diet, peut-être à Villexavier."
   },
   {
    "sosa": 391,
@@ -22740,6 +22827,51 @@
        "date": "1756-09-23",
        "archives": "Archives départementales de la Charente-Maritime, Salignac-de-Mirambeau, Collection communale 1742-1773, vue 52",
        "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170029607"
+      }
+     ]
+    },
+    {
+     "sosa": 319,
+     "titre": "Mariée chez son oncle",
+     "texte": "Marguerite Couilleau a vingt ans quand elle épouse Jean Pérotteau, laboureur, à Chartuzac le 28 avril 1766. Son père est mort. Son grand-père, à Villexavier, a donné son accord. Elle vit chez son oncle Jean Rondeau, qui signe l'acte. L'année suivante, un Jean Rondeau est le parrain de leur fils Jean, à Coux.",
+     "cle": "mariee-chez-son-oncle",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 93,
+     "pourquoi": "Le mariage se lit bien et nomme les époux, leurs parents et l'oncle. Le baptême de 1767 est taché : le prénom du père ne s'y lit pas, mais le nom, la mère et le parrain concordent.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Pérotteau et Marguerite Couilleau",
+       "date": "1766-04-28",
+       "archives": "Archives départementales de la Charente-Maritime, 2 E 97/1, vue 31",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485",
+       "passage": "Marguerite Couillaud agée de vingt ans, fille Legitime de feu jean Couillaud et d'anne Diet de la paroisse de villexavier ou elle a son grand pere qui a consenti à son Mariage"
+      },
+      {
+       "document": "Baptême de Jean Pérotteau, fils",
+       "date": "1767-11-19",
+       "archives": "Archives départementales de la Charente-Maritime, Coux, collection communale 1743-1772, vue 125",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028344",
+       "passage": "parrain jean Rondeau"
+      }
+     ]
+    },
+    {
+     "sosa": 312,
+     "titre": "Un mariage à Tugéras",
+     "texte": "Pierre Rullier, de La Hoguette et Chamouillac, épouse Catherine Cayer à Tugéras, sa paroisse à elle, le 20 avril 1779. Un an plus tard, ils font baptiser une fille, Marie, à Chamouillac.",
+     "cle": "un-mariage-hors-de-chamouillac",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien et donne les noms et les deux paroisses. Il ne nomme pas les parents : le lien repose sur les noms du couple, sur Chamouillac et sur la date, un an avant leur premier enfant connu.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Rullier et Catherine Cayer",
+       "date": "1779-04-20",
+       "archives": "Archives départementales de la Charente-Maritime, Tugéras, collection communale 1762-1792, vue 61",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170036230",
+       "passage": "pierre rullier de La paroisse de La hoguete chamouillac Et a catherine cayer de La présente paroisse"
       }
      ]
     }
