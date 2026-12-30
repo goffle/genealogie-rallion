@@ -4684,12 +4684,17 @@
     {
      "nom": "Décès de Joseph Seguy, quatre ans, Duilhac, Cote 100NUM/5E123/4, image 55",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Charles Seguy et Véronique Duclot, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "metier": "Cultivateur",
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
-   "note": "Il a trente-sept ans en septembre 1804 et cinquante et un en mai 1822. Il serait donc né entre 1767 et 1771."
+   "note": "Il a vingt-quatre ans en août 1793, trente-sept en septembre 1804 et cinquante et un en mai 1822. Il serait donc né entre 1767 et 1771.",
+   "mariage": "5 août 1793 à Duilhac"
   },
   {
    "sosa": 197,
@@ -4723,11 +4728,16 @@
     {
      "nom": "Décès de Joseph Seguy, quatre ans, Duilhac, Cote 100NUM/5E123/4, image 55",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Charles Seguy et Véronique Duclot, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
-   "note": "Son acte de décès lui donne soixante-seize ans, ce qui la ferait naître vers 1770."
+   "note": "Son acte de décès lui donne soixante-seize ans, ce qui la ferait naître vers 1770. Son acte de mariage lui en donne vingt-trois en 1793.",
+   "mariage": "5 août 1793 à Duilhac"
   },
   {
    "sosa": 198,
@@ -11955,7 +11965,7 @@
    "bref": "",
    "prenoms": "Étienne",
    "nom": "Bertrand",
-   "naissance": "vers 1755",
+   "naissance": "mai 1754",
    "deces": "après 1831",
    "sources": [
     {
@@ -11969,8 +11979,20 @@
     {
      "nom": "Naissance de Marie Anne Bertrand, Padern, Cote 100NUM/5E270/3, image 112, acte 10",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Naissance d'une première Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 30",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "2 novembre 1796 à Padern",
+   "metier": "Brassier",
+   "note": "Il est veuf quand il épouse Cécile. On l'appelle Gilles, du prénom de son père."
   },
   {
    "sosa": 475,
@@ -11978,7 +12000,7 @@
    "bref": "",
    "prenoms": "Cécile",
    "nom": "Bertrand",
-   "naissance": "vers 1776",
+   "naissance": "14 avril 1771",
    "deces": "après 1831",
    "sources": [
     {
@@ -11992,8 +12014,23 @@
     {
      "nom": "Naissance de Marie Anne Bertrand, Padern, Cote 100NUM/5E270/3, image 112, acte 10",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 90",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Naissance d'une première Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 30",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
-   ]
+   ],
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "2 novembre 1796 à Padern",
+   "note": "On l'appelle Guignaire. Le mariage de sa fille, en 1831, lui donne cinquante-cinq ans : elle en avait soixante."
   },
   {
    "sosa": 476,
@@ -12081,8 +12118,13 @@
     {
      "nom": "Décès de François Loumagne, Duilhac, Cote 100NUM/5E123/3, image 116",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Loumagne et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 12",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
-   ]
+   ],
+   "mariage": "19 août 1793 à Duilhac"
   },
   {
    "sosa": 479,
@@ -12105,8 +12147,13 @@
     {
      "nom": "Décès de François Loumagne, Duilhac, Cote 100NUM/5E123/3, image 116",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Loumagne et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 12",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
-   ]
+   ],
+   "mariage": "19 août 1793 à Duilhac"
   },
   {
    "sosa": 452,
@@ -12616,6 +12663,10 @@
     {
      "nom": "Décès de François Loumagne, Duilhac, Cote 100NUM/5E123/3, image 116",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Loumagne et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 12",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
@@ -13008,7 +13059,7 @@
    "naissance": "vers 1725",
    "deces": "après 1798",
    "metier": "Brassier, puis cultivateur",
-   "note": "Il est remarié avec Marie Poux.",
+   "note": "Veuf de Françoise Bassas, il s'est remarié avec Marie Pons. C'est le même homme que le père d'Étienne Bertrand : deux de ses enfants, Marie et Étienne, sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
@@ -13021,6 +13072,14 @@
     {
      "nom": "Baptême de Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 80",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Bertrand et Anne Fabre, Padern, Cote 100NUM/5E270/2, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
     }
    ]
   },
@@ -14755,13 +14814,19 @@
    "preuve": "acte",
    "bref": "",
    "deces": "avant mai 1822",
-   "note": "L'acte de décès de son fils lui donne un surnom, difficile à lire : Biron, Siron ou Chiron.",
+   "note": "On l'appelle Biron. Le mariage de son fils, en 1793, l'écrit clairement.",
    "sources": [
     {
      "nom": "Décès de Charles Seguy, Duilhac, Cote 100NUM/5E123/5, image 134",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710"
+    },
+    {
+     "nom": "Mariage de Charles Seguy et Véronique Duclot, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1744",
+   "metier": "Cultivateur"
   },
   {
    "sosa": 393,
@@ -14774,6 +14839,10 @@
     {
      "nom": "Décès de Charles Seguy, Duilhac, Cote 100NUM/5E123/5, image 134",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710"
+    },
+    {
+     "nom": "Mariage de Charles Seguy et Véronique Duclot, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
@@ -14803,6 +14872,10 @@
     {
      "nom": "Baptême de Joseph Paschal Rogé, Duilhac, Cote 100NUM/5E123/2, image 206",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Charles Seguy et Véronique Duclot, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
@@ -14817,6 +14890,10 @@
     {
      "nom": "Décès de Véronique Duclot, Duilhac, Cote 100NUM/5E123/8, image 46",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503886/504933:541298:541303:541304:503886/1107/1710"
+    },
+    {
+     "nom": "Mariage de Charles Seguy et Véronique Duclot, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ]
   },
@@ -15154,6 +15231,158 @@
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039470"
     }
    ]
+  },
+  {
+   "sosa": 784,
+   "prenoms": "Jean",
+   "nom": "Seguy",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1720",
+   "deces": "après août 1793",
+   "metier": "Cultivateur",
+   "note": "Il est témoin au mariage de son petit-fils Charles, à soixante-treize ans.",
+   "sources": [
+    {
+     "nom": "Mariage de Charles Seguy et Véronique Duclot, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 11",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 957,
+   "prenoms": "Marianne",
+   "nom": "Delprat",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après août 1793",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Loumagne et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 12",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 958,
+   "prenoms": "Pierre",
+   "nom": "Pla",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après août 1793",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Loumagne et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 12",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 959,
+   "prenoms": "Marie",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après août 1793",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Loumagne et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 12",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 948,
+   "prenoms": "Jean Gilles",
+   "nom": "Bertrand",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1725",
+   "deces": "après 1798",
+   "metier": "Brassier, puis cultivateur",
+   "note": "C'est le même homme que le père de Marie Bertrand, femme de Louis : deux de ses enfants sont ancêtres de Paul-Henri. Marie Pons est sa seconde femme.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Séguier et Jeanne Bertrand, Padern, Cote 100NUM/5E270/2, image 13 et 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Louis Bertrand et Marie Bertrand, Padern, Cote 100NUM/5E270/1, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Bertrand, Padern, Cote 100NUM/5E270/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Bertrand et Anne Fabre, Padern, Cote 100NUM/5E270/2, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 949,
+   "prenoms": "Marie",
+   "nom": "Pons",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1729",
+   "deces": "après novembre 1796",
+   "note": "Elle a soixante-cinq ans en 1794, mais seulement soixante en 1796.",
+   "sources": [
+    {
+     "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Bertrand et Anne Fabre, Padern, Cote 100NUM/5E270/2, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 950,
+   "prenoms": "Joseph",
+   "nom": "Bertrand",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant novembre 1796",
+   "metier": "Ménager",
+   "note": "Un Joseph Bertrand, ménager, marié à une Marie Bertrand, est aussi le père de Marguerite, née en 1776. C'est peut-être le même couple, mais aucun acte lu ne le dit.",
+   "sources": [
+    {
+     "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 90",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 951,
+   "prenoms": "Marie",
+   "nom": "Bertrand",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1736",
+   "deces": "après novembre 1796",
+   "note": "L'acte de 1796 la dit de la commune de Saint-Louis.",
+   "sources": [
+    {
+     "nom": "Mariage d'Étienne Bertrand et Cécile Bertrand, Padern, Cote 100NUM/5E270/2, image 33",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Baptême de Cécile Bertrand, Padern, Cote 100NUM/5E270/1, image 90",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -15326,6 +15555,16 @@
    "sosa": 318,
    "titre": "Le mariage de Jean Pérotteau et Marguerite Couilleau",
    "texte": "Il a eu lieu avant février 1772, quand leur fille Marie est baptisée à Coux. Il n'a pas été vu à Coux entre 1768 et 1772. Certaines pages de 1768 y sont tachées et se lisent mal."
+  },
+  {
+   "sosa": 391,
+   "titre": "Le mariage d'Antoine Montolieu et Jeanne Chavanette",
+   "texte": "Il nommerait sans doute leurs parents. Il a lieu entre octobre 1762 et mars 1764. Il n'est pas à Duilhac dans les pages de 1763 et du début de 1764 (cote 100NUM/5E123/2, images 101 à 104). Restent les paroisses voisines."
+  },
+  {
+   "sosa": 950,
+   "titre": "Joseph et Marie Bertrand : un couple ou deux ?",
+   "texte": "À Padern, un Joseph Bertrand, ménager, et une Marie Bertrand ont Cécile en 1771 et Marguerite en 1776. Les deux filles sont ancêtres de Paul-Henri. Il faudrait lire les autres baptêmes, ou un acte qui dit Cécile et Marguerite sœurs."
   }
  ],
  "parcours": [],
@@ -19599,6 +19838,60 @@
    "commune": "Coux",
    "dit": "Marie, sept ans, est la fille de Jean Pérotteau et de Marguerite Couilleau. Ils sont donc mariés avant 1772. Collection communale 1773-1780, vue 32.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028345"
+  },
+  {
+   "date": "5 août 1793",
+   "titre": "Mariage de Charles Seguy et Véronique Duclot",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Charles a vingt-quatre ans. Il est fils de Jean Seguy, cultivateur, et d'Élisabeth Pla. Véronique a vingt-trois ans. Elle est fille de Joseph Duclot, chirurgien, et de Catherine Loumagne. Les quatre témoins sont le père et le frère de la mariée, puis le père et le grand-père du marié, tous deux nommés Jean Seguy. L'acte finit sur l'image 12. Cote 100NUM/5E123/3, image 11.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+   "fichier": "actes/aude-100num-5e123-3-image-11.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 11. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "19 août 1793",
+   "titre": "Mariage d'Antoine Loumagne et Marguerite Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Antoine, cultivateur, a vingt-trois ans. Il est fils d'Antoine Loumagne et de Marianne Delprat. Marguerite a vingt-deux ans. Elle est fille de Pierre Pla et de Marie Burjade. Antoine Montolieu, un autre ancêtre, écrit l'acte. Le marié signe. L'acte est en bas de la page de gauche. Cote 100NUM/5E123/3, image 12.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+   "fichier": "actes/aude-100num-5e123-3-image-12.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 12. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "2 novembre 1796",
+   "titre": "Mariage d'Étienne Bertrand et Cécile Bertrand",
+   "commune": "Padern",
+   "dit": "Étienne, veuf et brassier, a quarante-trois ans. Il est fils de Jean Gilles Bertrand, soixante-quinze ans, et de Marie Pons, soixante ans. Cécile, dite Guignaire, a vingt-six ans. Elle est fille de Joseph Bertrand, mort, et de Marie Bertrand. L'acte est daté du 12 brumaire an V. Cote 100NUM/5E270/2, image 33.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+   "fichier": "actes/aude-100num-5e270-2-image-33.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 33. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 février 1794",
+   "titre": "Mariage de Jean Bertrand et Anne Fabre",
+   "commune": "Padern",
+   "dit": "Jean est un frère d'Étienne Bertrand. Il a trente-huit ans. Il est fils de Jean Gilles Bertrand, agent national de la commune, soixante-neuf ans, et de Marie Pons, soixante-cinq ans. L'acte est daté du 7 ventôse an II. Il est en bas de la page de droite et finit sur l'image 15. Cote 100NUM/5E270/2, image 14.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+   "fichier": "actes/aude-100num-5e270-2-image-14.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 14. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "27 juillet 1797",
+   "titre": "Naissance d'une première Marguerite Bertrand",
+   "commune": "Padern",
+   "dit": "Elle est née la veille. Elle est fille d'Étienne Bertrand, dit Gilles, et de Cécile Bertrand, dite Guignaire. L'acte est en haut de la page de droite. Une autre fille du couple reçoit le même prénom en 1801. Cote 100NUM/5E270/2, image 30.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+   "fichier": "actes/aude-100num-5e270-2-image-30.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 30. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "14 avril 1771",
+   "titre": "Baptême de Cécile Bertrand",
+   "commune": "Padern",
+   "dit": "Cécile est née le même jour. Elle est fille de Joseph Bertrand, ménager, et de Marie Bertrand. Joseph Bertrand, fils de Barthélemy, est le parrain. Cécile Bertrand, femme de Pierre Bertrand, est la marraine. Cote 100NUM/5E270/1, image 90.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-90.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 90. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -23773,6 +24066,27 @@
        "passage": "ont été parrain alexis mir oncle paternel de lenfan"
       }
      ]
+    },
+    {
+     "sosa": 784,
+     "titre": "Trois générations de Seguy au mariage",
+     "texte": "Le 5 août 1793, Charles Seguy épouse Véronique Duclot à Duilhac. Son père Jean, quarante-neuf ans, et son grand-père Jean, soixante-treize ans, sont témoins. Le frère de la mariée l'est aussi : il est chirurgien et capitaine aux chasseurs des Corbières.",
+     "cle": "trois-generations-seguy-au-mariage-de-1793",
+     "image": "actes/aude-100num-5e123-3-image-11.webp",
+     "legende": "Mariage de Charles Seguy et Véronique Duclot, 5 août 1793",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 11. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+     "confiance": 85,
+     "pourquoi": "L'acte est clair et nomme les deux Jean Seguy. Le mot « époux », après « grand-père », se lit avec un peu d'hésitation. Le nom de Seguy le confirme.",
+     "sources": [
+      {
+       "document": "Mariage de Charles Seguy et Véronique Duclot",
+       "date": "1793-08-05",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/3, image 11",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+       "passage": "jean ségui grand père"
+      }
+     ]
     }
    ]
   },
@@ -25580,6 +25894,87 @@
        "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 47",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
        "passage": "alexis vié agé de dix huit ans menager"
+      }
+     ]
+    },
+    {
+     "sosa": 478,
+     "titre": "Un ancêtre en marie un autre",
+     "texte": "Le 19 août 1793, Antoine Loumagne épouse Marguerite Pla à Duilhac. L'officier qui écrit l'acte est Antoine Montolieu, le maçon du village. Les deux hommes sont ancêtres de Paul-Henri. L'acte nomme les parents des mariés : Antoine Loumagne et Marianne Delprat, Pierre Pla et Marie Burjade.",
+     "cle": "antoine-montolieu-marie-antoine-loumagne",
+     "image": "actes/aude-100num-5e123-3-image-12.webp",
+     "legende": "Mariage d'Antoine Loumagne et Marguerite Pla, 19 août 1793",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 12. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+     "confiance": 88,
+     "pourquoi": "L'acte est lu et les quatre parents sont nommés. Ces noms sont fréquents à Duilhac. Les âges, la signature du marié et le nom de son père vont avec les actes de 1800, 1824 et 1831.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Loumagne et Marguerite Pla",
+       "date": "1793-08-19",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/3, image 12",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+       "passage": "antoine loumagne cultivateur agé de vingt trois ans domicilié à duilhac"
+      }
+     ]
+    },
+    {
+     "sosa": 474,
+     "titre": "Étienne et Cécile, tous deux Bertrand",
+     "texte": "Le 2 novembre 1796, à Padern, Étienne Bertrand épouse Cécile Bertrand. Il est veuf et a quarante-trois ans, elle en a vingt-six. Leur fille Marguerite naît l'été suivant. Le père d'Étienne est Jean Gilles Bertrand, l'agent national de 1794.",
+     "cle": "etienne-et-cecile-bertrand-se-marient-en-1796",
+     "image": "actes/aude-100num-5e270-2-image-33.webp",
+     "legende": "Mariage d'Étienne Bertrand et Cécile Bertrand, 2 novembre 1796",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/2, image 33. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+     "confiance": 88,
+     "pourquoi": "L'acte nomme les parents des deux époux. L'âge de Cécile en 1831 ne va pas avec son baptême, à cinq ans près. L'âge d'Étienne et le nom des deux époux vont ensemble.",
+     "sources": [
+      {
+       "document": "Mariage d'Étienne Bertrand et Cécile Bertrand",
+       "date": "1796-11-02",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/2, image 33",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710",
+       "passage": "fils de jean gilles Bertrand cultivateur"
+      },
+      {
+       "document": "Mariage de Jean Bertrand et Anne Fabre",
+       "date": "1794-02-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/2, image 14",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+      },
+      {
+       "document": "Naissance d'une première Marguerite Bertrand",
+       "date": "1797-07-27",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/2, image 30",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 475,
+     "titre": "Cécile porte le prénom de sa marraine",
+     "texte": "Cécile Bertrand naît à Padern le 14 avril 1771 et elle est baptisée le même jour. Sa marraine s'appelle Cécile Bertrand, comme elle. Son parrain Joseph Bertrand porte le prénom et le nom de son père.",
+     "cle": "cecile-porte-le-prenom-de-sa-marraine",
+     "image": "actes/aude-100num-5e270-1-image-90.webp",
+     "legende": "Baptême de Cécile Bertrand, 14 avril 1771",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 90. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Le baptême se lit bien. L'acte de mariage de 1796 cite la même date de naissance et les mêmes parents.",
+     "sources": [
+      {
+       "document": "Baptême de Cécile Bertrand",
+       "date": "1771-04-14",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 90",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "quatorse du mois d'avril fut baptisée cécille"
+      },
+      {
+       "document": "Mariage d'Étienne Bertrand et Cécile Bertrand",
+       "date": "1796-11-02",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/2, image 33",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
       }
      ]
     }
