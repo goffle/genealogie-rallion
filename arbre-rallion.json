@@ -5136,8 +5136,14 @@
     {
      "nom": "Décès de Louis Sergent, Frontenay-sur-Dive, Cote 9 E 125 5 1, image 89, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6cd112e262f770d8/daogrp/0/89"
+    },
+    {
+     "nom": "Mariage de François Sergent et Perrine Compin, Frontenay-sur-Dive, Cote E DEPOT 101 GG 3 2, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93"
     }
-   ]
+   ],
+   "mariage": "26 novembre 1751 à Frontenay-sur-Dive, Vienne",
+   "note": "Une liste des mariages de Frontenay donne 1750. L'acte est dans le cahier de 1751. Il l'appelle seulement François."
   },
   {
    "sosa": 329,
@@ -5154,8 +5160,13 @@
     {
      "nom": "Décès de Louis Sergent, Frontenay-sur-Dive, Cote 9 E 125 5 1, image 89, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6cd112e262f770d8/daogrp/0/89"
+    },
+    {
+     "nom": "Mariage de François Sergent et Perrine Compin, Frontenay-sur-Dive, Cote E DEPOT 101 GG 3 2, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93"
     }
-   ]
+   ],
+   "mariage": "26 novembre 1751 à Frontenay-sur-Dive, Vienne"
   },
   {
    "sosa": 330,
@@ -5349,9 +5360,14 @@
     {
      "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
+    },
+    {
+     "nom": "Mariage de Jean Clerc et Marie Roy, Marnes, Cote E DEPOT 33 2 E 162 8, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22"
     }
    ],
-   "metier": "Journalier"
+   "metier": "Journalier",
+   "mariage": "11 juillet 1740 à Marnes, Deux-Sèvres"
   },
   {
    "sosa": 341,
@@ -5373,8 +5389,14 @@
     {
      "nom": "Mariage de Hyacinthe Clerc et Gabrielle Olivier, Marnes, Cote E DEPOT 33 2 E 162 9, image 139",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139"
+    },
+    {
+     "nom": "Mariage de Jean Clerc et Marie Roy, Marnes, Cote E DEPOT 33 2 E 162 8, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22"
     }
-   ]
+   ],
+   "mariage": "11 juillet 1740 à Marnes, Deux-Sèvres",
+   "note": "Elle vient de la paroisse de Taizé."
   },
   {
    "sosa": 342,
@@ -5396,9 +5418,15 @@
     {
      "nom": "Sépulture de Renée Jaulin, Marnes, Cote E DEPOT 33 2 E 162 9, image 311",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311"
+    },
+    {
+     "nom": "Mariage de Généroux Olivier et Renée Jaulin, Irais, Cote E DEPOT 75 2 E 137 2, image 11",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11"
     }
    ],
-   "metier": "Journalier"
+   "metier": "Journalier",
+   "mariage": "16 août 1740 à Irais, Deux-Sèvres",
+   "note": "Il est veuf de Jeanne de la Vau, enterrée à Irais le 2 juillet 1740."
   },
   {
    "sosa": 343,
@@ -5420,10 +5448,15 @@
     {
      "nom": "Sépulture de Renée Jaulin, Marnes, Cote E DEPOT 33 2 E 162 9, image 311",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/311"
+    },
+    {
+     "nom": "Mariage de Généroux Olivier et Renée Jaulin, Irais, Cote E DEPOT 75 2 E 137 2, image 11",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11"
     }
    ],
    "lieu_deces": "Marnes, Deux-Sèvres",
-   "note": "Les actes l'appellent Renée Jolin. Le prénom Mathurine vient de l'arbre."
+   "note": "Les actes l'appellent Renée Jolin. Le prénom Mathurine vient de l'arbre.",
+   "mariage": "16 août 1740 à Irais, Deux-Sèvres"
   },
   {
    "sosa": 344,
@@ -6557,39 +6590,53 @@
    "nom": "Sergent",
    "naissance": "1698",
    "deces": "1742",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Mariage de François Sergent et Perrine Compin, Frontenay-sur-Dive, Cote E DEPOT 101 GG 3 2, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93"
     }
-   ]
+   ],
+   "note": "Ses dates viennent d'un arbre. Le mariage de son fils François le nomme."
   },
   {
    "sosa": 657,
    "prenoms": "Vincente",
    "nom": "Dinay",
    "deces": "1741",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Mariage de François Sergent et Perrine Compin, Frontenay-sur-Dive, Cote E DEPOT 101 GG 3 2, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93"
     }
-   ]
+   ],
+   "note": "Sa date de mort vient d'un arbre. Le mariage de son fils François la nomme."
   },
   {
    "sosa": 658,
    "prenoms": "René",
    "nom": "Compin",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Mariage de François Sergent et Perrine Compin, Frontenay-sur-Dive, Cote E DEPOT 101 GG 3 2, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93"
     }
    ]
   },
@@ -6598,14 +6645,19 @@
    "prenoms": "Jeanne",
    "nom": "Turquois",
    "deces": "avant 1746",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Mariage de François Sergent et Perrine Compin, Frontenay-sur-Dive, Cote E DEPOT 101 GG 3 2, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93"
     }
-   ]
+   ],
+   "note": "Sa date de mort vient d'un arbre. Le mariage de sa fille Perrine la nomme."
   },
   {
    "sosa": 676,
@@ -6651,6 +6703,10 @@
     {
      "nom": "Sépulture de Renée Dry, Marnes, Cote E DEPOT 33 2 E 162 9, image 160",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/160"
+    },
+    {
+     "nom": "Mariage de Jean Clerc et Marie Roy, Marnes, Cote E DEPOT 33 2 E 162 8, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22"
     }
    ]
   },
@@ -6670,6 +6726,10 @@
     {
      "nom": "Sépulture de Renée Dry, Marnes, Cote E DEPOT 33 2 E 162 9, image 160",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/160"
+    },
+    {
+     "nom": "Mariage de Jean Clerc et Marie Roy, Marnes, Cote E DEPOT 33 2 E 162 8, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22"
     }
    ],
    "lieu_deces": "Marnes, Deux-Sèvres"
@@ -6678,28 +6738,39 @@
    "sosa": 682,
    "prenoms": "René",
    "nom": "Roy",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Clerc et Marie Roy, Marnes, Cote E DEPOT 33 2 E 162 8, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22"
     }
-   ]
+   ],
+   "metier": "Journalier",
+   "deces": "après juillet 1740"
   },
   {
    "sosa": 683,
    "prenoms": "Jacquette",
    "nom": "Mottion",
-   "deces": "avant 1740",
-   "preuve": "arbre",
+   "deces": "avant juillet 1740",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Jean Clerc et Marie Roy, Marnes, Cote E DEPOT 33 2 E 162 8, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22"
     }
-   ]
+   ],
+   "note": "Le curé écrit plutôt Mollion."
   },
   {
    "sosa": 684,
@@ -6735,26 +6806,35 @@
    "prenoms": "Pierre",
    "nom": "Jaulin",
    "naissance": "1687",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Généroux Olivier et Renée Jaulin, Irais, Cote E DEPOT 75 2 E 137 2, image 11",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11"
     }
-   ]
+   ],
+   "note": "Sa date de naissance vient d'un arbre. Le mariage de sa fille Renée le nomme."
   },
   {
    "sosa": 687,
    "prenoms": "Mathurine",
    "nom": "Adam",
-   "deces": "avant 1740",
-   "preuve": "arbre",
+   "deces": "avant août 1740",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Généroux Olivier et Renée Jaulin, Irais, Cote E DEPOT 75 2 E 137 2, image 11",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11"
     }
    ]
   },
@@ -11096,9 +11176,14 @@
     {
      "nom": "Décès du fils Antoine Sisquet, matelot, Padern, Cote 100NUM/5E270/8, image 207, acte 18",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E6, image 165",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
     }
    ],
-   "naissance": "vers 1800"
+   "naissance": "29 juin 1800",
+   "lieu_naissance": "Félines-Termenès, Aude"
   },
   {
    "sosa": 252,
@@ -11251,9 +11336,9 @@
    "sosa": 472,
    "preuve": "acte",
    "bref": "",
-   "prenoms": "Baptiste",
+   "prenoms": "Jean Baptiste",
    "nom": "Montgaillard",
-   "naissance": "vers 1777",
+   "naissance": "2 décembre 1780",
    "deces": "après 1831",
    "sources": [
     {
@@ -11263,8 +11348,16 @@
     {
      "nom": "Naissance d'Antoine Montgaillard, Padern, Cote 100NUM/5E270/3, image 131, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
-   ]
+   ],
+   "lieu_naissance": "Montgaillard, Aude",
+   "metier": "Cultivateur",
+   "mariage": "7 mai 1803 à Padern",
+   "note": "Son acte de mariage lui donne vingt-trois ans, mais la date de naissance qu'il cite en fait vingt-deux."
   },
   {
    "sosa": 473,
@@ -11272,7 +11365,7 @@
    "bref": "",
    "prenoms": "Anne",
    "nom": "Boriès",
-   "naissance": "vers 1779",
+   "naissance": "8 octobre 1782",
    "deces": "après 1831",
    "sources": [
     {
@@ -11282,8 +11375,18 @@
     {
      "nom": "Naissance d'Antoine Montgaillard, Padern, Cote 100NUM/5E270/3, image 131, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Boriès, Padern, Cote 100NUM/5E270/1, image 147",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
-   ]
+   ],
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "7 mai 1803 à Padern"
   },
   {
    "sosa": 474,
@@ -11355,6 +11458,10 @@
     {
      "nom": "Décès de Jeanne Bertrand, Padern, Cote 100NUM/5E270/5, image 153, acte 9",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Étienne Sié, Padern, Cote 100NUM/5E270/3, image 10",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "naissance": "vers 1770",
@@ -11384,6 +11491,10 @@
     {
      "nom": "Décès de Jeanne Bertrand, Padern, Cote 100NUM/5E270/5, image 153, acte 9",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Naissance d'Étienne Sié, Padern, Cote 100NUM/5E270/3, image 10",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
     }
    ],
    "naissance": "vers 1770"
@@ -12616,9 +12727,20 @@
     {
      "nom": "Baptême d'Antoine Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 25",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 59",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    },
+    {
+     "nom": "Décès de Pierre Sisquet, Durban-Corbières, Cote 100NUM/5E124/6, image 26, acte 13",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503898/504933:541309:541314:541317:503898/1107/1710"
     }
    ],
-   "mariage": "12 février 1782 à Durban-Corbières"
+   "mariage": "12 février 1782 à Durban-Corbières",
+   "naissance": "7 février 1755",
+   "lieu_naissance": "Durban-Corbières, Aude",
+   "note": "Un Pierre Sisquet meurt à Durban le 27 juin 1836, à quatre-vingt-trois ans selon l'acte. C'est probablement lui : il aurait eu quatre-vingt-un ans. Mais l'acte le dit veuf d'une Anne, pas de Rose Vidal. Il se serait donc remarié. Ce mariage n'est pas trouvé."
   },
   {
    "sosa": 469,
@@ -12690,6 +12812,10 @@
     {
      "nom": "Baptême d'Alexis Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 128",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E6, image 165",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
     }
    ],
    "lieu_naissance": "Félines-Termenès, Aude",
@@ -12722,6 +12848,10 @@
     },
     {
      "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    },
+    {
+     "nom": "Naissance de Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E6, image 165",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
     }
    ],
@@ -13115,6 +13245,14 @@
     {
      "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 22",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 59",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
     }
    ]
   },
@@ -13130,6 +13268,18 @@
     {
      "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 22",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 59",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pierre Baissas et Marianne Sirven, Durban-Corbières, Cote 100NUM/5E124/1, image 68",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
     }
    ]
   },
@@ -13139,7 +13289,7 @@
    "bref": "",
    "prenoms": "Étienne",
    "nom": "Vidal",
-   "metier": "Travailleur",
+   "metier": "Berger, puis travailleur",
    "deces": "après juillet 1782",
    "note": "Il est le parrain de son petit-fils Joseph.",
    "sources": [
@@ -13150,6 +13300,10 @@
     {
      "nom": "Baptême de Joseph Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 18",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Étienne Vidal, Durban-Corbières, Cote 100NUM/5E124/1, image 83",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
     }
    ]
   },
@@ -13159,11 +13313,15 @@
    "bref": "",
    "prenoms": "Magdeleine",
    "nom": "Fabre",
-   "deces": "avant février 1782",
+   "deces": "entre juillet 1761 et février 1782",
    "sources": [
     {
      "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Étienne Vidal, Durban-Corbières, Cote 100NUM/5E124/1, image 83",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
     }
    ]
   },
@@ -13203,7 +13361,8 @@
      "nom": "Baptême de Jeanne Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 122",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
     }
-   ]
+   ],
+   "note": "En juillet 1768, un Marc Vié, brassier, enterre à Félines sa femme, Marie Cortade. C'est peut-être lui, avant Marianne Bernade."
   },
   {
    "sosa": 941,
@@ -13257,6 +13416,115 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 1874,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Sirven",
+   "deces": "après février 1755",
+   "note": "Il est le parrain de ses petits-enfants Marie, en 1743, et Pierre, en 1755.",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 22",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 59",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pierre Baissas et Marianne Sirven, Durban-Corbières, Cote 100NUM/5E124/1, image 68",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1875,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Abet",
+   "deces": "après juillet 1743",
+   "note": "Elle est la femme de Jean Sirven et la mère de Marianne, la tante maternelle de Pierre Sisquet. Qu'elle soit aussi la mère d'Anne s'en déduit.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pierre Baissas et Marianne Sirven, Durban-Corbières, Cote 100NUM/5E124/1, image 68",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Sisquet, Durban-Corbières, Cote 100NUM/5E124/1, image 22",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 944,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Antoine",
+   "nom": "Montgaillard",
+   "deces": "après mai 1803",
+   "note": "Il habite Montgaillard, dans l'Aude.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 945,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jeanne",
+   "nom": "Poutou",
+   "deces": "avant mai 1803",
+   "note": "Elle est de Cubières. Son nom de famille est difficile à lire.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 946,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Boriès",
+   "metier": "Maçon",
+   "deces": "après mai 1803",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Boriès, Padern, Cote 100NUM/5E270/1, image 147",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 947,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Catherine",
+   "nom": "Cartade",
+   "deces": "après octobre 1782",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Boriès, Padern, Cote 100NUM/5E270/1, image 147",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -13278,7 +13546,7 @@
   {
    "sosa": 387,
    "titre": "Une mère de cinquante-quatre ans",
-   "texte": "Un arbre donne à Anne Pla, née en 1751, une mère née en 1697, Françoise Burjade. Ce n'est pas crédible. Cette branche est coupée ici."
+   "texte": "Un arbre donne à Anne Pla, née en 1751, une mère née en 1697, Françoise Burjade. Ce n'est pas crédible. Cette branche est coupée ici. Le registre de Durban contient quelques pages de Duilhac. Une Anne Pla y est baptisée le 14 juin 1751, fille de Jean Pla et d'une Marguerite. Rien ne prouve que c'est elle."
   },
   {
    "sosa": 66784,
@@ -13313,7 +13581,7 @@
   {
    "sosa": 476,
    "titre": "Les parents de Jean Sié et de Jeanne Bertrand",
-   "texte": "Un Jean Séguier et une Jeanne Bertrand se marient à Padern le 6 février 1793. Séguier et Sié sont le même nom. Ce sont très probablement eux, mais ce Jean est né en 1764 et l'acte de décès de 1825 lui donne 55 ans, non 60. Un acte de naissance d'un de leurs enfants, comme André, vers 1800, pourrait trancher."
+   "texte": "Un Jean Séguier et une Jeanne Bertrand se marient à Padern le 6 février 1793. Séguier et Sié sont le même nom. Ce sont très probablement eux, mais ce Jean est né en 1764 et l'acte de décès de 1825 lui donne 55 ans, non 60. La naissance de leur fils Étienne, en mars 1803, ne donne pas l'âge du père. En octobre 1799, un Jean Sié de vingt-quatre ans est témoin à Padern : il y avait peut-être deux Jean Sié. La naissance d'André n'est pas dans les registres de septembre 1797 à septembre 1803. Ceux des ans III et IV manquent."
   },
   {
    "sosa": 124,
@@ -13323,7 +13591,7 @@
   {
    "sosa": 468,
    "titre": "Les Sisquet de Durban",
-   "texte": "Le mariage de Pierre Sisquet et Rose Vidal et le baptême d'Antoine sont trouvés à Durban. Restent à chercher les décès de Pierre et de Rose, et les mariages de leurs parents. Les registres suivants sont les cotes 100NUM/5E124/1 (avant 1780) et 100NUM/5E124/4 (1809-1823)."
+   "texte": "Le baptême de Pierre Sisquet est trouvé, et sans doute son décès. Restent la mort de Rose Vidal, qui n'est pas dans les tables de 1802 à 1832, son baptême, et le second mariage de Pierre. Les mariages de leurs parents ne sont pas dans les pages lues : 1737 à 1764, sans l'année 1742, qui manque. Pierre Sisquet et Anne Sirven se marient avant octobre 1742."
   },
   {
    "sosa": 32,
@@ -13333,12 +13601,12 @@
   {
    "sosa": 470,
    "titre": "Les Vié et les Fontanel à Félines-Termenès",
-   "texte": "Le mariage d'Alexis Vié et Marie Fontanel et le baptême d'Alexis sont trouvés. Restent le baptême de Marie, vers 1776, la naissance de leur fille Marie Vié, vers 1800, et les mariages de leurs parents. Ils sont à chercher dans les cotes 100NUM/5E137/1 et 100NUM/AC137/1E6."
+   "texte": "La naissance de leur fille Marie Vié est trouvée. Le baptême de Marie Fontanel n'est pas dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue. Les mariages de Marc Vié et Marianne Bernade, et d'Alexis Fontanel et Rose Lesque, n'y sont pas non plus. Le parrain d'un fils Fontanel vient de Termes : les registres de Termes sont à lire."
   },
   {
    "sosa": 94,
    "titre": "Le mariage de Pierre Morillon et Marie Réau",
-   "texte": "Il n'est pas dans les tables de Marconnay de 1823 à 1842, ni dans celle de Frozes de 1833 à 1842. La table de Frozes de 1823 à 1832 et les registres de La Grimaudière restent à lire."
+   "texte": "Il n'est pas dans les tables de Marconnay de 1823 à 1842, ni dans celles de Frozes de 1823 à 1842, ni dans les mariages de La Grimaudière de 1829 à 1842. Restent Verger-sur-Dive, où Pierre est né, Mazeuil et Cuhon."
   },
   {
    "sosa": 384,
@@ -13550,6 +13818,10 @@
   "Félines-Termenès": [
    42.9872,
    2.6133
+  ],
+  "Montgaillard": [
+   42.9093,
+   2.6249
   ]
  },
  "actes": [
@@ -16721,6 +16993,114 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
    "fichier": "actes/aude-100num-5e137-1-image-122.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 122. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "30 juin 1800",
+   "titre": "Naissance de Marie Vié",
+   "commune": "Félines-Termenès",
+   "dit": "Marie, née la veille à huit heures du matin, est la fille d'Alexis Vié, cultivateur, et de Marie Fontanel. L'acte continue sur l'image 166. Cote 100NUM/AC137/1E6, image 165.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e6-image-165.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 165. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "23 juillet 1743",
+   "titre": "Baptême de Marie Sisquet",
+   "commune": "Durban-Corbières",
+   "dit": "Marie, née le 20 juillet, est la fille de Pierre Sisquet et d'Anne Sirven. Le parrain est Jean Sirven, la marraine Marie Abet. Cote 100NUM/5E124/1, image 22.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+   "fichier": "actes/aude-100num-5e124-1-image-22.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/1, image 22. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "8 février 1755",
+   "titre": "Baptême de Pierre Sisquet",
+   "commune": "Durban-Corbières",
+   "dit": "Pierre, né la veille, est le fils de Pierre Sisquet et d'Anne Sirven. Le parrain est Jean Sirven, son grand-père maternel. La marraine est sa tante Marie Anne Sirven. Cote 100NUM/5E124/1, image 59.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+   "fichier": "actes/aude-100num-5e124-1-image-59.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/1, image 59. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "septembre 1757",
+   "titre": "Mariage de Jean Pierre Baissas et Marianne Sirven",
+   "commune": "Durban-Corbières",
+   "dit": "La mariée est la fille de Jean Sirven et de Marie Abet. C'est la tante maternelle de Pierre Sisquet. Cote 100NUM/5E124/1, image 68.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+   "fichier": "actes/aude-100num-5e124-1-image-68.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/1, image 68. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "9 juillet 1761",
+   "titre": "Baptême d'Étienne Vidal",
+   "commune": "Durban-Corbières",
+   "dit": "Étienne, né le 6 juillet, est le fils d'Étienne Vidal, berger, et de Magdeleine Fabre. Le parrain est Étienne Fabre, la marraine Marguerite Coustel. Cote 100NUM/5E124/1, image 83.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+   "fichier": "actes/aude-100num-5e124-1-image-83.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/1, image 83. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "28 juin 1836",
+   "titre": "Décès de Pierre Sisquet",
+   "commune": "Durban-Corbières",
+   "dit": "Un Pierre Sisquet, cultivateur, est mort la veille chez lui, à quatre-vingt-trois ans. Il est veuf d'une Anne, dont le nom de famille se lit mal. C'est probablement notre Pierre. Acte 13. Cote 100NUM/5E124/6, image 26.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503898/504933:541309:541314:541317:503898/1107/1710",
+   "fichier": "actes/aude-100num-5e124-6-image-26.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/6, image 26. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 mai 1803",
+   "titre": "Mariage de Jean Baptiste Montgaillard et Anne Boriès",
+   "commune": "Padern",
+   "dit": "Jean Baptiste est le fils d'Antoine Montgaillard et de feue Jeanne Poutou. Anne est la fille de Jean Boriès, maçon, et de Catherine Cartade. L'acte continue sur l'image 16. Cote 100NUM/5E270/3, image 15.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710",
+   "fichier": "actes/aude-100num-5e270-3-image-15.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/3, image 15. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "23 mars 1803",
+   "titre": "Naissance d'Étienne Sié",
+   "commune": "Padern",
+   "dit": "Étienne, écrit Syé, est le fils de Jean, cultivateur, et de Jeanne Bertrand. L'acte ne donne pas l'âge du père. Cote 100NUM/5E270/3, image 10.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710",
+   "fichier": "actes/aude-100num-5e270-3-image-10.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/3, image 10. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "9 octobre 1782",
+   "titre": "Baptême d'Anne Boriès",
+   "commune": "Padern",
+   "dit": "Anne, née la veille, est la fille de Jean Boriès et de Catherine Cartade. Le parrain est son oncle maternel, Jean Cartade, la marraine Anne Bertrand, femme de Jean. Cote 100NUM/5E270/1, image 147.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-147.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 147. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "11 juillet 1740",
+   "titre": "Mariage de Jean Clerc et Marie Roy",
+   "commune": "Marnes",
+   "dit": "Jean, journalier, est le fils de Jean Clerc et de Renée Dry. Marie est la fille de René Roy, journalier, et de feue Jacquette Mottion, de la paroisse de Taizé. Cote E DEPOT 33 2 E 162 8, image 22.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22",
+   "fichier": "actes/deux-sevres-e-depot-33-2-e-162-8-image-22.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 8, image 22. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 novembre 1751",
+   "titre": "Mariage de François Sergent et Perrine Compin",
+   "commune": "Frontenay-sur-Dive",
+   "dit": "François est le fils de Louis Sergent et de Vincente Dinay. Perrine est la fille de René Compin et de Jeanne Turquois. Ils ont vingt-quatre ans tous les deux. Cote E DEPOT 101 GG 3 2, image 93.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93",
+   "fichier": "actes/vienne-e-depot-101-gg-3-2-image-93.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 101 GG 3 2, image 93. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "16 août 1740",
+   "titre": "Mariage de Généroux Olivier et Renée Jaulin",
+   "commune": "Irais",
+   "dit": "Généroux est veuf. Renée est la fille de Pierre Jaulin et de feue Mathurine Adam. En haut de la même page, le 2 juillet, l'enterrement de Jeanne de la Vau, la première femme de Généroux. Cote E DEPOT 75 2 E 137 2, image 11.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11",
+   "fichier": "actes/deux-sevres-e-depot-75-2-e-137-2-image-11.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 2, image 11. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -19288,6 +19668,69 @@
        "passage": "est né et a eté baptisé louis fils legitime de jean mourillon et charlotte bonneau ses pere et mere"
       }
      ]
+    },
+    {
+     "sosa": 342,
+     "titre": "Remarié six semaines après",
+     "texte": "Le 2 juillet 1740, Généroux Olivier enterre à Irais sa femme, Jeanne de la Vau, environ vingt-cinq ans. Le 16 août, il épouse Renée Jaulin dans la même église. Les deux actes sont sur la même page.",
+     "cle": "remarie-six-semaines-apres",
+     "image": "actes/deux-sevres-e-depot-75-2-e-137-2-image-11.webp",
+     "legende": "Mariage de Généroux Olivier et Renée Jaulin, 16 août 1740",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 2, image 11. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11",
+     "confiance": 88,
+     "pourquoi": "Les deux actes sont lus. Le mariage le dit veuf. L'encre est tachée et l'orthographe des noms varie.",
+     "sources": [
+      {
+       "document": "Mariage de Généroux Olivier et Renée Jaulin",
+       "date": "1740-08-16",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 75 2 E 137 2, image 11",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5a6be0ba21578ab9/daogrp/0/11",
+       "passage": "generoux olivier veuf d'une part"
+      }
+     ]
+    },
+    {
+     "sosa": 328,
+     "titre": "Vingt-quatre ans tous les deux",
+     "texte": "François Sergent et Perrine Compin se marient à Frontenay-sur-Dive le 26 novembre 1751. Ils ont le même âge. Le beau-père de François, Jacques Proux, est là.",
+     "cle": "vingt-quatre-ans-tous-les-deux",
+     "image": "actes/vienne-e-depot-101-gg-3-2-image-93.webp",
+     "legende": "Mariage de François Sergent et Perrine Compin, 26 novembre 1751",
+     "credit": "Archives départementales de la Vienne, E DEPOT 101 GG 3 2, image 93. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93",
+     "confiance": 90,
+     "pourquoi": "L'acte est lu et nomme les quatre parents. L'année n'est pas dans l'acte : elle vient du cahier, daté de 1751. Une liste ancienne donne 1750.",
+     "sources": [
+      {
+       "document": "Mariage de François Sergent et Perrine Compin",
+       "date": "1751-11-26",
+       "archives": "Archives départementales de la Vienne, E DEPOT 101 GG 3 2, image 93",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtadf0ecd7af193f6ca/daogrp/0/93",
+       "passage": "en presence de jaque proux beau pere de l'epoux"
+      }
+     ]
+    },
+    {
+     "sosa": 341,
+     "titre": "Elle vient de Taizé",
+     "texte": "Marie Roy épouse Jean Clerc à Marnes le 11 juillet 1740. Elle est encore mineure et sa mère est morte. Elle vient de la paroisse de Taizé, avec un certificat de son curé. Le marié et le père de la mariée sont journaliers.",
+     "cle": "elle-vient-de-taize",
+     "image": "actes/deux-sevres-e-depot-33-2-e-162-8-image-22.webp",
+     "legende": "Mariage de Jean Clerc et Marie Roy, 11 juillet 1740",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 8, image 22. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22",
+     "confiance": 91,
+     "pourquoi": "L'acte est lu et nomme les quatre parents. Le nom de la mère de Marie se lit Mollion ou Mottion.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Clerc et Marie Roy",
+       "date": "1740-07-11",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 8, image 22",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta5967dc4bb1fb13d2/daogrp/0/22",
+       "passage": "Marie Roy fille mineure de René Roy journallier"
+      }
+     ]
     }
    ]
   },
@@ -21315,6 +21758,153 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 128",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
        "passage": "alexis vié fils legitime et naturel de marc vié brassier"
+      }
+     ]
+    },
+    {
+     "sosa": 235,
+     "titre": "Née un dix messidor",
+     "texte": "Marie Vié naît à Félines-Termenès le 29 juin 1800, à huit heures du matin. Le registre dit : le dix messidor an VIII. Dix-huit ans plus tard, elle se marie à Padern.",
+     "cle": "nee-en-messidor",
+     "image": "actes/aude-100num-ac137-1e6-image-165.webp",
+     "legende": "Naissance de Marie Vié, 30 juin 1800",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 165. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+     "confiance": 88,
+     "pourquoi": "L'acte est lu et nomme les deux parents. Le prénom du père est un peu difficile à lire. La date du calendrier révolutionnaire est convertie.",
+     "sources": [
+      {
+       "document": "Naissance de Marie Vié",
+       "date": "1800-06-30",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 165",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+       "passage": "acte de naissance de Marie Vié née le jour d'hier à huit heures du matin"
+      }
+     ]
+    },
+    {
+     "sosa": 468,
+     "titre": "Neuf enfants en vingt ans",
+     "texte": "Pierre Sisquet et Anne Sirven font baptiser neuf enfants à Durban entre 1743 et 1762. Pierre, l'ancêtre, naît le 7 février 1755. Son père est absent ce jour-là. Son grand-père Jean Sirven est le parrain.",
+     "cle": "neuf-enfants-en-vingt-ans",
+     "image": "actes/aude-100num-5e124-1-image-59.webp",
+     "legende": "Baptême de Pierre Sisquet, 8 février 1755",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E124/1, image 59. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+     "confiance": 85,
+     "pourquoi": "Le baptême de Pierre est lu et nomme ses parents. Les neuf baptêmes sont dans le même registre, mais un des prénoms se lit mal.",
+     "sources": [
+      {
+       "document": "Baptême de Pierre Sisquet",
+       "date": "1755-02-08",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/1, image 59",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+       "passage": "son parrain a esté jean sirven son grand pere maternel"
+      },
+      {
+       "document": "Baptême de Marie Sisquet",
+       "date": "1743-07-23",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/1, image 22",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+       "passage": "fille de pierre sisque et danne sirven mariés"
+      }
+     ]
+    },
+    {
+     "sosa": 468,
+     "titre": "Probablement mort à quatre-vingt-un ans",
+     "texte": "Un Pierre Sisquet, cultivateur, meurt chez lui à Durban le 27 juin 1836. L'acte lui donne quatre-vingt-trois ans. Notre Pierre en aurait eu quatre-vingt-un. C'est probablement lui, remarié après la mort de Rose Vidal.",
+     "cle": "probablement-mort-en-1836",
+     "image": "actes/aude-100num-5e124-6-image-26.webp",
+     "legende": "Décès de Pierre Sisquet, 28 juin 1836",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E124/6, image 26. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503898/504933:541309:541314:541317:503898/1107/1710",
+     "confiance": 62,
+     "pourquoi": "L'acte est lu, mais il ne nomme pas ses parents et le dit veuf d'une autre femme. Le lien se déduit du nom, du village, du métier et de l'âge.",
+     "sources": [
+      {
+       "document": "Décès de Pierre Sisquet",
+       "date": "1836-06-28",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/6, image 26",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503898/504933:541309:541314:541317:503898/1107/1710",
+       "passage": "pierre Sisquet agé de quatre vingt trois ans, veuf d'anne"
+      },
+      {
+       "document": "Baptême de Pierre Sisquet",
+       "date": "1755-02-08",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/1, image 59",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+       "passage": "pierre sisquet né le jour d'hier"
+      }
+     ]
+    },
+    {
+     "sosa": 938,
+     "titre": "Un berger à Durban",
+     "texte": "En juillet 1761, au baptême de son fils Étienne, Étienne Vidal est « pasteur » : il garde les troupeaux. En 1782, au mariage de sa fille Rose, il est travailleur.",
+     "cle": "berger-a-durban",
+     "image": "actes/aude-100num-5e124-1-image-83.webp",
+     "legende": "Baptême d'Étienne Vidal, 9 juillet 1761",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E124/1, image 83. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+     "confiance": 85,
+     "pourquoi": "Les deux actes sont lus et nomment la même femme, Magdeleine Fabre.",
+     "sources": [
+      {
+       "document": "Baptême d'Étienne Vidal",
+       "date": "1761-07-09",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/1, image 83",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/516152/504933:541309:541310:541311:516152/1107/1710",
+       "passage": "fils legitime et naturel d'etienne vidal pasteur et de magdeleine fabre"
+      }
+     ]
+    },
+    {
+     "sosa": 472,
+     "titre": "Vingt-trois ans, ou vingt-deux",
+     "texte": "Jean Baptiste Montgaillard épouse Anne Boriès à Padern le 7 mai 1803. L'acte lui donne vingt-trois ans. Mais il le dit aussi né le 2 décembre 1780 : il en a vingt-deux. Il vient de Montgaillard, le village dont il porte le nom.",
+     "cle": "un-age-faux-dans-l-acte",
+     "image": "actes/aude-100num-5e270-3-image-15.webp",
+     "legende": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, 7 mai 1803",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/3, image 15. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710",
+     "confiance": 92,
+     "pourquoi": "L'acte est lu. Il donne l'âge et la date de naissance.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Baptiste Montgaillard et Anne Boriès",
+       "date": "1803-05-07",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/3, image 15",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710",
+       "passage": "âgé de vingt trois ans, né à Montgaillart département de l'Aude le second du mois de décembre"
+      }
+     ]
+    },
+    {
+     "sosa": 473,
+     "titre": "La fille du maçon",
+     "texte": "Anne Boriès naît à Padern le 8 octobre 1782. Son oncle Jean Cartade est le parrain, et la femme de Jean la marraine. À son mariage, en 1803, son père Jean Boriès est maçon.",
+     "cle": "la-fille-du-macon",
+     "image": "actes/aude-100num-5e270-1-image-147.webp",
+     "legende": "Baptême d'Anne Boriès, 9 octobre 1782",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 147. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+     "confiance": 88,
+     "pourquoi": "Les deux actes sont lus et donnent le même jour de naissance et les mêmes parents. Quelques mots du baptême sont difficiles.",
+     "sources": [
+      {
+       "document": "Baptême d'Anne Boriès",
+       "date": "1782-10-09",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 147",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "Jean Cartades ménager oncle maternel, et anne Bertrand son épouse"
+      },
+      {
+       "document": "Mariage de Jean Baptiste Montgaillard et Anne Boriès",
+       "date": "1803-05-07",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/3, image 15",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710",
+       "passage": "fille de Jean Bories maçon demeurant à Padern"
       }
      ]
     }
