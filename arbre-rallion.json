@@ -13947,7 +13947,7 @@
    "bref": "",
    "prenoms": "Marie",
    "nom": "Vié",
-   "note": "Les curés écrivent son nom Vié ou Viguier. Son lien avec Antoine Vié, le père supposé de Marc, n'est pas prouvé.",
+   "note": "Les curés écrivent son nom Vié ou Viguier. Antoine Vié, le père supposé de Marc, est son frère : ils ont les mêmes parents.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Fontanel et Rose Lusque, Termes, Cote 100NUM/AC388/1E1, image 123",
@@ -13964,6 +13964,10 @@
     {
      "nom": "Baptême d'Alexis Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 36",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
     }
    ],
    "naissance": "30 octobre 1713",
@@ -14102,7 +14106,7 @@
    "bref": "",
    "deces": "après septembre 1766",
    "metier": "Brassier",
-   "note": "Le lien avec Marc est déduit : ses enfants Marc, Marguerite et Alexis portent les prénoms du père, de la tante et de l'oncle nommés au baptême de 1776. Un autre Antoine Vié, plus vieux, vivait dans la paroisse.",
+   "note": "Le lien avec Marc est déduit : ses enfants Marc, Marguerite et Alexis portent les prénoms du père, de la tante et de l'oncle nommés au baptême de 1776. Un autre Antoine Vié, plus vieux, vivait dans la paroisse. Il est le frère de Marie Vié, la femme de Marc Fontanel : ils ont les mêmes parents.",
    "sources": [
     {
      "nom": "Baptême de Marc Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 19",
@@ -14123,8 +14127,17 @@
     {
      "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 44",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/AC117/1E2, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710"
     }
-   ]
+   ],
+   "mariage": "octobre 1740 à Davejean, Aude"
   },
   {
    "sosa": 1881,
@@ -14153,8 +14166,17 @@
     {
      "nom": "Baptême de Marguerite Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 44",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/AC117/1E2, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710"
     }
-   ]
+   ],
+   "mariage": "octobre 1740 à Davejean, Aude"
   },
   {
    "sosa": 3768,
@@ -14170,6 +14192,10 @@
     },
     {
      "nom": "Baptême de Paul Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 54",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 52",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
     }
    ]
@@ -14190,6 +14216,10 @@
     {
      "nom": "Baptême de Paul Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 54",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E3, image 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
     }
    ]
   },
@@ -14201,8 +14231,72 @@
    "bref": "",
    "deces": "avant février 1733",
    "mariage": "11 août 1706 à Félines-Termenès",
-   "note": "Il vient de la paroisse de Vignevieille. Les curés écrivent son nom Viguié, Viguier ou Vié.",
+   "note": "Il vient de la paroisse de Vignevieille. Les curés écrivent son nom Viguié, Viguier ou Vié. C'est le même couple que celui de l'autre branche : Antoine Vié et sa sœur Marie seraient tous deux ancêtres de Paul-Henri.",
    "sources": [
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Viguier, Félines-Termenès, Cote 100NUM/AC137/1E3, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Viguié et Louise Barrote, Félines-Termenès, Cote 100NUM/AC137/1E3, image 51",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3771,
+   "prenoms": "Louise",
+   "nom": "Barrot",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après février 1733",
+   "mariage": "11 août 1706 à Félines-Termenès",
+   "note": "Les actes de 1706 et de 1713 l'appellent Barrote. C'est le même couple que celui de l'autre branche : Antoine Vié et sa sœur Marie seraient tous deux ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Viguier, Félines-Termenès, Cote 100NUM/AC137/1E3, image 73",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Viguié et Louise Barrote, Félines-Termenès, Cote 100NUM/AC137/1E3, image 51",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3760,
+   "prenoms": "Jean",
+   "nom": "Vié",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant février 1733",
+   "mariage": "11 août 1706 à Félines-Termenès",
+   "note": "Il vient de la paroisse de Vignevieille. Les curés écrivent son nom Viguié, Viguier ou Vié. C'est le même couple que celui de l'autre branche : Antoine Vié et sa sœur Marie seraient tous deux ancêtres de Paul-Henri. Sa place ici dépend du lien, déduit, entre Marc Vié et son père Antoine.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/AC117/1E2, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710"
+    },
     {
      "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
@@ -14218,15 +14312,23 @@
    ]
   },
   {
-   "sosa": 3771,
+   "sosa": 3761,
    "prenoms": "Louise",
    "nom": "Barrot",
-   "preuve": "acte",
+   "preuve": "recoupe",
    "bref": "",
    "deces": "après février 1733",
    "mariage": "11 août 1706 à Félines-Termenès",
-   "note": "Les actes de 1706 et de 1713 l'appellent Barrote.",
+   "note": "Les actes de 1706 et de 1713 l'appellent Barrote. C'est le même couple que celui de l'autre branche : Antoine Vié et sa sœur Marie seraient tous deux ancêtres de Paul-Henri. Sa place ici dépend du lien, déduit, entre Marc Vié et son père Antoine.",
    "sources": [
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/AC117/1E2, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710"
+    },
     {
      "nom": "Mariage de Marc Fontanel et Marie Vié, Félines-Termenès, Cote 100NUM/AC137/1E3, image 29",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
@@ -14238,6 +14340,53 @@
     {
      "nom": "Mariage de Jean Viguié et Louise Barrote, Félines-Termenès, Cote 100NUM/AC137/1E3, image 51",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3762,
+   "prenoms": "Bertrand",
+   "nom": "Gaisset",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant juillet 1742",
+   "note": "L'acte de mariage de sa fille le nomme. Sa place ici dépend du lien, déduit, entre Marc Vié et son père Antoine.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/AC117/1E2, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jeanne Amiel, Davejean, Cote 100NUM/5E117/1, image 16",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3763,
+   "prenoms": "Jeanne",
+   "nom": "Amiel",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "14 juillet 1742",
+   "lieu_deces": "Davejean, Aude",
+   "note": "L'acte de mariage de sa fille la nomme. Sa place ici dépend du lien, déduit, entre Marc Vié et son père Antoine.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/5E117/1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Vié et Françoise Gaisset, Davejean, Cote 100NUM/AC117/1E2, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jeanne Amiel, Davejean, Cote 100NUM/5E117/1, image 16",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
     }
    ]
   }
@@ -14316,7 +14465,7 @@
   {
    "sosa": 470,
    "titre": "Les Vié et les Fontanel à Félines-Termenès",
-   "texte": "Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes de 1769 à 1779. Le mariage de Marc Vié et Marianne Bernade n'est ni à Félines ni à Termes dans les pages lues. S'il est veuf de Marie Cortade, il se remarie entre juillet 1768 et juin 1771, dans une autre paroisse. Cet acte prouverait ses parents, Antoine Vié et Françoise Gaisset. Le décès de Marc pourrait aussi les nommer : il est vivant en avril 1812 et n'est pas dans les listes de décès de Félines jusqu'en 1822. Le mariage d'Antoine et Françoise n'est pas à Félines dans les pages lues de 1733 à 1743. Davejean, d'où vient le parrain Jean Gaisset, est la première paroisse à voir."
+   "texte": "Le baptême de Marie Fontanel n'est ni à Félines dans les pages lues de 1767 à 1778, dont une est trop tachée pour être lue, ni à Termes de 1769 à 1779. Le mariage de Marc Vié et Marianne Bernade n'est ni à Félines ni à Termes dans les pages lues. S'il est veuf de Marie Cortade, il se remarie entre juillet 1768 et juin 1771, dans une autre paroisse. Cet acte prouverait ses parents, Antoine Vié et Françoise Gaisset. Le décès de Marc pourrait aussi les nommer : il est vivant en avril 1812 et n'est pas dans les listes de décès de Félines jusqu'en 1822. Le mariage de Jean Vié et Louise Barrot, en 1706, ne nomme pas leurs parents. Jean vient de Vignevieille : son baptême est à chercher là. Le mariage de Nicolas Fontanel et Antoinette Galine n'est pas à Félines, où les registres manquent de 1693 à juillet 1706. Leur fille Anne y est baptisée en janvier 1707. Ses parrain et marraine viennent de Villerouge, mais le mariage n'y est pas dans les pages lues, de février 1700 à juillet 1706."
   },
   {
    "sosa": 384,
@@ -14366,7 +14515,7 @@
   {
    "sosa": 706,
    "titre": "Les Fraudreau et les Gaudin à Assais",
-   "texte": "Le baptême de Michel Fraudreau, celui de Marie Gaudin et les mariages de leurs parents ne sont pas dans les pages lues d'Assais, de décembre 1696 à août 1704. Quelques-unes sont tachées. Restent la fin de 1704 à février 1727, les années avant 1696 et les paroisses voisines. Ces actes fixeraient les noms des deux mères, Muyot et Rajeaux. Des familles Miot vivent dans la paroisse en 1701, mais rien ne les relie à Charlotte."
+   "texte": "Le baptême de Michel Fraudreau, celui de Marie Gaudin et les mariages de leurs parents ne sont pas dans les pages lues d'Assais, de décembre 1696 à la fin de 1707. Quelques-unes sont tachées. Restent les années avant 1696, les mariages de 1708 à février 1727 et les paroisses voisines. Ces actes fixeraient les noms des deux mères, Muyot et Rajeaux. Des familles Miot vivent dans la paroisse en 1701, mais rien ne les relie à Charlotte."
   }
  ],
  "parcours": [],
@@ -14574,6 +14723,10 @@
   "Termes": [
    43.0052,
    2.5673
+  ],
+  "Davejean": [
+   42.9597,
+   2.6096
   ]
  },
  "actes": [
@@ -18303,6 +18456,33 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504133/504933:541523:541524:541527:504133/1107/1710",
    "fichier": "actes/aude-100num-5e137-4-image-19.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E137/4, image 19. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "octobre 1740",
+   "titre": "Mariage d'Antoine Vié et Françoise Gaisset",
+   "commune": "Davejean",
+   "dit": "Antoine, de Félines, vit à Davejean depuis trois ans environ. Il est le fils de Jean Vié et de Louise Barrot. Françoise est la fille de Bertrand Gaisset et de Jeanne Amiel. Arnaud Vié est témoin et signe. Le curé semble écrire le 17 octobre. Cote 100NUM/5E117/1, image 14.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710",
+   "fichier": "actes/aude-100num-5e117-1-image-14.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E117/1, image 14. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "octobre 1740",
+   "titre": "Mariage d'Antoine Vié et Françoise Gaisset",
+   "commune": "Davejean",
+   "dit": "C'est l'autre exemplaire du registre. Il nomme les mêmes parents et les mêmes témoins. L'époux signe, l'épouse ne sait pas. Cote 100NUM/AC117/1E2, image 55.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710",
+   "fichier": "actes/aude-100num-ac117-1e2-image-55.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC117/1E2, image 55. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "14 juillet 1742",
+   "titre": "Sépulture de Jeanne Amiel",
+   "commune": "Davejean",
+   "dit": "Jeanne meurt le 14 juillet, après avoir reçu les sacrements. Elle est veuve de Bertrand Gaisset. La fin de l'acte est à la page suivante. Cote 100NUM/5E117/1, image 16.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710",
+   "fichier": "actes/aude-100num-5e117-1-image-16.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E117/1, image 16. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -23707,6 +23887,76 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E137/4, image 19",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504133/504933:541523:541524:541527:504133/1107/1710",
        "passage": "rose lusque"
+      }
+     ]
+    },
+    {
+     "sosa": 1880,
+     "titre": "Trois ans à Davejean, puis un mariage",
+     "texte": "En octobre 1740, Antoine Vié épouse Françoise Gaisset à Davejean. Il vient de Félines, mais vit là depuis trois ans environ. Il signe l'acte, elle ne sait pas écrire. Leur fille Marguerite est baptisée à Félines l'année suivante.",
+     "cle": "un-marie-de-felines-a-davejean",
+     "image": "actes/aude-100num-5e117-1-image-14.webp",
+     "legende": "Mariage d'Antoine Vié et Françoise Gaisset, octobre 1740",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E117/1, image 14. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710",
+     "confiance": 88,
+     "pourquoi": "L'acte est lu dans les deux exemplaires du registre. Les quatre parents y sont nommés. Le jour est difficile à lire, sans doute le 17.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Vié et Françoise Gaisset",
+       "date": "1740-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E117/1, image 14",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710",
+       "passage": "mariage entre antoine vié fils legitime et naturel de jean vie et de louise barro"
+      },
+      {
+       "document": "Mariage d'Antoine Vié et Françoise Gaisset",
+       "date": "1740-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC117/1E2, image 55",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506195/504933:541236:541237:541239:506195/1107/1710",
+       "passage": "antoine vie fils legitime et naturel de jean vie"
+      },
+      {
+       "document": "Baptême de Marguerite Vié",
+       "date": "1741-12-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 13",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "fille d'antoine et de françoise gaysset"
+      }
+     ]
+    },
+    {
+     "sosa": 470,
+     "titre": "Des petits-cousins se marient",
+     "texte": "Antoine Vié et Marie Vié sont frère et sœur : leurs deux mariages nomment les mêmes parents, Jean Vié et Louise Barrot. Alexis Vié serait le petit-fils d'Antoine, et sa femme Marie Fontanel est la petite-fille de Marie. En 1794, ils seraient donc petits-cousins.",
+     "cle": "des-petits-cousins-se-marient",
+     "image": "actes/aude-100num-5e117-1-image-14.webp",
+     "legende": "Mariage d'Antoine Vié et Françoise Gaisset, octobre 1740",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E117/1, image 14. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710",
+     "confiance": 70,
+     "pourquoi": "Le lien de frère et sœur est lu dans deux mariages. Mais qu'Antoine soit le grand-père d'Alexis est déduit des prénoms de la famille, pas écrit.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Vié et Françoise Gaisset",
+       "date": "1740-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E117/1, image 14",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710",
+       "passage": "antoine vié fils legitime et naturel de jean vie et de louise barro"
+      },
+      {
+       "document": "Mariage de Marc Fontanel et Marie Vié",
+       "date": "1733-02-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E3, image 29",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506270/504933:541523:541524:541526:506270/1107/1710",
+       "passage": "et de louise barrot"
+      },
+      {
+       "document": "Mariage d'Alexis Vié et Marie Fontanel",
+       "date": "1794-02-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 47",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+       "passage": "alexis vié agé de dix huit ans menager"
       }
      ]
     }
