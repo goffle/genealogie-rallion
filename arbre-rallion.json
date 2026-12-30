@@ -2976,7 +2976,7 @@
    "sosa": 102,
    "prenoms": "Antoine Jean",
    "nom": "Sabouraud",
-   "naissance": "1791",
+   "naissance": "6 novembre 1791",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -2999,16 +2999,27 @@
     {
      "nom": "Décès de Rose Mir, Duilhac, Cote 100NUM/5E123/7, image 83, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503885/504933:541298:541303:541304:503885/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Antoine Sabouraud, Duilhac, Cote 100NUM/5E123/2, image 207",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Antoine Sabouraud et Rose Mir, Albières, Cote 100NUM/5E7/4, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
     }
    ],
    "metier": "Cultivateur",
-   "deces": "après février 1864"
+   "deces": "après février 1864",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "4 juin 1822 à Albières, Aude",
+   "note": "Son père s'appelle « Saurau » ou « Sauran » dans les actes de 1791. L'acte de mariage de 1822 se sert de l'acte de naissance donné par la mairie de Duilhac."
   },
   {
    "sosa": 103,
    "prenoms": "Rose",
    "nom": "Mir",
-   "naissance": "1797",
+   "naissance": "vers 1802",
    "deces": "9 mars 1838",
    "preuve": "acte",
    "bref": "",
@@ -3032,10 +3043,16 @@
     {
      "nom": "Décès de Rose Mir, Duilhac, Cote 100NUM/5E123/7, image 83, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503885/504933:541298:541303:541304:503885/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Antoine Sabouraud et Rose Mir, Albières, Cote 100NUM/5E7/4, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
     }
    ],
    "lieu_naissance": "Albières, Aude",
-   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude"
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "4 juin 1822 à Albières, Aude",
+   "note": "Un arbre la fait naître en 1797. Son acte de mariage lui donne vingt ans en juin 1822 et la dit mineure."
   },
   {
    "sosa": 112,
@@ -4590,17 +4607,27 @@
     {
      "nom": "Naissance d'une fille de Charles Seguy, Duilhac, Cote 100NUM/5E123/3, image 60",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Charles Seguy, Duilhac, Cote 100NUM/5E123/5, image 134",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Seguy, quatre ans, Duilhac, Cote 100NUM/5E123/4, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
-   "metier": "Cultivateur"
+   "metier": "Cultivateur",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "note": "Il a trente-sept ans en septembre 1804 et cinquante et un en mai 1822. Il serait donc né entre 1767 et 1771."
   },
   {
    "sosa": 197,
    "prenoms": "Véronique",
    "nom": "Duclot",
    "naissance": "1767",
-   "deces": "1846",
+   "deces": "26 janvier 1846",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4619,8 +4646,19 @@
     {
      "nom": "Naissance d'une fille de Charles Seguy, Duilhac, Cote 100NUM/5E123/3, image 60",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Véronique Duclot, Duilhac, Cote 100NUM/5E123/8, image 46",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503886/504933:541298:541303:541304:503886/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Seguy, quatre ans, Duilhac, Cote 100NUM/5E123/4, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
     }
-   ]
+   ],
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "note": "Son acte de décès lui donne soixante-seize ans, ce qui la ferait naître vers 1770."
   },
   {
    "sosa": 198,
@@ -4701,7 +4739,7 @@
    "prenoms": "Jean Pierre",
    "nom": "Mir",
    "naissance": "1755",
-   "deces": "1838",
+   "deces": "entre juin 1829 et mars 1838",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4712,10 +4750,26 @@
     {
      "nom": "Décès de Rose Mir, Duilhac, Cote 100NUM/5E123/7, image 83, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503885/504933:541298:541303:541304:503885/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Antoine Sabouraud et Rose Mir, Albières, Cote 100NUM/5E7/4, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Mir, Albières, Cote 100NUM/5E7/1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Michel Mir, Albières, Cote 100NUM/5E7/1, image 159",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Gravère, Albières, Cote 100NUM/5E7/5, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503425/504933:539262:539267:539268:503425/1107/1710"
     }
    ],
    "metier": "Cultivateur",
-   "note": "L'acte de décès de sa fille, le 9 mars 1838, le dit déjà mort."
+   "note": "Tous les actes lus l'appellent Pierre, seul un arbre dit Jean Pierre. L'acte de décès de sa fille, le 9 mars 1838, le dit déjà mort. Un Pierre Mir marié, de soixante-deux ans environ, meurt à Albières le 22 septembre 1830. Mais son âge et son état ne vont pas avec ceux du mari de Marguerite, veuf depuis 1829."
   },
   {
    "sosa": 207,
@@ -4732,10 +4786,28 @@
     {
      "nom": "Décès de Rose Mir, Duilhac, Cote 100NUM/5E123/7, image 83, acte 2",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503885/504933:541298:541303:541304:503885/1107/1710"
+    },
+    {
+     "nom": "Décès de Marguerite Gravère, Albières, Cote 100NUM/5E7/5, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503425/504933:539262:539267:539268:503425/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Antoine Sabouraud et Rose Mir, Albières, Cote 100NUM/5E7/4, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Mir, Albières, Cote 100NUM/5E7/1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Michel Mir, Albières, Cote 100NUM/5E7/1, image 159",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
    ],
-   "deces": "avant mars 1838",
-   "note": "Son nom est aussi écrit Gravié."
+   "deces": "2 juin 1829",
+   "note": "Son nom est aussi écrit Gravié.",
+   "lieu_deces": "Albières, Aude",
+   "lieu_naissance": "Albières, Aude"
   },
   {
    "sosa": 256,
@@ -10492,9 +10564,9 @@
    "bref": "",
    "prenoms": "Clotilde",
    "nom": "Bille",
-   "naissance": "vers 1777",
+   "naissance": "1er juin 1776",
    "deces": "8 avril 1861",
-   "note": "Son acte de décès lui donne 84 ans. Le recensement de 1851 lui en donnait 68, ce qui la ferait naître vers 1783.",
+   "note": "Son acte de décès lui donne 84 ans, ce qui est juste. Le recensement de 1851 lui en donnait 68, ce qui la rajeunit de six ans environ.",
    "sources": [
     {
      "nom": "Décès de Joseph Loumagne, Duilhac, Cote 100NUM/5E123/11, image 140, acte 5",
@@ -10519,6 +10591,10 @@
     {
      "nom": "Décès de Jean Loumagne, Duilhac, Cote 100NUM/5E123/6, image 32, acte 9",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503884/504933:541298:541303:541304:503884/1107/1710"
+    },
+    {
+     "nom": "Naissance de Clotilde Bille, Soulatgé, Cote 100NUM/5E384/3, image 112",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
     }
    ],
    "lieu_naissance": "Soulatgé, Aude",
@@ -11000,13 +11076,34 @@
    "bref": "",
    "prenoms": "Jean",
    "nom": "Bille",
-   "deces": "avant avril 1861",
+   "deces": "16 novembre 1817",
    "sources": [
     {
      "nom": "Décès de Clotilde Bille, Duilhac, Cote 100NUM/5E123/9, image 143, acte 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Naissance de Clotilde Bille, Soulatgé, Cote 100NUM/5E384/3, image 112",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Baptême de Julien Bille, Soulatgé, Cote 100NUM/5E384/3, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Bille, Soulatgé, Cote 100NUM/5E384/6, image 66",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1737",
+   "lieu_deces": "Soulatgé, Aude",
+   "metier": "Maçon",
+   "mariage": "12 mai 1772 à Soulatgé, Aude",
+   "note": "Son nom est écrit Bile ou Vile."
   },
   {
    "sosa": 203,
@@ -11014,14 +11111,33 @@
    "bref": "",
    "prenoms": "Jeanne",
    "nom": "Deloupi",
-   "deces": "avant avril 1861",
-   "note": "Son nom se lit mal dans l'acte de décès de sa fille.",
+   "deces": "29 septembre 1820",
+   "note": "Son nom se lit mal dans l'acte de décès de sa fille, mais bien dans les actes de Soulatgé.",
    "sources": [
     {
      "nom": "Décès de Clotilde Bille, Duilhac, Cote 100NUM/5E123/9, image 143, acte 4",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503887/504933:541298:541303:541307:503887/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Naissance de Clotilde Bille, Soulatgé, Cote 100NUM/5E384/3, image 112",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Baptême de Julien Bille, Soulatgé, Cote 100NUM/5E384/3, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Décès de Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/6, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers 1745",
+   "lieu_deces": "Soulatgé, Aude",
+   "mariage": "12 mai 1772 à Soulatgé, Aude"
   },
   {
    "sosa": 224,
@@ -14389,6 +14505,321 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 204,
+   "prenoms": "Jean",
+   "nom": "Sabouraud",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1735",
+   "deces": "25 janvier 1805",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "19 janvier 1791 à Duilhac-sous-Peyrepertuse, Aude",
+   "metier": "Cultivateur",
+   "note": "Son nom est écrit Saurau, Sauran ou Sourvant de son vivant. Sa première femme, Marie Loumagne, est enterrée à Duilhac en juillet 1790.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Antoine Sabouraud, Duilhac, Cote 100NUM/5E123/2, image 207",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/4, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Antoine Sabouraud et Rose Mir, Albières, Cote 100NUM/5E7/4, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Marie Loumagne, première femme de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/2, image 202",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 205,
+   "prenoms": "Anne",
+   "nom": "Loumagne",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1756",
+   "deces": "après juin 1822",
+   "mariage": "19 janvier 1791 à Duilhac-sous-Peyrepertuse, Aude",
+   "note": "Elle est veuve et vit à Cubières quand elle épouse Jean. L'acte de 1791 lui donne trente-cinq ans, celui de 1805 quarante seulement.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Antoine Sabouraud, Duilhac, Cote 100NUM/5E123/2, image 207",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/4, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Antoine Sabouraud et Rose Mir, Albières, Cote 100NUM/5E7/4, image 105",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 392,
+   "prenoms": "Jean",
+   "nom": "Seguy",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant mai 1822",
+   "note": "L'acte de décès de son fils lui donne un surnom, difficile à lire : Biron, Siron ou Chiron.",
+   "sources": [
+    {
+     "nom": "Décès de Charles Seguy, Duilhac, Cote 100NUM/5E123/5, image 134",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 393,
+   "prenoms": "Élisabeth",
+   "nom": "Pla",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant mai 1822",
+   "sources": [
+    {
+     "nom": "Décès de Charles Seguy, Duilhac, Cote 100NUM/5E123/5, image 134",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 394,
+   "prenoms": "Joseph",
+   "nom": "Duclot",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1740",
+   "deces": "entre septembre 1804 et janvier 1846",
+   "metier": "Chirurgien, puis officier de santé",
+   "note": "Il est appelé chirurgien dans un baptême de Duilhac, le 24 avril 1791, où il est parrain. Il sait signer.",
+   "sources": [
+    {
+     "nom": "Décès de Véronique Duclot, Duilhac, Cote 100NUM/5E123/8, image 46",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503886/504933:541298:541303:541304:503886/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Seguy, quatre ans, Duilhac, Cote 100NUM/5E123/4, image 55",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Paschal Rogé, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 395,
+   "prenoms": "Catherine",
+   "nom": "Loumagne",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant janvier 1846",
+   "sources": [
+    {
+     "nom": "Décès de Véronique Duclot, Duilhac, Cote 100NUM/5E123/8, image 46",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503886/504933:541298:541303:541304:503886/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 404,
+   "prenoms": "Pierre",
+   "nom": "Bille",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant mai 1772",
+   "metier": "Maçon",
+   "note": "L'acte de mariage de son fils le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 405,
+   "prenoms": "Anne",
+   "nom": "Dalbourg",
+   "preuve": "acte",
+   "bref": "",
+   "note": "L'acte de mariage de son fils la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 406,
+   "prenoms": "Gabriel",
+   "nom": "Deloupi",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après janvier 1774",
+   "note": "Il est le parrain de son petit-fils Julien Bille en janvier 1774.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Baptême de Julien Bille, Soulatgé, Cote 100NUM/5E384/3, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Catherine Calvel, Soulatgé, Cote 100NUM/5E384/3, image 97",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 407,
+   "prenoms": "Catherine",
+   "nom": "Calvel",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "fin janvier 1773",
+   "lieu_deces": "Soulatgé, Aude",
+   "note": "Son nom est aussi écrit Calvet.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Catherine Calvel, Soulatgé, Cote 100NUM/5E384/3, image 97",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 408,
+   "prenoms": "Pierre",
+   "nom": "Sabouraud",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant janvier 1791",
+   "metier": "Cultivateur",
+   "note": "Son nom est écrit Sauran en 1791 et Sourvant en 1805.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/4, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 409,
+   "prenoms": "Anne",
+   "nom": "Cartade",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant janvier 1791",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Décès de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/4, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 410,
+   "prenoms": "Antoine",
+   "nom": "Loumagne",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant janvier 1791",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 411,
+   "prenoms": "Élisabeth",
+   "nom": "Seguy",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant janvier 1791",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 412,
+   "prenoms": "Antoine",
+   "nom": "Mir",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant mai 1822",
+   "metier": "Cultivateur",
+   "note": "L'acte de mariage de son fils Alexis le nomme. Le lien est déduit : Alexis Mir, leur fils, est l'oncle paternel d'un enfant de Pierre Mir.",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Mir et Françoise Barbaza, Albières, Cote 100NUM/5E7/4, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Michel Mir, Albières, Cote 100NUM/5E7/1, image 159",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 413,
+   "prenoms": "Jeanne",
+   "nom": "Calvet",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant mai 1822",
+   "note": "L'acte de mariage de son fils Alexis la nomme. Le lien est déduit : Alexis Mir, leur fils, est l'oncle paternel d'un enfant de Pierre Mir.",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Mir et Françoise Barbaza, Albières, Cote 100NUM/5E7/4, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Michel Mir, Albières, Cote 100NUM/5E7/1, image 159",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -14516,6 +14947,21 @@
    "sosa": 706,
    "titre": "Les Fraudreau et les Gaudin à Assais",
    "texte": "Le baptême de Michel Fraudreau, celui de Marie Gaudin et les mariages de leurs parents ne sont pas dans les pages lues d'Assais, de décembre 1696 à la fin de 1707. Quelques-unes sont tachées. Restent les années avant 1696, les mariages de 1708 à février 1727 et les paroisses voisines. Ces actes fixeraient les noms des deux mères, Muyot et Rajeaux. Des familles Miot vivent dans la paroisse en 1701, mais rien ne les relie à Charlotte."
+  },
+  {
+   "sosa": 206,
+   "titre": "Le mariage de Pierre Mir et Marguerite Gravère",
+   "texte": "Leur mariage nommerait leurs parents. Il n'est pas à Albières dans les pages lues de 1777 à 1791, alors que leur fils Jean y naît en avril 1784. Restent les années avant 1777 et les paroisses voisines. Les actes de décès ne nomment pas leurs parents."
+  },
+  {
+   "sosa": 225,
+   "titre": "Les parents de Louise Alquié",
+   "texte": "Son acte de décès, à Padern en 1835, ne nomme pas ses parents. Seul son mariage avec Paul Picard, avant septembre 1798, les donnerait. Il n'est pas retrouvé."
+  },
+  {
+   "sosa": 102,
+   "titre": "La mort de Jean Antoine Sabouraud",
+   "texte": "Il est vivant en février 1864. Son décès n'est pas à Duilhac dans les tables lues de 1864 à 1871. Les tables décennales de Duilhac (cote 5E123/13) ne s'ouvrent pas en décembre 2026 : le site n'affiche aucune page."
   }
  ],
  "parcours": [],
@@ -18483,6 +18929,159 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503806/504933:541236:541237:541239:503806/1107/1710",
    "fichier": "actes/aude-100num-5e117-1-image-16.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E117/1, image 16. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "4 juin 1822",
+   "titre": "Mariage de Jean Antoine Sabouraud et Rose Mir",
+   "commune": "Albières",
+   "dit": "Jean Antoine a trente ans. Son père Jean est mort à Duilhac, sa mère Anne Loumagne est présente. Rose a vingt ans, elle est mineure. Pierre Mir et Marguerite Gravère, ses parents, donnent leur accord. Cote 100NUM/5E7/4, image 105.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
+   "fichier": "actes/aude-100num-5e7-4-image-105.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/4, image 105. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 novembre 1791",
+   "titre": "Baptême de Jean Antoine Sabouraud",
+   "commune": "Duilhac",
+   "dit": "Jean Antoine est né la veille. Le curé écrit le nom de son père « Saurau ». Son parrain est Antoine Loumagne et sa marraine Anne Loumagne. Cote 100NUM/5E123/2, image 207.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-207.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 207. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "19 janvier 1791",
+   "titre": "Mariage de Jean Sabouraud et Anne Loumagne",
+   "commune": "Duilhac",
+   "dit": "Jean, environ cinquante-cinq ans, est veuf de Marie Loumagne. Anne, environ trente-cinq ans, est veuve et vit à Cubières. L'acte nomme leurs quatre parents. L'encre a traversé la page et cache quelques mots. Cote 100NUM/5E123/2, image 206.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-206.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 206. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 janvier 1805",
+   "titre": "Décès de Jean Sabouraud",
+   "commune": "Duilhac",
+   "dit": "Jean meurt à soixante-dix ans, le 5 pluviôse an XIII à dix heures du soir. Il est le fils de Pierre et d'Anne Cartade. Sa femme, Anne Loumagne, le déclare. Son nom est écrit « Souvrant » ou « Sourvant ». Cote 100NUM/5E123/4, image 56.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710",
+   "fichier": "actes/aude-100num-5e123-4-image-56.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/4, image 56. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "2 mai 1822",
+   "titre": "Décès de Charles Seguy",
+   "commune": "Duilhac",
+   "dit": "Charles, laboureur, meurt dans sa maison à six heures du soir, à cinquante et un ans. Il est le fils de Jean Seguy et d'Élisabeth Pla, tous deux morts. Acte 4. Cote 100NUM/5E123/5, image 134.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710",
+   "fichier": "actes/aude-100num-5e123-5-image-134.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/5, image 134. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 janvier 1846",
+   "titre": "Décès de Véronique Duclot",
+   "commune": "Duilhac",
+   "dit": "Véronique, veuve de Charles Seguy, meurt à soixante-seize ans dans sa maison du village. Elle est la fille de Joseph Duclot, officier de santé, et de Catherine Loumagne. Acte 1. Cote 100NUM/5E123/8, image 46.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503886/504933:541298:541303:541304:503886/1107/1710",
+   "fichier": "actes/aude-100num-5e123-8-image-46.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/8, image 46. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "29 septembre 1804",
+   "titre": "Décès de Joseph Seguy, quatre ans",
+   "commune": "Duilhac",
+   "dit": "L'enfant est le fils de Charles Seguy et de Véronique Duclot. Son père et son grand-père Joseph Duclot, officier de santé de soixante-quatre ans, déclarent sa mort et signent. Cote 100NUM/5E123/4, image 55.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710",
+   "fichier": "actes/aude-100num-5e123-4-image-55.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/4, image 55. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "2 juin 1829",
+   "titre": "Décès de Marguerite Gravère",
+   "commune": "Albières",
+   "dit": "Marguerite, femme de Pierre Mir, meurt à six heures du matin dans la maison de son mari. Elle a soixante-douze ans et elle est née à Albières. L'acte ne nomme pas ses parents. Acte 1. Cote 100NUM/5E7/5, image 77.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503425/504933:539262:539267:539268:503425/1107/1710",
+   "fichier": "actes/aude-100num-5e7-5-image-77.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/5, image 77. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "17 avril 1784",
+   "titre": "Naissance de Jean Mir",
+   "commune": "Albières",
+   "dit": "Jean est le fils de Pierre Mir et de Marguerite Gravère. Il est baptisé le lendemain. Son parrain est un oncle paternel. Cote 100NUM/5E7/1, image 151.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+   "fichier": "actes/aude-100num-5e7-1-image-151.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 151. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "28 septembre 1786",
+   "titre": "Baptême d'Antoine Michel Mir",
+   "commune": "Albières",
+   "dit": "Antoine Michel est le fils de Pierre Mir et de Marguerite Gravère. Son parrain est Alexis Mir, son oncle paternel. Cote 100NUM/5E7/1, image 159.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+   "fichier": "actes/aude-100num-5e7-1-image-159.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 159. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "20 mai 1822",
+   "titre": "Mariage d'Alexis Mir et Françoise Barbaza",
+   "commune": "Albières",
+   "dit": "Alexis a soixante ans et il est veuf. Il est le fils d'Antoine Mir et de Jeanne Calvet, cultivateurs, tous deux morts. L'acte continue à l'image suivante. Cote 100NUM/5E7/4, image 104.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
+   "fichier": "actes/aude-100num-5e7-4-image-104.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/4, image 104. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "12 mai 1772",
+   "titre": "Mariage de Jean Bille et Jeanne Deloupi",
+   "commune": "Soulatgé",
+   "dit": "Jean est maçon, comme son père Pierre, déjà mort. Sa mère est Anne Dalbourg. Jeanne est la fille de Gabriel Deloupi et de Catherine Calvel. Les époux ne savent pas signer. Cote 100NUM/5E384/3, image 91.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+   "fichier": "actes/aude-100num-5e384-3-image-91.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E384/3, image 91. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1er juin 1776",
+   "titre": "Naissance de Clotilde Bille",
+   "commune": "Soulatgé",
+   "dit": "Clotilde est la fille de Jean Bille, maçon, et de Jeanne Deloupi. Elle est baptisée le 3 juin. Cote 100NUM/5E384/3, image 112.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+   "fichier": "actes/aude-100num-5e384-3-image-112.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E384/3, image 112. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "janvier 1774",
+   "titre": "Baptême de Julien Bille",
+   "commune": "Soulatgé",
+   "dit": "Julien est le fils de Jean Bille, maçon, et de Jeanne Deloupi. Son parrain est son grand-père, Gabriel Deloupi. Le jour se lit mal. Cote 100NUM/5E384/3, image 96.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+   "fichier": "actes/aude-100num-5e384-3-image-96.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E384/3, image 96. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "fin janvier 1773",
+   "titre": "Sépulture de Catherine Calvel",
+   "commune": "Soulatgé",
+   "dit": "Catherine, femme de Gabriel Deloupi, est morte la veille. Le haut de l'acte est pâle et le jour se lit mal, sans doute le 31. Cote 100NUM/5E384/3, image 97.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+   "fichier": "actes/aude-100num-5e384-3-image-97.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E384/3, image 97. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "16 novembre 1817",
+   "titre": "Décès de Jean Bille",
+   "commune": "Soulatgé",
+   "dit": "Jean, maçon, meurt chez lui à une heure du matin, à environ quatre-vingts ans. Son nom est écrit « Vile ». L'acte ne nomme pas ses parents. Acte 9. Cote 100NUM/5E384/6, image 66.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710",
+   "fichier": "actes/aude-100num-5e384-6-image-66.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E384/6, image 66. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "29 septembre 1820",
+   "titre": "Décès de Jeanne Deloupi",
+   "commune": "Soulatgé",
+   "dit": "Jeanne, « femme Bile », meurt chez elle à cinq heures du matin, à soixante-quinze ans. L'acte ne nomme pas ses parents. Acte 10. Cote 100NUM/5E384/6, image 104.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710",
+   "fichier": "actes/aude-100num-5e384-6-image-104.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E384/6, image 104. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -22148,6 +22747,258 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E113/2, image 40",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
        "passage": "ont eté suppléer les ceremonies du bapteme a etiene pla fils legitime et naturel a claude pla et a marianne alquier"
+      }
+     ]
+    },
+    {
+     "sosa": 102,
+     "titre": "Une noce à Albières",
+     "texte": "Le 4 juin 1822, Jean Antoine Sabouraud, de Duilhac, se marie à Albières avec Rose Mir. Elle a vingt ans et ses parents doivent donner leur accord. La mère du marié est venue. Son père est mort depuis dix-sept ans.",
+     "cle": "une-noce-a-albieres",
+     "image": "actes/aude-100num-5e7-4-image-105.webp",
+     "legende": "Mariage de Jean Antoine Sabouraud et Rose Mir, 4 juin 1822",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E7/4, image 105. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
+     "confiance": 95,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents. Le bord de la page cache l'année de la mort du père, que son propre acte de décès donne.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Antoine Sabouraud et Rose Mir",
+       "date": "1822-06-04",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E7/4, image 105",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
+       "passage": "fils de feu jean Sabouraud Cultivateur décédé audit Duilhac le cinq pluvioze"
+      },
+      {
+       "document": "Décès de Jean Sabouraud",
+       "date": "1805-01-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/4, image 56",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710",
+       "passage": "qui a dit être la famme du défunt"
+      }
+     ]
+    },
+    {
+     "sosa": 204,
+     "titre": "Un veuf épouse une veuve",
+     "texte": "Jean Sabouraud perd sa femme Marie Loumagne en juillet 1790. Le 19 janvier 1791, il épouse une autre Loumagne, Anne, veuve elle aussi. Il a environ cinquante-cinq ans, elle trente-cinq. Leur fils Jean Antoine naît en novembre.",
+     "cle": "veuf-en-juillet-remarie-en-janvier",
+     "image": "actes/aude-100num-5e123-2-image-206.webp",
+     "legende": "Mariage de Jean Sabouraud et Anne Loumagne, 19 janvier 1791",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 206. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+     "confiance": 85,
+     "pourquoi": "Les deux actes de 1791 sont lus. L'encre qui traverse la page rend quelques noms difficiles, mais l'acte de décès de Jean confirme ses parents.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Sabouraud et Anne Loumagne",
+       "date": "1791-01-19",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 206",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "agé d'environ cinquante cinq ans"
+      },
+      {
+       "document": "Baptême de Jean Antoine Sabouraud",
+       "date": "1791-11-07",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 207",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "jean antoine fils légitime et naturel de jean saurau"
+      },
+      {
+       "document": "Sépulture de Marie Loumagne",
+       "date": "1790-07-16",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 202",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "marie loumagne épouse de jean saurau agée d'environ soixante ans"
+      }
+     ]
+    },
+    {
+     "sosa": 394,
+     "titre": "Un officier de santé dans la famille",
+     "texte": "Joseph Duclot soigne les gens de Duilhac. Un acte l'appelle chirurgien en 1791, un autre officier de santé en 1804. Ce jour-là, il vient déclarer la mort de son petit-fils Joseph Seguy, quatre ans. Il signe.",
+     "cle": "un-officier-de-sante-a-duilhac",
+     "image": "actes/aude-100num-5e123-4-image-55.webp",
+     "legende": "Décès de Joseph Seguy, quatre ans, 29 septembre 1804",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/4, image 55. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710",
+     "confiance": 93,
+     "pourquoi": "Son métier et son lien avec l'enfant sont écrits dans l'acte de 1804. L'acte de décès de sa fille Véronique redit son métier.",
+     "sources": [
+      {
+       "document": "Décès de Joseph Seguy, quatre ans",
+       "date": "1804-09-29",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/4, image 55",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710",
+       "passage": "jousept duclot officier de sonte"
+      },
+      {
+       "document": "Décès de Véronique Duclot",
+       "date": "1846-01-26",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/8, image 46",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503886/504933:541298:541303:541304:503886/1107/1710",
+       "passage": "fille légitime de défunts Joseph Duclo en son vivant officier de santé et Catherine Loumagne"
+      },
+      {
+       "document": "Baptême de Joseph Paschal Rogé",
+       "date": "1791-04-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 206",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "le Sr joseph duclot chirurgien"
+      }
+     ]
+    },
+    {
+     "sosa": 196,
+     "titre": "Mort chez lui à six heures du soir",
+     "texte": "Charles Seguy meurt dans sa maison de Duilhac le 2 mai 1822. Il est laboureur et a cinquante et un ans. Son gendre Pons Pla et deux voisins le déclarent. L'acte nomme ses parents, Jean Seguy et Élisabeth Pla.",
+     "cle": "laboureur-mort-a-six-heures-du-soir",
+     "image": "actes/aude-100num-5e123-5-image-134.webp",
+     "legende": "Décès de Charles Seguy, 2 mai 1822",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/5, image 134. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710",
+     "confiance": 92,
+     "pourquoi": "L'acte se lit bien. Il appelle Pons Pla son beau-fils, compris ici comme gendre. Seul le surnom de la famille reste difficile à lire.",
+     "sources": [
+      {
+       "document": "Décès de Charles Seguy",
+       "date": "1822-05-02",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/5, image 134",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503883/504933:541298:541303:541304:503883/1107/1710",
+       "passage": "en sa maison au sus dit duilhac"
+      }
+     ]
+    },
+    {
+     "sosa": 202,
+     "titre": "Maçon comme son père",
+     "texte": "Le 12 mai 1772, Jean Bille épouse Jeanne Deloupi à Soulatgé. Il est maçon, comme son père Pierre, déjà mort. Aucun des deux époux ne sait signer. Deux ans plus tard, le père de Jeanne est le parrain de leur fils Julien.",
+     "cle": "macon-de-pere-en-fils-a-soulatge",
+     "image": "actes/aude-100num-5e384-3-image-91.webp",
+     "legende": "Mariage de Jean Bille et Jeanne Deloupi, 12 mai 1772",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E384/3, image 91. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+     "confiance": 92,
+     "pourquoi": "L'acte de mariage nomme les quatre parents. Le nom Bille y est écrit « vile », comme souvent dans ce registre.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Bille et Jeanne Deloupi",
+       "date": "1772-05-12",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E384/3, image 91",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+       "passage": "pierre vile maçon et danne dalbourg et jeanne deloupi fille de gabriel deloupi"
+      },
+      {
+       "document": "Baptême de Julien Bille",
+       "date": "1774-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E384/3, image 96",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+       "passage": "parrain gabriel deloupi grand père de lenfant"
+      }
+     ]
+    },
+    {
+     "sosa": 101,
+     "titre": "Clotilde avait bien 84 ans",
+     "texte": "Clotilde Bille naît à Soulatgé le 1er juin 1776. Le recensement de 1851 lui donne 68 ans : elle en a presque 75. Son acte de décès, en 1861, tombe juste avec 84 ans.",
+     "cle": "clotilde-avait-bien-quatre-vingt-quatre-ans",
+     "image": "actes/aude-100num-5e384-3-image-112.webp",
+     "legende": "Naissance de Clotilde Bille, 1er juin 1776",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E384/3, image 112. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+     "confiance": 95,
+     "pourquoi": "L'acte de naissance donne ses deux parents, les mêmes que son acte de décès.",
+     "sources": [
+      {
+       "document": "Naissance de Clotilde Bille",
+       "date": "1776-06-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E384/3, image 112",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710",
+       "passage": "clotilde Bile fille de jean Bile maçon et de jeanne deloupi"
+      }
+     ]
+    },
+    {
+     "sosa": 203,
+     "titre": "Presque trois ans de veuvage",
+     "texte": "Jean Bille meurt à Soulatgé le 16 novembre 1817, à environ quatre-vingts ans. Jeanne Deloupi le suit le 29 septembre 1820, à soixante-quinze ans. Ils s'étaient mariés dans ce village quarante-cinq ans avant la mort de Jean.",
+     "cle": "trois-ans-de-veuvage-a-soulatge",
+     "image": "actes/aude-100num-5e384-6-image-66.webp",
+     "legende": "Décès de Jean Bille, 16 novembre 1817",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E384/6, image 66. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710",
+     "confiance": 85,
+     "pourquoi": "Les deux actes ne nomment ni les parents ni le conjoint de Jean. Son métier de maçon, son âge et le village le désignent.",
+     "sources": [
+      {
+       "document": "Décès de Jean Bille",
+       "date": "1817-11-16",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E384/6, image 66",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710",
+       "passage": "jean vile maçon agé denviron quatre vingts ans"
+      },
+      {
+       "document": "Décès de Jeanne Deloupi",
+       "date": "1820-09-29",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E384/6, image 104",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710",
+       "passage": "jeanne deloupy femme bile"
+      }
+     ]
+    },
+    {
+     "sosa": 207,
+     "titre": "Née et morte à Albières",
+     "texte": "Marguerite Gravère meurt à Albières, son village natal, le 2 juin 1829 à six heures du matin. Elle a soixante-douze ans. Son mari Pierre Mir est encore en vie. Leur fils Jean y était né en avril 1784.",
+     "cle": "marguerite-nee-et-morte-a-albieres",
+     "image": "actes/aude-100num-5e7-5-image-77.webp",
+     "legende": "Décès de Marguerite Gravère, 2 juin 1829",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E7/5, image 77. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503425/504933:539262:539267:539268:503425/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Les deux actes sont lus. L'acte de décès ne nomme pas les parents de Marguerite, et ne dit pas en toutes lettres que son mari est vivant.",
+     "sources": [
+      {
+       "document": "Décès de Marguerite Gravère",
+       "date": "1829-06-02",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E7/5, image 77",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503425/504933:539262:539267:539268:503425/1107/1710",
+       "passage": "est décédée ce matin à six heures dans la maison dhabitation de son mari"
+      },
+      {
+       "document": "Naissance de Jean Mir",
+       "date": "1784-04-17",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E7/1, image 151",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+       "passage": "est né jean mir fils de pierre mir et de marguerite gravere mariés"
+      }
+     ]
+    },
+    {
+     "sosa": 412,
+     "titre": "L'oncle Alexis mène aux parents Mir",
+     "texte": "En 1786, Alexis Mir est le parrain d'un fils de Pierre Mir, et l'acte le dit oncle paternel. Il serait donc le frère de Pierre. En 1822, son remariage nomme ses parents : Antoine Mir et Jeanne Calvet.",
+     "cle": "l-oncle-alexis-donne-les-parents-mir",
+     "image": "actes/aude-100num-5e7-4-image-104.webp",
+     "legende": "Mariage d'Alexis Mir et Françoise Barbaza, 20 mai 1822",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E7/4, image 104. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
+     "confiance": 70,
+     "pourquoi": "Les deux actes sont lus, mais aucun ne dit que Pierre est le fils d'Antoine et de Jeanne. C'est déduit, à condition que les deux Alexis soient le même homme.",
+     "sources": [
+      {
+       "document": "Mariage d'Alexis Mir et Françoise Barbaza",
+       "date": "1822-05-20",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E7/4, image 104",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
+       "passage": "fils majeur de feu Antoine mir & jeanne Calvet Cultivateurs"
+      },
+      {
+       "document": "Baptême d'Antoine Michel Mir",
+       "date": "1786-09-28",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E7/1, image 159",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+       "passage": "ont été parrain alexis mir oncle paternel de lenfan"
       }
      ]
     }
