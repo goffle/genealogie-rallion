@@ -14998,7 +14998,7 @@
   {
    "sosa": 387,
    "titre": "Une mère de cinquante-quatre ans",
-   "texte": "Un arbre donne à Anne Pla, née en 1751, une mère née en 1697, Françoise Burjade. Ce n'est pas crédible. Cette branche est coupée ici. Le registre de Durban contient quelques pages de Duilhac. Une Anne Pla y est baptisée le 14 juin 1751, fille de Jean Pla et d'une Marguerite. Rien ne prouve que c'est elle."
+   "texte": "Un arbre donne à Anne Pla, née en 1751, une mère née en 1697, Françoise Burjade. Ce n'est pas crédible. Cette branche est coupée ici. Le registre de Durban contient quelques pages de Duilhac. Une Anne Pla y est baptisée le 14 juin 1751, fille de Jean Pla et d'une Marguerite. Rien ne prouve que c'est elle. L'arbre la fait mourir en 1812. Le registre de Duilhac (cote 100NUM/5E123/4, images 119 et 120) n'a que quatre décès cette année-là, et le sien n'y est pas. Elle est donc morte ailleurs ou une autre année."
   },
   {
    "sosa": 66784,
@@ -15129,6 +15129,11 @@
    "sosa": 90,
    "titre": "Le mariage de Louis Pillault et Marguerite Baudin",
    "texte": "Il nommerait les parents des deux époux et dirait si Marguerite et Marie Baudin sont la même femme. Il n'est pas dans la table des mariages de Verrue de 1823 à 1832 (cote 11 E 309 1 1). Restent les communes voisines, comme Guesnes, où vit son frère Vincent."
+  },
+  {
+   "sosa": 414,
+   "titre": "La mort de Joseph Gravere",
+   "texte": "Un arbre le fait mourir en 1791. Sa sépulture n'est pas à Albières dans les pages lues de 1791 (cote 100NUM/5E7/1, images 179 à 181). Aucun acte lu ne confirme encore qu'il est, avec Marie Barthes, le parent de Marguerite Gravère."
   }
  ],
  "parcours": [],
