@@ -4374,7 +4374,7 @@
    "sosa": 192,
    "prenoms": "Etienne",
    "nom": "Pla",
-   "naissance": "1761",
+   "naissance": "29 août 1765",
    "deces": "1842",
    "preuve": "acte",
    "bref": "",
@@ -4390,10 +4390,15 @@
     {
      "nom": "Décès de Claude Pla, Duilhac, Cote 100NUM/5E123/11, image 72, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Étienne Pla, Cucugnan, Cote 100NUM/5E113/2, image 40",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
    ],
    "metier": "Cultivateur",
-   "note": "Les dates viennent d'un arbre. En 1830, l'acte de mariage de son fils lui donne 60 ans."
+   "note": "Un arbre le dit né en 1761. Le registre donne août 1765. Que ce baptême soit le sien vient du nom de ses parents dans cet arbre : aucun acte ne le dit. En 1830, l'acte de mariage de son fils lui donne 60 ans. Sa date de mort vient de l'arbre.",
+   "lieu_naissance": "Cucugnan, Aude"
   },
   {
    "sosa": 193,
@@ -5977,28 +5982,46 @@
    "nom": "Pla",
    "naissance": "1726",
    "deces": "1797",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême d'Étienne Pla, Cucugnan, Cote 100NUM/5E113/2, image 40",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
-   ]
+   ],
+   "note": "Ses dates viennent d'un arbre. Les baptêmes de ses enfants le nomment."
   },
   {
    "sosa": 385,
    "prenoms": "Marianne",
    "nom": "Alquier",
    "deces": "1805",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême d'Étienne Pla, Cucugnan, Cote 100NUM/5E113/2, image 40",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
-   ]
+   ],
+   "note": "Sa date de mort vient d'un arbre. Les baptêmes de ses enfants la nomment."
   },
   {
    "sosa": 386,
@@ -7143,14 +7166,19 @@
    "nom": "Pla",
    "naissance": "1696",
    "deces": "1782",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême d'Étienne Pla, Cucugnan, Cote 100NUM/5E113/2, image 40",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
-   ]
+   ],
+   "note": "Ses dates viennent d'un arbre. En 1765, le registre nomme le grand-père paternel d'Étienne, Jean Pla, dans un ajout difficile à lire."
   },
   {
    "sosa": 769,
@@ -10641,10 +10669,22 @@
     {
      "nom": "Décès de Louise Alquié, Padern, Cote 100NUM/5E270/6, image 65, acte 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710"
+    },
+    {
+     "nom": "Mariage où Paul Picard est témoin, Tuchan, Cote 100NUM/5E401/4, image 188",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Jean Bertrand et Jeanne Sirven, Paziols, Cote 100NUM/5E276/2, image 46",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504830/504933:543439:543444:543446:504830/1107/1710"
+    },
+    {
+     "nom": "Baptême de Paul Picard, Paziols, Cote 100NUM/5E276/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
     }
    ],
-   "naissance": "vers 1759",
-   "note": "Il est agent municipal de Padern en 1797 et 1798. Il est très probablement veuf de Marguerite Fabre. L'acte de mariage avec Louise Alquié n'est pas retrouvé.",
+   "naissance": "vers 1762",
+   "note": "Il est agent municipal de Padern en 1797 et 1798. Il est très probablement veuf de Marguerite Fabre. L'acte de mariage avec Louise Alquié n'est pas retrouvé. Selon les actes, il serait né entre 1759 et 1766. Le baptême de Paziols, en mars 1762, est probablement le sien, mais aucun acte ne le dit.",
    "lieu_deces": "Padern, Aude"
   },
   {
@@ -10891,9 +10931,14 @@
     {
      "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
     }
    ],
-   "lieu_naissance": "Padern, Aude"
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "10 novembre 1798 à Tuchan"
   },
   {
    "sosa": 233,
@@ -10924,9 +10969,19 @@
     {
      "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ],
-   "naissance": "vers 1781"
+   "naissance": "25 juillet 1776",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "10 novembre 1798 à Tuchan"
   },
   {
    "sosa": 234,
@@ -10982,10 +11037,15 @@
     {
      "nom": "Décès du fils Antoine Sisquet, matelot, Padern, Cote 100NUM/5E270/8, image 207, acte 18",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504755/504933:543383:543388:543390:504755/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 25",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
     }
    ],
-   "naissance": "vers 1785",
-   "note": "Il habite Durban avant son mariage. Un Antoine Sisquet est maire de Padern de 1840 à 1843. Aucun acte ne dit que c'est lui. On le reconnaît seulement à sa signature : celle du père, le 12 octobre 1840, ressemble à celle du maire, cinq semaines plus tard. Aucun autre Antoine Sisquet adulte n'a été vu à Padern."
+   "naissance": "24 février 1784",
+   "note": "Il habite Durban avant son mariage. Un Antoine Sisquet est maire de Padern de 1840 à 1843. Aucun acte ne dit que c'est lui. On le reconnaît seulement à sa signature : celle du père, le 12 octobre 1840, ressemble à celle du maire, cinq semaines plus tard. Aucun autre Antoine Sisquet adulte n'a été vu à Padern.",
+   "lieu_naissance": "Durban-Corbières, Aude"
   },
   {
    "sosa": 235,
@@ -11078,9 +11138,14 @@
     {
      "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
     }
    ],
-   "lieu_naissance": "Padern, Aude"
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "10 novembre 1798 à Tuchan"
   },
   {
    "sosa": 253,
@@ -11107,9 +11172,19 @@
     {
      "nom": "Décès de Marguerite Bertrand, femme de Jean, Padern, Cote 100NUM/5E270/5, image 187",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
     }
    ],
-   "naissance": "vers 1781"
+   "naissance": "25 juillet 1776",
+   "lieu_naissance": "Padern, Aude",
+   "mariage": "10 novembre 1798 à Tuchan"
   },
   {
    "sosa": 254,
@@ -12293,13 +12368,13 @@
   },
   {
    "sosa": 464,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Antoine",
    "nom": "Bertrand",
-   "deces": "après novembre 1778",
-   "metier": "Ménager",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "deces": "après novembre 1798",
+   "metier": "Ménager, cultivateur",
+   "note": "L'acte de mariage de Jean Martin, en 1798, le nomme et confirme le baptême de 1778. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12308,18 +12383,22 @@
     {
      "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
     }
    ]
   },
   {
    "sosa": 504,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Antoine",
    "nom": "Bertrand",
-   "deces": "après novembre 1778",
-   "metier": "Ménager",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "deces": "après novembre 1798",
+   "metier": "Ménager, cultivateur",
+   "note": "L'acte de mariage de Jean Martin, en 1798, le nomme et confirme le baptême de 1778. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12328,17 +12407,21 @@
     {
      "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
     }
    ]
   },
   {
    "sosa": 465,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Marie",
    "nom": "Bertrand",
-   "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "deces": "après novembre 1798",
+   "note": "L'acte de mariage de Jean Martin, en 1798, la nomme et confirme le baptême de 1778. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12347,17 +12430,21 @@
     {
      "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
     }
    ]
   },
   {
    "sosa": 505,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Marie",
    "nom": "Bertrand",
-   "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "deces": "après novembre 1798",
+   "note": "L'acte de mariage de Jean Martin, en 1798, la nomme et confirme le baptême de 1778. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12366,6 +12453,10 @@
     {
      "nom": "Baptême de Françoise Bertrand, Padern, Cote 100NUM/5E270/1, image 118",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
     }
    ]
   },
@@ -12376,7 +12467,7 @@
    "prenoms": "Jean",
    "nom": "Bertrand",
    "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "Il est le parrain de Jean Martin, en 1778. Le mariage de 1798 confirme que ce baptême est le bon. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12391,7 +12482,7 @@
    "prenoms": "Jean",
    "nom": "Bertrand",
    "deces": "après novembre 1778",
-   "note": "Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "Il est le parrain de Jean Martin, en 1778. Le mariage de 1798 confirme que ce baptême est le bon. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12407,7 +12498,7 @@
    "nom": "Bertrand",
    "deces": "après janvier 1788",
    "metier": "Ménager",
-   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "On l'appelle Siré. Le mariage de 1798 confirme que Jean Martin est bien le fils d'Antoine et de Marie Bertrand. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
@@ -12431,7 +12522,7 @@
    "nom": "Bertrand",
    "deces": "après janvier 1788",
    "metier": "Ménager",
-   "note": "On l'appelle Siré. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "On l'appelle Siré. Le mariage de 1798 confirme que Jean Martin est bien le fils d'Antoine et de Marie Bertrand. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême d'André Sauveur Bertrand, Padern, Cote 100NUM/5E270/1, image 95",
@@ -12456,7 +12547,7 @@
    "naissance": "vers 1715",
    "deces": "27 janvier 1788",
    "lieu_deces": "Padern, Aude",
-   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "Elle vient de Paziols. Le mariage de 1798 confirme que Jean Martin est bien le fils d'Antoine et de Marie Bertrand. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12481,7 +12572,7 @@
    "naissance": "vers 1715",
    "deces": "27 janvier 1788",
    "lieu_deces": "Padern, Aude",
-   "note": "Elle vient de Paziols. Le baptême de 1778 est très probablement celui de Jean Martin : le prénom est rare et l'âge correspond. Aucun acte ne relie encore les deux noms expressément. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "note": "Elle vient de Paziols. Le mariage de 1798 confirme que Jean Martin est bien le fils d'Antoine et de Marie Bertrand. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
    "sources": [
     {
      "nom": "Baptême de Jean Martin Bertrand, Padern, Cote 100NUM/5E270/1, image 126",
@@ -12513,8 +12604,21 @@
     {
      "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 18",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 25",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
     }
-   ]
+   ],
+   "mariage": "12 février 1782 à Durban-Corbières"
   },
   {
    "sosa": 469,
@@ -12531,8 +12635,21 @@
     {
      "nom": "Mariage d'Antoine Sisquet et Marie Vié, Padern, Cote 100NUM/5E270/4, image 118 et 119, acte 1",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504751/504933:543383:543388:543389:504751/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 18",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 25",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
     }
-   ]
+   ],
+   "mariage": "12 février 1782 à Durban-Corbières"
   },
   {
    "sosa": 470,
@@ -12540,7 +12657,7 @@
    "bref": "",
    "prenoms": "Alexis",
    "nom": "Vié",
-   "naissance": "vers 1764",
+   "naissance": "janvier 1776",
    "deces": "25 septembre 1829",
    "lieu_deces": "Padern, Aude",
    "metier": "Ménager, cultivateur",
@@ -12565,8 +12682,19 @@
     {
      "nom": "Décès de Marie Fontanel, Padern, Cote 100NUM/5E270/7, image 167, acte 11",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 128",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
     }
-   ]
+   ],
+   "lieu_naissance": "Félines-Termenès, Aude",
+   "mariage": "25 février 1794 à Félines-Termenès",
+   "note": "Son acte de décès lui donne 65 ans. Son baptême et son mariage montrent qu'il en avait 53. Un autre baptême, en novembre 1775, porte les mêmes parents, le même parrain et la même marraine. Il est couvert de taches et le prénom de l'enfant se lit mal : c'est peut-être le même enfant, écrit deux fois."
   },
   {
    "sosa": 471,
@@ -12591,10 +12719,16 @@
     {
      "nom": "Décès de Marie Fontanel, Padern, Cote 100NUM/5E270/7, image 167, acte 11",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
     }
    ],
-   "naissance": "vers 1774",
-   "lieu_deces": "Padern, Aude"
+   "naissance": "vers 1776",
+   "lieu_deces": "Padern, Aude",
+   "mariage": "25 février 1794 à Félines-Termenès",
+   "note": "Son acte de mariage la dit née en 1776. Son acte de décès donne deux ans de plus."
   },
   {
    "sosa": 304,
@@ -12815,6 +12949,314 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta02306faaddead8d7/daogrp/0/17"
     }
    ]
+  },
+  {
+   "sosa": 466,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Joseph",
+   "nom": "Bertrand",
+   "metier": "Ménager",
+   "deces": "après juillet 1776",
+   "note": "Son lien avec les autres Bertrand de Padern n'est pas connu. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 506,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Joseph",
+   "nom": "Bertrand",
+   "metier": "Ménager",
+   "deces": "après juillet 1776",
+   "note": "Son lien avec les autres Bertrand de Padern n'est pas connu. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 467,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Bertrand",
+   "deces": "après novembre 1798",
+   "note": "Elle porte le même nom que la mère de Jean Martin. Ce sont deux femmes. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 507,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Bertrand",
+   "deces": "après novembre 1798",
+   "note": "Elle porte le même nom que la mère de Jean Martin. Ce sont deux femmes. C'est le même couple que celui de l'autre branche : deux frères Bertrand sont ancêtres de Paul-Henri.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, Tuchan, Cote 100NUM/5E401/4, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Bertrand, Padern, Cote 100NUM/5E270/1, image 114",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 448,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Picard",
+   "deces": "après mars 1762",
+   "note": "Le lien avec Paul Picard est probable, pas prouvé : aucun acte ne nomme les parents de Paul à l'âge adulte.",
+   "sources": [
+    {
+     "nom": "Baptême de Paul Picard, Paziols, Cote 100NUM/5E276/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Picard, Paziols, Cote 100NUM/5E276/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Baissas et Marie Picard, Paziols, Cote 100NUM/5E276/1, image 49",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 449,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Claire",
+   "nom": "Loumagne",
+   "deces": "après mars 1762",
+   "note": "Sa sœur Marie est de Duilhac. Le lien avec Paul Picard est probable, pas prouvé : aucun acte ne nomme les parents de Paul à l'âge adulte.",
+   "sources": [
+    {
+     "nom": "Baptême de Paul Picard, Paziols, Cote 100NUM/5E276/1, image 84",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Picard, Paziols, Cote 100NUM/5E276/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 896,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "François",
+   "nom": "Picard",
+   "deces": "après mars 1754",
+   "note": "En 1754, il est le parrain de sa petite-fille Marie. Le lien avec Paul Picard est probable, pas prouvé : aucun acte ne nomme les parents de Paul à l'âge adulte.",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Picard, Paziols, Cote 100NUM/5E276/1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Baissas et Marie Picard, Paziols, Cote 100NUM/5E276/1, image 49",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 897,
+   "preuve": "recoupe",
+   "bref": "",
+   "prenoms": "Marie",
+   "nom": "Latiaque",
+   "deces": "avant octobre 1751",
+   "note": "Son nom se lit mal. Elle est la mère de Marie Picard, mariée en 1751. Qu'elle soit la mère de Pierre se déduit de cet acte, où Pierre est dit frère de la mariée. Le lien avec Paul Picard est probable, pas prouvé : aucun acte ne nomme les parents de Paul à l'âge adulte.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Baissas et Marie Picard, Paziols, Cote 100NUM/5E276/1, image 49",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 936,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Pierre",
+   "nom": "Sisquet",
+   "deces": "avant février 1782",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 937,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Anne",
+   "nom": "Sirven",
+   "deces": "après février 1782",
+   "note": "Elle donne son accord au mariage de son fils.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 938,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Étienne",
+   "nom": "Vidal",
+   "metier": "Travailleur",
+   "deces": "après juillet 1782",
+   "note": "Il est le parrain de son petit-fils Joseph.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Sisquet, Durban-Corbières, Cote 100NUM/5E124/2, image 18",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 939,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Magdeleine",
+   "nom": "Fabre",
+   "deces": "avant février 1782",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sisquet et Rose Vidal, Durban-Corbières, Cote 100NUM/5E124/2, image 17",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 770,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Jean",
+   "nom": "Alquier",
+   "deces": "après mars 1763",
+   "note": "Il est le parrain de sa petite-fille Anne.",
+   "sources": [
+    {
+     "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 940,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marc",
+   "nom": "Vié",
+   "metier": "Brassier, puis négociant",
+   "deces": "après février 1794",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 128",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 941,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Marianne",
+   "nom": "Bernade",
+   "deces": "après février 1794",
+   "note": "Le baptême de 1776 l'appelle Marie.",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Alexis Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 128",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Vié, Félines-Termenès, Cote 100NUM/5E137/1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 942,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Alexis",
+   "nom": "Fontanel",
+   "metier": "Ménager",
+   "deces": "après février 1794",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 943,
+   "preuve": "acte",
+   "bref": "",
+   "prenoms": "Rose",
+   "nom": "Lesque",
+   "deces": "après février 1794",
+   "note": "L'orthographe de son nom est difficile à lire.",
+   "sources": [
+    {
+     "nom": "Mariage d'Alexis Vié et Marie Fontanel, Félines-Termenès, Cote 100NUM/AC137/1E6, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -12864,14 +13306,9 @@
    "texte": "Le mariage de Barnabé Mainguenaud et de Jeanne Barraud est antérieur à avril 1774, date du baptême de leur fils Pierre. Il n'apparaît pas dans les registres de Rouffignac conservés de 1761 à 1767, ni à partir de juin 1772. Il tombe probablement entre les deux, là où la paroisse n'a plus de registre en ligne, ou dans une paroisse voisine. Il n'y a pas non plus de registre entre 1715 et 1745, où chercher un baptême de Barnabé vers 1739."
   },
   {
-   "sosa": 232,
-   "titre": "Le mariage de Jean Martin et Marguerite Bertrand",
-   "texte": "Ce couple est deux fois ancêtre de Paul-Henri. Leur mariage n'est pas dans les registres de Padern des ans VI et IX. Il est sans doute dans celui de Tuchan, qui réunit les mariages du canton des ans VII et VIII, cote 100NUM/5E401/4. Ses images ne s'ouvrent pas en ligne : le site indique que sa communication est soumise à conditions. L'acte nommerait les parents de Marguerite, inconnus, et dirait si le baptême de 1778 est bien celui de Jean Martin."
-  },
-  {
    "sosa": 224,
    "titre": "Les Picard avant Padern",
-   "texte": "La sœur de Paul Picard habite Paziols en 1789. Un Pierre Picard de Paziols est parrain à Padern en 1766. Les parents de Paul sont donc à chercher dans les registres de Paziols. Son mariage avec Louise Alquié, avant septembre 1798, les nommerait aussi : il n'est pas dans ce qui reste des registres de Padern, où manquent les ans III et IV. Ceux de Paziols, cotes 100NUM/5E276/1 et 100NUM/AC276/1E4, sont annoncés en ligne. Pour le premier, le site répond que sa communication « est soumise à certaine(s) condition(s) » : il n'a pas été ouvert. Un soldat, Marcel Picard, naît à Paziols le 7 février 1793, fils de Joseph Picard et de Claire Cartade (Mémoire des hommes, cote SHD GR 21 YC 941). Son lien avec Paul n'est pas prouvé."
+   "texte": "Un Paul Picard est baptisé à Paziols en mars 1762, fils de Pierre Picard et de Claire Loumagne. C'est probablement le maréchal-ferrant de Padern. Son mariage avec Louise Alquié, avant septembre 1798, nommerait ses parents. Il n'est ni à Padern, ni à Tuchan pour les ans VII et VIII, ni dans les années lues de Paziols : 1790, 1791, ans II, V et VI. Les ans III et IV semblent manquer aux deux endroits. Le mariage de Pierre et de Claire n'est ni à Paziols de 1750 à 1754, ni à Duilhac de 1747 à 1754. Un soldat, Marcel Picard, naît à Paziols le 7 février 1793, fils de Joseph Picard et de Claire Cartade (Mémoire des hommes, cote SHD GR 21 YC 941). Son lien avec Paul n'est pas prouvé."
   },
   {
    "sosa": 476,
@@ -12886,7 +13323,7 @@
   {
    "sosa": 468,
    "titre": "Les Sisquet de Durban",
-   "texte": "Antoine Sisquet vient de Durban-Corbières. Son baptême, vers 1785, et les décès de ses parents Pierre Sisquet et Rose Vidal devraient y être. Les registres sont annoncés en ligne (cotes 100NUM/5E124/2, 1780-1799, et 100NUM/5E124/4, 1809-1823), mais les images ne se sont pas ouvertes : le site indique que leur communication est soumise à conditions."
+   "texte": "Le mariage de Pierre Sisquet et Rose Vidal et le baptême d'Antoine sont trouvés à Durban. Restent à chercher les décès de Pierre et de Rose, et les mariages de leurs parents. Les registres suivants sont les cotes 100NUM/5E124/1 (avant 1780) et 100NUM/5E124/4 (1809-1823)."
   },
   {
    "sosa": 32,
@@ -12895,8 +13332,8 @@
   },
   {
    "sosa": 470,
-   "titre": "Les Vié avant Padern",
-   "texte": "Baptiste Vié, fils d'Alexis et de Marie Fontanel, est né en 1812 et son acte vient de la mairie de Félines. C'est probablement Félines-Termenès, dans l'Aude. Ses registres sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
+   "titre": "Les Vié et les Fontanel à Félines-Termenès",
+   "texte": "Le mariage d'Alexis Vié et Marie Fontanel et le baptême d'Alexis sont trouvés. Restent le baptême de Marie, vers 1776, la naissance de leur fille Marie Vié, vers 1800, et les mariages de leurs parents. Ils sont à chercher dans les cotes 100NUM/5E137/1 et 100NUM/AC137/1E6."
   },
   {
    "sosa": 94,
@@ -12906,7 +13343,7 @@
   {
    "sosa": 384,
    "titre": "Les Pla à Cucugnan",
-   "texte": "Étienne Pla et Élisabeth Chavannette vivent à Cucugnan. Les décès de leurs parents n'ont pas été trouvés à Duilhac dans les années lues, et sont donc sans doute à Cucugnan. Ses registres (cotes 100NUM/5E113/3, 4 et 6) sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
+   "texte": "Le baptême d'Étienne Pla est trouvé à Cucugnan. Restent son mariage avec Élisabeth Chabanette, qui n'est pas dans les pages lues de 1787 à 1792, celui de Claude Pla et Marianne Alquier, et leurs décès. Les registres d'après 1792 (cotes 100NUM/5E113/3, 4 et 6) n'ont pas pu être ouverts : la recherche du site ne renvoie rien."
   },
   {
    "sosa": 323,
@@ -13097,6 +13534,22 @@
   "Airvault": [
    46.826,
    -0.137
+  ],
+  "Tuchan": [
+   42.8903,
+   2.7203
+  ],
+  "Paziols": [
+   42.8597,
+   2.7213
+  ],
+  "Durban-Corbières": [
+   42.9975,
+   2.8192
+  ],
+  "Félines-Termenès": [
+   42.9872,
+   2.6133
   ]
  },
  "actes": [
@@ -14705,7 +15158,7 @@
    "date": "11 novembre 1778",
    "titre": "Baptême de Jean Martin Bertrand",
    "commune": "Padern",
-   "dit": "Il est né la veille. Il est fils d'Antoine Bertrand et de Marie Bertrand. Son parrain est son grand-père paternel Jean Bertrand, sa marraine sa grand-mère maternelle Marguerite Rolland. C'est très probablement l'ancêtre de Paul-Henri. Cote 100NUM/5E270/1, image 126.",
+   "dit": "Il est né la veille. Il est fils d'Antoine Bertrand et de Marie Bertrand. Son parrain est son grand-père paternel Jean Bertrand, sa marraine sa grand-mère maternelle Marguerite Rolland. L'acte de mariage de 1798 confirme que c'est l'ancêtre de Paul-Henri. Cote 100NUM/5E270/1, image 126.",
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
    "fichier": "actes/aude-100num-5e270-1-image-126.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 126. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
@@ -16133,6 +16586,141 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
    "fichier": "actes/vienne-9-e-272-6-1-image-3.webp",
    "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 novembre 1798",
+   "titre": "Mariage de Jean Martin Bertrand et Marguerite Bertrand",
+   "commune": "Tuchan",
+   "dit": "Jean Martin est le fils d'Antoine Bertrand et de Marie Bertrand. Marguerite est la fille de Joseph Bertrand et d'une autre Marie Bertrand. Tous sont de Padern. L'acte continue sur l'image 176. Cote 100NUM/5E401/4, image 175.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710",
+   "fichier": "actes/aude-100num-5e401-4-image-175.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E401/4, image 175. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "28 juillet 1776",
+   "titre": "Baptême de Marguerite Bertrand",
+   "commune": "Padern",
+   "dit": "Née le 25 juillet, elle est la fille de Joseph Bertrand, ménager, et de Marie Bertrand. Son frère Étienne est le parrain. Cote 100NUM/5E270/1, image 114.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+   "fichier": "actes/aude-100num-5e270-1-image-114.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E270/1, image 114. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 mars 1799",
+   "titre": "Mariage où Paul Picard est témoin",
+   "commune": "Tuchan",
+   "dit": "Paul Picard, agent municipal de Padern, est témoin. L'acte lui donne trente-six ans. Cote 100NUM/5E401/4, image 188.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710",
+   "fichier": "actes/aude-100num-5e401-4-image-188.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E401/4, image 188. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "octobre 1796",
+   "titre": "Mariage de Pierre Jean Bertrand et Jeanne Sirven",
+   "commune": "Paziols",
+   "dit": "Paul Picard est témoin et parent des mariés. Il habite Padern. L'acte lui donne trente ans. Cote 100NUM/5E276/2, image 46.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504830/504933:543439:543444:543446:504830/1107/1710",
+   "fichier": "actes/aude-100num-5e276-2-image-46.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E276/2, image 46. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "mars 1762",
+   "titre": "Baptême de Paul Picard",
+   "commune": "Paziols",
+   "dit": "Paul est le fils de Pierre Picard et de Claire Loumagne, mariés à Paziols. Le parrain est son oncle, Paul Picard. C'est probablement notre Paul Picard. Cote 100NUM/5E276/1, image 84.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710",
+   "fichier": "actes/aude-100num-5e276-1-image-84.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E276/1, image 84. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "2 mars 1754",
+   "titre": "Baptême de Marie Picard",
+   "commune": "Paziols",
+   "dit": "Marie, née la veille, est la fille de Pierre Picard et de Claire Loumagne. Le parrain est François Picard, son grand-père. Cote 100NUM/5E276/1, image 60.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710",
+   "fichier": "actes/aude-100num-5e276-1-image-60.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E276/1, image 60. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "5 octobre 1751",
+   "titre": "Mariage de Jean Baissas et Marie Picard",
+   "commune": "Paziols",
+   "dit": "La mariée est la fille de François Picard et d'une mère déjà morte, dont le nom se lit mal. Son père et son frère Pierre sont là. Cote 100NUM/5E276/1, image 49.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710",
+   "fichier": "actes/aude-100num-5e276-1-image-49.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E276/1, image 49. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "12 février 1782",
+   "titre": "Mariage de Pierre Sisquet et Rose Vidal",
+   "commune": "Durban-Corbières",
+   "dit": "Pierre, travailleur, est le fils de feu Pierre Sisquet et d'Anne Sirven. Rose est la fille d'Étienne Vidal, travailleur, et de feue Magdeleine Fabre. Cote 100NUM/5E124/2, image 17.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710",
+   "fichier": "actes/aude-100num-5e124-2-image-17.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/2, image 17. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 juillet 1782",
+   "titre": "Baptême de Joseph Sisquet",
+   "commune": "Durban-Corbières",
+   "dit": "Joseph, né la veille, est le fils de Pierre Sisquet et de Rose Vidal. Le parrain est son grand-père, Étienne Vidal. Cote 100NUM/5E124/2, image 18.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710",
+   "fichier": "actes/aude-100num-5e124-2-image-18.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/2, image 18. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "24 février 1784",
+   "titre": "Baptême d'Antoine Sisquet",
+   "commune": "Durban-Corbières",
+   "dit": "Antoine, né le jour même, est le fils de Pierre Sisquet et de Rose Vidal. Cote 100NUM/5E124/2, image 25.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710",
+   "fichier": "actes/aude-100num-5e124-2-image-25.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E124/2, image 25. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1er septembre 1765",
+   "titre": "Baptême d'Étienne Pla",
+   "commune": "Cucugnan",
+   "dit": "Étienne, né le 29 août, est le fils de Claude Pla et de Marianne Alquier. En danger de mort, il a d'abord été baptisé à la maison. Cote 100NUM/5E113/2, image 40.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+   "fichier": "actes/aude-100num-5e113-2-image-40.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "2 mars 1763",
+   "titre": "Baptême d'Anne Pla",
+   "commune": "Cucugnan",
+   "dit": "Anne, née la veille, est la fille de Claude Pla et de Marianne Alquier. Le parrain est Jean Alquier, son grand-père maternel. Cote 100NUM/5E113/2, image 34.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+   "fichier": "actes/aude-100num-5e113-2-image-34.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 34. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 février 1794",
+   "titre": "Mariage d'Alexis Vié et Marie Fontanel",
+   "commune": "Félines-Termenès",
+   "dit": "Alexis est le fils de Marc Vié, négociant, et de Marianne Bernade. Marie est la fille d'Alexis Fontanel, ménager, et de Rose Lesque. Ils ont dix-huit ans tous les deux. Cote 100NUM/AC137/1E6, image 47.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+   "fichier": "actes/aude-100num-ac137-1e6-image-47.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 47. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "28 janvier 1776",
+   "titre": "Baptême d'Alexis Vié",
+   "commune": "Félines-Termenès",
+   "dit": "Alexis est le fils de Marc Vié, brassier, et de Marie Bernade. Le parrain est son oncle Alexis Vié, la marraine sa tante Marguerite Vié. Cote 100NUM/5E137/1, image 128.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+   "fichier": "actes/aude-100num-5e137-1-image-128.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 128. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "4 août 1774",
+   "titre": "Baptême de Jeanne Vié",
+   "commune": "Félines-Termenès",
+   "dit": "Jeanne est la fille de Marc Vié, brassier, et de Marianne Bernade. Vingt ans plus tard, elle épouse le frère de Marie Fontanel. Cote 100NUM/5E137/1, image 122.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+   "fichier": "actes/aude-100num-5e137-1-image-122.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E137/1, image 122. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -19326,6 +19914,27 @@
        "passage": "paule burjade agée d'environ vaintetrois ans fille légitime de Joseph Burjade […] jai oublié de le transcrire sur le present registre et non sur lotre par mégarde"
       }
      ]
+    },
+    {
+     "sosa": 192,
+     "titre": "Baptisé à la maison, en danger de mort",
+     "texte": "Étienne Pla naît à Cucugnan le 29 août 1765. On le croit perdu : il est baptisé à la maison, sans doute par son grand-père Jean Pla. Trois jours plus tard, le curé complète la cérémonie à l'église. Étienne survit.",
+     "cle": "baptise-a-la-maison",
+     "image": "actes/aude-100num-5e113-2-image-40.webp",
+     "legende": "Baptême d'Étienne Pla, 1er septembre 1765",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+     "confiance": 74,
+     "pourquoi": "Le baptême est lu, mais le nom du grand-père est un ajout difficile à lire. Que cet Étienne soit l'ancêtre de Paul-Henri vient des parents que lui donne un arbre.",
+     "sources": [
+      {
+       "document": "Baptême d'Étienne Pla",
+       "date": "1765-09-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E113/2, image 40",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
+       "passage": "ont eté suppléer les ceremonies du bapteme a etiene pla fils legitime et naturel a claude pla et a marianne alquier"
+      }
+     ]
     }
    ]
   },
@@ -20343,14 +20952,14 @@
     {
      "sosa": 470,
      "titre": "Une maison sur la place",
-     "texte": "Alexis Vié meurt le 25 septembre 1829 dans sa maison de la place publique de Padern, à 65 ans. Sa veuve Marie Fontanel vit encore en 1843, au mariage de leur fils Baptiste.",
+     "texte": "Alexis Vié meurt le 25 septembre 1829 dans sa maison de la place publique de Padern, à 65 ans selon l'acte. Son baptême, en janvier 1776, ne lui en donne que 53. Sa veuve Marie Fontanel vit encore en 1843, au mariage de leur fils Baptiste.",
      "cle": "une-maison-sur-la-place",
      "image": "actes/aude-100num-5e270-5-image-127.webp",
      "legende": "Décès d'Alexis Vié, 26 septembre 1829",
      "credit": "Archives départementales de l'Aude, 100NUM/5E270/5, image 127. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504752/504933:543383:543388:543389:504752/1107/1710",
-     "confiance": 97,
-     "pourquoi": "L'adresse, l'âge et la présence de la veuve sont écrits.",
+     "confiance": 85,
+     "pourquoi": "L'adresse, l'âge et la présence de la veuve sont écrits. L'âge ne va pas avec le baptême et le mariage, lus à Félines-Termenès.",
      "sources": [
       {
        "document": "Décès d'Alexis Vié",
@@ -20365,6 +20974,13 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E270/7, image 16, acte 2",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504754/504933:543383:543388:543389:504754/1107/1710",
        "passage": "Pierre François Baptiste Vié […] fils majeur de feu Alexis Vié […] et de Marie Fontanel sans profession mariés et domiciliés à la présente commune, ici présente et consentante"
+      },
+      {
+       "document": "Baptême d'Alexis Vié",
+       "date": "1776-01-28",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 128",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "alexis vié fils legitime et naturel de marc vié brassier"
       }
      ]
     },
@@ -20434,7 +21050,7 @@
     {
      "sosa": 471,
      "titre": "Vingt ans de veuvage chez son fils",
-     "texte": "Marie Fontanel perd son mari Alexis Vié en 1829. Elle meurt en novembre 1849, à 75 ans, chez leur fils Baptiste.",
+     "texte": "Marie Fontanel perd son mari Alexis Vié en 1829. Elle meurt en novembre 1849, à 75 ans selon l'acte, chez leur fils Baptiste.",
      "cle": "vingt-ans-de-veuvage-chez-son-fils",
      "image": "actes/aude-100num-5e270-7-image-167.webp",
      "legende": "Décès de Marie Fontanel, novembre 1849",
@@ -20512,6 +21128,193 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E270/6, image 65, acte 15",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504753/504933:543383:543388:543389:504753/1107/1710",
        "passage": "Louise Alquié âgée de quatre vingts ans épouse de feu Paul Picard, maréchal à forge […] est décédée"
+      }
+     ]
+    },
+    {
+     "sosa": 232,
+     "titre": "Il se marie le jour de ses vingt ans",
+     "texte": "Jean Martin Bertrand est né le 10 novembre 1778. Il épouse Marguerite Bertrand à Tuchan le 10 novembre 1798, le jour de ses vingt ans. Elle a vingt-deux ans. Aucun des deux ne sait signer.",
+     "cle": "marie-le-jour-de-ses-vingt-ans",
+     "image": "actes/aude-100num-5e401-4-image-175.webp",
+     "legende": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, 10 novembre 1798",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E401/4, image 175. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710",
+     "confiance": 92,
+     "pourquoi": "L'acte de mariage est lu. Il cite l'acte de naissance du marié, avec le jour. La date du calendrier révolutionnaire, 20 brumaire an VII, est convertie.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Martin Bertrand et Marguerite Bertrand",
+       "date": "1798-11-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E401/4, image 175",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710",
+       "passage": "Bertrand Cultivateur agé de vingt ans, natif et domicilié dans la Commune de paderne"
+      }
+     ]
+    },
+    {
+     "sosa": 233,
+     "titre": "Quatre parents, un seul nom",
+     "texte": "Au mariage de 1798, le marié et la mariée s'appellent Bertrand. Leurs quatre parents aussi. Les deux mères portent même le même prénom, Marie.",
+     "cle": "quatre-parents-bertrand",
+     "image": "actes/aude-100num-5e401-4-image-175.webp",
+     "legende": "Mariage de Jean Martin Bertrand et Marguerite Bertrand, 10 novembre 1798",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E401/4, image 175. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710",
+     "confiance": 93,
+     "pourquoi": "L'acte est lu et nomme les quatre parents. Le baptême de Marguerite confirme les siens. Aucun acte lu ne dit si les deux familles sont parentes.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Martin Bertrand et Marguerite Bertrand",
+       "date": "1798-11-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E401/4, image 175",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710",
+       "passage": "fils legitime a antoine Bertrand Cultivateur et a marie Bertrand mariés"
+      },
+      {
+       "document": "Baptême de Marguerite Bertrand",
+       "date": "1776-07-28",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E270/1, image 114",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504748/504933:543383:543384:543385:504748/1107/1710",
+       "passage": "marguerite bertrand fille naturelle et legitime de joseph bertrand menager et de marie bertrand mariés née le vingt cinq dudit mois"
+      }
+     ]
+    },
+    {
+     "sosa": 224,
+     "titre": "Sans doute né à Paziols",
+     "texte": "En mars 1762, un Paul Picard est baptisé à Paziols. Il est le fils de Pierre Picard et de Claire Loumagne. En 1796, Paul Picard de Padern est témoin à Paziols, au mariage d'un parent. C'est probablement le même homme.",
+     "cle": "un-paul-picard-baptise-a-paziols",
+     "image": "actes/aude-100num-5e276-1-image-84.webp",
+     "legende": "Baptême de Paul Picard, mars 1762",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E276/1, image 84. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710",
+     "confiance": 72,
+     "pourquoi": "Les actes sont lus. Aucun ne nomme les parents de Paul adulte. Ses âges varient : né vers 1759, 1762 ou 1766 selon les actes. Le lien se déduit du nom, du village et de la parenté.",
+     "sources": [
+      {
+       "document": "Baptême de Paul Picard",
+       "date": "1762-03-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E276/1, image 84",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504829/504933:543439:543440:543441:504829/1107/1710",
+       "passage": "a été baptisé paul picard"
+      },
+      {
+       "document": "Mariage de Pierre Jean Bertrand et Jeanne Sirven",
+       "date": "1796",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E276/2, image 46",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504830/504933:543439:543444:543446:504830/1107/1710",
+       "passage": "tous parents des parties et habitants de cette commune Excepté Paul Picard qui habite Padern"
+      },
+      {
+       "document": "Mariage où Paul Picard est témoin",
+       "date": "1799-03-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E401/4, image 188",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/525295/504933:544749:544764:544767:525295/1107/1710",
+       "passage": "agé de trente six ans"
+      }
+     ]
+    },
+    {
+     "sosa": 234,
+     "titre": "Le futur Padernais naît à Durban",
+     "texte": "Antoine Sisquet naît à Durban le 24 février 1784 et y reçoit le baptême le jour même. Son père n'est pas là. À trente-quatre ans, il se marie à Padern et y reste.",
+     "cle": "ne-et-baptise-a-durban",
+     "image": "actes/aude-100num-5e124-2-image-25.webp",
+     "legende": "Baptême d'Antoine Sisquet, 24 février 1784",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E124/2, image 25. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710",
+     "confiance": 93,
+     "pourquoi": "Le baptême est lu et nomme les deux parents que donne son acte de mariage de 1819.",
+     "sources": [
+      {
+       "document": "Baptême d'Antoine Sisquet",
+       "date": "1784-02-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/2, image 25",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710",
+       "passage": "a eté baptisé antoine sisquet né aujourdhui fils de pierre sisquet"
+      }
+     ]
+    },
+    {
+     "sosa": 468,
+     "titre": "Un premier fils cinq mois après les noces",
+     "texte": "Pierre Sisquet épouse Rose Vidal à Durban le 12 février 1782. Leur fils Joseph naît le 25 juillet, cinq mois plus tard. Le grand-père Étienne Vidal est le parrain.",
+     "cle": "cinq-mois-apres-les-noces",
+     "image": "actes/aude-100num-5e124-2-image-17.webp",
+     "legende": "Mariage de Pierre Sisquet et Rose Vidal, 12 février 1782",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E124/2, image 17. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710",
+     "confiance": 93,
+     "pourquoi": "Les deux actes sont lus et nomment le même couple.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Sisquet et Rose Vidal",
+       "date": "1782-02-12",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/2, image 17",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710",
+       "passage": "rose vidal fille legitime et naturelle d'Etienne vidal"
+      },
+      {
+       "document": "Baptême de Joseph Sisquet",
+       "date": "1782-07-26",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E124/2, image 18",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503894/504933:541309:541310:541312:503894/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 470,
+     "titre": "Un frère et une sœur épousent une sœur et un frère",
+     "texte": "Le 25 février 1794, à dix heures, Alexis Vié épouse Marie Fontanel à Félines-Termenès. Le même jour, à la même heure, sa sœur Jeanne épouse Marc, le frère de Marie. Marc a seize ans, Alexis et Marie dix-huit, Jeanne vingt.",
+     "cle": "un-double-mariage",
+     "image": "actes/aude-100num-ac137-1e6-image-47.webp",
+     "legende": "Mariage d'Alexis Vié et Marie Fontanel, 25 février 1794",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 47. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+     "confiance": 91,
+     "pourquoi": "Les deux actes se suivent dans le registre et nomment les mêmes parents. L'encre est tachée et certains mots sont difficiles.",
+     "sources": [
+      {
+       "document": "Mariage d'Alexis Vié et Marie Fontanel",
+       "date": "1794-02-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 47",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+       "passage": "alexis vié agé de dix huit ans menager"
+      },
+      {
+       "document": "Baptême de Jeanne Vié",
+       "date": "1774-08-04",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 122",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 940,
+     "titre": "De brassier à négociant",
+     "texte": "En 1776, au baptême de son fils Alexis, Marc Vié est brassier : il loue ses bras. En 1794, au mariage du même fils, il est négociant.",
+     "cle": "de-brassier-a-negociant",
+     "image": "actes/aude-100num-ac137-1e6-image-47.webp",
+     "legende": "Mariage d'Alexis Vié et Marie Fontanel, 25 février 1794",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 47. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+     "confiance": 85,
+     "pourquoi": "Les deux actes sont lus. Un homonyme reste possible, mais les parents portent les mêmes noms dans les deux actes.",
+     "sources": [
+      {
+       "document": "Mariage d'Alexis Vié et Marie Fontanel",
+       "date": "1794-02-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC137/1E6, image 47",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506273/504933:541523:541524:541526:506273/1107/1710",
+       "passage": "fils de marc vié négotiant"
+      },
+      {
+       "document": "Baptême d'Alexis Vié",
+       "date": "1776-01-28",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E137/1, image 128",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504130/504933:541523:541524:541527:504130/1107/1710",
+       "passage": "alexis vié fils legitime et naturel de marc vié brassier"
       }
      ]
     }
