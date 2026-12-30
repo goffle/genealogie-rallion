@@ -2246,7 +2246,7 @@
    "sosa": 80,
    "prenoms": "Martin",
    "nom": "Pannier",
-   "naissance": "vers 1790",
+   "naissance": "21 mai 1790",
    "deces": "10 février 1875",
    "preuve": "acte",
    "bref": "",
@@ -2282,6 +2282,10 @@
     {
      "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
+    },
+    {
+     "nom": "Baptême de Martin Pannier, Borcq-sur-Airvault, Cote 6 E 41 1, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/2"
     }
    ],
    "lieu_naissance": "Borcq-sur-Airvault, Deux-Sèvres",
@@ -3533,6 +3537,18 @@
     {
      "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
+    },
+    {
+     "nom": "Baptême de Martin Pannier, Borcq-sur-Airvault, Cote 6 E 41 1, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/2"
+    },
+    {
+     "nom": "Sépulture de Marianne Rigault, Borcq-sur-Airvault, Cote 6 E 41 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3"
+    },
+    {
+     "nom": "Décès de Marie Jeanne Bedin, Borcq-sur-Airvault, Cote 4 E 43 10, image 9, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf78916c986b9a415/daogrp/0/9"
     }
    ],
    "metier": "Cultivateur"
@@ -3542,7 +3558,7 @@
    "prenoms": "Marie Jeanne",
    "nom": "Bedin",
    "naissance": "vers 1755",
-   "deces": "1838",
+   "deces": "3 juillet 1838",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -3557,9 +3573,19 @@
     {
      "nom": "Mariage de Martin Pannier et Louise Proust, Messais, Cote 9 E 184 3, images 71 et 72",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa07ab8886403b24d/daogrp/0/71"
+    },
+    {
+     "nom": "Baptême de Martin Pannier, Borcq-sur-Airvault, Cote 6 E 41 1, image 2",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/2"
+    },
+    {
+     "nom": "Décès de Marie Jeanne Bedin, Borcq-sur-Airvault, Cote 4 E 43 10, image 9, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf78916c986b9a415/daogrp/0/9"
     }
    ],
-   "note": "L'acte de décès de son fils Martin écrit plutôt Bodin."
+   "note": "L'acte de décès de son fils Martin écrit plutôt Bodin.",
+   "lieu_deces": "Borcq-sur-Airvault, Deux-Sèvres",
+   "lieu_naissance": "Airvault, Deux-Sèvres"
   },
   {
    "sosa": 162,
@@ -3614,6 +3640,10 @@
     {
      "nom": "Décès de Marie Aubry, Messais, Cote 9 E 184 4, image 12",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6caec5288ae731d9/daogrp/0/12"
+    },
+    {
+     "nom": "Sépulture de Marthe Girard, Messais, Cote 9 E 184 1 2, image 51",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/51"
     }
    ],
    "lieu_deces": "Messais, Vienne"
@@ -3692,6 +3722,10 @@
     {
      "nom": "Décès de Marie Guillon, Frontenay-sur-Dive, Cote 9 E 125 8, image 88, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Jeanne Robin, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
     }
    ]
   },
@@ -4204,7 +4238,7 @@
    "sosa": 188,
    "prenoms": "Louis",
    "nom": "Mourillon",
-   "naissance": "1768",
+   "naissance": "5 septembre 1768",
    "deces": "6 novembre 1826",
    "preuve": "acte",
    "bref": "",
@@ -4220,9 +4254,14 @@
     {
      "nom": "Mariage de René Réau et Jeanne Sigonneau, Sainte-Radegonde-de-Marconnay, Cote 9 E 340 7, image 25, acte 2",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad841613313adfd28/daogrp/0/25"
+    },
+    {
+     "nom": "Baptême de Louis Mourillon, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/22"
     }
    ],
-   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne"
+   "lieu_deces": "Sainte-Radegonde-de-Marconnay, Vienne",
+   "lieu_naissance": "Sainte-Radegonde-de-Marconnay, Vienne"
   },
   {
    "sosa": 189,
@@ -4909,29 +4948,40 @@
    "nom": "Pannier",
    "naissance": "1709",
    "deces": "1763",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Sépulture de Marianne Rigault, Borcq-sur-Airvault, Cote 6 E 41 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3"
     }
-   ]
+   ],
+   "metier": "Journalier"
   },
   {
    "sosa": 321,
    "prenoms": "Marianne",
    "nom": "Rigault",
    "naissance": "vers 1718",
-   "deces": "1790",
-   "preuve": "arbre",
+   "deces": "25 août 1790",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Sépulture de Marianne Rigault, Borcq-sur-Airvault, Cote 6 E 41 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3"
     }
-   ]
+   ],
+   "lieu_deces": "Borcq-sur-Airvault, Deux-Sèvres",
+   "note": "Après la mort de René Pannier, elle s'est remariée avec Jean Joulin, laboureur."
   },
   {
    "sosa": 322,
@@ -4939,14 +4989,19 @@
    "nom": "Bedin",
    "naissance": "1720",
    "deces": "1766",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Marie Jeanne Bedin, Borcq-sur-Airvault, Cote 4 E 43 10, image 9, acte 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf78916c986b9a415/daogrp/0/9"
     }
-   ]
+   ],
+   "note": "L'acte de décès de sa fille le nomme. Ses propres dates viennent de l'arbre."
   },
   {
    "sosa": 323,
@@ -5001,13 +5056,29 @@
    "sosa": 326,
    "prenoms": "Pierre",
    "nom": "Aubry",
-   "deces": "avant 1775",
-   "preuve": "arbre",
+   "deces": "avant août 1775",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Sépulture de Marthe Girard, Messais, Cote 9 E 184 1 2, image 51",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/51"
+    },
+    {
+     "nom": "Mariage de Jean Proust et Gabrielle Aubry, Messais, Cote 9 E 184 1 1, image 98",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a1f2f3cf828efab/daogrp/0/98"
+    },
+    {
+     "nom": "Mariage de Jean Proust et Marthe Girard, Messais, Cote E DEPOT 155 GG 2, image 68",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac7de1bc7cdbea2bf/daogrp/0/68"
+    },
+    {
+     "nom": "Sépulture de Jeanne Aubry, enfant, Moncontour, Cote E DEPOT 161 GG 12 1, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/48"
     }
    ]
   },
@@ -5016,15 +5087,33 @@
    "prenoms": "Marthe",
    "nom": "Girard",
    "naissance": "vers 1718",
-   "deces": "1788",
-   "preuve": "arbre",
+   "deces": "décembre 1788",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Sépulture de Marthe Girard, Messais, Cote 9 E 184 1 2, image 51",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/51"
+    },
+    {
+     "nom": "Mariage de Jean Proust et Gabrielle Aubry, Messais, Cote 9 E 184 1 1, image 98",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a1f2f3cf828efab/daogrp/0/98"
+    },
+    {
+     "nom": "Mariage de Jean Proust et Marthe Girard, Messais, Cote E DEPOT 155 GG 2, image 68",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac7de1bc7cdbea2bf/daogrp/0/68"
+    },
+    {
+     "nom": "Sépulture de Jeanne Aubry, enfant, Moncontour, Cote E DEPOT 161 GG 12 1, image 48",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/48"
     }
-   ]
+   ],
+   "lieu_deces": "Messais, Vienne",
+   "note": "Veuve de Pierre Aubry, elle se remarie en 1775 avec Jean Proust."
   },
   {
    "sosa": 328,
@@ -5115,30 +5204,41 @@
    "sosa": 332,
    "prenoms": "Pierre",
    "nom": "Guillon",
-   "deces": "avant 1801",
-   "preuve": "arbre",
+   "deces": "avant novembre 1801",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Jeanne Robin, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
     }
-   ]
+   ],
+   "note": "Il est nommé dans l'acte de décès de sa veuve. Que leur fils Jean soit bien notre Jean Guillon se déduit de l'âge et du lieu."
   },
   {
    "sosa": 333,
    "prenoms": "Jeanne",
    "nom": "Robin",
    "naissance": "vers 1729",
-   "deces": "1801",
-   "preuve": "arbre",
+   "deces": "26 novembre 1801",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=panier&p=delphin+gustave&m=A&t=N&v=9"
+    },
+    {
+     "nom": "Décès de Jeanne Robin, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
+   "note": "Son fils Jean déclare le décès. Il a trente-huit ans, à peu près l'âge de notre Jean Guillon, né en 1764."
   },
   {
    "sosa": 336,
@@ -5336,12 +5436,21 @@
     {
      "nom": "Décès de Jean Dubois, dit Boulot, Moncontour, Cote 9 E 191 9, image 43, acte 17",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43"
+    },
+    {
+     "nom": "Baptême de Louise Dubois, Moncontour, Cote E DEPOT 161 GG 5 1, image 79",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/79"
+    },
+    {
+     "nom": "Sépulture de Louise Hublin, Moncontour, Cote E DEPOT 161 GG 5 2, image 36",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8664653f0f072255/daogrp/0/36"
     }
-   ]
+   ],
+   "note": "Son baptême, vers 1726, n'a pas été trouvé à Moncontour dans les pages lues."
   },
   {
    "sosa": 345,
-   "prenoms": "Catherine ou Jeanne",
+   "prenoms": "Catherine",
    "nom": "Neveu",
    "naissance": "1732",
    "deces": "avant 1793",
@@ -5355,9 +5464,17 @@
     {
      "nom": "Décès de Jean Dubois, dit Boulot, Moncontour, Cote 9 E 191 9, image 43, acte 17",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta9bc189ff3582eeef/daogrp/0/43"
+    },
+    {
+     "nom": "Baptême de Louise Dubois, Moncontour, Cote E DEPOT 161 GG 5 1, image 79",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/79"
+    },
+    {
+     "nom": "Sépulture de Pierre Neveu, le fils, Moncontour, Cote E DEPOT 161 GG 5 1, image 46",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/46"
     }
    ],
-   "note": "L'arbre hésite entre Catherine et Jeanne. L'acte de décès de son fils Jean dit Jeanne."
+   "note": "Le baptême de sa fille Louise, en 1756, l'appelle Catherine. L'acte de décès de son fils Jean, en 1807, dit Jeanne."
   },
   {
    "sosa": 346,
@@ -5375,8 +5492,13 @@
     {
      "nom": "Décès de Jeanne Aubry, Moncontour, Cote 9 E 191 12, image 89, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89"
+    },
+    {
+     "nom": "Mariage de Louis Aubry et Marie Jabrault, Moncontour, Cote E DEPOT 161 GG 5 1, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93"
     }
-   ]
+   ],
+   "mariage": "4 juillet 1757 à Moncontour, Vienne"
   },
   {
    "sosa": 347,
@@ -5394,8 +5516,13 @@
     {
      "nom": "Décès de Jeanne Aubry, Moncontour, Cote 9 E 191 12, image 89, acte 6",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta0f49acd81b6ce267/daogrp/0/89"
+    },
+    {
+     "nom": "Mariage de Louis Aubry et Marie Jabrault, Moncontour, Cote E DEPOT 161 GG 5 1, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93"
     }
-   ]
+   ],
+   "mariage": "4 juillet 1757 à Moncontour, Vienne"
   },
   {
    "sosa": 350,
@@ -5693,12 +5820,16 @@
    "nom": "Mourillon",
    "naissance": "vers 1725",
    "deces": "1800",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême de Louis Mourillon, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/22"
     }
    ]
   },
@@ -5707,12 +5838,16 @@
    "prenoms": "Charlotte",
    "nom": "Bonneau",
    "deces": "avant 1797",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=guillot&p=gabrielle+marie&oc=1&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême de Louis Mourillon, Sainte-Radegonde-de-Marconnay, Cote E DEPOT 283 GG 3 1, image 22",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/22"
     }
    ]
   },
@@ -6606,12 +6741,16 @@
    "nom": "Dubois",
    "naissance": "vers 1699",
    "deces": "1734",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Louise Hublin, Moncontour, Cote E DEPOT 161 GG 5 2, image 36",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8664653f0f072255/daogrp/0/36"
     }
    ]
   },
@@ -6619,30 +6758,41 @@
    "sosa": 689,
    "prenoms": "Louise",
    "nom": "Hublin",
-   "naissance": "1684",
-   "deces": "1762",
-   "preuve": "arbre",
+   "naissance": "vers 1684",
+   "deces": "février 1762",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Louise Hublin, Moncontour, Cote E DEPOT 161 GG 5 2, image 36",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8664653f0f072255/daogrp/0/36"
     }
-   ]
+   ],
+   "lieu_deces": "Moncontour, Vienne",
+   "note": "1684 vient de l'âge écrit à sa mort, environ soixante-dix-huit ans. Elle aurait donc eu Pierre vers quarante-deux ans. C'est possible, mais son baptême n'est pas lu."
   },
   {
    "sosa": 690,
    "prenoms": "Pierre",
    "nom": "Neveu",
-   "deces": "avant 1755",
-   "preuve": "arbre",
+   "deces": "avant juillet 1753",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Pierre Neveu, le fils, Moncontour, Cote E DEPOT 161 GG 5 1, image 46",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/46"
     }
-   ]
+   ],
+   "note": "L'acte de 1753 le dit père d'une Catherine Neveu. Qu'elle soit la femme de Pierre Dubois se déduit du nom et du lieu."
   },
   {
    "sosa": 691,
@@ -6650,14 +6800,19 @@
    "nom": "Aubert",
    "naissance": "vers 1698",
    "deces": "1776",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Pierre Neveu, le fils, Moncontour, Cote E DEPOT 161 GG 5 1, image 46",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/46"
     }
-   ]
+   ],
+   "note": "En 1753, elle enterre son fils Pierre avec ses filles Marie et Catherine. Que Catherine soit la femme de Pierre Dubois se déduit du nom et du lieu."
   },
   {
    "sosa": 692,
@@ -6665,14 +6820,23 @@
    "nom": "Aubry",
    "naissance": "1701",
    "deces": "1747",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Louis Aubry et Marie Jabrault, Moncontour, Cote E DEPOT 161 GG 5 1, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93"
+    },
+    {
+     "nom": "Mariage de Jean Aubry et Marie Duvault, Moncontour, Cote E DEPOT 161 GG 4 1, image 66",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/66"
     }
-   ]
+   ],
+   "mariage": "17 février 1727 à Moncontour, Vienne"
   },
   {
    "sosa": 693,
@@ -6680,14 +6844,23 @@
    "nom": "Duvault",
    "naissance": "1701",
    "deces": "1770",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Louis Aubry et Marie Jabrault, Moncontour, Cote E DEPOT 161 GG 5 1, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93"
+    },
+    {
+     "nom": "Mariage de Jean Aubry et Marie Duvault, Moncontour, Cote E DEPOT 161 GG 4 1, image 66",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/66"
     }
-   ]
+   ],
+   "mariage": "17 février 1727 à Moncontour, Vienne"
   },
   {
    "sosa": 694,
@@ -6695,12 +6868,16 @@
    "nom": "Jabrault",
    "naissance": "1709",
    "deces": "1766",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Louis Aubry et Marie Jabrault, Moncontour, Cote E DEPOT 161 GG 5 1, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93"
     }
    ]
   },
@@ -6710,12 +6887,16 @@
    "nom": "Berton",
    "naissance": "1704",
    "deces": "1740",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Louis Aubry et Marie Jabrault, Moncontour, Cote E DEPOT 161 GG 5 1, image 93",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93"
     }
    ]
   },
@@ -7518,27 +7699,43 @@
    "sosa": 1384,
    "prenoms": "Denis",
    "nom": "Aubry",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Denis Aubry, Moncontour, Cote E DEPOT 161 GG 4 1, image 62",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/62"
     }
-   ]
+   ],
+   "deces": "juillet 1726",
+   "lieu_deces": "Moncontour, Vienne",
+   "metier": "Sacristain"
   },
   {
    "sosa": 1385,
    "prenoms": "Jeanne",
    "nom": "Lucas",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de Marie Paule Piet (Geneanet)",
      "url": "https://gw.geneanet.org/mpp79?lang=fr&n=moulin&p=louise+leonie&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Sépulture de Denis Aubry, Moncontour, Cote E DEPOT 161 GG 4 1, image 62",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/62"
+    },
+    {
+     "nom": "Mariage de Jean Aubry et Marie Duvault, Moncontour, Cote E DEPOT 161 GG 4 1, image 66",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/66"
     }
-   ]
+   ],
+   "deces": "après février 1727"
   },
   {
    "sosa": 1388,
@@ -12710,6 +12907,21 @@
    "sosa": 384,
    "titre": "Les Pla à Cucugnan",
    "texte": "Étienne Pla et Élisabeth Chavannette vivent à Cucugnan. Les décès de leurs parents n'ont pas été trouvés à Duilhac dans les années lues, et sont donc sans doute à Cucugnan. Ses registres (cotes 100NUM/5E113/3, 4 et 6) sont annoncés en ligne, mais leur communication est soumise à conditions : ils n'ont pas été ouverts."
+  },
+  {
+   "sosa": 323,
+   "titre": "La mère de Marie Jeanne Bedin",
+   "texte": "Un arbre la nomme Marie Blanchard, morte en 1764. L'acte de décès de sa fille laisse la place vide. À Airvault, une Marie Blanchard meurt en octobre 1755, mais elle est la veuve de Jacques Bedin : c'est un autre couple. Les listes de baptêmes d'Airvault de 1754 à 1756 ne montrent pas Marie Jeanne. Les registres de Borcq d'avant 1790 ne sont pas en ligne."
+  },
+  {
+   "sosa": 162,
+   "titre": "Le mariage de Pierre Proust et Marie Aubry",
+   "texte": "Il n'est ni à Messais de 1775 à 1779, ni dans les pages lues de Saint-Nicolas de Moncontour, de 1774 à 1779. Restent Messais avant 1775 et Notre-Dame de Moncontour."
+  },
+  {
+   "sosa": 344,
+   "titre": "Le mariage de Pierre Dubois et Catherine Neveu",
+   "texte": "Il est antérieur à avril 1756. Il n'est pas dans les pages lues des deux paroisses de Moncontour. Il dirait si Catherine est bien la fille de Pierre Neveu et de Jeanne Aubert."
   }
  ],
  "parcours": [],
@@ -12881,6 +13093,10 @@
   "Saint-Clair": [
    46.8801,
    0.0636
+  ],
+  "Airvault": [
+   46.826,
+   -0.137
   ]
  },
  "actes": [
@@ -15782,6 +15998,141 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/354",
    "fichier": "actes/deux-sevres-e-depot-33-2-e-162-9-image-354.webp",
    "credit": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 354. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "4 juillet 1757",
+   "titre": "Mariage de Louis Aubry et Marie Jabrault",
+   "commune": "Moncontour",
+   "dit": "Louis Aubry est le fils de feu Jean Aubry et de Marie Duvault. Marie Jabrault est la fille de Jean Jabrault et de feue Marie Berton. La mère du marié et le père de la mariée sont là. Image lue. Cote E DEPOT 161 GG 5 1, image 93.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93",
+   "fichier": "actes/vienne-e-depot-161-gg-5-1-image-93.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 5 1, image 93. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "17 février 1727",
+   "titre": "Mariage de Jean Aubry et Marie Duvault",
+   "commune": "Moncontour",
+   "dit": "Jean Aubry vient avec sa mère, Jeanne Lucas, et son frère François. Marie Duvault vient avec sa tante, Jeanne Brechet. Image lue. Cote E DEPOT 161 GG 4 1, image 66.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/66",
+   "fichier": "actes/vienne-e-depot-161-gg-4-1-image-66.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 4 1, image 66. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "3 juillet 1726",
+   "titre": "Sépulture de Denis Aubry",
+   "commune": "Moncontour",
+   "dit": "Denis Aubry, sacristain de l'église, est enterré dans le petit cimetière. Jeanne Lucas et leurs fils François et Jean sont là. Image lue. Cote E DEPOT 161 GG 4 1, image 62.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/62",
+   "fichier": "actes/vienne-e-depot-161-gg-4-1-image-62.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 4 1, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 juillet 1753",
+   "titre": "Sépulture de Pierre Neveu, le fils",
+   "commune": "Moncontour",
+   "dit": "Pierre Neveu, environ vingt-cinq ans, est le fils de feu Pierre Neveu et de Jeanne Aubert. Sa mère et ses sœurs Marie et Catherine sont là. Image lue. Cote E DEPOT 161 GG 5 1, image 46.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/46",
+   "fichier": "actes/vienne-e-depot-161-gg-5-1-image-46.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 5 1, image 46. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 avril 1756",
+   "titre": "Baptême de Louise Dubois",
+   "commune": "Moncontour",
+   "dit": "Louise est la fille de Pierre Dubois et de Catherine Neveu, écrite cateline nesveu. La marraine est Louise Hublin. Image lue. Cote E DEPOT 161 GG 5 1, image 79.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/79",
+   "fichier": "actes/vienne-e-depot-161-gg-5-1-image-79.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 5 1, image 79. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "15 février 1762",
+   "titre": "Sépulture de Louise Hublin",
+   "commune": "Moncontour",
+   "dit": "Louise Hublin, veuve de Jean Dubois, est enterrée à environ soixante-dix-huit ans. Ses enfants Pierre et Louise sont là. Image lue. Cote E DEPOT 161 GG 5 2, image 36.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8664653f0f072255/daogrp/0/36",
+   "fichier": "actes/vienne-e-depot-161-gg-5-2-image-36.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 5 2, image 36. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "5 septembre 1768",
+   "titre": "Baptême de Louis Mourillon",
+   "commune": "Sainte-Radegonde-de-Marconnay",
+   "dit": "Louis naît et reçoit le baptême le même jour. Il est le fils de Jean Mourillon et de Charlotte Bonneau. Image lue. Cote E DEPOT 283 GG 3 1, image 22.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/22",
+   "fichier": "actes/vienne-e-depot-283-gg-3-1-image-22.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 22. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "16 juin 1754",
+   "titre": "Sépulture de Jeanne Aubry, enfant",
+   "commune": "Moncontour",
+   "dit": "Jeanne, environ six ans, est la fille de Pierre Aubry et de Marthe Girard. Ses parents sont là. Image lue. Cote E DEPOT 161 GG 12 1, image 48.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/48",
+   "fichier": "actes/vienne-e-depot-161-gg-12-1-image-48.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 48. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "22 août 1775",
+   "titre": "Mariage de Jean Proust et Marthe Girard",
+   "commune": "Messais",
+   "dit": "Marthe Girard, veuve de Pierre Aubry, se remarie avec Jean Proust, veuf de Catherine Bois. Image lue. Cote E DEPOT 155 GG 2, image 68.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac7de1bc7cdbea2bf/daogrp/0/68",
+   "fichier": "actes/vienne-e-depot-155-gg-2-image-68.webp",
+   "credit": "Archives départementales de la Vienne, E DEPOT 155 GG 2, image 68. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 juin 1776",
+   "titre": "Mariage de Jean Proust et Gabrielle Aubry",
+   "commune": "Messais",
+   "dit": "Gabrielle est la fille de feu Pierre Aubry et de Marthe Girard. Sa mère est là. Image lue. Cote 9 E 184 1 1, image 98.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a1f2f3cf828efab/daogrp/0/98",
+   "fichier": "actes/vienne-9-e-184-1-1-image-98.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 1 1, image 98. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "22 décembre 1788",
+   "titre": "Sépulture de Marthe Girard",
+   "commune": "Messais",
+   "dit": "Marthe Girard, environ soixante-dix ans, est dite épouse de Pierre Aubry. Ses filles Gabrielle et Marie sont là, avec ses gendres Jean et Pierre Proust. Image lue. Cote 9 E 184 1 2, image 51.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/51",
+   "fichier": "actes/vienne-9-e-184-1-2-image-51.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 184 1 2, image 51. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "21 mai 1790",
+   "titre": "Baptême de Martin Pannier",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Martin est le fils de René Pannier, journalier, et de Marie Jeanne Bedin. Le parrain, Martin Laurentin, signe. Image lue. Cote 6 E 41 1, image 2.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/2",
+   "fichier": "actes/deux-sevres-6-e-41-1-image-2.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 2. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 août 1790",
+   "titre": "Sépulture de Marianne Rigault",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Marianne Rigault, morte la veille à environ soixante-douze ans, est veuve de René Pannier, puis de Jean Joulin. Ses fils du premier mariage, Jacques, René et Jean Pannier, sont là. Image lue. Cote 6 E 41 1, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3",
+   "fichier": "actes/deux-sevres-6-e-41-1-image-3.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "3 juillet 1838",
+   "titre": "Décès de Marie Jeanne Bedin",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Marie Jeanne Bedin, écrite Bedain, née à Airvault, meurt à quatre-vingt-trois ans. Elle est la veuve de René Pannier et la fille de Pierre Bedin. Le nom de sa mère est laissé en blanc. Image lue. Cote 4 E 43 10, image 9.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf78916c986b9a415/daogrp/0/9",
+   "fichier": "actes/deux-sevres-4-e-43-10-image-9.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 4 E 43 10, image 9. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 novembre 1801",
+   "titre": "Décès de Jeanne Robin",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Jeanne Robin, veuve de Pierre Guillon, meurt à soixante-douze ans. Son fils Jean Guillon, laboureur, déclare le décès et signe. L'acte continue sur l'image 4. Image lue. Cote 9 E 272 6 1, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
+   "fichier": "actes/vienne-9-e-272-6-1-image-3.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -18095,6 +18446,258 @@
        "archives": "Archives départementales des Deux-Sèvres, E DEPOT 33 2 E 162 9, image 139",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtac8aeae13b654e3b5/daogrp/0/139",
        "passage": "de renée jolin de la paroisse d'yrays"
+      }
+     ]
+    },
+    {
+     "sosa": 321,
+     "titre": "Veuve deux fois, trois fils autour d’elle",
+     "texte": "Marianne Rigault meurt à Borcq en août 1790, à environ soixante-douze ans. Elle a enterré deux maris, René Pannier puis Jean Joulin. Ses trois fils Pannier, Jacques, René et Jean, sont journaliers et viennent à l'enterrement.",
+     "cle": "veuve-de-deux-maris",
+     "image": "actes/deux-sevres-6-e-41-1-image-3.webp",
+     "legende": "Sépulture de Marianne Rigault, 26 août 1790",
+     "credit": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3",
+     "confiance": 90,
+     "pourquoi": "L'acte est lu. Que ce René soit le père de Martin vient du même nom, du même métier et du même village, la même année.",
+     "sources": [
+      {
+       "document": "Sépulture de Marianne Rigault",
+       "date": "1790-08-26",
+       "archives": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3",
+       "passage": "d'abord de René panier journalier et secondement de jean joulin"
+      },
+      {
+       "document": "Baptême de Martin Pannier",
+       "date": "1790-05-21",
+       "archives": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/2",
+       "passage": "martin fils de René panier journalier et de marie jeanne bedin sa legitime epouse"
+      }
+     ]
+    },
+    {
+     "sosa": 80,
+     "titre": "Martin naît trois mois avant la mort de sa grand-mère",
+     "texte": "Martin Pannier est baptisé à Borcq le 21 mai 1790. Sa grand-mère Marianne meurt le 25 août. Le parrain, Martin Laurentin, est le voisin qui assiste ensuite à son enterrement.",
+     "cle": "martin-ne-le-21-mai",
+     "image": "actes/deux-sevres-6-e-41-1-image-2.webp",
+     "legende": "Baptême de Martin Pannier, 21 mai 1790",
+     "credit": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 2. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/2",
+     "confiance": 85,
+     "pourquoi": "Les deux actes sont lus. Le jour, vingt et un, est difficile à lire. Que Martin Laurentin soit le même homme dans les deux actes se déduit du nom et du village.",
+     "sources": [
+      {
+       "document": "Baptême de Martin Pannier",
+       "date": "1790-05-21",
+       "archives": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 2",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/2",
+       "passage": "ont eté parain et marainne, martin Laurentin"
+      },
+      {
+       "document": "Sépulture de Marianne Rigault",
+       "date": "1790-08-26",
+       "archives": "Archives départementales des Deux-Sèvres, 6 E 41 1, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta0b4717d40cdbae8d/daogrp/0/3",
+       "passage": "martin Laurentin journalier son voisin"
+      }
+     ]
+    },
+    {
+     "sosa": 161,
+     "titre": "Le maire laisse un blanc pour sa mère",
+     "texte": "Marie Jeanne Bedin meurt à Borcq en juillet 1838, à quatre-vingt-trois ans. Deux voisins déclarent le décès. Ils connaissent son père, Pierre, mais pas sa mère. Le maire laisse la place vide.",
+     "cle": "mere-inconnue-du-maire",
+     "image": "actes/deux-sevres-4-e-43-10-image-9.webp",
+     "legende": "Décès de Marie Jeanne Bedin, 3 juillet 1838",
+     "credit": "Archives départementales des Deux-Sèvres, 4 E 43 10, image 9. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf78916c986b9a415/daogrp/0/9",
+     "confiance": 94,
+     "pourquoi": "L'acte est lu et le blanc se voit sur l'image. Que les voisins ignoraient le nom est la raison la plus simple, mais l'acte ne le dit pas.",
+     "sources": [
+      {
+       "document": "Décès de Marie Jeanne Bedin",
+       "date": "1838-07-03",
+       "archives": "Archives départementales des Deux-Sèvres, 4 E 43 10, image 9, acte 7",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaf78916c986b9a415/daogrp/0/9",
+       "passage": "Epouse de feu René panier fille de pierre Bedain et de"
+      }
+     ]
+    },
+    {
+     "sosa": 327,
+     "titre": "La mère et ses deux filles épousent des Proust",
+     "texte": "Marthe Girard, veuve de Pierre Aubry, se remarie avec Jean Proust en août 1775. Dix mois plus tard, sa fille Gabrielle épouse aussi un Jean Proust. Son autre fille, Marie, a pour mari Pierre Proust.",
+     "cle": "mere-et-fille-chez-les-proust",
+     "image": "actes/vienne-e-depot-155-gg-2-image-68.webp",
+     "legende": "Mariage de Jean Proust et Marthe Girard, 22 août 1775",
+     "credit": "Archives départementales de la Vienne, E DEPOT 155 GG 2, image 68. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac7de1bc7cdbea2bf/daogrp/0/68",
+     "confiance": 92,
+     "pourquoi": "Les trois actes sont lus. Le mariage de Marie n'est pas trouvé, mais l'enterrement de Marthe cite Pierre Proust parmi ses gendres.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Proust et Marthe Girard",
+       "date": "1775-08-22",
+       "archives": "Archives départementales de la Vienne, E DEPOT 155 GG 2, image 68",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac7de1bc7cdbea2bf/daogrp/0/68",
+       "passage": "marthe girard veuve de pierre aubry"
+      },
+      {
+       "document": "Mariage de Jean Proust et Gabrielle Aubry",
+       "date": "1776-06-25",
+       "archives": "Archives départementales de la Vienne, 9 E 184 1 1, image 98",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a1f2f3cf828efab/daogrp/0/98",
+       "passage": "gabrielle aubry fille de deffunt pierre aubry et de marthe girard"
+      },
+      {
+       "document": "Sépulture de Marthe Girard",
+       "date": "1788-12-22",
+       "archives": "Archives départementales de la Vienne, 9 E 184 1 2, image 51",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta709e28d3bb0bb1bc/daogrp/0/51",
+       "passage": "en presence de gabrielle et de marie aubry ses filles, de jean et pierre proust ses gendres"
+      }
+     ]
+    },
+    {
+     "sosa": 327,
+     "titre": "Une petite Jeanne morte à six ans",
+     "texte": "En juin 1754, Pierre Aubry et Marthe Girard enterrent leur fille Jeanne à Moncontour. Elle a environ six ans. La famille n'est donc pas encore à Messais.",
+     "cle": "une-fille-morte-a-six-ans",
+     "image": "actes/vienne-e-depot-161-gg-12-1-image-48.webp",
+     "legende": "Sépulture de Jeanne Aubry, enfant, 16 juin 1754",
+     "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 48. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/48",
+     "confiance": 88,
+     "pourquoi": "L'acte est lu et nomme les deux parents. Qu'ils habitent Moncontour se déduit du lieu de l'enterrement.",
+     "sources": [
+      {
+       "document": "Sépulture de Jeanne Aubry, enfant",
+       "date": "1754-06-16",
+       "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 48",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/48",
+       "passage": "jeanne aubry fille de pierre aubry et de marthe girard agée d'environ six ans"
+      }
+     ]
+    },
+    {
+     "sosa": 333,
+     "titre": "Son fils sait signer",
+     "texte": "Jeanne Robin meurt à Saint-Jean-de-Sauves en novembre 1801, à soixante-douze ans. Son fils Jean, laboureur, déclare le décès avec un gendre. Jean est le seul des deux à savoir signer.",
+     "cle": "jean-guillon-sait-signer",
+     "image": "actes/vienne-9-e-272-6-1-image-3.webp",
+     "legende": "Décès de Jeanne Robin, 26 novembre 1801",
+     "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
+     "confiance": 78,
+     "pourquoi": "L'acte est lu et la signature se voit. Que ce Jean soit notre Jean Guillon se déduit de son âge et du lieu.",
+     "sources": [
+      {
+       "document": "Décès de Jeanne Robin",
+       "date": "1801-11-26",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 1, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
+       "passage": "signé fors jean guillon qui a signé"
+      }
+     ]
+    },
+    {
+     "sosa": 346,
+     "titre": "Un seul acte, quatre parents",
+     "texte": "Louis Aubry épouse Marie Jabrault en juillet 1757. Il a perdu son père, elle a perdu sa mère. Marie Duvault et Jean Jabrault, les deux parents encore en vie, sont là tous les deux.",
+     "cle": "deux-meres-deux-peres",
+     "image": "actes/vienne-e-depot-161-gg-5-1-image-93.webp",
+     "legende": "Mariage de Louis Aubry et Marie Jabrault, 4 juillet 1757",
+     "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 5 1, image 93. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93",
+     "confiance": 95,
+     "pourquoi": "L'acte est lu et nomme les quatre parents.",
+     "sources": [
+      {
+       "document": "Mariage de Louis Aubry et Marie Jabrault",
+       "date": "1757-07-04",
+       "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 5 1, image 93",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/93",
+       "passage": "Louis Aubry fils de feu jean Aubry et de Marie Duvault et Marie jabrault fille de jean jabrault et de deffunte Marie Berton"
+      }
+     ]
+    },
+    {
+     "sosa": 1384,
+     "titre": "Un sacristain dans la famille",
+     "texte": "Denis Aubry est sacristain de l'église de Moncontour. Il y est enterré en juillet 1726, dans le petit cimetière. Son fils Jean se marie dans cette église sept mois plus tard, avec sa mère, Jeanne Lucas.",
+     "cle": "le-sacristain-de-moncontour",
+     "image": "actes/vienne-e-depot-161-gg-4-1-image-62.webp",
+     "legende": "Sépulture de Denis Aubry, 3 juillet 1726",
+     "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 4 1, image 62. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/62",
+     "confiance": 92,
+     "pourquoi": "Les deux actes sont lus. Une lettre du mot sacristain est mal formée.",
+     "sources": [
+      {
+       "document": "Sépulture de Denis Aubry",
+       "date": "1726-07-03",
+       "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 4 1, image 62",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/62",
+       "passage": "son corps est inhumé dans le petit cimetiere de cette eglise en presence de Jeanne Lucas et de francois et jean aubry ses enfens"
+      },
+      {
+       "document": "Mariage de Jean Aubry et Marie Duvault",
+       "date": "1727-02-17",
+       "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 4 1, image 66",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta782ce7277aa39c85/daogrp/0/66",
+       "passage": "Jean aubry et marie duvault majeurs assistés de Jeanne lucas sa mere"
+      }
+     ]
+    },
+    {
+     "sosa": 689,
+     "titre": "Une grand-mère marraine",
+     "texte": "En avril 1756, Pierre Dubois et Catherine Neveu font baptiser une fille. La marraine est Louise Hublin, la mère de Pierre. L'enfant reçoit son prénom, Louise.",
+     "cle": "marraine-de-sa-petite-fille",
+     "image": "actes/vienne-e-depot-161-gg-5-1-image-79.webp",
+     "legende": "Baptême de Louise Dubois, 7 avril 1756",
+     "credit": "Archives départementales de la Vienne, E DEPOT 161 GG 5 1, image 79. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/79",
+     "confiance": 85,
+     "pourquoi": "Les deux actes sont lus. Le baptême ne dit pas que la marraine est la grand-mère. Cela vient de l'acte de 1762, qui cite Pierre Dubois comme fils de Louise Hublin.",
+     "sources": [
+      {
+       "document": "Baptême de Louise Dubois",
+       "date": "1756-04-07",
+       "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 5 1, image 79",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad669cd5d3fed57dc/daogrp/0/79",
+       "passage": "jean vinatier et Louise hublin qui ont declaré ne scavoir signer"
+      },
+      {
+       "document": "Sépulture de Louise Hublin",
+       "date": "1762-02-15",
+       "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 5 2, image 36",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta8664653f0f072255/daogrp/0/36",
+       "passage": "Louise Hublin veufve de jean dubois, agée d'environ soixante dix huit ans en presence de pierre et louise dubois ses enfants"
+      }
+     ]
+    },
+    {
+     "sosa": 188,
+     "titre": "Né et baptisé le même jour",
+     "texte": "Louis Mourillon naît le 5 septembre 1768 à Sainte-Radegonde-de-Marconnay et y reçoit le baptême le jour même. Il y meurt cinquante-huit ans plus tard, en novembre 1826.",
+     "cle": "baptise-le-jour-meme",
+     "image": "actes/vienne-e-depot-283-gg-3-1-image-22.webp",
+     "legende": "Baptême de Louis Mourillon, 5 septembre 1768",
+     "credit": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 22. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/22",
+     "confiance": 92,
+     "pourquoi": "Le baptême est lu et nomme les deux parents que donnait l'arbre. La date de sa mort vient d'un autre acte déjà publié.",
+     "sources": [
+      {
+       "document": "Baptême de Louis Mourillon",
+       "date": "1768-09-05",
+       "archives": "Archives départementales de la Vienne, E DEPOT 283 GG 3 1, image 22",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/22",
+       "passage": "est né et a eté baptisé louis fils legitime de jean mourillon et charlotte bonneau ses pere et mere"
       }
      ]
     }
