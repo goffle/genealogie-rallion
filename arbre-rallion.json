@@ -3638,6 +3638,10 @@
     {
      "nom": "Baptême de René Pannier, le fils, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 34",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/34"
+    },
+    {
+     "nom": "Mariage de Jean Joulin et Marianne Rigault, Borcq-sur-Airvault, Cote 12 NUM 10 5, image 38",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438647.1438654/daogrp/0/38"
     }
    ],
    "metier": "Cultivateur",
@@ -3818,7 +3822,7 @@
    "prenoms": "Jean",
    "nom": "Guillon",
    "naissance": "1764",
-   "deces": "1811",
+   "deces": "12 septembre 1811",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -3833,8 +3837,15 @@
     {
      "nom": "Décès de Jeanne Robin, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
+    },
+    {
+     "nom": "Décès de Jean Guillon, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 74",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74"
     }
-   ]
+   ],
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
+   "metier": "Laboureur",
+   "note": "Un arbre le fait naître en 1764. Son acte de décès lui donne environ quarante-neuf ans, donc une naissance vers 1762."
   },
   {
    "sosa": 167,
@@ -3852,6 +3863,10 @@
     {
      "nom": "Décès de Marie Guillon, Frontenay-sur-Dive, Cote 9 E 125 8, image 88, acte 4",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6a759a92db11dbfc/daogrp/0/88"
+    },
+    {
+     "nom": "Décès de Jean Guillon, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 74",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74"
     }
    ]
   },
@@ -5245,10 +5260,14 @@
     {
      "nom": "Baptême de René Pannier, le fils, Borcq-sur-Airvault, Cote 12 NUM 10 4, image 34",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438610.1438623/daogrp/0/34"
+    },
+    {
+     "nom": "Mariage de Jean Joulin et Marianne Rigault, Borcq-sur-Airvault, Cote 12 NUM 10 5, image 38",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438647.1438654/daogrp/0/38"
     }
    ],
    "lieu_deces": "Borcq-sur-Airvault, Deux-Sèvres",
-   "note": "Après la mort de René Pannier, elle s'est remariée avec Jean Joulin, laboureur."
+   "note": "Après la mort de René Pannier, elle s'est remariée avec Jean Joulin, laboureur, le 21 mai 1776 à Borcq."
   },
   {
    "sosa": 322,
@@ -5491,7 +5510,7 @@
    "prenoms": "Pierre",
    "nom": "Guillon",
    "deces": "avant novembre 1801",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -5501,9 +5520,13 @@
     {
      "nom": "Décès de Jeanne Robin, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
+    },
+    {
+     "nom": "Décès de Jean Guillon, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 74",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74"
     }
    ],
-   "note": "Il est nommé dans l'acte de décès de sa veuve. Que leur fils Jean soit bien notre Jean Guillon se déduit de l'âge et du lieu."
+   "note": "L'acte de décès de son fils Jean, en 1811, le nomme comme père."
   },
   {
    "sosa": 333,
@@ -5511,7 +5534,7 @@
    "nom": "Robin",
    "naissance": "vers 1729",
    "deces": "26 novembre 1801",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -5521,10 +5544,14 @@
     {
      "nom": "Décès de Jeanne Robin, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 3",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3"
+    },
+    {
+     "nom": "Décès de Jean Guillon, Saint-Jean-de-Sauves, Cote 9 E 272 6 1, image 74",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74"
     }
    ],
    "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
-   "note": "Son fils Jean déclare le décès. Il a trente-huit ans, à peu près l'âge de notre Jean Guillon, né en 1764."
+   "note": "L'acte de décès de son fils Jean, en 1811, la nomme comme mère. Ce fils a déclaré sa mort en 1801."
   },
   {
    "sosa": 336,
@@ -15598,7 +15625,7 @@
   {
    "sosa": 323,
    "titre": "La mère de Marie Jeanne Bedin",
-   "texte": "Un arbre la nomme Marie Blanchard, morte en 1764. L'acte de décès de sa fille laisse la place vide. À Airvault, une Marie Blanchard meurt en octobre 1755, mais elle est la veuve de Jacques Bedin : c'est un autre couple. Les listes de baptêmes d'Airvault de 1754 à 1756 ne montrent pas Marie Jeanne. Les registres de Borcq d'avant 1790 sont en ligne. Aucun Bedin n'y est trouvé dans les pages lues de 1747 à 1755 et en 1764. La mort de Marie Riboutet, en 1741 selon l'arbre, n'est ni à Borcq ni à Airvault. Restent Borcq de 1756 à 1762 et en 1766."
+   "texte": "Un arbre la nomme Marie Blanchard, morte en 1764. L'acte de décès de sa fille laisse la place vide. À Airvault, une Marie Blanchard meurt en octobre 1755, mais elle est la veuve de Jacques Bedin : c'est un autre couple. Les listes de baptêmes d'Airvault de 1754 à 1756 ne montrent pas Marie Jeanne. Aucun Bedin n'est trouvé à Borcq dans les pages lues de 1747 à 1757 et en 1764, ni à Soulièvres de 1753 à 1755. La mort de Marie Riboutet, en 1741 selon l'arbre, n'est ni à Borcq ni à Airvault. Le mariage de Marie Jeanne avec René Pannier nommerait sa mère. Il n'est pas à Borcq dans les pages lues de 1775 à 1784 et de 1789. Le registre en ligne n'a aucun acte de 1785 à 1788."
   },
   {
    "sosa": 162,
@@ -15704,6 +15731,11 @@
    "sosa": 756,
    "titre": "Les Sigogneau de Pressigny",
    "texte": "Le mariage de 1769 dit Charles Sigogneau et Jeanne Brotier de la paroisse de Pressigny. Les registres de cette paroisse n'ont pas été lus. Leur fils Jean naît vers 1740."
+  },
+  {
+   "sosa": 691,
+   "titre": "La fille de Pierre Neveu et Jeanne Aubert",
+   "texte": "Un acte de 1753 leur donne une fille Catherine. Rien ne dit encore qu'elle est la femme de Pierre Dubois. Leur mariage n'est pas à Moncontour dans les pages lues de 1749 à 1756. La mort de Jeanne, en 1776 selon un arbre, n'est pas à Notre-Dame cette année-là (cote E DEPOT 161 GG 6 1). Reste la paroisse Saint-Nicolas en 1776."
   }
  ],
  "parcours": [],
@@ -20094,6 +20126,24 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta56aa174aacadbea4/daogrp/0/69",
    "fichier": "actes/vienne-9-e-340-5-image-69.webp",
    "credit": "Archives départementales de la Vienne, 9 E 340 5, image 69. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "13 septembre 1811",
+   "titre": "Décès de Jean Guillon",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Jean Guillon, ancien laboureur, est mort la veille vers six heures du soir, dans la maison du boulanger Louis Gigon. Il a environ quarante-neuf ans. Il est fils de Pierre Guillon et de Jeanne Robin, et veuf de Marie Tacher. Son fils Jean, journalier à Lugny, déclare sa mort. Acte 17. Cote 9 E 272 6 1, image 74.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74",
+   "fichier": "actes/vienne-9-e-272-6-1-image-74.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 74. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "21 mai 1776",
+   "titre": "Mariage de Jean Joulin et Marianne Rigault",
+   "commune": "Borcq-sur-Airvault",
+   "dit": "Jean Joulin, laboureur, est veuf. Marianne Rigault est veuve de René Pannier. Leurs enfants sont là : Pierre, Jean et François Joulin, puis René, Jean et Perrine Pannier. Un opposant a retardé le mariage depuis janvier. L'acte est sur la page de gauche. Cote 12 NUM 10 5, image 38.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438647.1438654/daogrp/0/38",
+   "fichier": "actes/deux-sevres-12-num-10-5-image-38.webp",
+   "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 5, image 38. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -22709,8 +22759,8 @@
      "legende": "Décès de Jeanne Robin, 26 novembre 1801",
      "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
-     "confiance": 78,
-     "pourquoi": "L'acte est lu et la signature se voit. Que ce Jean soit notre Jean Guillon se déduit de son âge et du lieu.",
+     "confiance": 90,
+     "pourquoi": "L'acte est lu et la signature se voit. L'acte de décès de Jean Guillon, en 1811, confirme qu'il est le fils de Jeanne Robin.",
      "sources": [
       {
        "document": "Décès de Jeanne Robin",
@@ -22718,6 +22768,13 @@
        "archives": "Archives départementales de la Vienne, 9 E 272 6 1, image 3",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/3",
        "passage": "signé fors jean guillon qui a signé"
+      },
+      {
+       "document": "Décès de Jean Guillon",
+       "date": "1811-09-13",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 1, image 74",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74",
+       "passage": "fils de feu pierre Guillon et jeanne Robin"
       }
      ]
     },
@@ -23477,6 +23534,48 @@
        "date": "1810-02-01",
        "archives": "Archives départementales de la Vienne, 9 E 272 6 1, image 66",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/66"
+      }
+     ]
+    },
+    {
+     "sosa": 166,
+     "titre": "Il meurt chez le boulanger",
+     "texte": "Jean Guillon, ancien laboureur, meurt le 12 septembre 1811 vers six heures du soir. Il est dans la maison de Louis Gigon, boulanger à Sauves. Il a environ quarante-neuf ans. Son fils Jean déclare sa mort, et le boulanger est témoin.",
+     "cle": "jean-guillon-meurt-chez-le-boulanger",
+     "image": "actes/vienne-9-e-272-6-1-image-74.webp",
+     "legende": "Décès de Jean Guillon, 13 septembre 1811",
+     "credit": "Archives départementales de la Vienne, 9 E 272 6 1, image 74. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74",
+     "confiance": 93,
+     "pourquoi": "L'acte est lu et se lit bien. Il nomme ses deux parents et sa femme. Il ne dit pas pourquoi Jean se trouvait chez le boulanger.",
+     "sources": [
+      {
+       "document": "Décès de Jean Guillon",
+       "date": "1811-09-13",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 1, image 74",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad863732c1015b912/daogrp/0/74",
+       "passage": "fils de feu pierre Guillon et jeanne Robin"
+      }
+     ]
+    },
+    {
+     "sosa": 321,
+     "titre": "Un mariage bloqué quatre mois",
+     "texte": "Marianne Rigault doit se remarier avec Jean Joulin au début de 1776. Un homme s'y oppose dès janvier, et l'affaire va jusqu'au tribunal de Poitiers. Le mariage a enfin lieu à Borcq le 21 mai. Trois de ses enfants Pannier y assistent.",
+     "cle": "mariage-retarde-par-un-opposant",
+     "image": "actes/deux-sevres-12-num-10-5-image-38.webp",
+     "legende": "Mariage de Jean Joulin et Marianne Rigault, 21 mai 1776",
+     "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 5, image 38. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438647.1438654/daogrp/0/38",
+     "confiance": 84,
+     "pourquoi": "L'acte raconte l'opposition étape par étape. L'écriture est serrée : le nom de l'opposant, Jean Chauveau ou Chauvreau, reste incertain, et sa raison n'est pas donnée.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Joulin et Marianne Rigault",
+       "date": "1776-05-21",
+       "archives": "Archives départementales des Deux-Sèvres, 12 NUM 10 5, image 38",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438647.1438654/daogrp/0/38",
+       "passage": "rené, jean, et perrine panier enfans de l'epouse"
       }
      ]
     }
