@@ -4579,7 +4579,7 @@
    "sosa": 193,
    "prenoms": "Elisabeth",
    "nom": "Chabanette",
-   "naissance": "vers 1770",
+   "naissance": "probablement le 14 mars 1770",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4594,9 +4594,14 @@
     {
      "nom": "Décès de Claude Pla, Duilhac, Cote 100NUM/5E123/11, image 72, acte 5",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/714040/504933:541298:541303:541307:714040/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
-   "note": "Son nom est aussi écrit Chavannette."
+   "note": "Son nom est aussi écrit Chavannette. Que ce baptême soit le sien vient de son nom, de son âge et des parents que lui donne un arbre. Aucun acte lu ne nomme les parents d'Élisabeth adulte.",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude"
   },
   {
    "sosa": 194,
@@ -4844,7 +4849,7 @@
    "sosa": 206,
    "prenoms": "Jean Pierre",
    "nom": "Mir",
-   "naissance": "1755",
+   "naissance": "probablement le 16 janvier 1755",
    "deces": "entre juin 1829 et mars 1838",
    "preuve": "acte",
    "bref": "",
@@ -4872,10 +4877,15 @@
     {
      "nom": "Décès de Marguerite Gravère, Albières, Cote 100NUM/5E7/5, image 77",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503425/504933:539262:539267:539268:503425/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Mir, Albières, Cote 100NUM/5E7/1, image 41",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
    ],
    "metier": "Cultivateur",
-   "note": "Tous les actes lus l'appellent Pierre, seul un arbre dit Jean Pierre. L'acte de décès de sa fille, le 9 mars 1838, le dit déjà mort. Un Pierre Mir marié, de soixante-deux ans environ, meurt à Albières le 22 septembre 1830. Mais son âge et son état ne vont pas avec ceux du mari de Marguerite, veuf depuis 1829."
+   "note": "Son baptême l'appelle Jean Pierre, tous les autres actes lus disent Pierre. Aucun acte ne nomme les parents de Pierre adulte. Mais Alexis Mir, fils du même couple, est l'oncle paternel d'un de ses enfants. L'acte de décès de sa fille, le 9 mars 1838, le dit déjà mort. Un Pierre Mir marié, de soixante-deux ans environ, meurt à Albières le 22 septembre 1830. Mais son âge et son état ne vont pas avec ceux du mari de Marguerite, veuf depuis 1829.",
+   "lieu_naissance": "Albières, Aude"
   },
   {
    "sosa": 207,
@@ -6489,30 +6499,60 @@
    "sosa": 386,
    "prenoms": "Joseph",
    "nom": "Chabanette",
-   "naissance": "1741",
-   "preuve": "arbre",
+   "naissance": "vers 1741",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême d'Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Chabanette et Anne Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 108",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 116",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
-   ]
+   ],
+   "metier": "Brassier",
+   "mariage": "10 février 1767 à Duilhac",
+   "note": "Il a vingt-six ans à son mariage, en février 1767. Le baptême d'Élisabeth, en 1770, le nomme comme père. Le lien avec Élisabeth adulte vient d'un arbre."
   },
   {
    "sosa": 387,
    "prenoms": "Anne",
    "nom": "Pla",
-   "naissance": "1751",
+   "naissance": "vers 1741",
    "deces": "1812",
-   "preuve": "arbre",
+   "preuve": "recoupe",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Baptême d'Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Chabanette et Anne Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 108",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 116",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
-   ]
+   ],
+   "metier": "Brassière",
+   "mariage": "10 février 1767 à Duilhac",
+   "note": "Elle a vingt-six ans à son mariage, en février 1767. Un arbre la dit née en 1751 : c'est dix ans trop tard. Sa date de mort vient de cet arbre. Le lien avec Élisabeth adulte aussi."
   },
   {
    "sosa": 388,
@@ -7865,27 +7905,39 @@
    "sosa": 772,
    "prenoms": "Jean",
    "nom": "Chavanette",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Chabanette et Anne Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 108",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
-   ]
+   ],
+   "metier": "Brassier",
+   "note": "L'acte de mariage de son fils Joseph, en 1767, le nomme Jean Chabanette. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit."
   },
   {
    "sosa": 773,
    "prenoms": "Catherine",
    "nom": "Bayssane",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Chabanette et Anne Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 108",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
-   ]
+   ],
+   "metier": "Brassière",
+   "note": "L'acte de mariage de son fils Joseph, en 1767, écrit son nom Vaissance. Un arbre l'écrit Bayssane. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit."
   },
   {
    "sosa": 778,
@@ -15127,7 +15179,7 @@
    "bref": "",
    "deces": "avant mai 1822",
    "metier": "Cultivateur",
-   "note": "L'acte de mariage de son fils Alexis le nomme. Le lien est déduit : Alexis Mir, leur fils, est l'oncle paternel d'un enfant de Pierre Mir.",
+   "note": "Le baptême de Jean Pierre Mir, en 1755, et le mariage d'Alexis Mir le nomment comme père. Le lien avec Pierre Mir adulte est déduit : Alexis est l'oncle paternel d'un enfant de Pierre.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Mir et Françoise Barbaza, Albières, Cote 100NUM/5E7/4, image 104",
@@ -15135,6 +15187,10 @@
     },
     {
      "nom": "Baptême d'Antoine Michel Mir, Albières, Cote 100NUM/5E7/1, image 159",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Mir, Albières, Cote 100NUM/5E7/1, image 41",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
    ]
@@ -15146,7 +15202,7 @@
    "preuve": "recoupe",
    "bref": "",
    "deces": "avant mai 1822",
-   "note": "L'acte de mariage de son fils Alexis la nomme. Le lien est déduit : Alexis Mir, leur fils, est l'oncle paternel d'un enfant de Pierre Mir.",
+   "note": "Le baptême de Jean Pierre Mir, en 1755, et le mariage d'Alexis Mir la nomment comme mère. Le baptême écrit Cauvet. Le lien avec Pierre Mir adulte est déduit : Alexis est l'oncle paternel d'un enfant de Pierre.",
    "sources": [
     {
      "nom": "Mariage d'Alexis Mir et Françoise Barbaza, Albières, Cote 100NUM/5E7/4, image 104",
@@ -15154,6 +15210,10 @@
     },
     {
      "nom": "Baptême d'Antoine Michel Mir, Albières, Cote 100NUM/5E7/1, image 159",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Mir, Albières, Cote 100NUM/5E7/1, image 41",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
    ]
@@ -15539,6 +15599,53 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2664b3645a96138b/daogrp/0/46"
     }
    ]
+  },
+  {
+   "sosa": 774,
+   "prenoms": "Pierre",
+   "nom": "Pla",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1767",
+   "metier": "Brassier",
+   "note": "Les actes de mariage de ses filles Anne et Marie, en 1767, le nomment et le disent mort. Le lien entre Anne et Élisabeth Chabanette adulte est déduit.",
+   "sources": [
+    {
+     "nom": "Arbre de pinkie11 (Geneanet)",
+     "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Chabanette et Anne Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 108",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Malet et Marie Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 113",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 775,
+   "prenoms": "Françoise",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "metier": "Brassière",
+   "note": "Les actes de mariage de ses filles Anne et Marie, en 1767, la nomment. Un arbre la dit née en 1697. Aucun acte lu ne le confirme.",
+   "sources": [
+    {
+     "nom": "Arbre de pinkie11 (Geneanet)",
+     "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Joseph Chabanette et Anne Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 108",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Malet et Marie Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 113",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -15559,8 +15666,8 @@
   },
   {
    "sosa": 387,
-   "titre": "Une mère de cinquante-quatre ans",
-   "texte": "Un arbre donne à Anne Pla, née en 1751, une mère née en 1697, Françoise Burjade. Ce n'est pas crédible. Cette branche est coupée ici. Le registre de Durban contient quelques pages de Duilhac. Une Anne Pla y est baptisée le 14 juin 1751, fille de Jean Pla et d'une Marguerite. Rien ne prouve que c'est elle. L'arbre la fait mourir en 1812. Le registre de Duilhac (cote 100NUM/5E123/4, images 119 et 120) n'a que quatre décès cette année-là, et le sien n'y est pas. Elle est donc morte ailleurs ou une autre année."
+   "titre": "Anne Pla avait dix ans de plus",
+   "texte": "Un arbre dit Anne Pla née en 1751, d'une mère née en 1697. La branche avait donc été coupée ici. Son acte de mariage, en 1767, lui donne vingt-six ans : elle est née vers 1741. Il confirme sa mère, Françoise Burjade. Restent à trouver son baptême et celui de Joseph Chabanette, vers 1741. L'arbre la fait mourir en 1812. Le registre de Duilhac (cote 100NUM/5E123/4, images 119 et 120) n'a que quatre décès cette année-là, et le sien n'y est pas."
   },
   {
    "sosa": 66784,
@@ -15620,7 +15727,7 @@
   {
    "sosa": 384,
    "titre": "Les Pla à Cucugnan",
-   "texte": "Le baptême d'Étienne Pla est trouvé à Cucugnan. Restent son mariage avec Élisabeth Chabanette, qui n'est pas dans les pages lues de 1787 à 1792, celui de Claude Pla et Marianne Alquier, et leurs décès. Les registres d'après 1792 (cotes 100NUM/5E113/3, 4 et 6) n'ont pas pu être ouverts : la recherche du site ne renvoie rien."
+   "texte": "Le baptême d'Étienne Pla est trouvé à Cucugnan. Une autre fille du couple, Catherine, y est baptisée en mai 1769 : son parrain Jean Pla est un oncle paternel, sa marraine Catherine Alquier une tante maternelle (cote 100NUM/5E113/2, image 55). Le mariage de Claude Pla et Marianne Alquier reste à trouver. Un mariage de février 1762 nomme un couple Pla et Anne Gausset, sans doute Gaichet, et porte la signature d'un Jean Alquier (images 30 et 31). L'encre a traversé la page et cache le nom des mariés. L'original se lirait peut-être mieux. Le mariage d'Étienne avec Élisabeth Chabanette n'est pas dans les pages lues de 1787 à 1792. Les registres d'après 1792 (cotes 100NUM/5E113/3, 4 et 6) n'ont pas pu être ouverts : la recherche du site ne renvoie rien."
   },
   {
    "sosa": 323,
@@ -15695,7 +15802,7 @@
   {
    "sosa": 414,
    "titre": "La mort de Joseph Gravere",
-   "texte": "Un arbre le fait mourir en 1791. Sa sépulture n'est pas à Albières dans les pages lues de 1791 (cote 100NUM/5E7/1, images 179 à 181). Aucun acte lu ne confirme encore qu'il est, avec Marie Barthes, le parent de Marguerite Gravère."
+   "texte": "Un arbre le fait mourir en 1791. Sa sépulture n'est pas à Albières dans les pages lues de 1791 (cote 100NUM/5E7/1, images 179 à 181). Le baptême de Marguerite, vers 1758, n'y est pas non plus : aucun enfant Gravère n'apparaît de 1754 à 1759 (images 37 à 60). La famille vient donc peut-être d'une autre paroisse. Aucun acte lu ne confirme encore qu'il est, avec Marie Barthes, le parent de Marguerite."
   },
   {
    "sosa": 306,
@@ -20144,6 +20251,51 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/1438647.1438654/daogrp/0/38",
    "fichier": "actes/deux-sevres-12-num-10-5-image-38.webp",
    "credit": "Archives départementales des Deux-Sèvres, 12 NUM 10 5, image 38. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "16 janvier 1755",
+   "titre": "Baptême de Jean Pierre Mir",
+   "commune": "Albières",
+   "dit": "L'enfant naît en danger de mort. Catherine Sere, veuve de Barthélemi Mouisse, le baptise aussitôt. Il est fils d'Antoine Mir et de Jeanne Cauvet. Le curé complète la cérémonie le 19 janvier. Le parrain est Pierre Gau, d'Auriac. La marraine est Élisabeth Cauvet, tante de l'enfant. L'acte est sur la page de droite. Cote 100NUM/5E7/1, image 41.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+   "fichier": "actes/aude-100num-5e7-1-image-41.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 41. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 février 1767",
+   "titre": "Mariage de Joseph Chabanette et Anne Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Les mariés sont brassiers et ont vingt-six ans chacun. Joseph est fils de Jean Chabanette et de Catherine Vaissance. Anne est fille de feu Pierre Pla et de Françoise Burjade. Pierre Loumagne, cousin germain des mariés et parrain d'Anne, est témoin. L'acte est sur la page de droite. Cote 100NUM/5E123/2, image 108.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-108.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 108. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "24 novembre 1767",
+   "titre": "Mariage de Jean Malet et Marie Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Marie, brassière, a trente-quatre ans. Elle est fille de feu Pierre Pla et de Françoise Burjade, comme Anne Pla. Son frère Antoine Pla et son cousin germain Antoine Montolieu sont témoins. L'acte est sur la page de gauche. Cote 100NUM/5E123/2, image 113.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-113.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 113. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "25 juillet 1768",
+   "titre": "Baptême de Marie Chabanette",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Marie est née la veille. Elle est fille de Joseph Chabanette et d'Anne Pla, brassiers. Pierre Chabanette et Marie Anne Seguy sont ses parrain et marraine. L'acte est sur la page de gauche. Cote 100NUM/5E123/2, image 116.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-116.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 116. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "15 mars 1770",
+   "titre": "Baptême d'Élisabeth Chabanette",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Élisabeth est née la veille. Elle est fille de Joseph Chavanettes et d'Anne Pla. Jean Seguy est le parrain et Élisabeth Pla la marraine. L'encre est pâle. L'acte est sur la page de gauche. Cote 100NUM/5E123/2, image 123.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-123.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 123. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -24459,8 +24611,8 @@
      "legende": "Mariage d'Alexis Mir et Françoise Barbaza, 20 mai 1822",
      "credit": "Archives départementales de l'Aude, 100NUM/5E7/4, image 104. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503424/504933:539262:539267:539270:503424/1107/1710",
-     "confiance": 70,
-     "pourquoi": "Les deux actes sont lus, mais aucun ne dit que Pierre est le fils d'Antoine et de Jeanne. C'est déduit, à condition que les deux Alexis soient le même homme.",
+     "confiance": 78,
+     "pourquoi": "Les actes sont lus. Le baptême d'un Jean Pierre Mir, fils du même couple, en 1755, renforce la déduction. Mais aucun acte ne nomme les parents de Pierre adulte.",
      "sources": [
       {
        "document": "Mariage d'Alexis Mir et Françoise Barbaza",
@@ -24475,6 +24627,13 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E7/1, image 159",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
        "passage": "ont été parrain alexis mir oncle paternel de lenfan"
+      },
+      {
+       "document": "Baptême de Jean Pierre Mir",
+       "date": "1755-01-16",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E7/1, image 41",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+       "passage": "jean Pierre Mir fils d'antoine mir et de jeanne cauvet"
       }
      ]
     },
@@ -24496,6 +24655,61 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E123/3, image 11",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
        "passage": "jean ségui grand père"
+      }
+     ]
+    },
+    {
+     "sosa": 206,
+     "titre": "Baptisé par une veuve, en urgence",
+     "texte": "Le 16 janvier 1755, à Albières, un fils d'Antoine Mir naît en danger de mort. Le curé n'est pas là. Une veuve, Catherine Sere, baptise l'enfant elle-même. Le curé complète la cérémonie trois jours plus tard. L'enfant s'appelle Jean Pierre : c'est sans doute Pierre Mir, qui vivra plus de soixante-dix ans.",
+     "cle": "baptise-par-une-veuve",
+     "image": "actes/aude-100num-5e7-1-image-41.webp",
+     "legende": "Baptême de Jean Pierre Mir, 16 janvier 1755",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 41. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+     "confiance": 78,
+     "pourquoi": "L'acte est lu et raconte la scène. Que cet enfant soit Pierre Mir adulte est déduit de son prénom, de l'arbre et de son frère Alexis.",
+     "sources": [
+      {
+       "document": "Baptême de Jean Pierre Mir",
+       "date": "1755-01-16",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E7/1, image 41",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+       "passage": "jean Pierre Mir fils d'antoine mir et de jeanne cauvet"
+      }
+     ]
+    },
+    {
+     "sosa": 387,
+     "titre": "Dix ans de trop, une branche retrouvée",
+     "texte": "Un arbre disait Anne Pla née en 1751. Sa mère aurait eu cinquante-quatre ans : la branche avait été coupée. Son acte de mariage, le 10 février 1767, règle la question. Anne a vingt-six ans. Elle est donc née vers 1741, et sa mère est bien Françoise Burjade.",
+     "cle": "anne-pla-retrouve-sa-mere",
+     "image": "actes/aude-100num-5e123-2-image-108.webp",
+     "legende": "Mariage de Joseph Chabanette et Anne Pla, 10 février 1767",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 108. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+     "confiance": 85,
+     "pourquoi": "L'acte est très lisible et nomme les quatre parents des mariés. L'âge est celui déclaré ce jour-là. Le lien d'Anne avec sa fille Élisabeth repose sur le baptême de 1770 et sur un arbre.",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Chabanette et Anne Pla",
+       "date": "1767-02-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 108",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "anne pla brassiere agée de vingt six années fille legitime et naturelle a fus pierre pla et françoise burjade"
+      },
+      {
+       "document": "Mariage de Jean Malet et Marie Pla",
+       "date": "1767-11-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 113",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+      },
+      {
+       "document": "Baptême d'Élisabeth Chabanette",
+       "date": "1770-03-15",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 123",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+       "passage": "fille de joseph chavanettes et de anne pla"
       }
      ]
     }
