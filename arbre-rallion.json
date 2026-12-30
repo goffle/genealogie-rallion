@@ -15835,9 +15835,15 @@
     {
      "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
+    },
+    {
+     "nom": "Baptême de Charles Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 2, image 82",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82"
     }
    ],
-   "mariage": "25 octobre 1729 à Pressigny, Deux-Sèvres"
+   "mariage": "25 octobre 1729 à Pressigny, Deux-Sèvres",
+   "naissance": "avril 1702",
+   "lieu_naissance": "Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 757,
@@ -16504,8 +16510,45 @@
     {
      "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
+    },
+    {
+     "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
+    },
+    {
+     "nom": "Baptême de Charles Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 2, image 82",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82"
+    },
+    {
+     "nom": "Baptême de Louis Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/10"
+    },
+    {
+     "nom": "Baptême de Françoise Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 12",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/12"
+    },
+    {
+     "nom": "Baptême de Marie Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 21",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/21"
+    },
+    {
+     "nom": "Baptême d'Anne Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 24",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/24"
+    },
+    {
+     "nom": "Baptême de Jeanne Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 40",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/40"
+    },
+    {
+     "nom": "Baptême de Marie Sigonneau, la seconde, Pressigny, Cote E DEPOT 232 2 E 213 3, image 49",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/49"
+    },
+    {
+     "nom": "Baptême de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 52",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/52"
     }
-   ]
+   ],
+   "mariage": "6 juin 1701 à Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 1513,
@@ -16513,13 +16556,50 @@
    "nom": "Guilbault",
    "preuve": "acte",
    "bref": "",
-   "note": "L'acte de mariage de son fils Charles, en 1729, la nomme.",
+   "note": "Les actes écrivent aussi Quillebault. Elle est de la paroisse de Pressigny à son mariage.",
    "sources": [
     {
      "nom": "Mariage de Charles Sigogneau et Jeanne Brottier, Pressigny, Cote E DEPOT 232 2 E 213 4, image 48",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta91b6dee6189a91b1/daogrp/0/48"
+    },
+    {
+     "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
+    },
+    {
+     "nom": "Baptême de Charles Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 2, image 82",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82"
+    },
+    {
+     "nom": "Baptême de Louis Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 10",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/10"
+    },
+    {
+     "nom": "Baptême de Françoise Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 12",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/12"
+    },
+    {
+     "nom": "Baptême de Marie Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 21",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/21"
+    },
+    {
+     "nom": "Baptême d'Anne Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 24",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/24"
+    },
+    {
+     "nom": "Baptême de Jeanne Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 40",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/40"
+    },
+    {
+     "nom": "Baptême de Marie Sigonneau, la seconde, Pressigny, Cote E DEPOT 232 2 E 213 3, image 49",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/49"
+    },
+    {
+     "nom": "Baptême de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 52",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/52"
     }
-   ]
+   ],
+   "mariage": "6 juin 1701 à Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 1514,
@@ -16603,6 +16683,93 @@
     {
      "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    }
+   ]
+  },
+  {
+   "sosa": 3024,
+   "prenoms": "Jean",
+   "nom": "Sigogneau",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Il est présent au mariage de son fils Jean, en 1701. Un Jean Sigonneau du village de Jarsay, âgé d'environ 81 ans, est enterré à Pressigny en février 1712 : c'est probablement lui, mais l'acte ne nomme pas sa famille.",
+   "deces": "après le 6 juin 1701",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
+    },
+    {
+     "nom": "Mariages de René, Vincende et Louis Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 2, image 81",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/81"
+    },
+    {
+     "nom": "Mariages de René, Vincende et Louis Sigonneau (fin), Pressigny, Cote E DEPOT 232 2 E 213 2, image 82",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82"
+    },
+    {
+     "nom": "Sépulture de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 49",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/49"
+    }
+   ]
+  },
+  {
+   "sosa": 3025,
+   "prenoms": "Perrine",
+   "nom": "Morin",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1636",
+   "deces": "octobre 1708",
+   "lieu_deces": "Pressigny, Deux-Sèvres",
+   "note": "Elle est enterrée le 7 octobre 1708, à environ 72 ans. L'acte la dit femme de Jean Sigonneau, du village de Jarsay.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
+    },
+    {
+     "nom": "Mariages de René, Vincende et Louis Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 2, image 81",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/81"
+    },
+    {
+     "nom": "Mariages de René, Vincende et Louis Sigonneau (fin), Pressigny, Cote E DEPOT 232 2 E 213 2, image 82",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82"
+    },
+    {
+     "nom": "Sépulture de Perrine Morin, Pressigny, Cote E DEPOT 232 2 E 213 3, image 35",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/35"
+    }
+   ]
+  },
+  {
+   "sosa": 3026,
+   "prenoms": "Pierre",
+   "nom": "Guilbault",
+   "preuve": "acte",
+   "bref": "",
+   "metier": "Notaire à Parthenay",
+   "deces": "avant le 6 juin 1701",
+   "note": "L'acte de mariage de sa fille écrit son nom Quillebault.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
+    }
+   ]
+  },
+  {
+   "sosa": 3027,
+   "prenoms": "Catherine",
+   "nom": "Dyreau",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après le 6 juin 1701",
+   "note": "Elle est présente au mariage de ses filles Anne et Catherine. Le même acte écrit aussi Direau.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
     }
    ]
   }
@@ -16795,8 +16962,8 @@
   },
   {
    "sosa": 756,
-   "titre": "Les Sigogneau de Pressigny",
-   "texte": "Le mariage de 1729 est trouvé et nomme les quatre parents. Leurs mariages et leurs baptêmes, avant 1729, n'ont pas été cherchés. Le baptême de Jean, vers 1740, non plus : il devrait être dans la cote E DEPOT 232 2 E 213 5, images 15 à 33."
+   "titre": "Les Brottier et les Sigogneau de Pressigny",
+   "texte": "Le baptême de Charles, en 1702, et le mariage de ses parents, en 1701, sont trouvés. Restent le baptême de Jeanne Brottier et le mariage de Pierre Brottier et de Marie Aubour. Ils ne sont pas à Pressigny dans les pages lues, de février 1700 à novembre 1713 (cotes E DEPOT 232 2 E 213 2, images 72 à 93, et 213 3, images 2 à 60). Aucun autre enfant du couple n'y est baptisé : la famille venait peut-être d'une paroisse voisine. Le mariage de Pierre Guilbault, notaire, et de Catherine Dyreau est à chercher à Parthenay. Le baptême de Jean Sigogneau, vers 1740, devrait être dans la cote E DEPOT 232 2 E 213 5, images 15 à 33."
   },
   {
    "sosa": 691,
@@ -16866,7 +17033,7 @@
   {
    "sosa": 746,
    "titre": "Le mariage d'André Jouffriault et Magdeleine Jubinet",
-   "texte": "Ils sont mariés avant septembre 1740. Leur mariage n'est pas à Saint-Clair entre février 1737 et 1739 (cote 9 E 263 1 1, images 2 à 16), ni en 1740 (cote E DEPOT 218 GG 3 2, images 54 à 58). À lire : les images 1 à 53 de cette même cote, pour 1721 à 1736. Le site ne les affichait plus le 30 décembre 2026. Une famille Jubinet vit à Saint-Clair à la même époque, sans lien prouvé."
+   "texte": "Ils sont mariés avant septembre 1740. Leur mariage n'est pas à Saint-Clair dans ce qui est conservé et lu : de décembre 1721 à mars 1732 et en 1740 (cote E DEPOT 218 GG 3 2, images 2 à 58), puis de février 1737 à 1739 (cote 9 E 263 1 1, images 2 à 16). D'avril 1732 à janvier 1737, aucune page n'a été trouvée. Une Magdeleine, fille d'Hilaire Jubinet et de Renée, est baptisée à Saint-Clair le 24 novembre 1724 (image 12). Elle n'aurait que quinze ans à la naissance de Pierre, en septembre 1740 : rien ne dit que c'est la même."
   },
   {
    "sosa": 758,
@@ -17091,6 +17258,10 @@
   "Chouppes": [
    46.807,
    0.1778
+  ],
+  "Pressigny": [
+   46.751,
+   -0.0834
   ]
  },
  "actes": [
@@ -21559,6 +21730,123 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/31",
    "fichier": "actes/vienne-e-depot-108-gg-2-1-image-31.webp",
    "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 31. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "6 juin 1701",
+   "titre": "Mariage de Jean Sigonneau et Anne Guilbault",
+   "commune": "Pressigny",
+   "dit": "Jean est fils de Jean Sigonneau et de Perrine Morin. Anne est fille de Pierre Guilbault, mort, qui était notaire à Parthenay, et de Catherine Dyreau. Sa sœur Catherine se marie le même jour. Cote E DEPOT 232 2 E 213 2, image 76.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-76.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 76. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 février 1702",
+   "titre": "Mariages de René, Vincende et Louis Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Les trois enfants de Jean Sigonneau et de Perrine Morin se marient ensemble. L'acte continue sur l'image suivante. Cote E DEPOT 232 2 E 213 2, image 81.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/81",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-81.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 81. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 février 1702",
+   "titre": "Mariages de René, Vincende et Louis Sigonneau (fin)",
+   "commune": "Pressigny",
+   "dit": "Louis Sigonneau épouse Jacquette Girard. Un quatrième couple, Michel Morin et Renée Thibault, est marié dans le même acte. Cote E DEPOT 232 2 E 213 2, image 82.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-82.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 82. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "16 avril 1702",
+   "titre": "Baptême de Charles Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fils de Jean Sigonneau et d'Anne Guilbault. Le parrain est Charles de Chouppes, écuyer, seigneur du Portault. Cote E DEPOT 232 2 E 213 2, image 82.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-82-2.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 82. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "14 avril 1704",
+   "titre": "Baptême de Louis Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fils de Jean Sigonneau et d'Anne Guilbault. Le parrain est Louis de Marconnay, chevalier. Cote E DEPOT 232 2 E 213 3, image 10.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/10",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-10.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 10. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "11 septembre 1705",
+   "titre": "Baptême de Françoise Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fille de Jean Sigonneau et d'Anne Guilbault. Le parrain, Charles de La Maury, est major d'un régiment de dragons. Cote E DEPOT 232 2 E 213 3, image 12.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/12",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-12.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 12. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "23 mars 1707",
+   "titre": "Baptême de Marie Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fille de Jean Sigonneau et d'Anne Guilbault. Elle est enterrée le 17 août suivant. Cote E DEPOT 232 2 E 213 3, image 21.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/21",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-21.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 21. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1er août 1708",
+   "titre": "Baptême d'Anne Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fille de Jean Sigonneau et d'Anne Guilbault. Elle est enterrée le 19 juin 1709. Cote E DEPOT 232 2 E 213 3, image 24.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/24",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-24.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 24. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "7 octobre 1708",
+   "titre": "Sépulture de Perrine Morin",
+   "commune": "Pressigny",
+   "dit": "Femme de Jean Sigonneau, du village de Jarsay, âgée d'environ 72 ans. Cote E DEPOT 232 2 E 213 3, image 35.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/35",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-35.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 35. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "janvier 1710",
+   "titre": "Baptême de Jeanne Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fille de Jean Sigonneau et d'Anne Guilbault. Elle est enterrée le 26 décembre 1711. Cote E DEPOT 232 2 E 213 3, image 40.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/40",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-40.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "18 janvier 1712",
+   "titre": "Baptême de Marie Sigonneau, la seconde",
+   "commune": "Pressigny",
+   "dit": "Fille de Jean Sigonneau et d'Anne Guilbault. Elle est enterrée en septembre 1713. Cote E DEPOT 232 2 E 213 3, image 49.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/49",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-49.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 49. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "février 1712",
+   "titre": "Sépulture de Jean Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Du village de Jarsay, âgé d'environ 81 ans. L'acte ne nomme pas sa famille. Cote E DEPOT 232 2 E 213 3, image 49.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/49",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-49-2.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 49. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "13 août 1713",
+   "titre": "Baptême de Jean Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fils de Jean Sigonneau et d'Anne Guilbault. Cote E DEPOT 232 2 E 213 3, image 52.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/52",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-3-image-52.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 52. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -25166,6 +25454,90 @@
        "date": "1734-07-18",
        "archives": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 31",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/31"
+      }
+     ]
+    },
+    {
+     "sosa": 1513,
+     "titre": "Fille d'un notaire de Parthenay",
+     "texte": "Le 6 juin 1701, Anne Guilbault épouse Jean Sigonneau à Pressigny. Son père Pierre, déjà mort, était notaire à Parthenay. Sa sœur Catherine se marie le même jour, dans le même acte. Une dame de la noblesse signe avec les familles : Anne de Vassé de Chouppes.",
+     "cle": "fille-d-un-notaire-de-parthenay",
+     "image": "actes/deux-sevres-e-depot-232-2-e-213-2-image-76.webp",
+     "legende": "Mariage de Jean Sigonneau et Anne Guilbault, 6 juin 1701",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 76. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76",
+     "confiance": 92,
+     "pourquoi": "L'acte se lit bien et existe en double, images 76 et 79. Le mot notaire y est abrégé. Les époux sont les parents nommés au mariage de Charles, en 1729.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Sigonneau et Anne Guilbault",
+       "date": "1701-06-06",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 76",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76",
+       "passage": "Mariages de Jean Sigonneau fils de Jean Sigonneau & de perine Morin, & d'Anne quillebault fille de deffunct pierre quillebault vivant nre de parthenay & de Catherine dyreau"
+      }
+     ]
+    },
+    {
+     "sosa": 756,
+     "titre": "Des parrains nobles",
+     "texte": "Les trois premiers enfants connus de Jean Sigonneau et d'Anne Guilbault ont des parrains nobles. Charles, en 1702, a pour parrain Charles de Chouppes, seigneur du Portault. Louis, en 1704, a Louis de Marconnay, chevalier. Françoise, en 1705, a Charles de La Maury, major d'un régiment de dragons.",
+     "cle": "des-parrains-nobles",
+     "image": "actes/deux-sevres-e-depot-232-2-e-213-2-image-82-2.webp",
+     "legende": "Baptême de Charles Sigonneau, 16 avril 1702",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 82. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82",
+     "confiance": 92,
+     "pourquoi": "Les trois baptêmes se lisent bien et nomment les mêmes parents. Le jour du baptême de Charles est un peu plus difficile.",
+     "sources": [
+      {
+       "document": "Baptême de Charles Sigonneau",
+       "date": "1702-04-16",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 82",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82",
+       "passage": "Charles fils leg. de Jean Sigonneau et d'Anne quillebault de cette paroisse"
+      },
+      {
+       "document": "Baptême de Louis Sigonneau",
+       "date": "1704-04-14",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 10",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/10",
+       "passage": "Louis fils leg. de Jean Sigonneau et d'Anne guillebault de cette paroisse"
+      },
+      {
+       "document": "Baptême de Françoise Sigonneau",
+       "date": "1705-09-11",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 3, image 12",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/12",
+       "passage": "francoise fille de jean Sigonneau et d'anne guilbault de cette parroisse le parein charles de La Maury escuyer major du Regiment des dragons d'estrades"
+      }
+     ]
+    },
+    {
+     "sosa": 3025,
+     "titre": "Trois enfants mariés le même jour",
+     "texte": "Le 7 février 1702, trois enfants de Jean Sigonneau et de Perrine Morin se marient ensemble à Pressigny. René épouse Renée Bontemps, Vincende épouse Hilaire Vincendeau et Louis épouse Jacquette Girard. Vincende est enterrée dès septembre.",
+     "cle": "trois-enfants-maries-ensemble",
+     "image": "actes/deux-sevres-e-depot-232-2-e-213-2-image-81.webp",
+     "legende": "Mariages de René, Vincende et Louis Sigonneau, 7 février 1702",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 81. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/81",
+     "confiance": 92,
+     "pourquoi": "L'acte tient sur deux pages et se lit bien. Les parents portent les mêmes noms, dans la même paroisse, que ceux de Jean en 1701.",
+     "sources": [
+      {
+       "document": "Mariages de René, Vincende et Louis Sigonneau",
+       "date": "1702-02-07",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 81",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/81",
+       "passage": "premierement René Sigonneau fils de Jean Sigonneau & de perine Morin de cette paroisse"
+      },
+      {
+       "document": "Mariages de René, Vincende et Louis Sigonneau (fin)",
+       "date": "1702-02-07",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 82",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82",
+       "passage": "fils desdits Sigonneau & Morin, & Jacquette girard"
       }
      ]
     }
