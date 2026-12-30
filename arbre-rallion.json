@@ -1638,7 +1638,7 @@
    "sosa": 45,
    "prenoms": "Louise",
    "nom": "Pillault",
-   "naissance": "vers 1833",
+   "naissance": "2 juillet 1832",
    "deces": "6 janvier 1907",
    "preuve": "acte",
    "bref": "",
@@ -1662,11 +1662,16 @@
     {
      "nom": "Décès de Louise Pillault, La Grimaudière, Cote 9 E 132 14 1, image 11, acte 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/11"
+    },
+    {
+     "nom": "Naissance de Louise Pillault, Verrue, Cote 9 E 343 7, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55"
     }
    ],
-   "note": "Elle a trente et un ans en mai 1864 et soixante et un en janvier 1894.",
+   "note": "Elle est née à Bonneuil, un hameau de Verrue. Elle a trente et un ans en mai 1864 et soixante et un en janvier 1894.",
    "lieu_deces": "La Grimaudière, Vienne",
-   "metier": "Aubergiste en 1886"
+   "metier": "Aubergiste en 1886",
+   "lieu_naissance": "Verrue, Vienne"
   },
   {
    "sosa": 46,
@@ -2591,9 +2596,22 @@
     {
      "nom": "Décès de Louise Pillault, La Grimaudière, 9 E 132 14 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/11"
+    },
+    {
+     "nom": "Naissance de Louise Pillault, Verrue, Cote 9 E 343 7, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55"
+    },
+    {
+     "nom": "Décès de Louis Pillault, Verrue, Cote 9 E 343 12, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77"
     }
    ],
-   "lieu_deces": "Verrue, Vienne"
+   "lieu_deces": "Verrue, Vienne",
+   "naissance": "vers 1800",
+   "deces": "18 avril 1856",
+   "lieu_naissance": "Verrue, Vienne",
+   "metier": "Journalier",
+   "note": "Il a trente-deux ans en 1832, mais son acte de décès ne lui en donne que cinquante-trois en 1856. Cet acte nomme sa femme Marie Baudin, et non Marguerite. C'est sans doute le même homme : même nom, même métier, même commune."
   },
   {
    "sosa": 91,
@@ -2609,9 +2627,24 @@
     {
      "nom": "Décès de Louise Pillault, La Grimaudière, 9 E 132 14 1",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta7cbc8ca82a5d0fa2/daogrp/0/11"
+    },
+    {
+     "nom": "Naissance de Louise Pillault, Verrue, Cote 9 E 343 7, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55"
+    },
+    {
+     "nom": "Décès de Louis Pillault, Verrue, Cote 9 E 343 12, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77"
+    },
+    {
+     "nom": "Décès de Françoise Pillault, Verrue, Cote 9 E 343 12, image 78",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/78"
     }
    ],
-   "lieu_deces": "Verrue, Vienne"
+   "lieu_deces": "Verrue, Vienne",
+   "naissance": "vers 1803",
+   "deces": "après avril 1856",
+   "note": "Son nom est écrit Baudin à Verrue. Les actes de 1856 l'appellent Marie."
   },
   {
    "sosa": 92,
@@ -2636,7 +2669,7 @@
     },
     {
      "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
@@ -2671,7 +2704,7 @@
     },
     {
      "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4"
     },
     {
      "nom": "Décès de Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 15 1, image 28, acte 5",
@@ -4013,7 +4046,8 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta6df05f511ebe23ac/daogrp/0/34"
     }
    ],
-   "lieu_deces": "Moncontour, Vienne"
+   "lieu_deces": "Moncontour, Vienne",
+   "lieu_naissance": "Saint-Chartres, Vienne"
   },
   {
    "sosa": 175,
@@ -4107,8 +4141,8 @@
    "sosa": 178,
    "prenoms": "Pierre",
    "nom": "Méron",
-   "naissance": "1770",
-   "deces": "1854",
+   "naissance": "vers 1770",
+   "deces": "29 septembre 1854",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4123,17 +4157,31 @@
     {
      "nom": "Naissance de Jeannette Méron, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 103, acte 9",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/103"
+    },
+    {
+     "nom": "Décès de Pierre Méron, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 13",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/13"
+    },
+    {
+     "nom": "Décès de Marie Thomas, Saint-Jean-de-Sauves, Cote 9 E 272 6 2, image 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/7"
+    },
+    {
+     "nom": "Décès de Gabrielle David, Saint-Jean-de-Sauves, Cote 9 E 272 6 2, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/3"
     }
    ],
-   "note": "L'acte de décès de sa fille, en 1881, l'appelle Louis. Mais c'est lui qui la présente à la mairie en 1811, sous le nom de Pierre.",
-   "metier": "Journalier"
+   "note": "L'acte de décès de sa fille, en 1881, l'appelle Louis. Mais c'est lui qui la présente à la mairie en 1811, sous le nom de Pierre. Veuf de Marie Thomas, il s'est remarié avec une Marie dont le nom se lit mal, peut-être Félineau.",
+   "metier": "Garde champêtre en 1813, puis journalier",
+   "lieu_naissance": "Chouppes, Vienne",
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne"
   },
   {
    "sosa": 179,
    "prenoms": "Marie",
    "nom": "Thomas",
    "naissance": "vers 1767",
-   "deces": "1813",
+   "deces": "10 août 1813",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4148,6 +4196,10 @@
     {
      "nom": "Naissance de Jeannette Méron, Saint-Jean-de-Sauves, Cote 9 E 272 4 1, image 103, acte 9",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta101b788838010b4f/daogrp/0/103"
+    },
+    {
+     "nom": "Décès de Marie Thomas, Saint-Jean-de-Sauves, Cote 9 E 272 6 2, image 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/7"
     }
    ],
    "lieu_deces": "Saint-Jean-de-Sauves, Vienne"
@@ -4179,7 +4231,7 @@
     },
     {
      "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne",
@@ -4214,7 +4266,7 @@
     },
     {
      "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4"
     }
    ],
    "lieu_deces": "La Grimaudière, Vienne"
@@ -4242,7 +4294,7 @@
     },
     {
      "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4"
     },
     {
      "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
@@ -4281,7 +4333,7 @@
     },
     {
      "nom": "Mariage de Pierre Gilbert et Madeleine Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 8 2, image 4, acte 5",
-     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4"
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4"
     },
     {
      "nom": "Décès de Pierre Daffy, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 16, acte 34",
@@ -14820,6 +14872,111 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 180,
+   "prenoms": "Vincent",
+   "nom": "Pillault",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "L'acte de décès de Louis Pillault le nomme. Le lien est déduit : l'acte de décès de Louis, en 1856, appelle sa femme Marie Baudin et non Marguerite.",
+   "sources": [
+    {
+     "nom": "Décès de Louis Pillault, Verrue, Cote 9 E 343 12, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77"
+    },
+    {
+     "nom": "Naissance de Louise Pillault, Verrue, Cote 9 E 343 7, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55"
+    }
+   ]
+  },
+  {
+   "sosa": 181,
+   "prenoms": "Marie",
+   "nom": "Manteau",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "L'acte de décès de Louis Pillault la nomme. Le lien est déduit : l'acte de décès de Louis, en 1856, appelle sa femme Marie Baudin et non Marguerite.",
+   "sources": [
+    {
+     "nom": "Décès de Louis Pillault, Verrue, Cote 9 E 343 12, image 77",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77"
+    },
+    {
+     "nom": "Naissance de Louise Pillault, Verrue, Cote 9 E 343 7, image 55",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55"
+    }
+   ]
+  },
+  {
+   "sosa": 356,
+   "prenoms": "François",
+   "nom": "Méron",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1813",
+   "note": "Il est mort bien avant sa femme, qui s'est remariée trois fois après lui.",
+   "sources": [
+    {
+     "nom": "Décès de Pierre Méron, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 13",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/13"
+    },
+    {
+     "nom": "Décès de Gabrielle David, Saint-Jean-de-Sauves, Cote 9 E 272 6 2, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/3"
+    }
+   ]
+  },
+  {
+   "sosa": 357,
+   "prenoms": "Gabrielle",
+   "nom": "David",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1748",
+   "deces": "6 février 1813",
+   "lieu_deces": "Saint-Jean-de-Sauves, Vienne",
+   "note": "Ses maris sont, dans l'ordre, François Méron, Jean Renault, Joseph Hériault et Pierre Ancelot.",
+   "sources": [
+    {
+     "nom": "Décès de Pierre Méron, Saint-Jean-de-Sauves, Cote 9 E 272 12 2, image 13",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/13"
+    },
+    {
+     "nom": "Décès de Gabrielle David, Saint-Jean-de-Sauves, Cote 9 E 272 6 2, image 3",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/3"
+    }
+   ]
+  },
+  {
+   "sosa": 358,
+   "prenoms": "Antoine",
+   "nom": "Thomas",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant août 1813",
+   "sources": [
+    {
+     "nom": "Décès de Marie Thomas, Saint-Jean-de-Sauves, Cote 9 E 272 6 2, image 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/7"
+    }
+   ]
+  },
+  {
+   "sosa": 359,
+   "prenoms": "Renée",
+   "nom": "Ray",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant août 1813",
+   "note": "Son nom peut aussi se lire Roy.",
+   "sources": [
+    {
+     "nom": "Décès de Marie Thomas, Saint-Jean-de-Sauves, Cote 9 E 272 6 2, image 7",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/7"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -14962,6 +15119,16 @@
    "sosa": 102,
    "titre": "La mort de Jean Antoine Sabouraud",
    "texte": "Il est vivant en février 1864. Son décès n'est pas à Duilhac dans les tables lues de 1864 à 1871. Les tables décennales de Duilhac (cote 5E123/13) ne s'ouvrent pas en décembre 2026 : le site n'affiche aucune page."
+  },
+  {
+   "sosa": 174,
+   "titre": "Les parents de Louis Vaslin",
+   "texte": "Il est né à Saint-Chartres vers 1756, d'après son acte de décès, qui ne nomme pas ses parents. Dans les deux registres lus (cotes E DEPOT 216 GG 3 et 9 E 260 2 2), presque tous les actes de 1752 à 1757 manquent. Un couple Louis Vaslain et Perrine Cadoy y baptise une fille, Marie, le 16 novembre 1751 : ce sont peut-être ses parents, mais rien ne le prouve. Son mariage avec Jeanne Neveu, sans doute vers 1791 à 1793, les nommerait. À Moncontour, les pages lues de 1792 sont déchirées ou mouillées par endroits (cotes E DEPOT 161 GG 13 et 9 E 191 2 2)."
+  },
+  {
+   "sosa": 90,
+   "titre": "Le mariage de Louis Pillault et Marguerite Baudin",
+   "texte": "Il nommerait les parents des deux époux et dirait si Marguerite et Marie Baudin sont la même femme. Il n'est pas dans la table des mariages de Verrue de 1823 à 1832 (cote 11 E 309 1 1). Restent les communes voisines, comme Guesnes, où vit son frère Vincent."
   }
  ],
  "parcours": [],
@@ -15173,6 +15340,14 @@
   "Davejean": [
    42.9597,
    2.6096
+  ],
+  "Verrue": [
+   46.8673,
+   0.1817
+  ],
+  "Chouppes": [
+   46.807,
+   0.1778
   ]
  },
  "actes": [
@@ -17954,7 +18129,7 @@
    "titre": "Mariage de Pierre Gilbert et Madeleine Daffy",
    "commune": "Saint-Jean-de-Sauves",
    "dit": "Pierre Gilbert, domestique à La Grimaudière, quarante-quatre ans, épouse Madeleine Daffy, à huit heures du matin. Il est le fils de feu Pierre Gilbert, laboureur, et de Perrine Gilbert, absente, qui a donné son accord devant un notaire de Sauves. Elle est la fille de Pierre Daffy, cultivateur, cinquante-six ans, présent, et de Madeleine Bonneau, quarante-neuf ans, absente. Les mariés et le père de la mariée ne savent pas signer. Image lue. Cote 9 E 272 8 2, image 4.",
-   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4",
    "fichier": "actes/vienne-9-e-272-8-2-image-4.webp",
    "credit": "Archives départementales de la Vienne, 9 E 272 8 2, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026."
   },
@@ -19082,6 +19257,60 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710",
    "fichier": "actes/aude-100num-5e384-6-image-104.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E384/6, image 104. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "6 février 1813",
+   "titre": "Décès de Gabrielle David",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Gabrielle meurt à soixante-cinq ans, au village du Monteil. Son mari Pierre Ancelot la déclare. L'acte cite ses trois maris précédents. Le premier est François Méron. Son fils Pierre Méron, quarante-trois ans, est témoin. Acte 6. Cote 9 E 272 6 2, image 3.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/3",
+   "fichier": "actes/vienne-9-e-272-6-2-image-3.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 6 2, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "10 août 1813",
+   "titre": "Décès de Marie Thomas",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Marie meurt à quarante-six ans, dans sa maison du bourg. Son mari Pierre Méron, garde champêtre, la déclare le lendemain. Elle est la fille d'Antoine Thomas et de Renée Ray, tous deux morts. Acte 24. Cote 9 E 272 6 2, image 7.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/7",
+   "fichier": "actes/vienne-9-e-272-6-2-image-7.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 6 2, image 7. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "29 septembre 1854",
+   "titre": "Décès de Pierre Méron",
+   "commune": "Saint-Jean-de-Sauves",
+   "dit": "Pierre, journalier, meurt chez lui à midi, à quatre-vingt-quatre ans. Il est né à Chouppes. Il est le fils de François Méron et de Gabrielle David. Son fils François et son petit-fils Louis déclarent sa mort. Acte 19. Cote 9 E 272 12 2, image 13.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/13",
+   "fichier": "actes/vienne-9-e-272-12-2-image-13.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 272 12 2, image 13. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "2 juillet 1832",
+   "titre": "Naissance de Louise Pillault",
+   "commune": "Verrue",
+   "dit": "Louise naît à deux heures du matin à Bonneuil, un hameau de Verrue. Son père Louis Pillault, journalier, a trente-deux ans. Sa mère, Marguerite Baudin, en a vingt-neuf. Acte 11. Cote 9 E 343 7, image 55.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55",
+   "fichier": "actes/vienne-9-e-343-7-image-55.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 343 7, image 55. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "18 avril 1856",
+   "titre": "Décès de Louis Pillault",
+   "commune": "Verrue",
+   "dit": "Louis, journalier, meurt chez lui à la Pagotière, à sept heures du soir. L'acte lui donne cinquante-trois ans et une femme nommée Marie Baudin. Il est le fils de Vincent Pillault et de Marie Manteau. Son frère Vincent le déclare. Acte 10. Cote 9 E 343 12, image 77.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77",
+   "fichier": "actes/vienne-9-e-343-12-image-77.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 343 12, image 77. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "26 septembre 1856",
+   "titre": "Décès de Françoise Pillault",
+   "commune": "Verrue",
+   "dit": "Françoise meurt à vingt-deux ans à l'hôpital de Verrue. Elle est la fille de feu Louis Pillault et de Marie Baudin. Son oncle Vincent Pillault, garde champêtre à Guesnes, la déclare. Acte 17. Cote 9 E 343 12, image 78.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/78",
+   "fichier": "actes/vienne-9-e-343-12-image-78.webp",
+   "credit": "Archives départementales de la Vienne, 9 E 343 12, image 78. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
   }
  ],
  "faits": [
@@ -21212,7 +21441,7 @@
        "document": "Mariage de Pierre Gilbert et Madeleine Daffy",
        "date": "1833-07-22",
        "archives": "Archives départementales de la Vienne, 9 E 272 8 2, image 4, acte 5",
-       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4",
        "passage": "madeleine Bonneau agée de quarante neuf ans, d'ici absente"
       },
       {
@@ -21281,7 +21510,7 @@
      "image": "actes/vienne-9-e-272-8-2-image-4.webp",
      "legende": "Mariage de Pierre Gilbert et Madeleine Daffy, 22 juillet 1833",
      "credit": "Archives départementales de la Vienne, 9 E 272 8 2, image 4. Licence ouverte 2.0. Image consultée le 29 décembre 2026.",
-     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4",
      "confiance": 93,
      "pourquoi": "L'acte est lu. L'âge de la mère vient de son acte de décès, en 1835.",
      "sources": [
@@ -21289,7 +21518,7 @@
        "document": "Mariage de Pierre Gilbert et Madeleine Daffy",
        "date": "1833-07-22",
        "archives": "Archives départementales de la Vienne, 9 E 272 8 2, image 4, acte 5",
-       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeadf8198bdf9c4d/daogrp/0/4",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaeaadf8198bdf9c4d/daogrp/0/4",
        "passage": "garçon majeur agé de quarante quatre ans né en la commune de la grimaudière"
       },
       {
@@ -22100,6 +22329,125 @@
        "archives": "Archives départementales de la Vienne, E DEPOT 161 GG 12 1, image 34",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtad5f80b2dcbf1b04f/daogrp/0/34",
        "passage": "fille legitime de pierre aubry et de marthe girard"
+      }
+     ]
+    },
+    {
+     "sosa": 357,
+     "titre": "Quatre maris pour Gabrielle David",
+     "texte": "Quand Gabrielle David meurt, le 6 février 1813, son quatrième mari vient la déclarer. L'acte cite les trois autres dans l'ordre : François Méron, Jean Renault et Joseph Hériault. Pierre Méron, le fils du premier, est là comme témoin.",
+     "cle": "quatre-maris-pour-gabrielle-david",
+     "image": "actes/vienne-9-e-272-6-2-image-3.webp",
+     "legende": "Décès de Gabrielle David, 6 février 1813",
+     "credit": "Archives départementales de la Vienne, 9 E 272 6 2, image 3. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/3",
+     "confiance": 92,
+     "pourquoi": "L'acte se lit bien et compte lui-même les maris. L'orthographe de Hériault reste un peu incertaine.",
+     "sources": [
+      {
+       "document": "Décès de Gabrielle David",
+       "date": "1813-02-06",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 2, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/3",
+       "passage": "en première noces de françois meron, en seconde de jean Renault et en troisième de joseph hériault"
+      },
+      {
+       "document": "Décès de Pierre Méron",
+       "date": "1854-09-29",
+       "archives": "Archives départementales de la Vienne, 9 E 272 12 2, image 13",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/13",
+       "passage": "de feu françois Meron et de feue Gabriel David"
+      }
+     ]
+    },
+    {
+     "sosa": 178,
+     "titre": "Garde champêtre, puis journalier",
+     "texte": "En 1813, Pierre Méron est garde champêtre à Saint-Jean-de-Sauves. Il perd sa mère en février et sa femme en août. Il meurt quarante et un ans plus tard, le 29 septembre 1854, à quatre-vingt-quatre ans. Il est alors journalier.",
+     "cle": "garde-champetre-puis-journalier-a-84-ans",
+     "image": "actes/vienne-9-e-272-12-2-image-13.webp",
+     "legende": "Décès de Pierre Méron, 29 septembre 1854",
+     "credit": "Archives départementales de la Vienne, 9 E 272 12 2, image 13. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/13",
+     "confiance": 92,
+     "pourquoi": "Les trois actes sont lus. L'âge de quarante-trois ans en 1813 et celui de quatre-vingt-quatre en 1854 se répondent.",
+     "sources": [
+      {
+       "document": "Décès de Pierre Méron",
+       "date": "1854-09-29",
+       "archives": "Archives départementales de la Vienne, 9 E 272 12 2, image 13",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta68390a89c13464d0/daogrp/0/13",
+       "passage": "agé de quatre vingt quatre ans"
+      },
+      {
+       "document": "Décès de Marie Thomas",
+       "date": "1813-08-10",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 2, image 7",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/7",
+       "passage": "pierre meron Garde champêtre en cette commune"
+      },
+      {
+       "document": "Décès de Gabrielle David",
+       "date": "1813-02-06",
+       "archives": "Archives départementales de la Vienne, 9 E 272 6 2, image 3",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta90f33ff2f3156dc9/daogrp/0/3",
+       "passage": "pierre meron fils de la défunte agé de quarante trois ans"
+      }
+     ]
+    },
+    {
+     "sosa": 45,
+     "titre": "Louise, née à deux heures du matin",
+     "texte": "Louise Pillault naît le 2 juillet 1832 à Bonneuil, un hameau de Verrue, à deux heures du matin. Son père Louis est journalier. Les tables de Verrue l'ont inscrite sous le nom de Louis.",
+     "cle": "louise-nee-a-deux-heures-du-matin",
+     "image": "actes/vienne-9-e-343-7-image-55.webp",
+     "legende": "Naissance de Louise Pillault, 2 juillet 1832",
+     "credit": "Archives départementales de la Vienne, 9 E 343 7, image 55. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55",
+     "confiance": 94,
+     "pourquoi": "L'acte nomme les deux parents et dit que l'enfant est une fille. Il écrit l'heure de la naissance et celle de la déclaration de la même façon, ce qui laisse un doute sur l'une des deux.",
+     "sources": [
+      {
+       "document": "Naissance de Louise Pillault",
+       "date": "1832-07-02",
+       "archives": "Archives départementales de la Vienne, 9 E 343 7, image 55",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55",
+       "passage": "a présenté un enfant du sexe féminin né a Bonoeuil"
+      }
+     ]
+    },
+    {
+     "sosa": 180,
+     "titre": "Le frère de Louis mène aux parents Pillault",
+     "texte": "Louis Pillault meurt à Verrue le 18 avril 1856. Son frère Vincent, garde champêtre à Guesnes, le déclare et signe. L'acte nomme leurs parents : Vincent Pillault et Marie Manteau.",
+     "cle": "un-frere-garde-champetre-donne-les-parents-pillault",
+     "image": "actes/vienne-9-e-343-12-image-77.webp",
+     "legende": "Décès de Louis Pillault, 18 avril 1856",
+     "credit": "Archives départementales de la Vienne, 9 E 343 12, image 77. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77",
+     "confiance": 72,
+     "pourquoi": "L'acte est lu et nomme les parents. Mais il appelle la femme de Louis Marie Baudin, alors que celle de 1832 est Marguerite. C'est donc déduit que les deux Louis sont le même homme.",
+     "sources": [
+      {
+       "document": "Décès de Louis Pillault",
+       "date": "1856-04-18",
+       "archives": "Archives départementales de la Vienne, 9 E 343 12, image 77",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/77",
+       "passage": "fils de Vincent Pillault et de Marie manteau"
+      },
+      {
+       "document": "Naissance de Louise Pillault",
+       "date": "1832-07-02",
+       "archives": "Archives départementales de la Vienne, 9 E 343 7, image 55",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta22335f1397e9305a/daogrp/0/55",
+       "passage": "de marguerite Baudin agé de vingt neuf ans son épouse"
+      },
+      {
+       "document": "Décès de Françoise Pillault",
+       "date": "1856-09-26",
+       "archives": "Archives départementales de la Vienne, 9 E 343 12, image 78",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtaa1cc8b353a21b7fa/daogrp/0/78",
+       "passage": "fille de feu Louis Pillault et de Marie Baudin"
       }
      ]
     }
