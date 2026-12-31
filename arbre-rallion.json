@@ -8202,10 +8202,14 @@
     {
      "nom": "Baptême de Jean et Catherine Barthès, jumeaux, Auriac, Cote 100NUM/AC20/1E1, image 7",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Barthès, Auriac, Cote 100NUM/AC20/1E1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
     }
    ],
    "metier": "Brassier",
-   "note": "L'acte de mariage de sa fille Marie, en 1741, le nomme et le dit déjà mort. Un brassier loue ses bras chez les autres. Sa sépulture ne nomme ni femme ni enfant, mais le nom, le village et l'année conviennent. En avril 1720, il fait baptiser des jumeaux, Jean et Catherine.",
+   "note": "L'acte de mariage de sa fille Marie, en 1741, le nomme et le dit déjà mort. Un brassier loue ses bras chez les autres. Sa sépulture ne nomme ni femme ni enfant, mais le nom, le village et l'année conviennent. En avril 1720, il fait baptiser des jumeaux, Jean et Catherine. La jumelle Catherine meurt à quinze jours environ, en mai 1720 (image 8). Une autre Catherine est baptisée en septembre 1724.",
    "lieu_deces": "Auriac, Aude"
   },
   {
@@ -8231,9 +8235,13 @@
     {
      "nom": "Baptême de Jean et Catherine Barthès, jumeaux, Auriac, Cote 100NUM/AC20/1E1, image 7",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Barthès, Auriac, Cote 100NUM/AC20/1E1, image 14",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
     }
    ],
-   "note": "L'acte de mariage de sa fille Marie, en 1741, la nomme et la dit d'Auriac. Elle est déjà morte. Sa sépulture ne nomme pas son mari, mais le nom, le village et l'année conviennent. En avril 1720, elle a des jumeaux, Jean et Catherine.",
+   "note": "L'acte de mariage de sa fille Marie, en 1741, la nomme et la dit d'Auriac. Elle est déjà morte. Sa sépulture ne nomme pas son mari, mais le nom, le village et l'année conviennent. En avril 1720, elle a des jumeaux, Jean et Catherine. La jumelle Catherine meurt à quinze jours environ, en mai 1720 (image 8). Une autre Catherine est baptisée en septembre 1724.",
    "lieu_deces": "Auriac, Aude"
   },
   {
@@ -19800,7 +19808,7 @@
   {
    "sosa": 830,
    "titre": "Pierre Barthès et Jeanne Frances à Auriac",
-   "texte": "Leurs sépultures sont trouvées à Auriac, en novembre 1732 et en décembre 1739 (cote 100NUM/AC20/1E1, images 29 et 47). Il manque leur mariage et le baptême de leur fille Marie, vers 1716. Le registre en ligne commence en 1717, et ses premières pages sont tachées. Un baptême d'autres enfants est trouvé : des jumeaux, Jean et Catherine, le 24 avril 1720 (image 7). La recherche s'est arrêtée là : les images 8 à 28 ne sont pas lues pour cette famille. La marraine Catherine Frances et le parrain Guilhaume Frances peuvent aider à trouver les parents de Jeanne."
+   "texte": "Leurs sépultures sont trouvées à Auriac, en novembre 1732 et en décembre 1739 (cote 100NUM/AC20/1E1, images 29 et 47). Deux baptêmes de leurs enfants aussi : les jumeaux Jean et Catherine en avril 1720 (image 7), puis une autre Catherine en septembre 1724 (image 14). Il manque leur mariage et le baptême de leur fille Marie, vers 1716. Le registre en ligne commence en 1717. Il est maintenant lu jusqu'en février 1732, aux images 4 à 28, et ni l'un ni l'autre n'y est. Les premières pages sont tachées. Les parents de Jeanne ne sont pas connus non plus : plusieurs familles Frances vivent au village."
   },
   {
    "sosa": 3026,
@@ -25707,6 +25715,15 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
    "fichier": "actes/aude-100num-ac384-1e2-image-65.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 65. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "26 septembre 1724",
+   "titre": "Baptême de Catherine Barthès",
+   "commune": "Auriac",
+   "dit": "Elle est née le 22. Elle est fille de Pierre Barthès et de Jeanne Frances. Le parrain est Jacques Desarnaux, la marraine Catherine Frances. L'acte est sur la page de gauche. Cote 100NUM/AC20/1E1, image 14.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710",
+   "fichier": "actes/aude-100num-ac20-1e1-image-14.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC20/1E1, image 14. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
