@@ -8087,11 +8087,16 @@
     {
      "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 90",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
    "metier": "Brassier",
-   "note": "Le baptême de son fils Joseph, en 1741, et son mariage, en 1767, le nomment Jean Chabanette. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit.",
-   "mariage": "1er septembre 1739 à Montgaillard, Aude"
+   "note": "Le baptême de son fils Joseph, en 1741, et son mariage, en 1767, le nomment Jean Chabanette. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit. Sa naissance est au registre de Duilhac, en 1707, avec le nom de ses deux parents.",
+   "mariage": "1er septembre 1739 à Montgaillard, Aude",
+   "naissance": "1er juillet 1707 à Duilhac"
   },
   {
    "sosa": 773,
@@ -16528,7 +16533,7 @@
    "preuve": "acte",
    "bref": "",
    "metier": "Brassière",
-   "note": "Le baptême de sa fille Anne, en 1740, et les mariages de ses enfants la nomment. Au mariage d'Antoine, en 1758, elle est déjà morte. Un arbre la dit née en 1697. Aucun acte lu ne le confirme. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
+   "note": "Le baptême de sa fille Anne, en 1740, et les mariages de ses enfants la nomment. Au mariage d'Antoine, en 1758, elle est déjà morte. Elle est baptisée à Duilhac le 22 août 1697. Le curé a laissé un blanc à la place du prénom de sa mère, mais le nom est Gaysset. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
@@ -16557,10 +16562,15 @@
     {
      "nom": "Mariage de Jean Seguy et Isabeau Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 112",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
    "deces": "avant le 28 novembre 1758",
-   "mariage": "15 février 1729 à Duilhac"
+   "mariage": "15 février 1729 à Duilhac",
+   "naissance": "août 1697 à Duilhac"
   },
   {
    "sosa": 1912,
@@ -18195,13 +18205,22 @@
    "preuve": "acte",
    "bref": "",
    "deces": "avant septembre 1739",
-   "note": "Le mariage de son fils Jean, à Montgaillard en 1739, le nomme et le dit mort. Son prénom est écrit par-dessus un mot barré.",
+   "note": "Le mariage de son fils Jean, à Montgaillard en 1739, le nomme et le dit mort. Son prénom est écrit par-dessus un mot barré. Son mariage est au registre de Duilhac, sans le nom de ses parents. Plusieurs François Chabanette vivent au village avant lui.",
    "sources": [
     {
      "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de François Chabanette et Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 90",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "24 ou 25 septembre 1704 à Duilhac"
   },
   {
    "sosa": 1545,
@@ -18209,13 +18228,31 @@
    "nom": "Teisseire",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage de son fils Jean, à Montgaillard en 1739, la nomme.",
+   "note": "Le mariage de son fils Jean, à Montgaillard en 1739, la nomme. Une Paule Teisseire est baptisée à Duilhac fin janvier 1686. C'est sans doute elle : la marraine de son premier enfant, en 1705, est Marie Alquier, qui porte le nom de la mère de cette enfant.",
    "sources": [
     {
      "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de François Chabanette et Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Naissance de Jean Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 90",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême d'un enfant de François Chabanette et Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "24 ou 25 septembre 1704 à Duilhac",
+   "naissance": "fin janvier 1686 à Duilhac, probablement"
   },
   {
    "sosa": 1546,
@@ -18252,13 +18289,18 @@
    "nom": "Pla",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque.",
+   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque. Le couple fait baptiser un fils, Jean, en janvier 1697.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "avant 1697"
   },
   {
    "sosa": 1549,
@@ -18267,13 +18309,18 @@
    "preuve": "acte",
    "bref": "",
    "deces": "avant février 1729",
-   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari.",
+   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari. Le couple fait baptiser un fils, Jean, en janvier 1697.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "avant 1697"
   },
   {
    "sosa": 1550,
@@ -18281,7 +18328,7 @@
    "nom": "Burjade",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage de sa fille Françoise, en 1729, le nomme.",
+   "note": "Le mariage de sa fille Françoise, en 1729, le nomme. Un mariage de 1677 unit un Burjade, au prénom perdu, et Antoinette Gaysset. En mars 1682, leur fille Marie est baptisée et les nomme tous les deux.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
@@ -18290,8 +18337,21 @@
     {
      "nom": "Sépulture d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 134",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'un Burjade et d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 53",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "1er février 1677 à Duilhac, probablement"
   },
   {
    "sosa": 1551,
@@ -18301,7 +18361,7 @@
    "bref": "",
    "naissance": "vers 1659",
    "deces": "automne 1724 à Duilhac",
-   "note": "Le mariage de sa fille Françoise, en 1729, la nomme et la dit morte. Sa sépulture, en 1724, la dit femme de Jean Burjade.",
+   "note": "Le mariage de sa fille Françoise, en 1729, la nomme et la dit morte. Sa sépulture, en 1724, la dit femme de Jean Burjade. Un mariage de 1677 unit un Burjade, au prénom perdu, et Antoinette Gaysset. En mars 1682, leur fille Marie est baptisée et les nomme tous les deux.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
@@ -18310,8 +18370,21 @@
     {
      "nom": "Sépulture d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 134",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'un Burjade et d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 53",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "1er février 1677 à Duilhac, probablement"
   },
   {
    "sosa": 1842,
@@ -19113,7 +19186,7 @@
    "preuve": "acte",
    "bref": "",
    "metier": "Brassière",
-   "note": "Le baptême de sa fille Anne, en 1740, et les mariages de ses enfants la nomment. Au mariage d'Antoine, en 1758, elle est déjà morte. Un arbre la dit née en 1697. Aucun acte lu ne le confirme. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
+   "note": "Le baptême de sa fille Anne, en 1740, et les mariages de ses enfants la nomment. Au mariage d'Antoine, en 1758, elle est déjà morte. Elle est baptisée à Duilhac le 22 août 1697. Le curé a laissé un blanc à la place du prénom de sa mère, mais le nom est Gaysset. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
@@ -19142,10 +19215,15 @@
     {
      "nom": "Mariage de Jean Seguy et Isabeau Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 112",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
    "deces": "avant le 28 novembre 1758",
-   "mariage": "15 février 1729 à Duilhac"
+   "mariage": "15 février 1729 à Duilhac",
+   "naissance": "août 1697 à Duilhac"
   },
   {
    "sosa": 1572,
@@ -19153,13 +19231,18 @@
    "nom": "Pla",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque.",
+   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque. Le couple fait baptiser un fils, Jean, en janvier 1697.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "avant 1697"
   },
   {
    "sosa": 1573,
@@ -19168,13 +19251,18 @@
    "preuve": "acte",
    "bref": "",
    "deces": "avant février 1729",
-   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari.",
+   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari. Le couple fait baptiser un fils, Jean, en janvier 1697.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "avant 1697"
   },
   {
    "sosa": 1574,
@@ -19182,7 +19270,7 @@
    "nom": "Burjade",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage de sa fille Françoise, en 1729, le nomme.",
+   "note": "Le mariage de sa fille Françoise, en 1729, le nomme. Un mariage de 1677 unit un Burjade, au prénom perdu, et Antoinette Gaysset. En mars 1682, leur fille Marie est baptisée et les nomme tous les deux.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
@@ -19191,8 +19279,21 @@
     {
      "nom": "Sépulture d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 134",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'un Burjade et d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 53",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "1er février 1677 à Duilhac, probablement"
   },
   {
    "sosa": 1575,
@@ -19202,7 +19303,7 @@
    "bref": "",
    "naissance": "vers 1659",
    "deces": "automne 1724 à Duilhac",
-   "note": "Le mariage de sa fille Françoise, en 1729, la nomme et la dit morte. Sa sépulture, en 1724, la dit femme de Jean Burjade.",
+   "note": "Le mariage de sa fille Françoise, en 1729, la nomme et la dit morte. Sa sépulture, en 1724, la dit femme de Jean Burjade. Un mariage de 1677 unit un Burjade, au prénom perdu, et Antoinette Gaysset. En mars 1682, leur fille Marie est baptisée et les nomme tous les deux.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
@@ -19210,6 +19311,55 @@
     },
     {
      "nom": "Sépulture d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 134",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'un Burjade et d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 53",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ],
+   "mariage": "1er février 1677 à Duilhac, probablement"
+  },
+  {
+   "sosa": 3090,
+   "prenoms": "Pierre",
+   "nom": "Teisseire",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le baptême de Paule Teisseire, en 1686, nomme le père, mais son prénom est au bord de la page. Le lien avec la Paule Teisseire mariée en 1704 est déduit : Marie Alquier est la marraine de son premier enfant.",
+   "sources": [
+    {
+     "nom": "Baptême de Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême d'un enfant de François Chabanette et Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3091,
+   "prenoms": "Marie",
+   "nom": "Alquier",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le baptême de Paule Teisseire, en 1686, la nomme. Le lien avec la Paule Teisseire mariée en 1704 est déduit : Marie Alquier est la marraine de son premier enfant.",
+   "sources": [
+    {
+     "nom": "Baptême de Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême d'un enfant de François Chabanette et Paule Teisseire, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 86",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
@@ -19413,8 +19563,8 @@
   },
   {
    "sosa": 774,
-   "titre": "Les parents d'Antoine Pla et de Jean Burjade",
-   "texte": "Un registre communal de Duilhac est en ligne (cote 100NUM/AC123/1E1), de 1652 à 1792. Il est lu de la fin de 1713 à 1792, aux images 102 à 277. Le mariage de Pierre Pla et Françoise Burjade y est, le 15 février 1729. Restent à trouver ceux de leurs parents, Antoine Pla et Antoinette Montolieu, Jean Burjade et Antoinette Gaysset, avant 1713. Un Antoine Pla, fils de Jean Pla et de Raymonde Pla, se marie en août 1721 avec Rose Bérard : ce n'est sans doute pas le même homme."
+   "titre": "Le mariage d'Antoine Pla et Antoinette Montolieu",
+   "texte": "Le registre communal de Duilhac (cote 100NUM/AC123/1E1) est lu de 1675 à 1792, aux images 51 à 277. Le mariage de Pierre Pla et Françoise Burjade y est, le 15 février 1729. Celui des parents de Françoise y est aussi, en 1677. Celui d'Antoine Pla et Antoinette Montolieu n'y est pas. Leur premier baptême trouvé date de janvier 1697. Ils ont pu se marier dans un autre village. Attention : d'autres Antoine Pla se marient en 1691 avec Jeanne Seguy, en 1693 avec Marguerite Chabanette et en 1721 avec Rose Bérard."
   },
   {
    "sosa": 784,
@@ -25247,6 +25397,78 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
    "fichier": "actes/aude-100num-5e123-2-image-75.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 75. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1er février 1677, probablement",
+   "titre": "Mariage d'un Burjade et d'Antoinette Gaysset",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Le curé écrit « Burgade » et « Anthoine Gasset ». Le prénom du marié est perdu dans le pli et la brûlure de la page. Elle vient d'un autre village, sans doute Cucugnan. Le mois est coupé par la reliure. L'acte est en bas de la page de gauche. Cote 100NUM/AC123/1E1, image 53.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-53.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 53. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "fin mars 1682",
+   "titre": "Baptême de Marie Burjade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est fille de Jean « Burgade » et d'« Anthonie Gaisset ». Le parrain est Jean Gaisset. L'acte est sur la page de droite. Cote 100NUM/AC123/1E1, image 57.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-57.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 57. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "22 août 1697",
+   "titre": "Baptême de Françoise Burjade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est fille de Jean Burjade et de « … Gaysset » : le curé a laissé un blanc à la place du prénom de la mère. Le parrain est Antoine Cartade, la marraine Françoise Gaysset. L'acte est sur la page de gauche. Cote 100NUM/AC123/1E1, image 78.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-78.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 78. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "janvier 1697",
+   "titre": "Baptême de Jean Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est fils d'Antoine Pla et de Toinette Montoulieu. Le parrain est Jean Pla, la marraine Marguerite Pla. L'encre est pâle et le jour se lit mal. L'acte est sur la page de droite. Cote 100NUM/AC123/1E1, image 77.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-77.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 77. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "fin janvier 1686",
+   "titre": "Baptême de Paule Teisseire",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est fille d'un Teisseire et de Marie Alquier. Le prénom du père est au bord de la page : on y lit sans doute Pierre. La fin de l'acte est en haut de l'image 61. L'acte est en bas de la page de droite. Cote 100NUM/AC123/1E1, image 60.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-60.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 60. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "24 ou 25 septembre 1704",
+   "titre": "Mariage de François Chabanette et Paule Teisseire",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Tous deux sont de la paroisse. L'acte ne nomme pas leurs parents. Les témoins sont Charles Seguy, Pierre Delprat, Jean Loumagne et Jean Couronat. L'acte est en haut de la page de gauche. Cote 100NUM/AC123/1E1, image 86.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-86.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 86. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "juin ou juillet 1705",
+   "titre": "Baptême d'un enfant de François Chabanette et Paule Teisseire",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Le nom de l'enfant est perdu dans la tache. La marraine est Marie Alquier. L'acte est en bas de la page de droite. Cote 100NUM/AC123/1E1, image 86.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-86-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 86. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "1er juillet 1707",
+   "titre": "Naissance de Jean Chabanette",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est fils de François Chabanette et de Paule Teisseire. Une grande tache couvre la fin de l'acte. L'acte est en bas de la page de droite. Cote 100NUM/AC123/1E1, image 90.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-90.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 90. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -30365,6 +30587,73 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 107",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
        "passage": "joseph antoine duclot fils legitime et naturel a joseph et jeanne marti"
+      }
+     ]
+    },
+    {
+     "sosa": 775,
+     "titre": "Le curé laisse un blanc à la place du prénom de la mère",
+     "texte": "Le 22 août 1697, on baptise Françoise Burjade à Duilhac. Elle est fille de Jean Burjade et de « … Gaysset ». Le curé n'a jamais rempli le blanc. D'autres pages du même registre donnent le prénom. En février 1677, un Burjade épouse Antoinette Gaysset. En mars 1682, Jean et Antoinette font baptiser une fille, Marie. En 1724, la sépulture d'Antoinette la dit femme de Jean Burjade.",
+     "cle": "le-cure-a-oublie-le-prenom-de-la-mere",
+     "image": "actes/aude-100num-ac123-1e1-image-78.webp",
+     "legende": "Baptême de Françoise Burjade, 22 août 1697",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 78. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+     "confiance": 85,
+     "pourquoi": "Le mariage de Françoise, en 1729, nomme ses deux parents, et ce sont les mêmes noms. Au mariage de 1677, le prénom du marié est illisible. Un autre Jean Burjade du village est marié à Marguerite Montolieu.",
+     "sources": [
+      {
+       "document": "Baptême de Françoise Burjade",
+       "date": "1697-08-22",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 78",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "baptisée Françoise Burjade filhe à Jean Burjade et … Gaysset"
+      },
+      {
+       "document": "Baptême de Marie Burjade",
+       "date": "1682-03-29",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 57",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+      },
+      {
+       "document": "Mariage d'un Burjade et d'Antoinette Gaysset",
+       "date": "1677-02-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 53",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 1545,
+     "titre": "Une marraine fait retrouver les parents de Paule Teisseire",
+     "texte": "En septembre 1704, François Chabanette épouse Paule Teisseire à Duilhac. L'acte ne dit pas de qui ils sont les enfants. L'année suivante, ils font baptiser leur premier enfant connu. La marraine est Marie Alquier. Or une Paule Teisseire est baptisée à Duilhac en janvier 1686, et sa mère est Marie Alquier. Paule aurait donc eu dix-huit ans à son mariage, et choisi sa mère comme marraine.",
+     "cle": "la-marraine-donne-les-grands-parents",
+     "image": "actes/aude-100num-ac123-1e1-image-60.webp",
+     "legende": "Baptême de Paule Teisseire, fin janvier 1686",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 60. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+     "confiance": 70,
+     "pourquoi": "Le lien est déduit, aucun acte ne le dit. Le nom, l'âge, le village et la marraine vont ensemble. Le registre a des trous et une autre Paule Teisseire a pu exister.",
+     "sources": [
+      {
+       "document": "Baptême de Paule Teisseire",
+       "date": "1686-01-29",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 60",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "baptisée Paule Tisseire filhe"
+      },
+      {
+       "document": "Mariage de François Chabanette et Paule Teisseire",
+       "date": "1704-09-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 86",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+      },
+      {
+       "document": "Baptême d'un enfant de François Chabanette et Paule Teisseire",
+       "date": "1705-07-21",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 86",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "marrine Marie Alquier"
       }
      ]
     }
