@@ -12221,6 +12221,10 @@
     {
      "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Baptême de Baptiste Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
     }
    ],
    "lieu_naissance": "Montgaillard, Aude",
@@ -14650,8 +14654,29 @@
     {
      "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Jeanne Poutou, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Baptiste Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 76",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
     }
-   ]
+   ],
+   "mariage": "2 mars 1778 à Cubières-sur-Cinoble, Aude"
   },
   {
    "sosa": 945,
@@ -14660,13 +14685,34 @@
    "prenoms": "Jeanne",
    "nom": "Poutou",
    "deces": "avant mai 1803",
-   "note": "Elle est de Cubières. Son nom de famille est difficile à lire.",
+   "note": "Elle est de Cubières. Quand son fils Jean Baptiste se marie, en 1803, elle est déjà morte.",
    "sources": [
     {
      "nom": "Mariage de Jean Baptiste Montgaillard et Anne Boriès, Padern, Cote 100NUM/5E270/3, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504750/504933:543383:543388:543389:504750/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Jeanne Poutou, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Baptiste Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 76",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
     }
-   ]
+   ],
+   "mariage": "2 mars 1778 à Cubières-sur-Cinoble, Aude"
   },
   {
    "sosa": 946,
@@ -17041,6 +17087,155 @@
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/16"
     }
    ]
+  },
+  {
+   "sosa": 1888,
+   "prenoms": "Antoine",
+   "nom": "Montgaillard",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après décembre 1780",
+   "note": "Il est de la paroisse de Montgaillard. Il est le parrain de son petit-fils Baptiste, en décembre 1780.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Jeanne Poutou, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Baptiste Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 80",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 76",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1889,
+   "prenoms": "Françoise",
+   "nom": "Baissas",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après novembre 1779",
+   "note": "Elle est de la paroisse de Montgaillard. Elle est la marraine de sa petite-fille Françoise, en décembre 1779.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Jeanne Poutou, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1890,
+   "prenoms": "Jean",
+   "nom": "Poutou",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1723",
+   "deces": "après novembre 1779",
+   "metier": "Brassier",
+   "mariage": "février 1740 à Cubières-sur-Cinoble, Aude",
+   "note": "Il est le parrain de sa petite-fille Françoise Montgaillard, en décembre 1779. Un brassier loue ses bras chez les autres.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Jeanne Poutou, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Françoise Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1891,
+   "prenoms": "Anne",
+   "nom": "Malet",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1720",
+   "deces": "après le 22 janvier 1779",
+   "mariage": "février 1740 à Cubières-sur-Cinoble, Aude",
+   "note": "En janvier 1779, une Anne Malet de Cubières est la marraine de la petite Anne Montgaillard.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Jeanne Poutou, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 35",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 76",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3780,
+   "prenoms": "Jean Pierre",
+   "nom": "Poutou",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après janvier 1740",
+   "metier": "Brassier",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3781,
+   "prenoms": "Marie",
+   "nom": "Burgat",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1740",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3782,
+   "prenoms": "Jean Pierre",
+   "nom": "Malet",
+   "preuve": "acte",
+   "bref": "",
+   "metier": "Brassier",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3783,
+   "prenoms": "Catherine",
+   "nom": "Alberni",
+   "preuve": "acte",
+   "bref": "",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -17275,9 +17470,9 @@
    "texte": "Leur fils Joseph est baptisé le 1er septembre 1740 (cote 100NUM/5E270/1, image 9). Leur mariage est plus ancien : le registre en ligne ne garde que 1737 avant cette date, et il n'y est pas. En 1762, Antoine est dit oncle de Joseph, fils de Pierre Boriès (image 43). Il était donc frère de Pierre."
   },
   {
-   "sosa": 944,
-   "titre": "Le mariage d'Antoine Montgaillard et Jeanne Poutou",
-   "texte": "Leur fils Jean Baptiste naît à Montgaillard le 2 décembre 1780. Jeanne vient de Cubières. Leur mariage se cherche dans les registres de ces deux villages, avant 1780. Ils n'ont pas encore été lus."
+   "sosa": 1888,
+   "titre": "Le mariage d'Antoine Montgaillard et Françoise Baissas",
+   "texte": "Ce sont les parents d'Antoine, qui se marie à Cubières en 1778. Leur mariage se cherche à Montgaillard, dans les registres de 1737 à 1769 (cote 100NUM/5E245/1, images 2 à 75) ou de 1674 à 1765 (cote 100NUM/AC245/1E2). Ces pages ne sont pas encore lues. Le baptême de Jeanne Poutou, après 1740 à Cubières, reste aussi à trouver."
   },
   {
    "sosa": 946,
@@ -22310,6 +22505,60 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/65",
    "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-65.webp",
    "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 65. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "février 1740",
+   "titre": "Mariage de Jean Poutou et Anne Malet",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Jean, brassier, a environ dix-sept ans. Il est fils de Jean Pierre Poutou, aussi brassier, et de feue Marie Burgat. Anne a environ vingt ans. Elle est fille de Jean Pierre Malet, brassier, et de Catherine Alberni. Cote 100NUM/5E112/2, image 175.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710",
+   "fichier": "actes/aude-100num-5e112-2-image-175.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E112/2, image 175. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "2 mars 1778",
+   "titre": "Mariage d'Antoine Montgaillard et Jeanne Poutou",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Antoine est fils d'Antoine et de Françoise Baissas, de Montgaillard. Jeanne est fille de Jean et d'Anne Malet, de Cubières. La fin de l'acte est sur l'image 36. Cote 100NUM/5E112/2, image 35.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710",
+   "fichier": "actes/aude-100num-5e112-2-image-35.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E112/2, image 35. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "23 janvier 1779",
+   "titre": "Baptême d'Anne Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Fille d'Antoine et de Jeanne Poutou. Son grand-père Antoine Montgaillard l'a ondoyée la veille à la maison, en danger de mort. Sa marraine est Anne Malet, de Cubières. Cote 100NUM/5E245/1, image 76.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710",
+   "fichier": "actes/aude-100num-5e245-1-image-76.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E245/1, image 76. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "30 janvier 1779",
+   "titre": "Sépulture d'Anne Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Fille d'Antoine et de Jeanne Poutou, elle avait sept jours. Cote 100NUM/5E245/1, image 77.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710",
+   "fichier": "actes/aude-100num-5e245-1-image-77.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E245/1, image 77. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "décembre 1779",
+   "titre": "Baptême de Françoise Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Fille d'Antoine et de Jeanne Poutou. Son parrain est Jean Poutou, son grand-père maternel. Sa marraine est Françoise Baissas, sa grand-mère paternelle. Cote 100NUM/5E245/1, image 78.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710",
+   "fichier": "actes/aude-100num-5e245-1-image-78.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E245/1, image 78. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "2 décembre 1780",
+   "titre": "Baptême de Baptiste Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Fils d'Antoine et de Jeanne Poutou. Son parrain est Antoine Montgaillard, son grand-père paternel. Cote 100NUM/5E245/1, image 80.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710",
+   "fichier": "actes/aude-100num-5e245-1-image-80.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E245/1, image 80. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -29208,6 +29457,60 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E326/1, image 61",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/526201/504933:544032:544033:544034:526201/1107/1710",
        "passage": "en presence de […] louis de cazamajour de para seigneur dud. lieu, antoine montoulieu de duilhac, de jean tysseire marchand et jean isard munier de rouffiac"
+      }
+     ]
+    },
+    {
+     "sosa": 1888,
+     "titre": "Un grand-père baptise sa petite-fille",
+     "texte": "Le 22 janvier 1779, à Montgaillard, Anne Montgaillard naît en danger de mort. Son grand-père Antoine la baptise lui-même à la maison, sans attendre le curé. L'église fait la cérémonie le lendemain, avec lui pour parrain. L'enfant est enterrée le 30 janvier. Elle avait sept jours.",
+     "cle": "un-grand-pere-baptise-sa-petite-fille",
+     "image": "actes/aude-100num-5e245-1-image-76.webp",
+     "legende": "Baptême d'Anne Montgaillard, 23 janvier 1779",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E245/1, image 76. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Le baptême et la sépulture sont lus. Le jour de la naissance n'est pas écrit : il se déduit de l'âge de l'enfant à sa mort.",
+     "sources": [
+      {
+       "document": "Baptême d'Anne Montgaillard",
+       "date": "1779-01-23",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E245/1, image 76",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710",
+       "passage": "ondoyée à la maison en danger de mort par antoine montgaillard grand père"
+      },
+      {
+       "document": "Sépulture d'Anne Montgaillard",
+       "date": "1779-01-30",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E245/1, image 77",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 1890,
+     "titre": "Marié à dix-sept ans",
+     "texte": "En février 1740, à Cubières, Jean Poutou épouse Anne Malet. L'acte lui donne environ dix-sept ans, et environ vingt ans à sa femme. Près de quarante ans plus tard, il est le parrain de sa petite-fille Françoise Montgaillard.",
+     "cle": "marie-a-dix-sept-ans",
+     "image": "actes/aude-100num-5e112-2-image-175.webp",
+     "legende": "Mariage de Jean Poutou et Anne Malet, février 1740",
+     "credit": "Archives départementales de l'Aude, 100NUM/5E112/2, image 175. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710",
+     "confiance": 80,
+     "pourquoi": "L'âge est écrit dans l'acte de mariage, mais l'encre traverse la page et le mot est moins net que les autres. L'acte dit « environ ».",
+     "sources": [
+      {
+       "document": "Mariage de Jean Poutou et Anne Malet",
+       "date": "1740-02",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E112/2, image 175",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710",
+       "passage": "âgé d'environ dix sept ans"
+      },
+      {
+       "document": "Baptême de Françoise Montgaillard",
+       "date": "1779-12",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E245/1, image 78",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
       }
      ]
     }
