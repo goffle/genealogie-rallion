@@ -6521,9 +6521,15 @@
     {
      "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Anne Alquier, Cucugnan, Cote 100NUM/AC113/1E1, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
     }
    ],
-   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, la nomment. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Sa date de mort vient aussi de cet arbre."
+   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, la nomment. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Sa date de mort vient aussi de cet arbre. Elle est baptisée à Cucugnan sous le nom de Marie Anne. Que ce baptême soit le sien est déduit : le père s'appelle Jean Alquier, comme le grand-père maternel d'Anne Pla en 1763.",
+   "naissance": "13 novembre 1729",
+   "lieu_naissance": "Cucugnan, Aude"
   },
   {
    "sosa": 386,
@@ -14815,13 +14821,22 @@
    "prenoms": "Jean",
    "nom": "Alquier",
    "deces": "après mars 1763",
-   "note": "Le baptême d'Anne Pla, en 1763, le dit grand-père maternel et parrain. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "note": "Le baptême d'Anne Pla, en 1763, le dit grand-père maternel et parrain. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Un Jean Alquier de Cucugnan épouse Thérèse Francès en 1727, et ils ont une fille Marie Anne en 1729. Que ce soit lui est déduit.",
    "sources": [
     {
      "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Anne Alquier, Cucugnan, Cote 100NUM/AC113/1E1, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
     }
-   ]
+   ],
+   "mariage": "juillet 1727 à Auriac"
   },
   {
    "sosa": 940,
@@ -16756,7 +16771,7 @@
    "nom": "Fontanel",
    "preuve": "acte",
    "bref": "",
-   "note": "Le baptême de son fils Pierre, en 1721, écrit bien Fontanel. Dans l'acte de mariage de 1751, son nom est ajouté entre les lignes et se lit mal. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "note": "Le baptême de son fils Pierre, en 1721, écrit bien Fontanel. Dans l'acte de mariage de 1751, son nom est ajouté entre les lignes et se lit mal. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. Son acte de décès la dit femme de Jean Grazeille.",
    "sources": [
     {
      "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
@@ -16765,8 +16780,14 @@
     {
      "nom": "Baptême de Pierre Grazeille, Cucugnan, Cote 100NUM/AC113/1E1, image 91",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Fontanel, Cucugnan, Cote 100NUM/AC113/1E1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
     }
-   ]
+   ],
+   "deces": "11 janvier 1740",
+   "lieu_deces": "Cucugnan, Aude"
   },
   {
    "sosa": 1850,
@@ -16836,7 +16857,7 @@
    "nom": "Fontanel",
    "preuve": "acte",
    "bref": "",
-   "note": "Le baptême de son fils Pierre, en 1721, écrit bien Fontanel. Dans l'acte de mariage de 1751, son nom est ajouté entre les lignes et se lit mal. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri.",
+   "note": "Le baptême de son fils Pierre, en 1721, écrit bien Fontanel. Dans l'acte de mariage de 1751, son nom est ajouté entre les lignes et se lit mal. C'est le même couple que celui de l'autre branche : deux sœurs Sié sont ancêtres de Paul-Henri. Son acte de décès la dit femme de Jean Grazeille.",
    "sources": [
     {
      "nom": "Mariage de Pierre Grazeille et Catherine Isard, Cucugnan, Cote 100NUM/5E113/2, image 7",
@@ -16845,8 +16866,14 @@
     {
      "nom": "Baptême de Pierre Grazeille, Cucugnan, Cote 100NUM/AC113/1E1, image 91",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
+    },
+    {
+     "nom": "Décès de Marie Fontanel, Cucugnan, Cote 100NUM/AC113/1E1, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
     }
-   ]
+   ],
+   "deces": "11 janvier 1740",
+   "lieu_deces": "Cucugnan, Aude"
   },
   {
    "sosa": 2042,
@@ -19537,6 +19564,90 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 771,
+   "prenoms": "Thérèse",
+   "nom": "Francès",
+   "preuve": "recoupe",
+   "bref": "",
+   "mariage": "juillet 1727 à Auriac",
+   "note": "Elle est d'Auriac. Le baptême de Marie Anne Alquier, en 1729, la nomme. Que Marie Anne soit la femme de Claude Pla est déduit. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Anne Alquier, Cucugnan, Cote 100NUM/AC113/1E1, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1540,
+   "prenoms": "Jean",
+   "nom": "Alquier",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant juillet 1727",
+   "note": "Le mariage de son fils Jean, en 1727, le nomme et le dit mort. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1541,
+   "prenoms": "Catherine",
+   "nom": "Pla",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1665",
+   "deces": "30 avril 1731",
+   "lieu_deces": "Cucugnan, Aude",
+   "note": "Le mariage de son fils Jean, en 1727, la nomme. Son acte de décès la dit veuve de Jean Alquier. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Décès de Catherine Pla, veuve de Jean Alquier, Cucugnan, Cote 100NUM/AC113/1E1, image 106",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1542,
+   "prenoms": "Jean",
+   "nom": "Francès",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le mariage de sa fille Thérèse, à Auriac, le nomme. Il vit encore en juillet 1727. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1543,
+   "prenoms": "Paule",
+   "nom": "Bascou",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant juillet 1727",
+   "note": "Le mariage de sa fille Thérèse, à Auriac, la nomme et la dit morte. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -19618,7 +19729,7 @@
   {
    "sosa": 384,
    "titre": "Les Pla à Cucugnan",
-   "texte": "Le baptême d'Étienne Pla est trouvé à Cucugnan. Une autre fille du couple, Catherine, y est baptisée en mai 1769 : son parrain Jean Pla est un oncle paternel, sa marraine Catherine Alquier une tante maternelle (cote 100NUM/5E113/2, image 55). Le mariage de Claude Pla et Marianne Alquier reste à trouver. Un mariage de février 1762 nomme un couple Pla et Anne Gausset, sans doute Gaichet, et porte la signature d'un Jean Alquier (images 30 et 31). L'encre a traversé la page et cache le nom des mariés. L'original se lirait peut-être mieux. Le mariage d'Étienne avec Élisabeth Chabanette n'est pas dans les pages lues de 1787 à 1792. Les registres d'après 1792 (cotes 100NUM/5E113/3, 4 et 6) n'ont pas pu être ouverts : la recherche du site ne renvoie rien."
+   "texte": "Le baptême d'Étienne Pla est trouvé à Cucugnan. Une autre fille du couple, Catherine, y est baptisée en mai 1769 : son parrain Jean Pla est un oncle paternel, sa marraine Catherine Alquier une tante maternelle (cote 100NUM/5E113/2, image 55). Le mariage de Claude Pla et Marianne Alquier reste à trouver. Marianne a dix-huit ans à la fin de 1747. Le registre communal (cote 100NUM/AC113/1E1) s'arrête en février 1748 : le mariage n'y est pas. Un mariage de février 1762 nomme un couple Pla et Anne Gausset, sans doute Gaichet, et porte la signature d'un Jean Alquier (cote 100NUM/5E113/2, images 30 et 31). L'encre a traversé la page et cache le nom des mariés. L'original se lirait peut-être mieux. Le mariage d'Étienne avec Élisabeth Chabanette n'est pas dans les pages lues de 1785 à 1792. Les registres d'après 1792 (cotes 100NUM/5E113/3, 4 et 6) n'ont pas pu être ouverts : la recherche du site ne renvoie rien."
   },
   {
    "sosa": 323,
@@ -19783,7 +19894,7 @@
   {
    "sosa": 1848,
    "titre": "Les Grazeille et les Isard avant 1749",
-   "texte": "Un registre communal de Cucugnan est en ligne (cote 100NUM/AC113/1E1) et remonte à 1663. Il est lu de 1683 à 1735, aux images 26 à 110. Le mariage de Jean Grazeille et Marie Fontanel, avant novembre 1721, n'y est pas. Celui de Pierre Isard et Catherine Caunelle, avant novembre 1724, non plus. Ils ont pu se marier ailleurs, mais plusieurs pages sont effacées. Un autre Jean Grazeille, cordonnier, est enterré à Cucugnan en septembre 1710. Avec Anne Lamole, il a Marguerite en 1687, Pierre en 1689, Marie en 1692 et Paul en 1698. C'est peut-être le père de notre Jean, né vers 1680, mais aucun acte lu ne le dit. Pierre Isard est peut-être l'enfant baptisé en juillet 1701, fils de Pierre Isard et de Philippe Fouga : rien ne le prouve, et le village compte plusieurs Pierre Isard."
+   "texte": "Un registre communal de Cucugnan est en ligne (cote 100NUM/AC113/1E1) et remonte à 1663. Il est lu de 1663 à 1748, aux images 2 à 143. Les images 144 à 161, un autre cahier de 1738, sont noires et illisibles. Le mariage de Jean Grazeille et Marie Fontanel, avant novembre 1721, n'y est pas. Celui de Pierre Isard et Catherine Caunelle, avant novembre 1724, non plus. Ils ont pu se marier ailleurs, mais plusieurs pages sont effacées. Un autre Jean Grazeille, cordonnier, est enterré à Cucugnan en septembre 1710. Avec Anne Lamole, il a Marguerite en 1687, Pierre en 1689, Marie en 1692 et Paul en 1698. C'est peut-être le père de notre Jean, né vers 1680, mais aucun acte lu ne le dit. Un autre couple est plus ancien : Jean Grazeille, de Caudiès, épouse Gabrielle Quariguette en 1665 (images 2 et 3). Pierre Isard est peut-être l'enfant baptisé en juillet 1701, fils de Pierre Isard et de Philippe Fouga : rien ne le prouve, et le village compte plusieurs Pierre Isard."
   },
   {
    "sosa": 708,
@@ -19829,6 +19940,11 @@
    "sosa": 788,
    "titre": "Le mariage de Joseph Duclot et Jeanne Marti",
    "texte": "Leur fils Joseph Antoine est chirurgien comme son père. Il naît vers 1740. Le mariage des parents et le village d'où ils viennent ne sont pas connus. La cote 100NUM/AC123/1E1, à Duilhac, n'a pas donné leur mariage aux images lues."
+  },
+  {
+   "sosa": 1541,
+   "titre": "Les parents de Catherine Pla",
+   "texte": "Catherine Pla meurt en avril 1731 à environ soixante-six ans. Une Catherine Pla est baptisée à Cucugnan le 14 juin 1665, fille de Pierre Pla et de Catherine Montgaillard (cote 100NUM/AC113/1E1, image 6). L'âge va, mais plusieurs familles Pla vivent au village. Il faudrait son mariage avec Jean Alquier, s'il nomme ses parents."
   }
  ],
  "parcours": [],
@@ -25724,6 +25840,42 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710",
    "fichier": "actes/aude-100num-ac20-1e1-image-14.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC20/1E1, image 14. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "juillet 1727",
+   "titre": "Mariage de Jean Alquier et Thérèse Francès",
+   "commune": "Auriac",
+   "dit": "Jean est de Cucugnan. Il est fils de feu Jean Alquier et de Catherine Pla. Thérèse est d'Auriac. Elle est fille de Jean Francès et de feue Paule Bascou. Une rature cache le jour. L'acte est sur la page de gauche. Cote 100NUM/AC20/1E1, image 20.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710",
+   "fichier": "actes/aude-100num-ac20-1e1-image-20.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC20/1E1, image 20. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "17 novembre 1729",
+   "titre": "Baptême de Marie Anne Alquier",
+   "commune": "Cucugnan",
+   "dit": "Elle est née le 13. Elle est fille de Jean Alquier et de Thérèse Francès. Le parrain est Paul Alquier, de Cucugnan. La marraine, Catherine, est une femme d'Auriac. L'acte est en bas de la page de droite. Cote 100NUM/AC113/1E1, image 104.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710",
+   "fichier": "actes/aude-100num-ac113-1e1-image-104.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC113/1E1, image 104. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "30 avril 1731",
+   "titre": "Décès de Catherine Pla, veuve de Jean Alquier",
+   "commune": "Cucugnan",
+   "dit": "Elle a environ soixante-six ans. Elle est enterrée le lendemain. L'acte est sur la page de gauche. Cote 100NUM/AC113/1E1, image 106.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710",
+   "fichier": "actes/aude-100num-ac113-1e1-image-106.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC113/1E1, image 106. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "11 janvier 1740",
+   "titre": "Décès de Marie Fontanel",
+   "commune": "Cucugnan",
+   "dit": "Elle est femme de Jean Grazeille. Elle a une cinquantaine d'années. Elle est enterrée le lendemain. L'acte est en bas de la page de droite. Cote 100NUM/AC113/1E1, image 130.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710",
+   "fichier": "actes/aude-100num-ac113-1e1-image-130.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC113/1E1, image 130. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
