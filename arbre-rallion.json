@@ -16203,8 +16203,13 @@
     {
      "nom": "Projet de mariage de Basilisse Seguy, barré, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 255",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Seguy et Louise Gironne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "1er mars 1740 à Duilhac"
   },
   {
    "sosa": 957,
@@ -16679,10 +16684,10 @@
   {
    "sosa": 785,
    "prenoms": "Louise",
-   "nom": "Pla",
-   "preuve": "recoupe",
+   "nom": "Gironne",
+   "preuve": "acte",
    "bref": "",
-   "note": "Elle est la mère de Jean Seguy, baptisé à Duilhac le 1er octobre 1743. Les baptêmes de ses enfants, de 1741 à 1757, l'appellent Louise Pla. Le mariage de son fils, en 1767, l'appelle Louise Gironne. C'est sans doute la même femme : Louise Gironne, fille d'Étienne Gironne et d'Anne Pla, épouse un Jean Seguy en mars 1740. Le nom affiché attend une décision de la famille.",
+   "note": "Le mariage de son fils Jean, en 1767, la nomme Louise Gironne. Les baptêmes de ses enfants, de 1741 à 1757, l'appellent Louise Pla : c'est le nom de sa propre mère, Anne Pla. L'arbre l'a d'abord nommée ainsi. Aucun acte n'écrit que les deux noms désignent la même femme, mais l'âge de son fils, son mari et le village vont ensemble.",
    "sources": [
     {
      "nom": "Baptême de Jean Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 28",
@@ -16703,8 +16708,13 @@
     {
      "nom": "Projet de mariage de Basilisse Seguy, barré, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 255",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Seguy et Louise Gironne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "1er mars 1740 à Duilhac"
   },
   {
    "sosa": 1848,
@@ -19460,6 +19470,65 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 1568,
+   "prenoms": "Charles",
+   "nom": "Seguy",
+   "preuve": "recoupe",
+   "bref": "",
+   "metier": "Bailli",
+   "note": "Le mariage de 1740 le nomme comme père du marié. Le lien est déduit : ce Jean Seguy et cette Louise Gironne sont sans doute les parents de Jean, dit Biron. D'autres Jean Seguy vivent au village à la même époque.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Seguy et Louise Gironne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1569,
+   "prenoms": "Raymonde",
+   "nom": "Loumagne",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant mars 1740",
+   "note": "Le mariage de 1740 la nomme comme mère du marié et la dit morte. Le lien est déduit : ce Jean Seguy et cette Louise Gironne sont sans doute les parents de Jean, dit Biron. D'autres Jean Seguy vivent au village à la même époque.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Seguy et Louise Gironne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1570,
+   "prenoms": "Étienne",
+   "nom": "Gironne",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant mars 1740",
+   "note": "Le mariage de 1740 le nomme comme père de la mariée et le dit mort. Le lien est déduit : ce Jean Seguy et cette Louise Gironne sont sans doute les parents de Jean, dit Biron. D'autres Jean Seguy vivent au village à la même époque. Un petit-fils né en 1757 s'appelle aussi Étienne.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Seguy et Louise Gironne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1571,
+   "prenoms": "Anne",
+   "nom": "Pla",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le mariage de 1740 la nomme comme mère de la mariée. Il parle aussi de Latour-de-France. Le lien est déduit : ce Jean Seguy et cette Louise Gironne sont sans doute les parents de Jean, dit Biron. D'autres Jean Seguy vivent au village à la même époque.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Seguy et Louise Gironne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 179",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -19664,9 +19733,9 @@
    "texte": "Le registre communal de Duilhac (cote 100NUM/AC123/1E1) est lu de 1675 à 1792, aux images 51 à 277. Le mariage de Pierre Pla et Françoise Burjade y est, le 15 février 1729. Celui des parents de Françoise y est aussi, en 1677. Celui d'Antoine Pla et Antoinette Montolieu n'y est pas. Leur premier baptême trouvé date de janvier 1697. Ils ont pu se marier dans un autre village. Attention : d'autres Antoine Pla se marient en 1691 avec Jeanne Seguy, en 1693 avec Marguerite Chabanette et en 1721 avec Rose Bérard."
   },
   {
-   "sosa": 784,
-   "titre": "Louise Pla ou Louise Gironne",
-   "texte": "Le registre communal de Duilhac (cote 100NUM/AC123/1E1) est lu de la fin de 1713 à 1792, aux images 102 à 277. Un Jean Seguy, fils de Charles Seguy, bailli, et de Raymonde Loumagne, épouse Louise Gironne, fille d'Étienne Gironne et d'Anne Pla, le 1er mars 1740 (image 179). Le mariage de leur fils Jean, le 27 octobre 1767, nomme sa mère Louise Gironne (cote 100NUM/5E123/2, image 112). Antoine Seguy, enterré en mars 1770, et Basilisse Seguy, en 1782, sont aussi dits enfants de Louise Girone (cote 100NUM/AC123/1E1, images 236 et 255). Mais les baptêmes de 1741 à 1762 écrivent Louise Pla. La sépulture de Louise n'est pas dans ce registre jusqu'en 1792. La famille doit choisir le nom à garder."
+   "sosa": 785,
+   "titre": "La sépulture de Louise Gironne",
+   "texte": "Le registre communal de Duilhac (cote 100NUM/AC123/1E1) est lu de 1675 à 1792, aux images 51 à 277. La sépulture de Louise Gironne n'y est pas. Elle est aussi appelée Louise Pla dans les baptêmes de ses enfants. Deux autres actes la nomment Louise Girone : la sépulture d'Antoine Seguy en mars 1770 et le projet de mariage de Basilisse Seguy en 1782 (images 236 et 255). Son acte de décès dirait lequel des deux noms elle portait à la fin de sa vie."
   },
   {
    "sosa": 958,
@@ -30527,7 +30596,7 @@
     {
      "sosa": 392,
      "titre": "Biron avait bien quarante-neuf ans",
-     "texte": "Au mariage de son fils, en août 1793, Jean Seguy, dit Biron, a quarante-neuf ans. Un Jean Seguy est baptisé à Duilhac le 1er octobre 1743, fils de Jean Seguy et de Louise Pla. Le compte est juste. Louise Pla serait donc la grand-mère du marié.",
+     "texte": "Au mariage de son fils, en août 1793, Jean Seguy, dit Biron, a quarante-neuf ans. Un Jean Seguy est baptisé à Duilhac le 1er octobre 1743, fils de Jean Seguy et de Louise Pla. Le compte est juste. Cette Louise, de son vrai nom Gironne, serait donc la grand-mère du marié.",
      "cle": "jean-seguy-baptise-en-octobre-1743",
      "image": "actes/aude-100num-5e123-2-image-28.webp",
      "legende": "Baptême de Jean Seguy, 1er octobre 1743",
@@ -30630,15 +30699,15 @@
     },
     {
      "sosa": 784,
-     "titre": "Louise Pla s'appelait sans doute Gironne",
+     "titre": "Louise Pla s'appelait Gironne",
      "texte": "Le 1er mars 1740, un Jean Seguy épouse à Duilhac Louise Gironne, fille d'Anne Pla. Un an plus tard, on baptise Anne, fille de Jean Seguy et de « Louise Pla ». En octobre 1767, leur fils Jean se marie : l'acte dit sa mère Louise Gironne. Aux baptêmes, le curé lui donnait sans doute le nom de sa propre mère.",
      "cle": "louise-pla-ou-louise-gironne",
      "image": "actes/aude-100num-ac123-1e1-image-179.webp",
      "legende": "Mariage de Jean Seguy et Louise Gironne, 1er mars 1740",
      "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 179. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
-     "confiance": 85,
-     "pourquoi": "Le marié de 1767 a l'âge de l'enfant baptisé en 1743 comme fils de Louise Pla, et sa femme est bien une Élisabeth Pla. Un projet de mariage de 1782 dit aussi « Louise Girone ». Aucun acte n'écrit que les deux noms désignent la même femme.",
+     "confiance": 90,
+     "pourquoi": "Le marié de 1767 a l'âge de l'enfant baptisé en 1743 comme fils de Louise Pla, et sa femme est bien une Élisabeth Pla : leur fils Charles, baptisé en janvier 1769, a vingt-quatre ans à son mariage de 1793, comme prévu. Un projet de mariage de 1782 dit aussi « Louise Girone ». Aucun acte n'écrit que les deux noms désignent la même femme.",
      "sources": [
       {
        "document": "Mariage de Jean Seguy et Louise Gironne",
@@ -30666,6 +30735,12 @@
        "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 255",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
        "passage": "Bazelisse segui fille legitime et naturelle de jean segui et louise girone"
+      },
+      {
+       "document": "Baptême de Charles Seguy",
+       "date": "1769-01-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 118",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
       }
      ]
     },
