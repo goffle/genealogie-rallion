@@ -8065,10 +8065,15 @@
     {
      "nom": "Baptême de Joseph Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
     }
    ],
    "metier": "Brassier",
-   "note": "Le baptême de son fils Joseph, en 1741, et son mariage, en 1767, le nomment Jean Chabanette. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit."
+   "note": "Le baptême de son fils Joseph, en 1741, et son mariage, en 1767, le nomment Jean Chabanette. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit.",
+   "mariage": "1er septembre 1739 à Montgaillard, Aude"
   },
   {
    "sosa": 773,
@@ -8088,10 +8093,15 @@
     {
      "nom": "Baptême de Joseph Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
     }
    ],
    "metier": "Brassière",
-   "note": "Le baptême de son fils Joseph, en 1741, écrit son nom Bayssanne. L'acte de mariage de 1767 écrit Vaissance. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit."
+   "note": "Le baptême de son fils Joseph, en 1741, écrit son nom Bayssanne. L'acte de mariage de 1767 écrit Vaissance. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit. À Montgaillard, son village, le curé écrit Baichas : c'est le nom Baissas.",
+   "mariage": "1er septembre 1739 à Montgaillard, Aude"
   },
   {
    "sosa": 778,
@@ -13042,10 +13052,15 @@
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 120",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
    "mariage": "16 janvier 1748 à Duilhac",
-   "note": "Un autre Antoine Loumagne, fils de Guillaume, se marie à Duilhac en 1756 avec Isabeau Seguy. Ce n'est pas lui."
+   "note": "Un autre Antoine Loumagne, fils de Guillaume, se marie à Duilhac en 1756 avec Isabeau Seguy. Ce n'est pas lui.",
+   "naissance": "11 juillet 1719 à Duilhac, Aude"
   },
   {
    "sosa": 920,
@@ -15876,6 +15891,10 @@
     {
      "nom": "Baptême de Jean Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 28",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 181",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
   },
@@ -15894,10 +15913,15 @@
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 152",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
    "mariage": "16 janvier 1748 à Duilhac",
-   "note": "Son acte de mariage la nomme Marie Anne. Une autre Marie Anne Delprat, fille de Bertrand, se marie à Duilhac en 1755. Ce n'est pas elle."
+   "note": "Son acte de mariage la nomme Marie Anne. Une autre Marie Anne Delprat, fille de Bertrand, se marie à Duilhac en 1755. Ce n'est pas elle.",
+   "naissance": "20 juin 1730 à Duilhac, Aude"
   },
   {
    "sosa": 958,
@@ -16174,8 +16198,13 @@
     {
      "nom": "Mariage d'Antoine Pla et Marie Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "15 février 1729 à Duilhac"
   },
   {
    "sosa": 775,
@@ -16205,9 +16234,14 @@
     {
      "nom": "Mariage d'Antoine Pla et Marie Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 84",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
-   "deces": "avant le 28 novembre 1758"
+   "deces": "avant le 28 novembre 1758",
+   "mariage": "15 février 1729 à Duilhac"
   },
   {
    "sosa": 1912,
@@ -16220,6 +16254,10 @@
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 120",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
   },
@@ -16234,6 +16272,10 @@
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 120",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
   },
@@ -16248,6 +16290,10 @@
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 152",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
   },
@@ -16262,6 +16308,10 @@
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 152",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
   },
@@ -16271,11 +16321,15 @@
    "nom": "Pla",
    "preuve": "recoupe",
    "bref": "",
-   "note": "Elle est la mère de Jean Seguy, baptisé à Duilhac le 1er octobre 1743. Aucun acte lu ne dit que cet enfant est bien le père de Charles : c'est déduit de son âge.",
+   "note": "Elle est la mère de Jean Seguy, baptisé à Duilhac le 1er octobre 1743. Aucun acte lu ne dit que cet enfant est bien le père de Charles : c'est déduit de son âge. Son vrai nom est peut-être Louise Gironne : un Jean Seguy épouse Louise Gironne, fille d'Anne Pla, à Duilhac le 1er mars 1740.",
    "sources": [
     {
      "nom": "Baptême de Jean Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 28",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Anne Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 181",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
   },
@@ -17762,6 +17816,131 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 1544,
+   "prenoms": "François",
+   "nom": "Chavanette",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant septembre 1739",
+   "note": "Le mariage de son fils Jean, à Montgaillard en 1739, le nomme et le dit mort. Son prénom est écrit par-dessus un mot barré.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1545,
+   "prenoms": "Paule",
+   "nom": "Teisseire",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Jean, à Montgaillard en 1739, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1546,
+   "prenoms": "Barthélemy",
+   "nom": "Baissas",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant septembre 1739",
+   "note": "Le mariage de sa fille Catherine, en 1739, le nomme et le dit mort. Le curé de Montgaillard écrit Baichas.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1547,
+   "prenoms": "Marguerite",
+   "nom": "Nouvelles",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Catherine, en 1739, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Chavanette et Catherine Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 118",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1548,
+   "prenoms": "Antoine",
+   "nom": "Pla",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1549,
+   "prenoms": "Antoinette",
+   "nom": "Montolieu",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1729",
+   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1550,
+   "prenoms": "Jean",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Françoise, en 1729, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 134",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1551,
+   "prenoms": "Antoinette",
+   "nom": "Gaysset",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1659",
+   "deces": "automne 1724 à Duilhac",
+   "note": "Le mariage de sa fille Françoise, en 1729, la nomme et la dit morte. Sa sépulture, en 1724, la dit femme de Jean Burjade.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Antoinette Gaysset, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 134",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -17962,13 +18141,13 @@
   },
   {
    "sosa": 774,
-   "titre": "Le mariage de Pierre Pla et Françoise Burjade",
-   "texte": "Il nommerait leurs parents. Leur fille Anne naît en janvier 1740. Le registre en ligne de Duilhac commence en 1738 dans les pages lues (cote 100NUM/5E123/2) et le mariage n'y est pas. Aucun acte lu ne dit si Françoise Burjade est parente de Marie Burjade, la femme d'un autre Pierre Pla."
+   "titre": "Les parents d'Antoine Pla et de Jean Burjade",
+   "texte": "Un registre communal de Duilhac est en ligne (cote 100NUM/AC123/1E1), de 1652 à 1792. Il est lu de la fin de 1713 à 1741, aux images 102 à 184. Le mariage de Pierre Pla et Françoise Burjade y est, le 15 février 1729. Restent à trouver ceux de leurs parents, Antoine Pla et Antoinette Montolieu, Jean Burjade et Antoinette Gaysset, avant 1713. Un Antoine Pla, fils de Jean Pla et de Raymonde Pla, se marie en août 1721 avec Rose Bérard : ce n'est sans doute pas le même homme."
   },
   {
    "sosa": 784,
    "titre": "Le mariage de Jean Seguy et Louise Pla",
-   "texte": "Leur fille Anne est baptisée à Duilhac le 1er mars 1741. Leur mariage n'est pas dans les pages lues de 1738 à 1741 (cote 100NUM/5E123/2). Celui de leur fils Jean avec Élisabeth Pla, vers 1765, n'est pas trouvé non plus. Il confirmerait que Louise est bien la grand-mère de Charles. Deux autres Jean Seguy ont des enfants au village en même temps."
+   "texte": "Un registre communal de Duilhac est en ligne (cote 100NUM/AC123/1E1), de 1652 à 1792. Il est lu de la fin de 1713 à 1741, aux images 102 à 184. Aucun mariage de Jean Seguy avec une Louise Pla n'y est. Mais un Jean Seguy, fils de Charles Seguy, bailli, et de Raymonde Loumagne, épouse Louise Gironne, fille d'Anne Pla, le 1er mars 1740 (image 179). Un Jean, fils de Charles et de Raymonde, est baptisé le 6 juillet 1721 (image 126) : il aurait soixante-douze ans en août 1793, et l'acte de 1793 en donne soixante-treize. Un acte qui nomme Louise Gironne mère de Jean, dit Biron, réglerait la question. Le mariage de Biron avec Élisabeth Pla, vers 1765, reste aussi à trouver."
   },
   {
    "sosa": 958,
@@ -17977,8 +18156,8 @@
   },
   {
    "sosa": 1912,
-   "titre": "La mort de Jean Loumagne et Isabeau Izard",
-   "texte": "Un Jean Loumagne d'environ quatre-vingts ans est enterré à Duilhac en mars 1759, et une Isabeau Isard d'environ soixante-dix ans en septembre 1759 (cote 100NUM/5E123/2, images 87 et 88). Les actes ne nomment ni conjoint ni enfant : rien ne prouve que ce soit eux."
+   "titre": "Le mariage de Jean Loumagne et Isabeau Izard",
+   "texte": "Un registre communal de Duilhac est en ligne (cote 100NUM/AC123/1E1), de 1652 à 1792. Il est lu de la fin de 1713 à 1741, aux images 102 à 184. Leur mariage n'y est pas. Leur fils Pierre y est baptisé le 27 novembre 1715 (image 108) : ils sont donc mariés avant. Les Isard qui servent de parrain et de marraine sont de Soulatgé. Le mariage a pu s'y faire. Un Jean Loumagne d'environ quatre-vingts ans est enterré à Duilhac en mars 1759, et une Isabeau Isard d'environ soixante-dix ans en septembre 1759 (cote 100NUM/5E123/2, images 87 et 88). Rien ne prouve que ce soit eux. Le mariage de Pierre Delprat et Raymonde Blanchard, avant juin 1730, n'est pas non plus dans ce registre : il s'est peut-être fait dans le village de la mariée, qui n'est pas connu."
   },
   {
    "sosa": 910,
@@ -23453,6 +23632,69 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710",
    "fichier": "actes/aude-100num-ac113-1e1-image-96.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC113/1E1, image 96. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "15 février 1729",
+   "titre": "Mariage de Pierre Pla et Françoise Burjade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est fils d'Antoine Pla et d'Antoinette Montolieu, déjà morte. Elle est fille de Jean Burjade et d'Antoinette Gaysset, déjà morte. Tous sont de Duilhac. L'acte commence au bas de la page de gauche. Cote 100NUM/AC123/1E1, image 146.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-146.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 146. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "24 juin 1730",
+   "titre": "Baptême de Marie Anne Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est née le 20 juin. Elle est fille de Pierre Delprat et de Raymonde Blanchard. Le parrain est Jean Blanchard, la marraine Marie Delprat. Le village du parrain se lit mal. Cote 100NUM/AC123/1E1, image 152.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-152.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 152. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "juillet 1719",
+   "titre": "Baptême d'Antoine Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né le 11 juillet. Il est fils de Jean Loumagne et d'Isabeau Isard. Le parrain est Antoine Loumagne. La marraine est une Isard de Soulatgé. Cote 100NUM/AC123/1E1, image 120.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-120.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 120. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "1er mars 1740",
+   "titre": "Mariage de Jean Seguy et Louise Gironne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est fils de Charles Seguy, bailli, et de Raymonde Loumagne, déjà morte. Elle est fille d'Étienne Gironne, déjà mort, et d'Anne Pla, de Latour-de-France. Cote 100NUM/AC123/1E1, image 179.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-179.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 179. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "1er mars 1741",
+   "titre": "Baptême d'Anne Seguy",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est fille de Jean Seguy et de « Louise Pla ». Le parrain est Jean Seguy, la marraine Anne Pla. Cote 100NUM/AC123/1E1, image 181.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-181.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 181. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "automne 1724",
+   "titre": "Sépulture d'Antoinette Gaysset",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est la femme de Jean Burjade et a environ soixante-cinq ans. Cote 100NUM/AC123/1E1, image 134.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-134.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 134. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "1er septembre 1739",
+   "titre": "Mariage de Jean Chavanette et Catherine Baissas",
+   "commune": "Montgaillard",
+   "dit": "Il est de Duilhac, fils de François Chavanette, déjà mort, et de Paule Teisseire. Elle est de Montgaillard, fille de Barthélemy Baissas, déjà mort, et de Marguerite Nouvelles. Le curé écrit Baichas. Cote 100NUM/AC245/1E2, image 118.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-118.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 118. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -28357,6 +28599,110 @@
        "archives": "Archives départementales de l'Aude, 100NUM/5E123/2, image 28",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
        "passage": "Jean Segui fils legitime et naturel de jean Segui et de Louise pla"
+      }
+     ]
+    },
+    {
+     "sosa": 774,
+     "titre": "Le mariage que le registre de la commune gardait",
+     "texte": "Pierre Pla épouse Françoise Burjade à Duilhac le 15 février 1729. Leurs deux mères sont déjà mortes. L'acte donne quatre noms de plus : Antoine Pla et Antoinette Montolieu, Jean Burjade et Antoinette Gaysset. Leur fille Anne naît onze ans plus tard.",
+     "cle": "le-mariage-de-1729",
+     "image": "actes/aude-100num-ac123-1e1-image-146.webp",
+     "legende": "Mariage de Pierre Pla et Françoise Burjade, 15 février 1729",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 146. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+     "confiance": 92,
+     "pourquoi": "L'acte se lit bien et nomme les quatre parents. Un autre couple, Jean Pla et une Françoise Burjade, se marie en 1718 : sa mère est Marguerite Montolieu, ce ne sont donc pas les mêmes.",
+     "sources": [
+      {
+       "document": "Mariage de Pierre Pla et Françoise Burjade",
+       "date": "1729-02-15",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 146",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "françoise buriade fille legitime de jean buriade et de feue antoinette gaysset"
+      },
+      {
+       "document": "Sépulture d'Antoinette Gaysset",
+       "date": "1724",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 134",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "morte antoinette gayssette femme a jean buriade"
+      }
+     ]
+    },
+    {
+     "sosa": 772,
+     "titre": "Il va se marier à Montgaillard",
+     "texte": "La marraine de Joseph Chabanette venait de Montgaillard. La piste était bonne : ses parents s'y marient le 1er septembre 1739. Jean Chavanette est de Duilhac, Catherine Baissas est du village. L'acte nomme leurs quatre parents.",
+     "cle": "marie-chez-elle-a-montgaillard",
+     "image": "actes/aude-100num-ac245-1e2-image-118.webp",
+     "legende": "Mariage de Jean Chavanette et Catherine Baissas, 1er septembre 1739",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 118. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 92,
+     "pourquoi": "Les prénoms, les noms, les deux villages et la date collent avec le baptême de Joseph, en avril 1741. L'acte ne parle pas de Joseph, qui n'est pas encore né.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Chavanette et Catherine Baissas",
+       "date": "1739-09-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 118",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "chaterine Baichas fille naturelle et legitime de feu Barthelemy Baichas et de marguerite Nouveles"
+      }
+     ]
+    },
+    {
+     "sosa": 956,
+     "titre": "Onze ans d'écart entre les mariés",
+     "texte": "Antoine Loumagne naît à Duilhac le 11 juillet 1719. Marie Anne Delprat y naît le 20 juin 1730. Quand ils se marient, en janvier 1748, il a vingt-huit ans et elle en a dix-sept. La marraine d'Antoine vient de Soulatgé, comme le parrain de son frère Pierre en 1715.",
+     "cle": "deux-baptemes-a-duilhac",
+     "image": "actes/aude-100num-ac123-1e1-image-120.webp",
+     "legende": "Baptême d'Antoine Loumagne, juillet 1719",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 120. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+     "confiance": 88,
+     "pourquoi": "Les deux baptêmes nomment les mêmes parents que le mariage de 1748. Aucun autre enfant du même prénom n'a été vu pour ces couples entre 1717 et 1741.",
+     "sources": [
+      {
+       "document": "Baptême d'Antoine Loumagne",
+       "date": "1719-07",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 120",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "antoine loumagne fils legitime et naturel de jean loumagne et d'isabeau isard"
+      },
+      {
+       "document": "Baptême de Marie Anne Delprat",
+       "date": "1730-06-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 152",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "marie anne delprat fille legitime et naturelle de pierre delprat et de raymonde blanchard"
+      }
+     ]
+    },
+    {
+     "sosa": 784,
+     "titre": "Louise Pla s'appelait peut-être Gironne",
+     "texte": "Le 1er mars 1740, un Jean Seguy épouse à Duilhac Louise Gironne, fille d'Anne Pla. Un an plus tard, jour pour jour, on baptise Anne, fille de Jean Seguy et de « Louise Pla ». La marraine s'appelle Anne Pla. Le curé a peut-être donné à Louise le nom de sa mère.",
+     "cle": "louise-pla-ou-louise-gironne",
+     "image": "actes/aude-100num-ac123-1e1-image-179.webp",
+     "legende": "Mariage de Jean Seguy et Louise Gironne, 1er mars 1740",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 179. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+     "confiance": 60,
+     "pourquoi": "Aucun acte lu ne dit que les deux Louise sont la même femme. Le prénom, les dates et la marraine vont dans ce sens. Plusieurs Jean Seguy vivent au village : l'arbre garde donc Louise Pla.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Seguy et Louise Gironne",
+       "date": "1740-03-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 179",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+       "passage": "louise gironne fille legitime et naturelle de feu etienne gironne et d'anne pla"
+      },
+      {
+       "document": "Baptême d'Anne Seguy",
+       "date": "1741-03-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 181",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
       }
      ]
     }
