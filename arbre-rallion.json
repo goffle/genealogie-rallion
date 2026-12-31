@@ -8105,8 +8105,8 @@
    "sosa": 830,
    "prenoms": "Pierre",
    "nom": "Barthes",
-   "naissance": "1682",
-   "deces": "1732",
+   "naissance": "vers 1682",
+   "deces": "13 novembre 1732",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -8117,16 +8117,21 @@
     {
      "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Pierre Barthès, Auriac, Cote 100NUM/AC20/1E1, image 29",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
     }
    ],
    "metier": "Brassier",
-   "note": "L'acte de mariage de sa fille Marie, en 1741, le nomme. Il est déjà mort. Un brassier loue ses bras chez les autres. Les dates viennent d'un arbre."
+   "note": "L'acte de mariage de sa fille Marie, en 1741, le nomme et le dit déjà mort. Un brassier loue ses bras chez les autres. Sa sépulture ne nomme ni femme ni enfant, mais le nom, le village et l'année conviennent.",
+   "lieu_deces": "Auriac, Aude"
   },
   {
    "sosa": 831,
    "prenoms": "Jeanne",
    "nom": "Frances",
-   "deces": "1739",
+   "deces": "1er décembre 1739",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -8137,9 +8142,14 @@
     {
      "nom": "Mariage de Joseph Gravère et Marie Barthès, Mouthoumet, Cote 100NUM/5E260/1, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523430/504933:539906:543230:543232:523430/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jeanne Frances, Auriac, Cote 100NUM/AC20/1E1, image 47",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
     }
    ],
-   "note": "L'acte de mariage de sa fille Marie, en 1741, la nomme et la dit d'Auriac. Elle est déjà morte. L'année vient d'un arbre."
+   "note": "L'acte de mariage de sa fille Marie, en 1741, la nomme et la dit d'Auriac. Elle est déjà morte. Sa sépulture ne nomme pas son mari, mais le nom, le village et l'année conviennent.",
+   "lieu_deces": "Auriac, Aude"
   },
   {
    "sosa": 1024,
@@ -17507,7 +17517,7 @@
   {
    "sosa": 830,
    "titre": "Pierre Barthès et Jeanne Frances à Auriac",
-   "texte": "Un arbre les fait mourir en 1732 et en 1739. L'acte de 1741 dit seulement qu'ils sont déjà morts. Leur fille Marie est née vers 1716. Le registre d'Auriac en ligne commence en 1717 (cote 100NUM/AC20/1E1) : leurs sépultures peuvent y être. Il n'est pas encore lu pour ces années."
+   "texte": "Leurs sépultures sont trouvées à Auriac, en novembre 1732 et en décembre 1739 (cote 100NUM/AC20/1E1, images 29 et 47). Il manque leur mariage et le baptême de leur fille Marie, vers 1716. Le registre en ligne commence en 1717, et ses premières pages sont tachées. Un baptême d'un autre enfant, entre 1719 et 1732, n'est pas encore cherché."
   },
   {
    "sosa": 3026,
@@ -22559,6 +22569,24 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710",
    "fichier": "actes/aude-100num-5e245-1-image-80.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E245/1, image 80. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "14 novembre 1732",
+   "titre": "Sépulture de Pierre Barthès",
+   "commune": "Auriac",
+   "dit": "Il a cinquante ans et il est mort la veille. L'acte ne nomme ni femme ni enfant. Cote 100NUM/AC20/1E1, image 29.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710",
+   "fichier": "actes/aude-100num-ac20-1e1-image-29.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC20/1E1, image 29. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "2 décembre 1739",
+   "titre": "Sépulture de Jeanne Frances",
+   "commune": "Auriac",
+   "dit": "Elle est morte la veille. Elle habitait une métairie de la paroisse, dont le nom se lit mal. L'acte ne donne ni son âge, ni le nom de son mari. Cote 100NUM/AC20/1E1, image 47.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710",
+   "fichier": "actes/aude-100num-ac20-1e1-image-47.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC20/1E1, image 47. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
