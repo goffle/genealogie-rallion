@@ -16582,7 +16582,7 @@
    "nom": "Loumagne",
    "preuve": "acte",
    "bref": "",
-   "note": "L'acte de mariage de son fils Antoine, en 1748, le nomme. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine.",
+   "note": "L'acte de mariage de son fils Antoine, en 1748, le nomme. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine. Leur mariage est au registre de Soulatgé, sans le nom de leurs parents. Le curé y écrit Guizard au lieu d'Izard. Un Jean Loumagne d'environ quatre-vingts ans est enterré à Duilhac en mars 1759 (cote 100NUM/5E123/2, image 87) : c'est probablement lui.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
@@ -16595,9 +16595,14 @@
     {
      "nom": "Mariage de Joseph Duclot et Catherine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 107",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Loumagne et Isabeau Izard, Soulatgé, Cote 100NUM/AC384/1E2, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
     }
    ],
-   "deces": "avant novembre 1765"
+   "deces": "avant novembre 1765",
+   "mariage": "juin 1714 à Soulatgé"
   },
   {
    "sosa": 1913,
@@ -16605,7 +16610,7 @@
    "nom": "Izard",
    "preuve": "acte",
    "bref": "",
-   "note": "L'acte de mariage de son fils Antoine, en 1748, la nomme. Son nom est aussi écrit Isard. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine.",
+   "note": "L'acte de mariage de son fils Antoine, en 1748, la nomme. Son nom est aussi écrit Isard. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine. Leur mariage est au registre de Soulatgé, sans le nom de leurs parents. Le curé y écrit Guizard au lieu d'Izard. Une Isabeau Isard d'environ soixante-dix ans est enterrée à Duilhac en septembre 1759 (cote 100NUM/5E123/2, image 88) : c'est probablement elle.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
@@ -16618,9 +16623,22 @@
     {
      "nom": "Mariage de Joseph Duclot et Catherine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 107",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Loumagne et Isabeau Izard, Soulatgé, Cote 100NUM/AC384/1E2, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une fille de François Bonhomme et Jeanne Guizard, Soulatgé, Cote 100NUM/AC384/1E2, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une fille de François Bonhomme et Jeanne Izard, Soulatgé, Cote 100NUM/AC384/1E2, image 65",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
     }
    ],
-   "deces": "avant novembre 1765"
+   "deces": "avant novembre 1765",
+   "mariage": "juin 1714 à Soulatgé"
   },
   {
    "sosa": 1914,
@@ -19127,7 +19145,7 @@
    "nom": "Loumagne",
    "preuve": "acte",
    "bref": "",
-   "note": "L'acte de mariage de son fils Antoine, en 1748, le nomme. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine.",
+   "note": "L'acte de mariage de son fils Antoine, en 1748, le nomme. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine. Leur mariage est au registre de Soulatgé, sans le nom de leurs parents. Le curé y écrit Guizard au lieu d'Izard. Un Jean Loumagne d'environ quatre-vingts ans est enterré à Duilhac en mars 1759 (cote 100NUM/5E123/2, image 87) : c'est probablement lui.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
@@ -19140,9 +19158,14 @@
     {
      "nom": "Mariage de Joseph Duclot et Catherine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 107",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Loumagne et Isabeau Izard, Soulatgé, Cote 100NUM/AC384/1E2, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
     }
    ],
-   "deces": "avant novembre 1765"
+   "deces": "avant novembre 1765",
+   "mariage": "juin 1714 à Soulatgé"
   },
   {
    "sosa": 791,
@@ -19150,7 +19173,7 @@
    "nom": "Izard",
    "preuve": "acte",
    "bref": "",
-   "note": "L'acte de mariage de son fils Antoine, en 1748, la nomme. Son nom est aussi écrit Isard. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine.",
+   "note": "L'acte de mariage de son fils Antoine, en 1748, la nomme. Son nom est aussi écrit Isard. Le mariage de Catherine, en 1765, dit les deux parents morts. Ce couple est deux fois ancêtre de Paul-Henri, par Antoine et par Catherine. Leur mariage est au registre de Soulatgé, sans le nom de leurs parents. Le curé y écrit Guizard au lieu d'Izard. Une Isabeau Isard d'environ soixante-dix ans est enterrée à Duilhac en septembre 1759 (cote 100NUM/5E123/2, image 88) : c'est probablement elle.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Loumagne et Marie Anne Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 43",
@@ -19163,9 +19186,22 @@
     {
      "nom": "Mariage de Joseph Duclot et Catherine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 107",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Loumagne et Isabeau Izard, Soulatgé, Cote 100NUM/AC384/1E2, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une fille de François Bonhomme et Jeanne Guizard, Soulatgé, Cote 100NUM/AC384/1E2, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une fille de François Bonhomme et Jeanne Izard, Soulatgé, Cote 100NUM/AC384/1E2, image 65",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
     }
    ],
-   "deces": "avant novembre 1765"
+   "deces": "avant novembre 1765",
+   "mariage": "juin 1714 à Soulatgé"
   },
   {
    "sosa": 786,
@@ -19638,9 +19674,9 @@
    "texte": "Leur fille Isabeau est baptisée le 14 février 1754. Leur mariage n'est pas dans les pages lues de 1738 à 1753 (cote 100NUM/5E123/2, images 8 à 62). Des pages de 1751 et 1752 y sont illisibles. L'autre registre (cote 100NUM/AC123/1E1) n'a ni 1751 ni 1752, et seulement des sépultures à partir de 1753. Il a pu se faire dans un autre village. Attention : une autre Marie Burjade, fille de Jean, épouse Bernard Pla le 18 février 1749."
   },
   {
-   "sosa": 1912,
-   "titre": "Le mariage de Jean Loumagne et Isabeau Izard",
-   "texte": "Un registre communal de Duilhac est en ligne (cote 100NUM/AC123/1E1), de 1652 à 1792. Il est lu de la fin de 1713 à 1792, aux images 102 à 277. Leur mariage n'y est pas. Leur fils Pierre y est baptisé le 27 novembre 1715 (image 108) : ils sont donc mariés avant. Les Isard qui servent de parrain et de marraine sont de Soulatgé. Le mariage a pu s'y faire. Un Jean Loumagne d'environ quatre-vingts ans est enterré à Duilhac en mars 1759, et une Isabeau Isard d'environ soixante-dix ans en septembre 1759 (cote 100NUM/5E123/2, images 87 et 88). Le mariage de leur fille Catherine, en novembre 1765, les dit morts tous les deux : c'est donc probablement eux. Le mariage de Pierre Delprat et Raymonde Blanchard, avant juin 1730, n'est pas non plus dans ce registre : il s'est peut-être fait dans le village de la mariée, qui n'est pas connu."
+   "sosa": 1914,
+   "titre": "Le mariage de Pierre Delprat et Raymonde Blanchard",
+   "texte": "Ils sont mariés avant juin 1730. Le registre communal de Duilhac (cote 100NUM/AC123/1E1) est lu de 1675 à 1792, aux images 51 à 277. Leur mariage n'y est pas. Il s'est peut-être fait dans le village de la mariée, qui n'est pas connu."
   },
   {
    "sosa": 910,
@@ -25575,6 +25611,33 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
    "fichier": "actes/aude-100num-ac276-1e3-image-214.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 214. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "juin 1714",
+   "titre": "Mariage de Jean Loumagne et Isabeau Izard",
+   "commune": "Soulatgé",
+   "dit": "Le curé écrit « Jean Loumaigne et Yzabau Guizard ». L'encre est si pâle que le jour ne se lit pas ; l'acte suivant est du 27 juin. L'acte ne nomme pas leurs parents. Les témoins sont Louis Cammas et un Guizard. L'acte est sur la page de droite. Cote 100NUM/AC384/1E2, image 60.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
+   "fichier": "actes/aude-100num-ac384-1e2-image-60.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 60. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "juillet 1711",
+   "titre": "Baptême d'une fille de François Bonhomme et Jeanne Guizard",
+   "commune": "Soulatgé",
+   "dit": "Le curé Cammas écrit « Jeanne Guizard ». Cette famille n'est pas dans l'arbre : l'acte sert à comparer les noms. L'acte est en bas de la page de gauche. Cote 100NUM/AC384/1E2, image 56.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
+   "fichier": "actes/aude-100num-ac384-1e2-image-56.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 56. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "juin 1718",
+   "titre": "Baptême d'une fille de François Bonhomme et Jeanne Izard",
+   "commune": "Soulatgé",
+   "dit": "La mère est la même qu'en 1711, et le même curé écrit cette fois « Izard ». L'acte est sur la page de gauche. Cote 100NUM/AC384/1E2, image 65.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
+   "fichier": "actes/aude-100num-ac384-1e2-image-65.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 65. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -30806,6 +30869,39 @@
        "date": "1742-09-05",
        "archives": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 214",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 1913,
+     "titre": "Isabeau Izard s'appelait aussi Guizard",
+     "texte": "À Duilhac, les curés écrivent Izard ou Isard. À Soulatgé, en juin 1714, Jean Loumagne épouse Isabeau « Guizard ». C'est sans doute la même femme. Le curé de Soulatgé emploie les deux noms pour une même personne : la femme de François Bonhomme est Jeanne Guizard en juillet 1711, et Jeanne Izard en juin 1718. Le premier enfant connu de Jean et Isabeau est baptisé à Duilhac en novembre 1715, dix-sept mois après le mariage.",
+     "cle": "izard-ou-guizard",
+     "image": "actes/aude-100num-ac384-1e2-image-60.webp",
+     "legende": "Mariage de Jean Loumagne et Isabeau Izard, juin 1714",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 60. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Le mariage ne nomme pas les parents des époux. Mais le mari, le prénom, le village et la date vont ensemble. Les parrains Izard des enfants viennent aussi de Soulatgé. Aucun enfant de ce couple n'a été vu à Soulatgé entre 1714 et 1719, sur des pages parfois très pâles.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Loumagne et Isabeau Izard",
+       "date": "1714-06-15",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 60",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
+       "passage": "Jean Loumaigne et Yzabau Guizard"
+      },
+      {
+       "document": "Baptême d'une fille de François Bonhomme et Jeanne Guizard",
+       "date": "1711-07-19",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 56",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
+      },
+      {
+       "document": "Baptême d'une fille de François Bonhomme et Jeanne Izard",
+       "date": "1718-06-26",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 65",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
       }
      ]
     }
