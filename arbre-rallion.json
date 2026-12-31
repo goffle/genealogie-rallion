@@ -14733,9 +14733,14 @@
     {
      "nom": "Sépulture d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 77",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
     }
    ],
-   "mariage": "2 mars 1778 à Cubières-sur-Cinoble, Aude"
+   "mariage": "2 mars 1778 à Cubières-sur-Cinoble, Aude",
+   "naissance": "16 juin 1756 à Montgaillard, Aude"
   },
   {
    "sosa": 945,
@@ -17197,8 +17202,30 @@
     {
      "nom": "Baptême d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 76",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 101",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Françoise Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Baptiste Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
     }
-   ]
+   ],
+   "naissance": "vers le 12 février 1730 à Montgaillard, Aude",
+   "mariage": "16 mai 1756 à Montgaillard, Aude"
   },
   {
    "sosa": 1889,
@@ -17216,8 +17243,25 @@
     {
      "nom": "Baptême de Françoise Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 78",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Françoise Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Baptiste Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 149",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
     }
-   ]
+   ],
+   "mariage": "16 mai 1756 à Montgaillard, Aude"
   },
   {
    "sosa": 1890,
@@ -17389,6 +17433,281 @@
     {
      "nom": "Mariage de Jean Alberni et Élisabeth Malet, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 72",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3776,
+   "prenoms": "Joseph",
+   "nom": "Montgaillard",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "20 octobre 1704 à Montgaillard, Aude",
+   "mariage": "3 septembre 1726 à Montgaillard, Aude",
+   "sources": [
+    {
+     "nom": "Baptême de Joseph Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 61",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Montgaillard et Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 89",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 101",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Françoise Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3777,
+   "prenoms": "Marie",
+   "nom": "Gaissou",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers le 5 mars 1703 à Montgaillard, Aude",
+   "mariage": "3 septembre 1726 à Montgaillard, Aude",
+   "note": "Les curés écrivent aussi Gueyssou, Gaichou ou Gaisou.",
+   "sources": [
+    {
+     "nom": "Baptême de Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 59",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Montgaillard et Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 89",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 101",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Françoise Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3778,
+   "prenoms": "Claude",
+   "nom": "Baissas",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1670",
+   "deces": "4 janvier 1758 à Montgaillard, Aude",
+   "note": "Son nom s'écrit aussi Baichas ou Bayssas.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Françoise Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Claude Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 155",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Anne Bertrand, Montgaillard, Cote 100NUM/AC245/1E2, image 154",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 69",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Baptiste Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Bertrand et Anne Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3779,
+   "prenoms": "Anne",
+   "nom": "Bertrand",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1687",
+   "deces": "25 août 1757 à Montgaillard, Aude",
+   "note": "Sa sœur, qui s'appelle aussi Anne, est de Padern.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Montgaillard et Françoise Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 153",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Anne Bertrand, Montgaillard, Cote 100NUM/AC245/1E2, image 154",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 69",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Baptiste Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 78",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Bertrand et Anne Baissas, Montgaillard, Cote 100NUM/AC245/1E2, image 104",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 7552,
+   "prenoms": "Jacques",
+   "nom": "Montgaillard",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1660",
+   "deces": "21 octobre 1743 à Montgaillard, Aude",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Montgaillard et Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 89",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 61",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jacques Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Nicolas Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 7553,
+   "prenoms": "Catherine",
+   "nom": "Alquière",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant octobre 1743",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Montgaillard et Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 89",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 61",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jacques Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Nicolas Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 7554,
+   "prenoms": "Barthélemy",
+   "nom": "Gaissou",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "10 avril 1709 à Tuchan, Aude",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Montgaillard et Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 89",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mention de la mort de Barthélemy Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 67",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 59",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "État des âmes, maison de Barthélemy Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 7555,
+   "prenoms": "Catherine",
+   "nom": "Astrugue",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1656",
+   "note": "Son nom s'écrit aussi Estrugue ou Astruc.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Montgaillard et Marie Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 89",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 48",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "État des âmes, maison de Barthélemy Gaissou, Montgaillard, Cote 100NUM/AC245/1E2, image 52",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 15104,
+   "prenoms": "François",
+   "nom": "Montgaillard",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1622",
+   "deces": "avant février 1700",
+   "sources": [
+    {
+     "nom": "État des âmes, maison de François Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 53",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de Nicolas Sabatier et Marie Liesse Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Baptême de Nicolas Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 57",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 15105,
+   "prenoms": "Françoise",
+   "nom": "Descamps",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1624",
+   "deces": "novembre 1704 à Montgaillard, Aude",
+   "sources": [
+    {
+     "nom": "État des âmes, maison de François Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 53",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Mariage de Nicolas Sabatier et Marie Liesse Montgaillard, Montgaillard, Cote 100NUM/AC245/1E2, image 56",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Françoise Descamps, Montgaillard, Cote 100NUM/AC245/1E2, image 61",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
     }
    ]
   }
@@ -17626,8 +17945,8 @@
   },
   {
    "sosa": 1888,
-   "titre": "Le mariage d'Antoine Montgaillard et Françoise Baissas",
-   "texte": "Ce sont les parents d'Antoine, qui se marie à Cubières en 1778. Leur mariage se cherche à Montgaillard, dans les registres de 1737 à 1769 (cote 100NUM/5E245/1, images 2 à 75) ou de 1674 à 1765 (cote 100NUM/AC245/1E2). Ces pages ne sont pas encore lues. Le baptême de Jeanne Poutou, après 1740 à Cubières, reste aussi à trouver."
+   "titre": "Les familles de Montgaillard avant 1756",
+   "texte": "Le mariage d'Antoine Montgaillard et Françoise Baissas est trouvé, le 16 mai 1756. Le registre de Montgaillard (cote 100NUM/AC245/1E2) est lu aux images 46 à 95, 98 à 112 et 125 à 161. Restent à trouver : le baptême de Françoise Baissas, absent entre 1707 et 1736, où des pages manquent vers 1720 et 1728 ; le mariage de Claude Baissas et Anne Bertrand, avant 1707, peut-être à Padern ; celui de Jacques Montgaillard et Catherine Alquière, avant 1700. Claude est peut-être l'enfant de treize ans que la liste de 1684 donne à Françoise Alibaud, veuve de Jean Baissas : rien ne le prouve. Le baptême de Jeanne Poutou, après 1740 à Cubières, reste aussi à trouver."
   },
   {
    "sosa": 946,
@@ -22875,6 +23194,195 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
    "fichier": "actes/aude-100num-ac112-1e1-image-65.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 65. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "16 mai 1756",
+   "titre": "Mariage d'Antoine Montgaillard et Françoise Baissas",
+   "commune": "Montgaillard",
+   "dit": "Antoine est fils de Joseph Montgaillard et de Marie Gaissou. Françoise est fille de Claude Baissas et d'Anne Bertrand. Antoine signe. Cote 100NUM/AC245/1E2, image 153.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-153.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 153. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "17 juin 1756",
+   "titre": "Baptême d'Antoine Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Il est né la veille. Il est fils d'Antoine Montgaillard et de Françoise Baissas. Le parrain est Joseph Montgaillard, la marraine Anne Montgaillard, sa tante. Cote 100NUM/AC245/1E2, image 153.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-153-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 153. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "24 avril 1759",
+   "titre": "Baptême de Jean Baptiste Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Il est né le 22. Il est fils d'Antoine Montgaillard et de Françoise Baissas. Le parrain est Jean Baptiste Baissas. Cote 100NUM/AC245/1E2, image 149.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-149.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 149. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "octobre 1761",
+   "titre": "Baptême de Joseph Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Il est né le 23. Il est fils d'Antoine Montgaillard et de Françoise Baissas. La marraine est Marie Montgaillard. Cote 100NUM/AC245/1E2, image 151.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-151.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 151. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "12 février 1730",
+   "titre": "Baptême d'Antoine Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Il est fils de Joseph Montgaillard et de Marie Gaissou. Le parrain est Antoine Foulquier, la marraine Jeanne Mercier. L'acte finit sur l'image 102. Cote 100NUM/AC245/1E2, image 101.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-101.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 101. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "3 septembre 1726",
+   "titre": "Mariage de Joseph Montgaillard et Marie Gaissou",
+   "commune": "Montgaillard",
+   "dit": "Joseph est fils de Jacques Montgaillard et de Catherine Alquière. Marie est fille de feu Barthélemy Gaissou et de Catherine Astrugue. Cote 100NUM/AC245/1E2, image 89.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-89.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 89. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "22 octobre 1704",
+   "titre": "Baptême de Joseph Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Il est né le 20. Il est fils de Jacques Montgaillard et de Catherine Alquière. Le parrain est Joseph Sirven, de Paziols. Cote 100NUM/AC245/1E2, image 61.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-61.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 61. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "21 octobre 1743",
+   "titre": "Sépulture de Jacques Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Il est veuf de Catherine Alquière. Il a environ quatre-vingts ans. Cote 100NUM/AC245/1E2, image 129.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-129.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 129. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "25 décembre 1700",
+   "titre": "Baptême de Nicolas Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Il est né le 23. Il est fils de Jacques Montgaillard et de Catherine Alquière. Le parrain est Nicolas Sabatier, la marraine Liesse Montgaillard. Cote 100NUM/AC245/1E2, image 57.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-57.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 57. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "10 avril 1709",
+   "titre": "Mention de la mort de Barthélemy Gaissou",
+   "commune": "Montgaillard",
+   "dit": "Il meurt à Tuchan et y est enterré. Le curé de Montgaillard le note dans son registre pour mémoire. Cote 100NUM/AC245/1E2, image 67.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-67.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 67. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "5 mars 1703",
+   "titre": "Baptême de Marie Gaissou",
+   "commune": "Montgaillard",
+   "dit": "Elle est fille de Barthélemy Gaissou et de Catherine. Le nom de la mère est très effacé. Cote 100NUM/AC245/1E2, image 59.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-59.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 59. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "22 septembre 1686",
+   "titre": "Baptême de Jeanne Gaissou",
+   "commune": "Montgaillard",
+   "dit": "Elle est fille de Barthélemy Gaissou et de Catherine Astrugue. Leurs noms sont écrits Gueyssou et Estrugue. Cote 100NUM/AC245/1E2, image 48.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-48.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 48. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "25 août 1757",
+   "titre": "Sépulture d'Anne Bertrand",
+   "commune": "Montgaillard",
+   "dit": "Elle est mariée avec Claude Baissas. Elle a environ soixante-dix ans. Cote 100NUM/AC245/1E2, image 154.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-154.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 154. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "4 janvier 1758",
+   "titre": "Sépulture de Claude Baissas",
+   "commune": "Montgaillard",
+   "dit": "Il a environ quatre-vingt-dix ans, d'après le curé. Joseph Montgaillard est témoin. Cote 100NUM/AC245/1E2, image 155.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-155.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 155. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "24 juin 1718",
+   "titre": "Baptême de Jean Baptiste Baissas",
+   "commune": "Montgaillard",
+   "dit": "Il est né le 22. Il est fils de Claude Baissas, écrit Baichas, et d'Anne Bertrand. Cote 100NUM/AC245/1E2, image 78.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-78.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 78. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "1er juillet 1711",
+   "titre": "Baptême de Pierre Baissas",
+   "commune": "Montgaillard",
+   "dit": "Il est né le 29 juin. Il est fils de Claude Baissas et d'Anne Bertrand. La marraine est Anne Bertrand, de Padern, sa tante. Cote 100NUM/AC245/1E2, image 69.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-69.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 69. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "août 1731",
+   "titre": "Mariage de Jean Bertrand et Anne Baissas",
+   "commune": "Montgaillard",
+   "dit": "Anne est fille de Claude Baissas et d'Anne Bertrand. Jean est de Padern. Ils sont parents au quatrième degré et ont une dispense. Cote 100NUM/AC245/1E2, image 104.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-104.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 104. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "janvier 1684",
+   "titre": "État des âmes, maison de François Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "François a environ soixante-deux ans, sa femme Françoise soixante. Leurs enfants sont Jacques, vingt-six ans, Liesse, Marguerite et Catherine. Cote 100NUM/AC245/1E2, image 53.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-53.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 53. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "janvier 1684",
+   "titre": "État des âmes, maison de Barthélemy Gaissou",
+   "commune": "Montgaillard",
+   "dit": "Barthélemy Gaissou y vit avec sa femme Catherine Astrugue, vingt-huit ans, dans la maison du vieux Jean Astrugue. Cote 100NUM/AC245/1E2, image 52.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-52.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 52. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "16 février 1700",
+   "titre": "Mariage de Nicolas Sabatier et Marie Liesse Montgaillard",
+   "commune": "Montgaillard",
+   "dit": "Marie Liesse est fille de feu François Montgaillard et de Françoise Descamps. Cote 100NUM/AC245/1E2, image 56.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-56.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 56. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "novembre 1704",
+   "titre": "Sépulture de Françoise Descamps",
+   "commune": "Montgaillard",
+   "dit": "Elle est veuve de François Montgaillard. Elle meurt d'un accident soudain, sans avoir pu recevoir les sacrements. Cote 100NUM/AC245/1E2, image 61.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+   "fichier": "actes/aude-100num-ac245-1e2-image-61-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 61. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -30008,6 +30516,287 @@
        "date": "1731-02-05",
        "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 72",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 1888,
+     "titre": "Mariés un mois avant la naissance",
+     "texte": "Antoine Montgaillard épouse Françoise Baissas à Montgaillard, le 16 mai 1756. Il signe au bas de l'acte. Leur fils Antoine naît un mois plus tard, le 16 juin. Il est baptisé le lendemain, sur la même page du registre. Jean Baptiste naît en 1759 et Joseph en 1761.",
+     "cle": "un-mariage-un-mois-avant",
+     "image": "actes/aude-100num-ac245-1e2-image-153.webp",
+     "legende": "Mariage d'Antoine Montgaillard et Françoise Baissas, 16 mai 1756",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 153. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 92,
+     "pourquoi": "Les deux actes se suivent et nomment les mêmes parents. Le jour du baptême, dix-sept, est serré mais lisible.",
+     "sources": [
+      {
+       "document": "Mariage d'Antoine Montgaillard et Françoise Baissas",
+       "date": "1756-05-16",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 153",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "antoine mongaillard fils legitime de joseph mongaillard"
+      },
+      {
+       "document": "Baptême d'Antoine Montgaillard",
+       "date": "1756-06-17",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 153",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "fils legitime d'antoine mongaillard et de françoise baissas"
+      },
+      {
+       "document": "Baptême de Jean Baptiste Montgaillard",
+       "date": "1759-04-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 149",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      },
+      {
+       "document": "Baptême de Joseph Montgaillard",
+       "date": "1761-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 151",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 1888,
+     "titre": "Le baptême d'Antoine père",
+     "texte": "Antoine Montgaillard est baptisé à Montgaillard le 12 février 1730. Ses parents sont Joseph Montgaillard et Marie Gaissou. Il se marie à vingt-six ans. Il est encore là en 1780, pour être le parrain de son petit-fils Baptiste.",
+     "cle": "le-bapteme-d-antoine-en-1730",
+     "image": "actes/aude-100num-ac245-1e2-image-101.webp",
+     "legende": "Baptême d'Antoine Montgaillard, 12 février 1730",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 101. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 93,
+     "pourquoi": "Le baptême et le mariage nomment les mêmes parents.",
+     "sources": [
+      {
+       "document": "Baptême d'Antoine Montgaillard",
+       "date": "1730-02-12",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 101",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "legitime de joseph montgaillard et de marie gaissou mariés"
+      },
+      {
+       "document": "Mariage d'Antoine Montgaillard et Françoise Baissas",
+       "date": "1756-05-16",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 153",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 3776,
+     "titre": "Joseph épouse Marie Gaissou",
+     "texte": "Joseph Montgaillard naît à Montgaillard le 20 octobre 1704. Le 3 septembre 1726, il y épouse Marie Gaissou, née en mars 1703. Le père de Marie est déjà mort.",
+     "cle": "joseph-et-marie-en-1726",
+     "image": "actes/aude-100num-ac245-1e2-image-89.webp",
+     "legende": "Mariage de Joseph Montgaillard et Marie Gaissou, 3 septembre 1726",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 89. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Le mariage nomme les quatre parents et les deux baptêmes concordent. Celui de Marie est très effacé : son nom, la date et le prénom de son père se lisent, le reste mal.",
+     "sources": [
+      {
+       "document": "Mariage de Joseph Montgaillard et Marie Gaissou",
+       "date": "1726-09-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 89",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "joseph montgaillard fils naturel et legitime de jacques montgaillard"
+      },
+      {
+       "document": "Baptême de Joseph Montgaillard",
+       "date": "1704-10-22",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 61",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "joseph montgailhard fils de jaques et de catherine"
+      },
+      {
+       "document": "Baptême de Marie Gaissou",
+       "date": "1703-03-05",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 59",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 7552,
+     "titre": "Jacques Montgaillard, quatre-vingts ans",
+     "texte": "Jacques Montgaillard est enterré à Montgaillard le 21 octobre 1743. Le curé lui donne environ quatre-vingts ans. Il est veuf de Catherine Alquière. Ils avaient eu Nicolas en 1700 et Joseph en 1704.",
+     "cle": "jacques-montgaillard-quatre-vingts-ans",
+     "image": "actes/aude-100num-ac245-1e2-image-129.webp",
+     "legende": "Sépulture de Jacques Montgaillard, 21 octobre 1743",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 129. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 92,
+     "pourquoi": "L'acte de 1743 nomme sa femme, la même qu'aux baptêmes de Nicolas et de Joseph.",
+     "sources": [
+      {
+       "document": "Sépulture de Jacques Montgaillard",
+       "date": "1743-10-21",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 129",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "jacques mongaillard veuf de catherine alquiere agé d'environ quatre vingts"
+      },
+      {
+       "document": "Baptême de Nicolas Montgaillard",
+       "date": "1700-12-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 57",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      },
+      {
+       "document": "Baptême de Joseph Montgaillard",
+       "date": "1704-10-22",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 61",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 15104,
+     "titre": "La maison numéro 27, en 1684",
+     "texte": "En janvier 1684, le curé de Montgaillard écrit la liste de ses paroissiens, maison par maison. Dans la vingt-septième vivent François Montgaillard, soixante-deux ans, sa femme Françoise et quatre enfants : Jacques, Liesse, Marguerite et Catherine. Seize ans plus tard, Liesse est la marraine du fils de Jacques Montgaillard et de Catherine Alquière.",
+     "cle": "maison-27-en-1684",
+     "image": "actes/aude-100num-ac245-1e2-image-53.webp",
+     "legende": "État des âmes, maison de François Montgaillard, janvier 1684",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 53. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 70,
+     "pourquoi": "Aucun acte lu ne dit que ce Jacques est le mari de Catherine Alquière. C'est déduit du prénom, de l'âge et de la marraine. En 1684, le nom de Françoise n'est pas écrit Descamps et se lit mal : ce nom vient du mariage de Liesse, en 1700.",
+     "sources": [
+      {
+       "document": "État des âmes, maison de François Montgaillard",
+       "date": "1684-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 53",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "leurs enfants sont jacques agé de 26 ans"
+      },
+      {
+       "document": "Mariage de Nicolas Sabatier et Marie Liesse Montgaillard",
+       "date": "1700-02-16",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 56",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      },
+      {
+       "document": "Baptême de Nicolas Montgaillard",
+       "date": "1700-12-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 57",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 15105,
+     "titre": "La mort soudaine de Françoise Descamps",
+     "texte": "Françoise Descamps, veuve de François Montgaillard, meurt en novembre 1704. Sa mort est si soudaine que le curé n'arrive pas à temps pour les sacrements. Elle a environ quatre-vingts ans. Son petit-fils Joseph vient de naître.",
+     "cle": "la-mort-soudaine-de-francoise-descamps",
+     "image": "actes/aude-100num-ac245-1e2-image-61-2.webp",
+     "legende": "Sépulture de Françoise Descamps, novembre 1704",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 61. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 68,
+     "pourquoi": "L'acte la nomme et nomme son mari. Son âge vient de la liste de 1684. Son lien avec Joseph passe par Jacques, et il est déduit.",
+     "sources": [
+      {
+       "document": "Sépulture de Françoise Descamps",
+       "date": "1704-11",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 61",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "françoise descamps"
+      },
+      {
+       "document": "État des âmes, maison de François Montgaillard",
+       "date": "1684-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 53",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 7554,
+     "titre": "Barthélemy Gaissou, mort à Tuchan",
+     "texte": "En 1684, Barthélemy Gaissou vit à Montgaillard avec sa femme Catherine Astrugue, dans la maison du vieux Jean Astrugue. Leur fille Jeanne naît en 1686 et Marie en 1703. Barthélemy meurt à Tuchan, un village voisin, le 10 avril 1709. Le curé de Montgaillard le note dans son propre registre.",
+     "cle": "barthelemy-gaissou-mort-a-tuchan",
+     "image": "actes/aude-100num-ac245-1e2-image-67.webp",
+     "legende": "Mention de la mort de Barthélemy Gaissou, 10 avril 1709",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 67. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 85,
+     "pourquoi": "Le mariage de Marie, en 1726, nomme ses deux parents et dit son père mort. Jean Astrugue est sans doute le père de Catherine, mais la fin des lignes est prise dans la reliure.",
+     "sources": [
+      {
+       "document": "Mention de la mort de Barthélemy Gaissou",
+       "date": "1709-04-10",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 67",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "est décédé dans le lieu de tuchan barthelemy gaisson"
+      },
+      {
+       "document": "Mariage de Joseph Montgaillard et Marie Gaissou",
+       "date": "1726-09-03",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 89",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "fille naturelle et legitime de feu barthelemy gaissou"
+      },
+      {
+       "document": "État des âmes, maison de Barthélemy Gaissou",
+       "date": "1684-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 52",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      },
+      {
+       "document": "Baptême de Jeanne Gaissou",
+       "date": "1686-09-22",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 48",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 3778,
+     "titre": "Claude Baissas et Anne Bertrand",
+     "texte": "Anne Bertrand meurt à Montgaillard le 25 août 1757, un an après le mariage de sa fille Françoise. Son mari Claude Baissas la suit le 4 janvier 1758. Le curé lui donne environ quatre-vingt-dix ans. Ils avaient eu Pierre en 1711 et Jean Baptiste en 1718. Leur fille Anne épouse en 1731 un cousin de Padern, avec une dispense.",
+     "cle": "claude-baissas-et-anne-bertrand",
+     "image": "actes/aude-100num-ac245-1e2-image-155.webp",
+     "legende": "Sépulture de Claude Baissas, 4 janvier 1758",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 155. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Les actes nomment le couple. L'âge de Claude est sans doute arrondi vers le haut. Le baptême de Françoise n'est pas trouvé.",
+     "sources": [
+      {
+       "document": "Sépulture de Claude Baissas",
+       "date": "1758-01-04",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 155",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "claude baissas agé d'environ quatre vingts dix ans"
+      },
+      {
+       "document": "Sépulture d'Anne Bertrand",
+       "date": "1757-08-25",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 154",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "anne bertrand mariée avec claude baissas"
+      },
+      {
+       "document": "Baptême de Pierre Baissas",
+       "date": "1711-07-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 69",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      },
+      {
+       "document": "Baptême de Jean Baptiste Baissas",
+       "date": "1718-06-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 78",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710"
+      },
+      {
+       "document": "Mariage de Jean Bertrand et Anne Baissas",
+       "date": "1731-08",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC245/1E2, image 104",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506838/504933:543068:543069:543070:506838/1107/1710",
+       "passage": "les parties estoit parens au quatrieme degré"
       }
      ]
     }
