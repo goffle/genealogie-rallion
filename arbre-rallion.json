@@ -10678,10 +10678,15 @@
     {
      "nom": "Baptême de Jean Pérotteau, fils, Coux, Collection communale 1743-1772, vue 125",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028344"
+    },
+    {
+     "nom": "Baptême de Jean Pérotteau, Coux, Collection communale 1730-1742, vue 43",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343"
     }
    ],
-   "naissance": "vers 1736",
-   "mariage": "28 avril 1766 à Chartuzac"
+   "naissance": "baptisé le 20 juin 1735 à Coux",
+   "mariage": "28 avril 1766 à Chartuzac",
+   "note": "Il a trente ans à son mariage, ce qui va avec ce baptême. Un frère porte le même prénom ; aucun autre Jean de ces parents n'est baptisé à Coux entre février 1734 et juillet 1739."
   },
   {
    "sosa": 319,
@@ -16850,6 +16855,14 @@
     {
      "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    },
+    {
+     "nom": "Baptême de Jean Pérotteau, Coux, Collection communale 1730-1742, vue 43",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343"
+    },
+    {
+     "nom": "Baptême de Pierre Pérotteau, Coux, Collection communale 1730-1742, vue 58",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343"
     }
    ]
   },
@@ -16863,8 +16876,17 @@
     {
      "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    },
+    {
+     "nom": "Baptême de Jean Pérotteau, Coux, Collection communale 1730-1742, vue 43",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343"
+    },
+    {
+     "nom": "Baptême de Pierre Pérotteau, Coux, Collection communale 1730-1742, vue 58",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343"
     }
-   ]
+   ],
+   "note": "Le curé de Coux écrit Renier."
   },
   {
    "sosa": 638,
@@ -16873,13 +16895,20 @@
    "preuve": "acte",
    "bref": "",
    "deces": "avant le 28 avril 1766",
-   "note": "Les actes de sa fille écrivent aussi Couilleau.",
+   "note": "Les actes écrivent aussi Couilleau et Couillau. À son mariage, il a 27 ans et il est de la paroisse de Tugéras.",
    "sources": [
     {
      "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    },
+    {
+     "nom": "Mariage de Jean Couillaud et Anne Diet, Villexavier, Cote 2 E 501/1, vue 37",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170021396"
     }
-   ]
+   ],
+   "naissance": "vers 1718",
+   "mariage": "22 février 1745 à Villexavier",
+   "metier": "Journalier"
   },
   {
    "sosa": 639,
@@ -16887,13 +16916,19 @@
    "nom": "Diet",
    "preuve": "acte",
    "bref": "",
-   "note": "L'acte de mariage de sa fille Marguerite nomme la paroisse de Villexavier, où vit un grand-père.",
+   "note": "Son acte de mariage écrit Guiet. Le curé de Villexavier écrit ce nom de deux façons. Un grand-père de sa fille Marguerite vit dans cette paroisse en 1766.",
    "sources": [
     {
      "nom": "Mariage de Jean Pérotteau et Marguerite Couilleau, Chartuzac, Cote 2 E 97/1, vue 31",
      "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485"
+    },
+    {
+     "nom": "Mariage de Jean Couillaud et Anne Diet, Villexavier, Cote 2 E 501/1, vue 37",
+     "url": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170021396"
     }
-   ]
+   ],
+   "naissance": "vers 1724",
+   "mariage": "22 février 1745 à Villexavier"
   },
   {
    "sosa": 3024,
@@ -17461,7 +17496,7 @@
   {
    "sosa": 318,
    "titre": "Les Pérotteau de Coux et les Couillaud de Villexavier",
-   "texte": "Le mariage est trouvé : le 28 avril 1766 à Chartuzac. Il nomme les quatre parents. Restent à chercher le baptême de Jean, vers 1736 à Coux, celui de Marguerite, vers 1746, et le mariage de Jean Couillaud et d'Anne Diet, peut-être à Villexavier."
+   "texte": "Trouvés : le mariage du 28 avril 1766 à Chartuzac, le baptême de Jean le 20 juin 1735 à Coux, et le mariage de Jean Couillaud et d'Anne Diet le 22 février 1745 à Villexavier. Le baptême de Marguerite, vers 1746, n'est pas à Villexavier entre 1745 et 1746 (2 E 501/1, vues 37 à 47). Son père était de Tugéras : c'est là qu'il faut chercher."
   },
   {
    "sosa": 391,
@@ -22676,6 +22711,27 @@
    "lien": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta3daa2cd28a36ffb1/daogrp/0/48",
    "fichier": "actes/vienne-e-depot-108-gg-2-1-image-48.webp",
    "credit": "Archives départementales de la Vienne, E DEPOT 108 GG 2 1, image 48. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "20 juin 1735",
+   "titre": "Baptême de Jean Pérotteau",
+   "commune": "Coux",
+   "dit": "Jean est le fils de Jacques Perrotteau et de Catherine Renier. Son parrain est Mathurin Charrassier, sa marraine Françoise Mesnard. Le curé l'a écrit après coup, dans un blanc entre deux actes de mars. Collection communale 1730-1742, vue 43.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343"
+  },
+  {
+   "date": "2 avril 1738",
+   "titre": "Baptême de Pierre Pérotteau",
+   "commune": "Coux",
+   "dit": "Pierre est le fils de Jacques Perrotteau et de Catherine Renier, du village du Vigneau. Sa marraine est Jeanne Perrotteau. C'est un frère de Jean. Collection communale 1730-1742, vue 58.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343"
+  },
+  {
+   "date": "22 février 1745",
+   "titre": "Mariage de Jean Couillaud et Anne Diet",
+   "commune": "Villexavier",
+   "dit": "Jean, journalier, 27 ans, est de la paroisse Notre-Dame de Tugéras. Anne, 21 ans, est de Villexavier. L'acte ne nomme pas leurs parents. Un Jean du même nom qu'elle, son frère, est témoin. Le curé écrit Couillau et Guiet. Cote 2 E 501/1, vue 37.",
+   "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170021396"
   }
  ],
  "faits": [
@@ -23989,6 +24045,32 @@
        "archives": "Archives départementales de la Charente-Maritime, Tugéras, collection communale 1762-1792, vue 61",
        "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170036230",
        "passage": "pierre rullier de La paroisse de La hoguete chamouillac Et a catherine cayer de La présente paroisse"
+      }
+     ]
+    },
+    {
+     "sosa": 318,
+     "titre": "Le baptême oublié",
+     "texte": "Jean Pérotteau est baptisé à Coux le 20 juin 1735. Le curé Salmon écrit pourtant l'acte au milieu de ceux de mars, dans un espace resté blanc. Il s'en explique : personne n'était venu le faire enregistrer à temps.",
+     "cle": "le-bapteme-oublie",
+     "image": "recit/registre.jpg",
+     "legende": "Dessin fait par une intelligence artificielle pour évoquer l'époque. Ce n'est ni la famille, ni un lieu réel.",
+     "confiance": 86,
+     "pourquoi": "L'acte se lit bien et nomme les deux parents. Jean a trente ans à son mariage, en avril 1766, ce qui tombe juste. Un frère s'appelle aussi Jean, mais aucun autre baptême de ce prénom chez ce couple n'est écrit à Coux entre février 1734 et juillet 1739.",
+     "sources": [
+      {
+       "document": "Baptême de Jean Pérotteau",
+       "date": "1735-06-20",
+       "archives": "Archives départementales de la Charente-Maritime, Coux, collection communale 1730-1742, vue 43",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170028343",
+       "passage": "Led. baptesme devroit estre placé cy dessous et en son lieu mais comme on n'estoit pas venu le faire enregistrer dans le temps on l'a mis icy"
+      },
+      {
+       "document": "Mariage de Jean Pérotteau et Marguerite Couilleau",
+       "date": "1766-04-28",
+       "archives": "Archives départementales de la Charente-Maritime, 2 E 97/1, vue 31",
+       "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170039485",
+       "passage": "jean perroteau Laboureur agé de trente ans fils Légitime de jacque perroteau, et de Catherine Rainier de la paroisse de Coux"
       }
      ]
     }
