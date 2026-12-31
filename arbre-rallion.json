@@ -4553,7 +4553,7 @@
    "sosa": 192,
    "prenoms": "Etienne",
    "nom": "Pla",
-   "naissance": "probablement le 29 août 1765",
+   "naissance": "29 août 1765",
    "deces": "1842",
    "preuve": "acte",
    "bref": "",
@@ -4573,17 +4573,22 @@
     {
      "nom": "Baptême d'Étienne Pla, Cucugnan, Cote 100NUM/5E113/2, image 40",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Pla et Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 24",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "metier": "Cultivateur",
-   "note": "Un arbre le dit né en 1761. Le registre donne août 1765. Que ce baptême soit le sien vient du nom de ses parents dans cet arbre : aucun acte ne le dit. En 1830, l'acte de mariage de son fils lui donne 60 ans. Sa date de mort vient de l'arbre.",
-   "lieu_naissance": "Cucugnan, Aude"
+   "note": "Un arbre le dit né en 1761. Le registre donne août 1765. Son acte de mariage, en 1795, nomme les mêmes parents et le dit né à Cucugnan. En 1830, l'acte de mariage de son fils lui donne 60 ans. Sa date de mort vient de l'arbre.",
+   "lieu_naissance": "Cucugnan, Aude",
+   "mariage": "10 février 1795 à Duilhac"
   },
   {
    "sosa": 193,
    "prenoms": "Elisabeth",
    "nom": "Chabanette",
-   "naissance": "probablement le 14 mars 1770",
+   "naissance": "14 mars 1770",
    "preuve": "acte",
    "bref": "",
    "sources": [
@@ -4602,10 +4607,15 @@
     {
      "nom": "Baptême d'Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 123",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Pla et Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 24",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "note": "Son nom est aussi écrit Chavannette. Que ce baptême soit le sien vient de son nom, de son âge et des parents que lui donne un arbre. Aucun acte lu ne nomme les parents d'Élisabeth adulte.",
-   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude"
+   "note": "Son nom est aussi écrit Chavannette. Son acte de mariage l'appelle Isabet. Il nomme les mêmes parents que son baptême et lui donne vingt-cinq ans.",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "10 février 1795 à Duilhac"
   },
   {
    "sosa": 194,
@@ -6484,7 +6494,7 @@
    "nom": "Pla",
    "naissance": "1726",
    "deces": "1797",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -6498,16 +6508,20 @@
     {
      "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Pla et Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 24",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, le nomment. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Ses dates viennent aussi de cet arbre."
+   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, le nomment. Le mariage d'Étienne aussi, en 1795 : il est alors vivant. Ses dates viennent d'un arbre."
   },
   {
    "sosa": 385,
    "prenoms": "Marianne",
    "nom": "Alquier",
    "deces": "1805",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -6525,9 +6539,13 @@
     {
      "nom": "Baptême de Marie Anne Alquier, Cucugnan, Cote 100NUM/AC113/1E1, image 104",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Pla et Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 24",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, la nomment. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Sa date de mort vient aussi de cet arbre. Elle est baptisée à Cucugnan sous le nom de Marie Anne. Que ce baptême soit le sien est déduit : le père s'appelle Jean Alquier, comme le grand-père maternel d'Anne Pla en 1763.",
+   "note": "Les baptêmes d'Étienne et d'Anne, à Cucugnan, la nomment. Le mariage d'Étienne aussi, en 1795 : elle est alors vivante. Sa date de mort vient d'un arbre. Elle est baptisée à Cucugnan sous le nom de Marie Anne. Que ce baptême soit le sien est déduit : le père s'appelle Jean Alquier, comme le grand-père maternel d'Anne Pla en 1763.",
    "naissance": "13 novembre 1729",
    "lieu_naissance": "Cucugnan, Aude"
   },
@@ -6536,7 +6554,7 @@
    "prenoms": "Joseph",
    "nom": "Chabanette",
    "naissance": "3 avril 1741",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -6558,12 +6576,22 @@
     {
      "nom": "Baptême de Joseph Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Pla et Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 24",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
-   "metier": "Brassier",
+   "metier": "Brassier, puis cultivateur et officier municipal",
    "mariage": "10 février 1767 à Duilhac",
-   "note": "Il a vingt-six ans à son mariage, en février 1767 : son baptême, en avril 1741, nomme les mêmes parents. Le baptême d'Élisabeth, en 1770, le nomme comme père. Le lien avec Élisabeth adulte vient d'un arbre.",
-   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude"
+   "note": "Il a vingt-six ans à son mariage, en février 1767 : son baptême, en avril 1741, nomme les mêmes parents. Le baptême d'Élisabeth, en 1770, le nomme comme père. Le mariage d'Élisabeth, en 1795, le dit son père et le dit mort. Son acte de décès lui donne environ cinquante-huit ans. D'après son baptême, il en a cinquante-deux.",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "deces": "14 février 1794",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude"
   },
   {
    "sosa": 387,
@@ -6571,7 +6599,7 @@
    "nom": "Pla",
    "naissance": "9 janvier 1740",
    "deces": "1812",
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
@@ -6593,11 +6621,19 @@
     {
      "nom": "Baptême d'Anne Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 15",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Étienne Pla et Élisabeth Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 24",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Décès de Joseph Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 15",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
     }
    ],
    "metier": "Brassière",
    "mariage": "10 février 1767 à Duilhac",
-   "note": "Son acte de mariage, en février 1767, lui donne vingt-six ans. Elle en a vingt-sept. Un arbre la dit née en 1751 : c'est onze ans trop tard. Sa date de mort vient de cet arbre. Le lien avec Élisabeth adulte aussi. Elle est sœur d'Élisabeth Pla, femme de Jean Seguy.",
+   "note": "Son acte de mariage, en février 1767, lui donne vingt-six ans. Elle en a vingt-sept. Un arbre la dit née en 1751 : c'est onze ans trop tard. Sa date de mort vient de cet arbre. Le mariage d'Élisabeth, en 1795, la dit sa mère. Elle est sœur d'Élisabeth Pla, femme de Jean Seguy.",
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude"
   },
   {
@@ -8054,7 +8090,7 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710"
     }
    ],
-   "note": "Ses dates viennent d'un arbre. En 1765, le registre nomme le grand-père paternel d'Étienne, Jean Pla, dans un ajout difficile à lire. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre."
+   "note": "Ses dates viennent d'un arbre. En 1765, le registre nomme le grand-père paternel d'Étienne, Jean Pla, dans un ajout difficile à lire."
   },
   {
    "sosa": 769,
@@ -8100,7 +8136,7 @@
     }
    ],
    "metier": "Brassier",
-   "note": "Le baptême de son fils Joseph, en 1741, et son mariage, en 1767, le nomment Jean Chabanette. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit. Sa naissance est au registre de Duilhac, en 1707, avec le nom de ses deux parents.",
+   "note": "Le baptême de son fils Joseph, en 1741, et son mariage, en 1767, le nomment Jean Chabanette. Le mariage d'Élisabeth Chabanette, en 1795, nomme ses parents. Sa naissance est au registre de Duilhac, en 1707, avec le nom de ses deux parents.",
    "mariage": "1er septembre 1739 à Montgaillard, Aude",
    "naissance": "1er juillet 1707 à Duilhac"
   },
@@ -8129,7 +8165,7 @@
     }
    ],
    "metier": "Brassière",
-   "note": "Le baptême de son fils Joseph, en 1741, écrit son nom Bayssanne. L'acte de mariage de 1767 écrit Vaissance. Le lien entre Joseph et Élisabeth Chabanette adulte est déduit. À Montgaillard, son village, le curé écrit Baichas : c'est le nom Baissas.",
+   "note": "Le baptême de son fils Joseph, en 1741, écrit son nom Bayssanne. L'acte de mariage de 1767 écrit Vaissance. Le mariage d'Élisabeth Chabanette, en 1795, nomme ses parents. À Montgaillard, son village, le curé écrit Baichas : c'est le nom Baissas.",
    "mariage": "1er septembre 1739 à Montgaillard, Aude"
   },
   {
@@ -14816,12 +14852,12 @@
   },
   {
    "sosa": 770,
-   "preuve": "recoupe",
+   "preuve": "acte",
    "bref": "",
    "prenoms": "Jean",
    "nom": "Alquier",
    "deces": "après mars 1763",
-   "note": "Le baptême d'Anne Pla, en 1763, le dit grand-père maternel et parrain. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Un Jean Alquier de Cucugnan épouse Thérèse Francès en 1727, et ils ont une fille Marie Anne en 1729. Que ce soit lui est déduit.",
+   "note": "Le baptême d'Anne Pla, en 1763, le dit grand-père maternel et parrain. Un Jean Alquier de Cucugnan épouse Thérèse Francès en 1727, et ils ont une fille Marie Anne en 1729. Que ce soit lui est déduit.",
    "sources": [
     {
      "nom": "Baptême d'Anne Pla, Cucugnan, Cote 100NUM/5E113/2, image 34",
@@ -16525,7 +16561,7 @@
    "bref": "",
    "deces": "avant février 1767",
    "metier": "Brassier",
-   "note": "Les actes de mariage de ses filles Anne et Marie, en 1767, le nomment et le disent mort. Le lien entre Anne et Élisabeth Chabanette adulte est déduit. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
+   "note": "Les actes de mariage de ses filles Anne et Marie, en 1767, le nomment et le disent mort. Le mariage d'Élisabeth Chabanette, en 1795, nomme ses parents. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
@@ -19256,7 +19292,7 @@
    "bref": "",
    "deces": "avant février 1767",
    "metier": "Brassier",
-   "note": "Les actes de mariage de ses filles Anne et Marie, en 1767, le nomment et le disent mort. Le lien entre Anne et Élisabeth Chabanette adulte est déduit. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
+   "note": "Les actes de mariage de ses filles Anne et Marie, en 1767, le nomment et le disent mort. Le mariage d'Élisabeth Chabanette, en 1795, nomme ses parents. Le mariage d'Élisabeth, en 1767, les nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri, par Anne et par Élisabeth.",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
@@ -19572,7 +19608,7 @@
    "preuve": "recoupe",
    "bref": "",
    "mariage": "juillet 1727 à Auriac",
-   "note": "Elle est d'Auriac. Le baptême de Marie Anne Alquier, en 1729, la nomme. Que Marie Anne soit la femme de Claude Pla est déduit. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "note": "Elle est d'Auriac. Le baptême de Marie Anne Alquier, en 1729, la nomme. Que Marie Anne soit la femme de Claude Pla est déduit.",
    "sources": [
     {
      "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
@@ -19591,7 +19627,7 @@
    "preuve": "recoupe",
    "bref": "",
    "deces": "avant juillet 1727",
-   "note": "Le mariage de son fils Jean, en 1727, le nomme et le dit mort. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "note": "Le mariage de son fils Jean, en 1727, le nomme et le dit mort.",
    "sources": [
     {
      "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
@@ -19608,7 +19644,7 @@
    "naissance": "vers 1665",
    "deces": "30 avril 1731",
    "lieu_deces": "Cucugnan, Aude",
-   "note": "Le mariage de son fils Jean, en 1727, la nomme. Son acte de décès la dit veuve de Jean Alquier. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "note": "Le mariage de son fils Jean, en 1727, la nomme. Son acte de décès la dit veuve de Jean Alquier.",
    "sources": [
     {
      "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
@@ -19626,7 +19662,7 @@
    "nom": "Francès",
    "preuve": "recoupe",
    "bref": "",
-   "note": "Le mariage de sa fille Thérèse, à Auriac, le nomme. Il vit encore en juillet 1727. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "note": "Le mariage de sa fille Thérèse, à Auriac, le nomme. Il vit encore en juillet 1727.",
    "sources": [
     {
      "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
@@ -19641,7 +19677,7 @@
    "preuve": "recoupe",
    "bref": "",
    "deces": "avant juillet 1727",
-   "note": "Le mariage de sa fille Thérèse, à Auriac, la nomme et la dit morte. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre.",
+   "note": "Le mariage de sa fille Thérèse, à Auriac, la nomme et la dit morte.",
    "sources": [
     {
      "nom": "Mariage de Jean Alquier et Thérèse Francès, Auriac, Cote 100NUM/AC20/1E1, image 20",
@@ -19729,7 +19765,7 @@
   {
    "sosa": 384,
    "titre": "Les Pla à Cucugnan",
-   "texte": "Le baptême d'Étienne Pla est trouvé à Cucugnan. Une autre fille du couple, Catherine, y est baptisée en mai 1769 : son parrain Jean Pla est un oncle paternel, sa marraine Catherine Alquier une tante maternelle (cote 100NUM/5E113/2, image 55). Le mariage de Claude Pla et Marianne Alquier reste à trouver. Marianne a dix-huit ans à la fin de 1747. Le registre communal (cote 100NUM/AC113/1E1) s'arrête en février 1748 : le mariage n'y est pas. Un mariage de février 1762 nomme un couple Pla et Anne Gausset, sans doute Gaichet, et porte la signature d'un Jean Alquier (cote 100NUM/5E113/2, images 30 et 31). L'encre a traversé la page et cache le nom des mariés. L'original se lirait peut-être mieux. Le mariage d'Étienne avec Élisabeth Chabanette n'est pas dans les pages lues de 1785 à 1792. Les registres d'après 1792 (cotes 100NUM/5E113/3, 4 et 6) n'ont pas pu être ouverts : la recherche du site ne renvoie rien."
+   "texte": "Le baptême d'Étienne Pla est trouvé à Cucugnan. Une autre fille du couple, Catherine, y est baptisée en mai 1769 : son parrain Jean Pla est un oncle paternel, sa marraine Catherine Alquier une tante maternelle (cote 100NUM/5E113/2, image 55). Le mariage de Claude Pla et Marianne Alquier reste à trouver. Marianne a dix-huit ans à la fin de 1747. Le registre communal (cote 100NUM/AC113/1E1) s'arrête en février 1748 : le mariage n'y est pas. Un mariage de février 1762 nomme un couple Pla et Anne Gausset, sans doute Gaichet, et porte la signature d'un Jean Alquier (cote 100NUM/5E113/2, images 30 et 31). L'encre a traversé la page et cache le nom des mariés. L'original se lirait peut-être mieux. Le mariage d'Étienne est maintenant trouvé, à Duilhac, le 10 février 1795 : il prouve ses parents. Il manque les décès de Claude Pla, de Marianne Alquier et d'Étienne, qu'un arbre place en 1797, 1805 et 1842. Celui d'Étienne n'est pas à Duilhac en 1842 (cote 100NUM/5E123/7, image 136). La famille habite Cucugnan, dont les registres d'après 1792 (cotes 100NUM/5E113/3, 4 et 6) n'ont pas pu être ouverts : la recherche du site ne renvoie rien."
   },
   {
    "sosa": 323,
@@ -25876,6 +25912,24 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506152/504933:541164:541165:541167:506152/1107/1710",
    "fichier": "actes/aude-100num-ac113-1e1-image-130.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC113/1E1, image 130. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "22 pluviôse an III (10 février 1795)",
+   "titre": "Mariage d'Étienne Pla et Élisabeth Chabanette",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Étienne, cultivateur, a vingt-neuf ans. Il est né à Cucugnan et y habite. Il est fils de Claude Pla, cultivateur, et de Marianne Alquier, tous deux vivants. La mariée, écrite Isabet Chavanette, a vingt-cinq ans. Elle est née à Duilhac. Elle est fille de feu Joseph Chavanette et d'Anne Pla. L'acte commence en bas de l'image 23. Cote 100NUM/5E123/3, image 24.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+   "fichier": "actes/aude-100num-5e123-3-image-24.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 24. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "14 février 1794",
+   "titre": "Décès de Joseph Chabanette",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est cultivateur et officier municipal. L'acte lui donne environ cinquante-huit ans. Sa femme est Anne Pla, environ cinquante ans. L'acte est en bas de la page de droite. Cote 100NUM/5E123/3, image 15.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
+   "fichier": "actes/aude-100num-5e123-3-image-15.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 15. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -30353,7 +30407,7 @@
      "credit": "Archives départementales de l'Aude, 100NUM/5E113/2, image 40. Licence ouverte 2.0. Image consultée le 30 décembre 2026.",
      "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522543/504933:541164:541165:541166:522543/1107/1710",
      "confiance": 74,
-     "pourquoi": "Le baptême est lu, mais le nom du grand-père est un ajout difficile à lire. Aucun acte lu ne nomme les parents d'Étienne Pla adulte : le lien avec lui vient d'un arbre. Le nom et le village correspondent.",
+     "pourquoi": "Le baptême est lu, mais le nom du grand-père est un ajout difficile à lire. Le mariage d'Étienne, en 1795, nomme les mêmes parents et le même village.",
      "sources": [
       {
        "document": "Baptême d'Étienne Pla",
