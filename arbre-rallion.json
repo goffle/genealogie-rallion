@@ -16643,9 +16643,15 @@
     {
      "nom": "Baptême de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 52",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/52"
+    },
+    {
+     "nom": "Baptême de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 1, image 69",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/69"
     }
    ],
-   "mariage": "6 juin 1701 à Pressigny, Deux-Sèvres"
+   "mariage": "6 juin 1701 à Pressigny, Deux-Sèvres",
+   "naissance": "octobre 1671",
+   "lieu_naissance": "Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 1513,
@@ -16694,9 +16700,15 @@
     {
      "nom": "Baptême de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 52",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/52"
+    },
+    {
+     "nom": "Baptême d'Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 92",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/92"
     }
    ],
-   "mariage": "6 juin 1701 à Pressigny, Deux-Sèvres"
+   "mariage": "6 juin 1701 à Pressigny, Deux-Sèvres",
+   "naissance": "mars 1678",
+   "lieu_naissance": "Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 1514,
@@ -16807,6 +16819,10 @@
     {
      "nom": "Sépulture de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 3, image 49",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/49"
+    },
+    {
+     "nom": "Baptême de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 1, image 69",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/69"
     }
    ]
   },
@@ -16836,6 +16852,10 @@
     {
      "nom": "Sépulture de Perrine Morin, Pressigny, Cote E DEPOT 232 2 E 213 3, image 35",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta7e16660d45f8909a/daogrp/0/35"
+    },
+    {
+     "nom": "Baptême de Jean Sigonneau, Pressigny, Cote E DEPOT 232 2 E 213 1, image 69",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/69"
     }
    ]
   },
@@ -16845,15 +16865,45 @@
    "nom": "Guilbault",
    "preuve": "acte",
    "bref": "",
-   "metier": "Notaire à Parthenay",
-   "deces": "avant le 6 juin 1701",
-   "note": "L'acte de mariage de sa fille écrit son nom Quillebault.",
+   "metier": "Notaire à Parthenay et sergent royal",
+   "deces": "novembre 1699",
+   "note": "Il est enterré le 20 novembre 1699, à environ 50 ans. Les actes écrivent son nom Quillebault et le disent sieur de la Motthe. Il demeurait au village de la Boutellerie, à Pressigny.",
    "sources": [
     {
      "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
+    },
+    {
+     "nom": "Sépulture de Pierre Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 65",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/65"
+    },
+    {
+     "nom": "Baptême d'Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 92",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/92"
+    },
+    {
+     "nom": "Baptême de Catherine Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 95",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/95"
+    },
+    {
+     "nom": "Baptême de Marie Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/5"
+    },
+    {
+     "nom": "Baptême d'une seconde Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 29",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/29"
+    },
+    {
+     "nom": "Baptême de Mathurin Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 58",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/58"
+    },
+    {
+     "nom": "Mariage de Anthoine Gerbier et Françoise Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/4"
     }
-   ]
+   ],
+   "naissance": "vers 1649",
+   "lieu_deces": "Pressigny, Deux-Sèvres"
   },
   {
    "sosa": 3027,
@@ -16867,6 +16917,128 @@
     {
      "nom": "Mariage de Jean Sigonneau et Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 76",
      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/76"
+    },
+    {
+     "nom": "Baptême d'Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 92",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/92"
+    },
+    {
+     "nom": "Baptême de Catherine Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 95",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/95"
+    },
+    {
+     "nom": "Baptême de Marie Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/5"
+    },
+    {
+     "nom": "Baptême d'une seconde Anne Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 29",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/29"
+    },
+    {
+     "nom": "Baptême de Mathurin Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 58",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/58"
+    }
+   ]
+  },
+  {
+   "sosa": 6052,
+   "prenoms": "Mathurin",
+   "nom": "Guilbault",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "janvier 1684",
+   "lieu_deces": "Pressigny, Deux-Sèvres",
+   "metier": "Notaire du duché et sergent royal",
+   "note": "Aucun acte lu ne dit que Pierre est son fils : le lien est déduit. Ils ont les deux mêmes charges et le même village, la Boutellerie. Pierre est présent au mariage de sa fille Françoise, et donne son prénom à un fils.",
+   "sources": [
+    {
+     "nom": "Sépulture de Mathurin Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 8",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/8"
+    },
+    {
+     "nom": "Mariage de Anthoine Gerbier et Françoise Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/4"
+    },
+    {
+     "nom": "Baptême de Marie Guillebault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/16"
+    },
+    {
+     "nom": "Mariage de Louis Grassin et Françoise Guillebault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 12",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/12"
+    }
+   ]
+  },
+  {
+   "sosa": 6053,
+   "prenoms": "Marie",
+   "nom": "Allonneau",
+   "preuve": "recoupe",
+   "bref": "",
+   "naissance": "vers 1624",
+   "deces": "avril 1694",
+   "lieu_deces": "Pressigny, Deux-Sèvres",
+   "note": "Elle est enterrée le 14 avril 1694, à environ 70 ans, veuve de Mathurin. En 1683, elle est marraine d'une fille de Pierre Guilbault et de Catherine Dyreau.",
+   "sources": [
+    {
+     "nom": "Sépulture de Marie Allonneau, Pressigny, Cote E DEPOT 232 2 E 213 2, image 41",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/41"
+    },
+    {
+     "nom": "Baptême de Marie Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 5",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/5"
+    },
+    {
+     "nom": "Mariage de Anthoine Gerbier et Françoise Guilbault, Pressigny, Cote E DEPOT 232 2 E 213 2, image 4",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/4"
+    },
+    {
+     "nom": "Baptême de Marie Guillebault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/16"
+    },
+    {
+     "nom": "Mariage de Louis Grassin et Françoise Guillebault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 12",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/12"
+    }
+   ]
+  },
+  {
+   "sosa": 12104,
+   "prenoms": "Pierre",
+   "nom": "Guilbault",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "avant 1661",
+   "metier": "Notaire",
+   "note": "Il est déjà mort au mariage de sa fille Françoise, en 1660. Mathurin y est présent parmi les frères de la mariée.",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Grassin et Françoise Guillebault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 12",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/12"
+    },
+    {
+     "nom": "Sépulture de Marie Thouars, Pressigny, Cote E DEPOT 232 2 E 213 1, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/16"
+    }
+   ]
+  },
+  {
+   "sosa": 12105,
+   "prenoms": "Marie",
+   "nom": "Thouars",
+   "preuve": "recoupe",
+   "bref": "",
+   "deces": "mai 1667",
+   "lieu_deces": "Pressigny, Deux-Sèvres",
+   "note": "Elle est morte le 9 mai 1667 au village du Puy Garnier, à Pressigny.",
+   "sources": [
+    {
+     "nom": "Mariage de Louis Grassin et Françoise Guillebault, Pressigny, Cote E DEPOT 232 2 E 213 1, image 12",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/12"
+    },
+    {
+     "nom": "Sépulture de Marie Thouars, Pressigny, Cote E DEPOT 232 2 E 213 1, image 16",
+     "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/16"
     }
    ]
   }
@@ -17060,7 +17232,7 @@
   {
    "sosa": 756,
    "titre": "Les Brottier et les Sigogneau de Pressigny",
-   "texte": "Le baptême de Charles, en 1702, et le mariage de ses parents, en 1701, sont trouvés. Restent le baptême de Jeanne Brottier et le mariage de Pierre Brottier et de Marie Aubour. Ils ne sont pas à Pressigny dans les pages lues, de février 1700 à novembre 1713 (cotes E DEPOT 232 2 E 213 2, images 72 à 93, et 213 3, images 2 à 60). Aucun autre enfant du couple n'y est baptisé : la famille venait peut-être d'une paroisse voisine. Le mariage de Pierre Guilbault, notaire, et de Catherine Dyreau est à chercher à Parthenay. Le baptême de Jean Sigogneau, vers 1740, devrait être dans la cote E DEPOT 232 2 E 213 5, images 15 à 33."
+   "texte": "Le baptême de Charles, en 1702, et le mariage de ses parents, en 1701, sont trouvés. Restent le baptême de Jeanne Brottier et le mariage de Pierre Brottier et de Marie Aubour. Ils ne sont pas à Pressigny dans les pages lues, de février 1700 à novembre 1713 (cotes E DEPOT 232 2 E 213 2, images 72 à 93, et 213 3, images 2 à 60). Aucun autre enfant du couple n'y est baptisé : la famille venait peut-être d'une paroisse voisine. Le baptême de Jean Sigogneau, vers 1740, devrait être dans la cote E DEPOT 232 2 E 213 5, images 15 à 33."
   },
   {
    "sosa": 691,
@@ -17141,6 +17313,11 @@
    "sosa": 830,
    "titre": "Pierre Barthès et Jeanne Frances à Auriac",
    "texte": "Un arbre les fait mourir en 1732 et en 1739. L'acte de 1741 dit seulement qu'ils sont déjà morts. Leur fille Marie est née vers 1716. Le registre d'Auriac en ligne commence en 1717 (cote 100NUM/AC20/1E1) : leurs sépultures peuvent y être. Il n'est pas encore lu pour ces années."
+  },
+  {
+   "sosa": 3026,
+   "titre": "Les Guilbault, notaires à Pressigny",
+   "texte": "Il manque l'acte qui dit que Pierre est fils de Mathurin Guilbault et de Marie Allonneau. Son mariage avec Catherine Dyreau pourrait le dire. Il a lieu avant mars 1678, date de leur premier enfant connu. Il n'est pas à Pressigny dans les pages lues de 1674 à 1682 (cote E DEPOT 232 2 E 213 1, images 79 à 109). Il n'est pas non plus à Parthenay, paroisse Saint-Laurent, d'octobre 1676 à janvier 1678 (registre 1675-1683, images 30 à 48). Restent les autres paroisses de Parthenay, dont Saint-Sépulcre (registre 1657-1682). Le baptême de Pierre, vers 1649, n'est pas à Pressigny : le registre commence en 1656, avec un seul baptême plus ancien, de 1637."
   }
  ],
  "parcours": [],
@@ -22016,6 +22193,123 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/526201/504933:544032:544033:544034:526201/1107/1710",
    "fichier": "actes/aude-100num-5e326-1-image-61.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E326/1, image 61. Licence ouverte 2.0. Image consultée le 30 décembre 2026."
+  },
+  {
+   "date": "1660",
+   "titre": "Mariage de Louis Grassin et Françoise Guillebault",
+   "commune": "Pressigny",
+   "dit": "Françoise est fille de feu maître Pierre Guillebault, notaire, et de Marie Thouars. Mathurin Guillebault, sergent royal et notaire, est présent avec les frères de la mariée. Marie Allonneau aussi. Le haut de la page est déchiré : le jour et le mois manquent. Cote E DEPOT 232 2 E 213 1, image 12.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/12",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-1-image-12.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 12. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "10 avril 1667",
+   "titre": "Baptême de Marie Guillebault",
+   "commune": "Pressigny",
+   "dit": "Née le jour de Pâques au village de la Boutellerie, fille de maître Mathurin Guillebault, sergent royal et notaire de Parthenay, et de Marie Allonneau. Son père signe. Cote E DEPOT 232 2 E 213 1, image 16.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/16",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-1-image-16.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 16. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "mai 1667",
+   "titre": "Sépulture de Marie Thouars",
+   "commune": "Pressigny",
+   "dit": "Veuve de maître Pierre Guillebault, notaire. Elle est morte le 9 mai au village du Puy Garnier et enterrée le lendemain sous le porche de l'église. Cote E DEPOT 232 2 E 213 1, image 16.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/16",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-1-image-16-2.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 16. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "4 octobre 1671",
+   "titre": "Baptême de Jean Sigonneau",
+   "commune": "Pressigny",
+   "dit": "Fils de Jean Sigonneau et de Perrine Morin. Parrain Jean Myé, marraine Magdeleine Sicault. Cote E DEPOT 232 2 E 213 1, image 69.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/69",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-1-image-69.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 69. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "19 mars 1678",
+   "titre": "Baptême d'Anne Guilbault",
+   "commune": "Pressigny",
+   "dit": "Fille de Pierre Quillebault et de Catherine Direau. Parrain Jacques Collon, marraine Anne Collon. Cote E DEPOT 232 2 E 213 1, image 92.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/92",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-1-image-92.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 92. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "14 mai 1679",
+   "titre": "Baptême de Catherine Guilbault",
+   "commune": "Pressigny",
+   "dit": "Fille de Pierre Quillebault et de Catherine Direau. Son parrain est un écuyer, Hardouin de Chouppes. Il signe. Cote E DEPOT 232 2 E 213 1, image 95.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/95",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-1-image-95.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 95. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "1er mars 1683",
+   "titre": "Mariage de Anthoine Gerbier et Françoise Guilbault",
+   "commune": "Pressigny",
+   "dit": "Françoise est fille de Mathurin Quillebault, notaire du duché et pairie de Parthenay, et de Marie Allonneau. Mathurin et Pierre Quillebault sont présents. Cote E DEPOT 232 2 E 213 2, image 4.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/4",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-4.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 4. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "24 octobre 1683",
+   "titre": "Baptême de Marie Guilbault",
+   "commune": "Pressigny",
+   "dit": "Fille de Pierre Quillebault et de Catherine Direau. Sa marraine est Marie Allonneau. Cote E DEPOT 232 2 E 213 2, image 5.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/5",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-5.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 5. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "23 janvier 1684",
+   "titre": "Sépulture de Mathurin Guilbault",
+   "commune": "Pressigny",
+   "dit": "Notaire du duché et sergent royal, il demeurait au village de la Boutellerie. Il est enterré sous le porche de l'église. Cote E DEPOT 232 2 E 213 2, image 8.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/8",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-8.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 8. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "13 octobre 1690",
+   "titre": "Baptême d'une seconde Anne Guilbault",
+   "commune": "Pressigny",
+   "dit": "Fille de Pierre Quillebault et de Catherine Dyreau. Marraine Anne Quillebault. Cote E DEPOT 232 2 E 213 2, image 29.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/29",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-29.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 29. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "14 avril 1694",
+   "titre": "Sépulture de Marie Allonneau",
+   "commune": "Pressigny",
+   "dit": "Veuve de Mathurin Quillebault, notaire, elle a environ 70 ans. Elle demeurait à la Boutellerie et est enterrée dans l'église. Cote E DEPOT 232 2 E 213 2, image 41.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/41",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-41.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 41. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "23 février 1697",
+   "titre": "Baptême de Mathurin Guilbault",
+   "commune": "Pressigny",
+   "dit": "Fils de Pierre Quillebault, sieur de la Motthe, et de Catherine Dyreau. Cote E DEPOT 232 2 E 213 2, image 58.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/58",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-58.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 58. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "20 novembre 1699",
+   "titre": "Sépulture de Pierre Guilbault",
+   "commune": "Pressigny",
+   "dit": "Sieur de la Motthe, notaire de Parthenay et sergent royal, il a environ 50 ans. Il est mort en sa maison de la Boutellerie et est enterré sous le porche de l'église. Cote E DEPOT 232 2 E 213 2, image 65.",
+   "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/65",
+   "fichier": "actes/deux-sevres-e-depot-232-2-e-213-2-image-65.webp",
+   "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 65. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -25707,6 +26001,67 @@
        "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 82",
        "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/82",
        "passage": "fils desdits Sigonneau & Morin, & Jacquette girard"
+      }
+     ]
+    },
+    {
+     "sosa": 3026,
+     "titre": "Notaires, probablement de père en fils",
+     "texte": "Pierre Guilbault est notaire de Parthenay et sergent royal. Il est enterré en novembre 1699 sous le porche de l'église de Pressigny. Mathurin, probablement son père, y repose depuis 1684, avec les mêmes charges. En 1660, Mathurin est cité parmi les frères d'une mariée dont le père, Pierre, était déjà notaire.",
+     "cle": "trois-notaires-de-suite",
+     "image": "actes/deux-sevres-e-depot-232-2-e-213-2-image-65.webp",
+     "legende": "Sépulture de Pierre Guilbault, 20 novembre 1699",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 65. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/65",
+     "confiance": 75,
+     "pourquoi": "Les trois actes sont lus et disent chacun la charge. Aucun ne dit que le second Pierre est fils de Mathurin : ce lien est déduit du village, des charges et des parrainages.",
+     "sources": [
+      {
+       "document": "Sépulture de Pierre Guilbault",
+       "date": "1699-11-20",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 65",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/65",
+       "passage": "soubz le ballet de nre eglise de pressigny le corps de deffunct pierre quillebault sr de la Motthe vivant nre de parthenay & sergent royal"
+      },
+      {
+       "document": "Sépulture de Mathurin Guilbault",
+       "date": "1684-01-23",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 8",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/8",
+       "passage": "dessous le ballet de l'eglise de cette paroisse de pressigny Mathurin quillebault, vivant nre du duché"
+      },
+      {
+       "document": "Mariage de Louis Grassin et Françoise Guillebault",
+       "date": "1660",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 12",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/12"
+      }
+     ]
+    },
+    {
+     "sosa": 1513,
+     "titre": "Deux sœurs nommées Anne",
+     "texte": "Anne Guilbault est baptisée le 19 mars 1678 à Pressigny. En octobre 1690, ses parents baptisent une autre fille du même prénom. La seconde n'a que dix ans quand Anne se marie, en juin 1701 : la mariée est donc l'aînée.",
+     "cle": "deux-soeurs-nommees-anne",
+     "image": "actes/deux-sevres-e-depot-232-2-e-213-1-image-92.webp",
+     "legende": "Baptême d'Anne Guilbault, 19 mars 1678",
+     "credit": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 92. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/92",
+     "confiance": 85,
+     "pourquoi": "Les deux baptêmes sont lus et nomment les mêmes parents. L'acte de mariage ne donne pas l'âge de la mariée : c'est le calcul des dates qui désigne l'aînée.",
+     "sources": [
+      {
+       "document": "Baptême d'Anne Guilbault",
+       "date": "1678-03-19",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 1, image 92",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vtaa307ebcff39656bf/daogrp/0/92",
+       "passage": "a estés baptisée Anne fille de pierre quillebault & de Catherine direau de cette paroisse"
+      },
+      {
+       "document": "Baptême d'une seconde Anne Guilbault",
+       "date": "1690-10-13",
+       "archives": "Archives départementales des Deux-Sèvres, E DEPOT 232 2 E 213 2, image 29",
+       "lien": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta559e95eb0ad710fb/daogrp/0/29"
       }
      ]
     }
