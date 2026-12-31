@@ -13826,9 +13826,13 @@
     {
      "nom": "Baptême de Marie Bertrand, Padern, Cote 100NUM/AC270/1E2, image 106",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une Françoise Bassas, Paziols, Cote 100NUM/AC276/1E3, image 135",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
     }
    ],
-   "note": "Elle est fille de Sébastien Bassas, de Paziols. Le curé de Padern écrit Baichas."
+   "note": "Elle est fille de Sébastien Bassas, de Paziols. Le curé de Padern écrit Baichas. Une Françoise, fille de Sébastien Bassas et de Jeanne Mazerm, naît à Paziols le 10 novembre 1717. C'est peut-être elle. Mais une Françoise Bassas de vingt et un ans meurt à Paziols en août 1738, et l'acte ne nomme pas ses parents. Une cousine du même nom, née en mai 1718, a le même âge."
   },
   {
    "sosa": 464,
@@ -18836,14 +18840,31 @@
    "nom": "Bassas",
    "preuve": "acte",
    "bref": "",
-   "deces": "avant janvier 1744",
-   "note": "Il est de Paziols. Le baptême de sa petite-fille Jeanne, le 10 octobre 1745, dit que Françoise est sa fille. Le curé écrit Baichas.",
+   "deces": "4 septembre 1742 à Paziols",
+   "note": "Il est de Paziols. Le baptême de sa petite-fille Jeanne, le 10 octobre 1745, dit que Françoise est sa fille. Le curé écrit Baichas. Les registres de Paziols lui donnent deux femmes. Il épouse Jeanne Mazerm en 1716, et elle meurt en février 1730. En juillet 1731, il a un fils d'Anne Séguier. Un seul Sébastien Bassas adulte paraît dans les années lues, de 1709 à 1745 : les actes sont donc sans doute tous les siens.",
    "sources": [
     {
      "nom": "Baptême d'une Anne Bertrand, Padern, Cote 100NUM/AC270/1E2, image 99",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
+    },
+    {
+     "nom": "Mariage de Sébastien Bassas et Jeanne Mazerm, Paziols, Cote 100NUM/AC276/1E3, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jeanne Mazerm, Paziols, Cote 100NUM/AC276/1E3, image 170",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Silvestre Bassas, Paziols, Cote 100NUM/AC276/1E3, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Sébastien Bassas, Paziols, Cote 100NUM/AC276/1E3, image 214",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
     }
-   ]
+   ],
+   "mariage": "24 février 1716 à Paziols, avec Jeanne Mazerm"
   },
   {
    "sosa": 1823,
@@ -18851,11 +18872,19 @@
    "nom": "Séguier",
    "preuve": "recoupe",
    "bref": "",
-   "note": "Veuve de Sébastien Bassas, de Paziols, elle est la marraine d'Anne Bertrand en 1744. Aucun acte lu ne dit qu'elle est la mère de Françoise.",
+   "note": "Veuve de Sébastien Bassas, de Paziols, elle est la marraine d'Anne Bertrand en 1744. Aucun acte lu ne dit qu'elle est la mère de Françoise. Le registre de Paziols en fait même douter : elle est la seconde femme de Sébastien, après février 1730. Françoise a un enfant dès janvier 1744. Sa mère est donc sans doute la première femme, Jeanne Mazerm, morte en 1730. La ligne reste en l'état en attendant une décision.",
    "sources": [
     {
      "nom": "Baptême d'une Anne Bertrand, Padern, Cote 100NUM/AC270/1E2, image 99",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jeanne Mazerm, Paziols, Cote 100NUM/AC276/1E3, image 170",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Silvestre Bassas, Paziols, Cote 100NUM/AC276/1E3, image 175",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
     }
    ]
   },
@@ -19363,6 +19392,38 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 3644,
+   "prenoms": "Jean Silvestre",
+   "nom": "Bassas",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le mariage de Sébastien Bassas et Jeanne Mazerm, en 1716, le nomme comme père du marié. Il y est présent et il signe. Le lien est déduit : ce Sébastien est sans doute celui qui est le père de Françoise, car aucun autre adulte de ce nom ne paraît au registre. Il est aussi le parrain de la petite Françoise en 1717.",
+   "sources": [
+    {
+     "nom": "Mariage de Sébastien Bassas et Jeanne Mazerm, Paziols, Cote 100NUM/AC276/1E3, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+    },
+    {
+     "nom": "Baptême d'une Françoise Bassas, Paziols, Cote 100NUM/AC276/1E3, image 135",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 3645,
+   "prenoms": "Anne",
+   "nom": "Gironne",
+   "preuve": "recoupe",
+   "bref": "",
+   "note": "Le mariage de Sébastien Bassas et Jeanne Mazerm, en 1716, la nomme comme mère du marié. Le lien est déduit : ce Sébastien est sans doute celui qui est le père de Françoise, car aucun autre adulte de ce nom ne paraît au registre.",
+   "sources": [
+    {
+     "nom": "Mariage de Sébastien Bassas et Jeanne Mazerm, Paziols, Cote 100NUM/AC276/1E3, image 130",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -19584,7 +19645,7 @@
   {
    "sosa": 910,
    "titre": "Le mariage de Jean Gilles Bertrand et Françoise Bassas",
-   "texte": "Le registre de la commune de Padern est en ligne (cotes 100NUM/AC270/1E1, de 1607 à 1671, et 100NUM/AC270/1E2, de 1691 à 1766). Le second est lu de 1691 au début de 1752, aux images 3 à 118. L'image 89, qui couvre une partie de 1740, ne s'ouvre pas sur le site. Leur mariage n'y est pas. Leur première fille connue, Anne, est baptisée le 19 janvier 1744. Françoise est fille de Sébastien Bassas, de Paziols : le mariage a pu se faire là-bas, avant 1744. Cet acte dirait aussi si sa mère est bien Anne Séguier. Le mariage de Jean Gilles avec Marie Pons, avant mai 1754, manque aussi : le registre en ligne n'a ni 1752 ni 1753 dans la cote 100NUM/5E270/1."
+   "texte": "Le registre de la commune de Padern est en ligne (cotes 100NUM/AC270/1E1, de 1607 à 1671, et 100NUM/AC270/1E2, de 1691 à 1766). Le second est lu de 1691 au début de 1752, aux images 3 à 118. L'image 89, qui couvre une partie de 1740, ne s'ouvre pas sur le site. Leur mariage n'y est pas. Leur première fille connue, Anne, est baptisée le 19 janvier 1744. Françoise est fille de Sébastien Bassas, de Paziols. Le registre communal de Paziols (cote 100NUM/AC276/1E3) est lu de 1709 à janvier 1745, aux images 127 à 220, avec un trou de 1710 à 1715. Le mariage n'y est pas non plus. Il reste l'image 89 de Padern, ou un autre village. Cet acte dirait aussi qui est la mère de Françoise : Jeanne Mazerm, première femme de Sébastien, ou Anne Séguier, la seconde. Le mariage de Jean Gilles avec Marie Pons, avant mai 1754, manque aussi : le registre en ligne n'a ni 1752 ni 1753 dans la cote 100NUM/5E270/1."
   },
   {
    "sosa": 922,
@@ -25469,6 +25530,51 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
    "fichier": "actes/aude-100num-ac123-1e1-image-90.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 90. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "24 février 1716",
+   "titre": "Mariage de Sébastien Bassas et Jeanne Mazerm",
+   "commune": "Paziols",
+   "dit": "Sébastien est fils de Jean Silvestre Baissas et d'Anne Gironne. Jeanne est fille de feu Antoine Mazerm et de Françoise Baissas. Tous sont de Paziols. L'acte est sur la page de droite. Cote 100NUM/AC276/1E3, image 130.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+   "fichier": "actes/aude-100num-ac276-1e3-image-130.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 130. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "14 novembre 1717",
+   "titre": "Baptême d'une Françoise Bassas",
+   "commune": "Paziols",
+   "dit": "Elle est née le 10 novembre 1717, fille de Sébastien Baissas et de Jeanne Mazerm. Le parrain est Jean Silvestre Baissas, la marraine Françoise Baissas. L'acte est en bas de la page de droite. Cote 100NUM/AC276/1E3, image 135.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+   "fichier": "actes/aude-100num-ac276-1e3-image-135.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 135. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "6 février 1730",
+   "titre": "Sépulture de Jeanne Mazerm",
+   "commune": "Paziols",
+   "dit": "Elle est morte la veille, à trente-huit ans. Elle est dite femme de Sébastien Baissas. Le curé écrit « Mazer ». L'acte est sur la page de droite. Cote 100NUM/AC276/1E3, image 170.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+   "fichier": "actes/aude-100num-ac276-1e3-image-170.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 170. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "5 juillet 1731",
+   "titre": "Baptême de Jean Silvestre Bassas",
+   "commune": "Paziols",
+   "dit": "Il est fils de Sébastien Baissas et d'Anne « Sigui », mariés. La marraine est Marguerite Sigui, de Tuchan. L'acte est sur la page de droite. Cote 100NUM/AC276/1E3, image 175.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+   "fichier": "actes/aude-100num-ac276-1e3-image-175.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 175. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "5 septembre 1742",
+   "titre": "Sépulture de Sébastien Bassas",
+   "commune": "Paziols",
+   "dit": "Il est mort la veille, à environ soixante ans. L'acte ne nomme pas sa femme. L'acte est sur la page de gauche. Cote 100NUM/AC276/1E3, image 214.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+   "fichier": "actes/aude-100num-ac276-1e3-image-214.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 214. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -30654,6 +30760,52 @@
        "archives": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 86",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
        "passage": "marrine Marie Alquier"
+      }
+     ]
+    },
+    {
+     "sosa": 1822,
+     "titre": "Les deux femmes de Sébastien Bassas",
+     "texte": "Sébastien Bassas épouse Jeanne Mazerm à Paziols en février 1716. Ils ont au moins cinq enfants, dont une Françoise en 1717. Jeanne meurt le 5 février 1730, à trente-huit ans. Dix-sept mois plus tard, Sébastien fait baptiser un fils, et la mère est Anne Séguier. Il meurt à son tour en septembre 1742. En janvier 1744, à Padern, Anne Séguier est la marraine d'Anne Bertrand, la fille de Françoise. Elle serait donc la belle-mère de Françoise, et pas sa mère.",
+     "cle": "les-deux-femmes-de-sebastien-bassas",
+     "image": "actes/aude-100num-ac276-1e3-image-130.webp",
+     "legende": "Mariage de Sébastien Bassas et Jeanne Mazerm, 24 février 1716",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 130. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+     "confiance": 80,
+     "pourquoi": "Aucun acte lu ne nomme la mère de Françoise Bassas, femme de Jean Gilles Bertrand. Mais une fille d'Anne Séguier, née après février 1730, serait bien trop jeune pour avoir un enfant en janvier 1744. Un second Sébastien Bassas reste possible, car le registre a un trou de 1710 à 1715.",
+     "sources": [
+      {
+       "document": "Mariage de Sébastien Bassas et Jeanne Mazerm",
+       "date": "1716-02-24",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 130",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+       "passage": "Sebastien Baissas fils legitime et naturel du Sr Jean Silvestre Baissas et d'Anne Gironne"
+      },
+      {
+       "document": "Baptême d'une Françoise Bassas",
+       "date": "1717-11-14",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 135",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710",
+       "passage": "est née Françoise Baissas fille legitime et naturelle de Sabiestien Baissas et de Jeanne Mazerm"
+      },
+      {
+       "document": "Sépulture de Jeanne Mazerm",
+       "date": "1730-02-06",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 170",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+      },
+      {
+       "document": "Baptême de Jean Silvestre Bassas",
+       "date": "1731-07-05",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 175",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
+      },
+      {
+       "document": "Sépulture de Sébastien Bassas",
+       "date": "1742-09-05",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC276/1E3, image 214",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535364/504933:543439:543440:543442:535364/1107/1710"
       }
      ]
     }
