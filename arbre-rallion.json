@@ -8218,7 +8218,7 @@
     }
    ],
    "prenoms": "Jean",
-   "note": "Le mariage et le baptême de sa fille Marguerite le nomment. Un Jean Loumagne d'environ quatre-vingts ans meurt à Duilhac le 25 mars 1759 : c'est peut-être lui."
+   "note": "Le mariage et le baptême de sa fille Marguerite le nomment. Un Jean Loumagne d'environ quatre-vingts ans meurt à Duilhac le 25 mars 1759 : c'est peut-être lui. C'est très probablement le couple marié à Soulatgé en juin 1714, déjà ancêtre de Paul-Henri par Antoine et par Catherine Loumagne."
   },
   {
    "sosa": 828,
@@ -11706,13 +11706,18 @@
     {
      "nom": "Décès de Jean Bille, Soulatgé, Cote 100NUM/5E384/6, image 66",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524336/504933:541541:541542:541543:524336/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Bille, Soulatgé, Cote 100NUM/AC384/1E2, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
     }
    ],
-   "naissance": "vers 1737",
+   "naissance": "mai 1739",
    "lieu_deces": "Soulatgé, Aude",
    "metier": "Maçon",
    "mariage": "12 mai 1772 à Soulatgé, Aude",
-   "note": "Son nom est écrit Bile ou Vile."
+   "note": "Son nom est écrit Bile ou Vile.",
+   "lieu_naissance": "Soulatgé, Aude"
   },
   {
    "sosa": 203,
@@ -12691,10 +12696,15 @@
     {
      "nom": "Décès de Jean Pla, Padern, Cote 100NUM/5E270/2, image 22",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Antoinette Delpey, Padern, Cote 100NUM/AC270/1E2, image 109",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
     }
    ],
    "lieu_deces": "Padern, Aude",
-   "note": "On l'appelle Rigaille. L'acte de mariage de 1798 le dit encore domicilié à Padern, mais son décès est inscrit en 1794."
+   "note": "On l'appelle Rigaille. L'acte de mariage de 1798 le dit encore domicilié à Padern, mais son décès est inscrit en 1794. Son mariage, en 1748, dit que son père est de Duilhac.",
+   "mariage": "26 novembre 1748 à Padern"
   },
   {
    "sosa": 453,
@@ -12732,8 +12742,13 @@
     {
      "nom": "Mariage de Louis Pla et Marguerite Bertrand, Padern, Cote 100NUM/5E270/2, image 12 et 13",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/504749/504933:543383:543388:543389:504749/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Pla et Antoinette Delpey, Padern, Cote 100NUM/AC270/1E2, image 109",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
     }
-   ]
+   ],
+   "mariage": "26 novembre 1748 à Padern"
   },
   {
    "sosa": 454,
@@ -15937,11 +15952,19 @@
    "bref": "",
    "deces": "avant mai 1772",
    "metier": "Maçon",
-   "note": "L'acte de mariage de son fils le nomme.",
+   "note": "L'acte de mariage de son fils le nomme. Un Pierre Ville, de Soulatgé, perd sa femme Françoise Bascou le 1er juin 1734 : c'est peut-être un premier mariage.",
    "sources": [
     {
      "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Bille, Soulatgé, Cote 100NUM/AC384/1E2, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Anne Bille, Soulatgé, Cote 100NUM/AC384/1E2, image 99",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
     }
    ]
   },
@@ -15951,11 +15974,19 @@
    "nom": "Dalbourg",
    "preuve": "acte",
    "bref": "",
-   "note": "L'acte de mariage de son fils la nomme.",
+   "note": "L'acte de mariage de son fils la nomme. Son nom est aussi écrit Delbourc.",
    "sources": [
     {
      "nom": "Mariage de Jean Bille et Jeanne Deloupi, Soulatgé, Cote 100NUM/5E384/3, image 91",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/524333/504933:541541:544613:544615:524333/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Bille, Soulatgé, Cote 100NUM/AC384/1E2, image 91",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Anne Bille, Soulatgé, Cote 100NUM/AC384/1E2, image 99",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710"
     }
    ]
   },
@@ -16143,8 +16174,17 @@
     {
      "nom": "Mariage de Pierre Busquet et Marie Mir, Albières, Cote 100NUM/5E7/1, image 120",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Mir et Jeanne Calvet, Auriac, Cote 100NUM/AC20/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Mir, Albières, Cote 100NUM/5E7/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
-   ]
+   ],
+   "mariage": "début de février 1752 à Auriac, Aude"
   },
   {
    "sosa": 413,
@@ -16178,8 +16218,17 @@
     {
      "nom": "Mariage de Pierre Busquet et Marie Mir, Albières, Cote 100NUM/5E7/1, image 120",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Mir et Jeanne Calvet, Auriac, Cote 100NUM/AC20/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Mir, Albières, Cote 100NUM/5E7/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
     }
-   ]
+   ],
+   "mariage": "début de février 1752 à Auriac, Aude"
   },
   {
    "sosa": 180,
@@ -20336,7 +20385,7 @@
    "nom": "Loumagne",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage et le baptême de sa fille Marguerite le nomment. Un Jean Loumagne d'environ quatre-vingts ans meurt à Duilhac le 25 mars 1759 : c'est peut-être lui.",
+   "note": "Le mariage et le baptême de sa fille Marguerite le nomment. Un Jean Loumagne d'environ quatre-vingts ans meurt à Duilhac le 25 mars 1759 : c'est peut-être lui. C'est très probablement le couple marié à Soulatgé en juin 1714, déjà ancêtre de Paul-Henri par Antoine et par Catherine Loumagne.",
    "sources": [
     {
      "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
@@ -20354,7 +20403,7 @@
    "nom": "Isard",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage et le baptême de sa fille Marguerite la nomment. Une Isabeau Isard d'environ soixante-dix ans meurt à Duilhac le 15 septembre 1759 : c'est probablement elle.",
+   "note": "Le mariage et le baptême de sa fille Marguerite la nomment. Une Isabeau Isard d'environ soixante-dix ans meurt à Duilhac le 15 septembre 1759 : c'est probablement elle. C'est très probablement le couple marié à Soulatgé en juin 1714, déjà ancêtre de Paul-Henri par Antoine et par Catherine Loumagne.",
    "sources": [
     {
      "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
@@ -20372,7 +20421,7 @@
    "nom": "Isard",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage et le baptême de sa fille Marguerite la nomment. Une Isabeau Isard d'environ soixante-dix ans meurt à Duilhac le 15 septembre 1759 : c'est probablement elle.",
+   "note": "Le mariage et le baptême de sa fille Marguerite la nomment. Une Isabeau Isard d'environ soixante-dix ans meurt à Duilhac le 15 septembre 1759 : c'est probablement elle. C'est très probablement le couple marié à Soulatgé en juin 1714, déjà ancêtre de Paul-Henri par Antoine et par Catherine Loumagne.",
    "sources": [
     {
      "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
@@ -20490,6 +20539,145 @@
     {
      "nom": "Mariage de Pierre Burjade et Antoinette Foulquier, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 151",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 824,
+   "prenoms": "Antoine",
+   "nom": "Mir",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Antoine, en 1752, le nomme. Un Antoine Mir dit Saurine meurt à Albières en 1762 à quatre-vingts ans : c'est peut-être lui.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Mir et Jeanne Calvet, Auriac, Cote 100NUM/AC20/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Mariage de Marie Anne Mir et Alexis Jean, Albières, Cote 100NUM/5E7/1, image 28",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 825,
+   "prenoms": "Marie",
+   "nom": "Alquié",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant novembre 1751",
+   "note": "Le mariage de son fils Antoine, en 1752, la nomme. Celui de sa fille Marie Anne, en novembre 1751, la dit morte.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Mir et Jeanne Calvet, Auriac, Cote 100NUM/AC20/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Mariage de Marie Anne Mir et Alexis Jean, Albières, Cote 100NUM/5E7/1, image 28",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 826,
+   "prenoms": "Raymond",
+   "nom": "Calvet",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1702",
+   "deces": "novembre 1752",
+   "lieu_deces": "Auriac, Aude",
+   "metier": "Meunier",
+   "note": "Le mariage de sa fille Jeanne, en 1752, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Mir et Jeanne Calvet, Auriac, Cote 100NUM/AC20/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Mir, Albières, Cote 100NUM/5E7/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Raymond Calvet, Auriac, Cote 100NUM/AC20/1E1, image 82",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 827,
+   "prenoms": "Marie",
+   "nom": "Gout",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après octobre 1752",
+   "note": "Le mariage de sa fille Jeanne, en 1752, la nomme. Elle est la marraine de sa petite-fille Marie en octobre 1752.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Mir et Jeanne Calvet, Auriac, Cote 100NUM/AC20/1E1, image 86",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marie Mir, Albières, Cote 100NUM/5E7/1, image 31",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 904,
+   "prenoms": "Pierre",
+   "nom": "Pla",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Jean, en 1748, le nomme et le dit de Duilhac.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pla et Antoinette Delpey, Padern, Cote 100NUM/AC270/1E2, image 109",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 905,
+   "prenoms": "Catherine",
+   "nom": "Seguy",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Jean, en 1748, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pla et Antoinette Delpey, Padern, Cote 100NUM/AC270/1E2, image 109",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 906,
+   "prenoms": "Balthazar",
+   "nom": "Delpey",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "après octobre 1749",
+   "note": "Le mariage de sa fille Antoinette, en 1748, le nomme. Il est le parrain de sa petite-fille en octobre 1749 (cote 100NUM/AC270/1E2, image 111).",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pla et Antoinette Delpey, Padern, Cote 100NUM/AC270/1E2, image 109",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 907,
+   "prenoms": "Anne",
+   "nom": "Guittard",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Antoinette, en 1748, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Jean Pla et Antoinette Delpey, Padern, Cote 100NUM/AC270/1E2, image 109",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710"
     }
    ]
   }
@@ -20789,6 +20977,16 @@
    "sosa": 1541,
    "titre": "Les parents de Catherine Pla",
    "texte": "Catherine Pla meurt en avril 1731 à environ soixante-six ans. Une Catherine Pla est baptisée à Cucugnan le 14 juin 1665, fille de Pierre Pla et de Catherine Montgaillard (cote 100NUM/AC113/1E1, image 6). L'âge va, mais plusieurs familles Pla vivent au village. Il faudrait son mariage avec Jean Alquier, s'il nomme ses parents."
+  },
+  {
+   "sosa": 404,
+   "titre": "Le mariage de Pierre Bille et Anne Dalbourg",
+   "texte": "Le registre de Soulatgé (cote 100NUM/AC384/1E2) est lu de 1726 au début de 1747, aux images 74 à 102. Trois enfants du couple y sont baptisés, de 1739 à 1745, mais le mariage n'y est pas. Il date sans doute d'entre juin 1734 et 1738, peut-être dans le village d'Anne. Un Jean Delbourg, mari d'Anne Barthès, vit à Bouisse en 1750 : Bouisse est à essayer."
+  },
+  {
+   "sosa": 406,
+   "titre": "Le mariage de Gabriel Deloupi et Catherine Calvel",
+   "texte": "Le registre de Soulatgé (cote 100NUM/AC384/1E2) est lu de 1726 au début de 1747, aux images 74 à 102. Ni le mariage ni le baptême de leur fille Jeanne n'y sont. Un Gabriel Deloupi est parrain à Soulatgé en février 1733. Un autre, fils d'Étienne, de Camps, épouse Marie Anne Cartade à Duilhac le 29 mai 1736 : rien ne dit que ce soit le même. Les registres de Camps et de Cubières sont à essayer."
   }
  ],
  "parcours": [],
@@ -26927,6 +27125,69 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
    "fichier": "actes/aude-100num-ac123-1e1-image-151-2.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 151. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "9 mai 1739",
+   "titre": "Baptême de Jean Bille",
+   "commune": "Soulatgé",
+   "dit": "Le curé écrit « Jean Ville », fils de Pierre Ville et d'Anne Delbourc. Son parrain est Jean Delbourc, sa marraine Marguerite Torgue. Cote 100NUM/AC384/1E2, image 91.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
+   "fichier": "actes/aude-100num-ac384-1e2-image-91.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 91. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "22 avril 1745",
+   "titre": "Baptême de Jeanne Anne Bille",
+   "commune": "Soulatgé",
+   "dit": "Elle est fille de Pierre Bile, maçon, et d'Anne Dalbourg. Son parrain est un Dalbourg, sa marraine Anne Barthès. Cote 100NUM/AC384/1E2, image 99.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535689/504933:541541:544613:544616:535689/1107/1710",
+   "fichier": "actes/aude-100num-ac384-1e2-image-99.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC384/1E2, image 99. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "début de février 1752",
+   "titre": "Mariage d'Antoine Mir et Jeanne Calvet",
+   "commune": "Auriac",
+   "dit": "Antoine est fils d'Antoine Mir et de Marie Alquié, de la paroisse d'Albières. Jeanne est fille de Raymond Calvet et de Marie Gout. Le jour, retouché, se lit mal ; l'acte suivant est du 8 février. L'acte finit sur l'image 87. Cote 100NUM/AC20/1E1, image 86.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710",
+   "fichier": "actes/aude-100num-ac20-1e1-image-86.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC20/1E1, image 86. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "29 octobre 1752",
+   "titre": "Baptême de Marie Mir",
+   "commune": "Albières",
+   "dit": "Elle est née la veille, fille d'Antoine Mir et de Jeanne Cauvet. Son parrain est son oncle Jean Mir. Sa marraine est sa grand-mère, Marie Gout, épouse de Raymond Cauvet, d'Auriac. Cote 100NUM/5E7/1, image 31.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+   "fichier": "actes/aude-100num-5e7-1-image-31.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 31. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "16 novembre 1751",
+   "titre": "Mariage de Marie Anne Mir et Alexis Jean",
+   "commune": "Albières",
+   "dit": "Marie Anne, sœur d'Antoine, a vingt ans. Elle est fille d'Antoine Mir et de feue Marie Alquié. L'acte finit sur l'image 29. Cote 100NUM/5E7/1, image 28.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503421/504933:539262:539263:539265:503421/1107/1710",
+   "fichier": "actes/aude-100num-5e7-1-image-28.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E7/1, image 28. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "novembre 1752",
+   "titre": "Sépulture de Raymond Calvet",
+   "commune": "Auriac",
+   "dit": "Il est meunier et meurt dans sa maison à environ cinquante ans. Le jour se lit mal. L'acte ne nomme pas sa femme. Cote 100NUM/AC20/1E1, image 82.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710",
+   "fichier": "actes/aude-100num-ac20-1e1-image-82.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC20/1E1, image 82. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "26 novembre 1748",
+   "titre": "Mariage de Jean Pla et Antoinette Delpey",
+   "commune": "Padern",
+   "dit": "Jean est fils de Pierre Pla et de Catherine Seguy, de Duilhac. Antoinette est fille de Balthazar Delpey et d'Anne Guittard. L'acte finit sur l'image 110. Cote 100NUM/AC270/1E2, image 109.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/535332/504933:543383:543384:543386:535332/1107/1710",
+   "fichier": "actes/aude-100num-ac270-1e2-image-109.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC270/1E2, image 109. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
