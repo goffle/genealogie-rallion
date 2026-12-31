@@ -17242,6 +17242,18 @@
     {
      "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jean Pierre Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 62",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Paul Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 65",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
     }
    ]
   },
@@ -17267,6 +17279,18 @@
     {
      "nom": "Baptême d'Anne Montgaillard, Montgaillard, Cote 100NUM/5E245/1, image 76",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pierre Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 60",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Jean Pierre Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 62",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Paul Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 65",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
     }
    ]
   },
@@ -17282,8 +17306,21 @@
     {
      "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Jean Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 101",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
     }
-   ]
+   ],
+   "note": "Le curé écrit son prénom dans les deux sens : Jean Pierre ou Pierre Jean."
   },
   {
    "sosa": 3781,
@@ -17291,11 +17328,23 @@
    "nom": "Burgat",
    "preuve": "acte",
    "bref": "",
-   "deces": "avant février 1740",
+   "deces": "entre février 1728 et février 1740",
    "sources": [
     {
      "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Jean Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 92",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 96",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Baptême de Catherine Poutou, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 101",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
     }
    ]
   },
@@ -17310,8 +17359,17 @@
     {
      "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Malet et Marguerite Azaïs, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 97",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Alberni et Élisabeth Malet, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 72",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
     }
-   ]
+   ],
+   "note": "Le curé écrit son prénom dans les deux sens : Jean Pierre ou Pierre Jean."
   },
   {
    "sosa": 3783,
@@ -17323,6 +17381,14 @@
     {
      "nom": "Mariage de Jean Poutou et Anne Malet, Cubières-sur-Cinoble, Cote 100NUM/5E112/2, image 175",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/522533/504933:540147:541154:541157:522533/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Malet et Marguerite Azaïs, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 97",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+    },
+    {
+     "nom": "Mariage de Jean Alberni et Élisabeth Malet, Cubières-sur-Cinoble, Cote 100NUM/AC112/1E1, image 72",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
     }
    ]
   }
@@ -17602,6 +17668,11 @@
    "sosa": 3026,
    "titre": "Les Guilbault, notaires à Pressigny",
    "texte": "Il manque l'acte qui dit que Pierre est fils de Mathurin Guilbault et de Marie Allonneau. Son mariage avec Catherine Dyreau pourrait le dire. Il a lieu avant mars 1678, date de leur premier enfant connu. Il n'est pas à Pressigny dans les pages lues de 1674 à 1682 (cote E DEPOT 232 2 E 213 1, images 79 à 109). Il n'est pas non plus à Parthenay, paroisse Saint-Laurent, d'octobre 1676 à janvier 1678 (registre 1675-1683, images 30 à 48). Restent les autres paroisses de Parthenay, dont Saint-Sépulcre (registre 1657-1682). Le baptême de Pierre, vers 1649, n'est pas à Pressigny : le registre commence en 1656, avec un seul baptême plus ancien, de 1637."
+  },
+  {
+   "sosa": 1890,
+   "titre": "Les Poutou et les Malet avant 1722",
+   "texte": "Le registre de Cubières (cote 100NUM/AC112/1E1) est lu pour 1709 à janvier 1715 et d'octobre 1722 à juillet 1736 : images 68 à 103. Il n'y a rien entre janvier 1715 et octobre 1722, ni dans les trois autres registres en ligne. Les baptêmes de Jean Poutou et d'Anne Malet y manquent, comme le mariage de Jean Pierre Poutou et Marie Burgat. Celui de Jean Pierre Malet et Catherine Alberni est plus ancien que le registre."
   }
  ],
  "parcours": [],
@@ -22732,6 +22803,78 @@
    "commune": "Villexavier",
    "dit": "Jean, journalier, 27 ans, est de la paroisse Notre-Dame de Tugéras. Anne, 21 ans, est de Villexavier. L'acte ne nomme pas leurs parents. Un Jean du même nom qu'elle, son frère, est témoin. Le curé écrit Couillau et Guiet. Cote 2 E 501/1, vue 37.",
    "lien": "https://www.archinoe.net/v2/ad17/visualiseur/registre.html?id=170021396"
+  },
+  {
+   "date": "8 novembre 1722",
+   "titre": "Baptême de Pierre Jean Poutou",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Il est né la veille. Il est fils de Pierre Jean Poutou et de Marie Burgat. Une note en marge dit qu'il est enterré en janvier 1727. Cote 100NUM/AC112/1E1, image 92.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-92.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 92. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "7 octobre 1725",
+   "titre": "Baptême de Marguerite Poutou",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Elle est née le 5. Elle est fille de Jean Pierre Poutou et de Marie Burgat. Le parrain est Barthélemy Burgat, la marraine Marguerite Azaïs. Cote 100NUM/AC112/1E1, image 96.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-96.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 96. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "1er février 1728",
+   "titre": "Baptême de Catherine Poutou",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Elle est fille de Jean Pierre Poutou et de Marie Burgat. Son parrain est Pierre Poutou. Cote 100NUM/AC112/1E1, image 101.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-101.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 101. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "13 mai 1726",
+   "titre": "Mariage de Jean Malet et Marguerite Azaïs",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Jean est fils de Pierre Jean Malet et de Catherine Alberni. L'acte continue sur l'image 98. Cote 100NUM/AC112/1E1, image 97.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-97.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 97. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "5 février 1731",
+   "titre": "Mariage de Jean Alberni et Élisabeth Malet",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Élisabeth est fille de Pierre Jean Malet et de Catherine Alberni. Jean est fils de François Alberni. Cote 100NUM/AC112/1E1, image 72.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-72.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 72. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "12 février 1741",
+   "titre": "Baptême de Jean Pierre Poutou",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Il est né le 8. Il est fils de Jean Poutou, brassier, et d'Anne Malet. Son parrain est Jean Pierre Poutou. Cote 100NUM/AC112/1E1, image 60.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-60.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 60. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "9 mai 1741",
+   "titre": "Sépulture de Jean Pierre Poutou",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Il a trois mois. Il est fils de Jean Poutou, brassier, et d'Anne Malet. Cote 100NUM/AC112/1E1, image 62.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-62.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 62. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "juin 1742",
+   "titre": "Baptême de Pierre Paul Poutou",
+   "commune": "Cubières-sur-Cinoble",
+   "dit": "Il est né le jour même. Il est fils de Jean Poutou, brassier, et d'Anne Malet. Son parrain est Pierre Poutou. Cote 100NUM/AC112/1E1, image 65.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+   "fichier": "actes/aude-100num-ac112-1e1-image-65.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 65. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
@@ -29770,6 +29913,101 @@
        "date": "1779-12",
        "archives": "Archives départementales de l'Aude, 100NUM/5E245/1, image 78",
        "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/523187/504933:543068:543069:543070:523187/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 1890,
+     "titre": "Le premier enfant de Jean et Anne",
+     "texte": "Un an après leur mariage, Jean Poutou et Anne Malet font baptiser leur fils Jean Pierre, à Cubières, le 12 février 1741. L'enfant porte le prénom de ses deux grands-pères. Il est enterré le 9 mai, à trois mois. Un autre fils, Pierre Paul, naît en juin 1742.",
+     "cle": "le-premier-enfant-des-poutou",
+     "image": "actes/aude-100num-ac112-1e1-image-60.webp",
+     "legende": "Baptême de Jean Pierre Poutou, 12 février 1741",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 60. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+     "confiance": 90,
+     "pourquoi": "Les trois actes nomment les deux parents. Ils avaient peut-être d'autres enfants : toutes les années ne sont pas lues. Le jour du baptême de Pierre Paul se lit mal.",
+     "sources": [
+      {
+       "document": "Baptême de Jean Pierre Poutou",
+       "date": "1741-02-12",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 60",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+       "passage": "fils légitime de jean poutou brassier et d'anne mallet"
+      },
+      {
+       "document": "Sépulture de Jean Pierre Poutou",
+       "date": "1741-05-09",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 62",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+       "passage": "jean pierre poutou de trois mois"
+      },
+      {
+       "document": "Baptême de Pierre Paul Poutou",
+       "date": "1742-06",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 65",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 3780,
+     "titre": "Trois petits Poutou à Cubières",
+     "texte": "Jean Pierre Poutou et Marie Burgat font baptiser trois enfants à Cubières : Pierre Jean en 1722, Marguerite en 1725 et Catherine en 1728. Pierre Jean est enterré en janvier 1727, à quatre ans. Leur fils Jean, l'ancêtre de Paul-Henri, n'est pas parmi eux. Il est sans doute né avant octobre 1722, dans les années où le registre manque.",
+     "cle": "trois-enfants-poutou-a-cubieres",
+     "image": "actes/aude-100num-ac112-1e1-image-92.webp",
+     "legende": "Baptême de Pierre Jean Poutou, 8 novembre 1722",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 92. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+     "confiance": 82,
+     "pourquoi": "Les trois baptêmes nomment les deux parents. En 1722, le prénom du père est écrit à l'envers, Pierre Jean. La mort de l'enfant vient d'une note en marge. La naissance de Jean avant octobre 1722 est déduite.",
+     "sources": [
+      {
+       "document": "Baptême de Pierre Jean Poutou",
+       "date": "1722-11-08",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 92",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+       "passage": "un garçon né le jour précédent"
+      },
+      {
+       "document": "Baptême de Marguerite Poutou",
+       "date": "1725-10-07",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 96",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+       "passage": "marguerite née le 5e dudit fille légitime de jean pierre poutou et de marie burgat"
+      },
+      {
+       "document": "Baptême de Catherine Poutou",
+       "date": "1728-02-01",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 101",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
+      }
+     ]
+    },
+    {
+     "sosa": 3782,
+     "titre": "Deux mariages chez les Malet",
+     "texte": "Avant Anne, deux autres enfants de la famille Malet se marient à Cubières. Jean épouse Marguerite Azaïs le 13 mai 1726. Élisabeth épouse Jean Alberni le 5 février 1731. Leur mère s'appelle elle aussi Catherine Alberni.",
+     "cle": "deux-mariages-chez-les-malet",
+     "image": "actes/aude-100num-ac112-1e1-image-97.webp",
+     "legende": "Mariage de Jean Malet et Marguerite Azaïs, 13 mai 1726",
+     "credit": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 97. Licence ouverte 2.0. Image consultée le 31 décembre 2026.",
+     "credit_url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+     "confiance": 80,
+     "pourquoi": "Les deux actes nomment Pierre Jean Malet et Catherine Alberni. Celui d'Anne, en 1740, écrit Jean Pierre Malet. C'est la même mère et le même village : le curé a sans doute inversé les prénoms.",
+     "sources": [
+      {
+       "document": "Mariage de Jean Malet et Marguerite Azaïs",
+       "date": "1726-05-13",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 97",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710",
+       "passage": "fils légitime de pierre jean mallet et de catherine alberni"
+      },
+      {
+       "document": "Mariage de Jean Alberni et Élisabeth Malet",
+       "date": "1731-02-05",
+       "archives": "Archives départementales de l'Aude, 100NUM/AC112/1E1, image 72",
+       "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506150/504933:540147:541154:541157:506150/1107/1710"
       }
      ]
     }
