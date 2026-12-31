@@ -6640,7 +6640,7 @@
    "sosa": 388,
    "prenoms": "Pierre",
    "nom": "Delprat",
-   "naissance": "vers 1720",
+   "naissance": "18 juillet 1720",
    "deces": "19 août 1801",
    "preuve": "acte",
    "bref": "",
@@ -6660,17 +6660,31 @@
     {
      "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 176",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "metier": "Tisserand",
-   "note": "Les mariages de ses fils Pierre, en 1787, et Joseph, en 1796, le nomment comme père. Ce couple est deux fois ancêtre de Paul-Henri."
+   "note": "Les mariages de ses fils Pierre, en 1787, et Joseph, en 1796, le nomment comme père. Ce couple est deux fois ancêtre de Paul-Henri. Il épouse d'abord Marie Pla, en février 1739. Il est veuf quand il épouse Marguerite.",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "15 novembre 1757 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 389,
    "prenoms": "Marguerite",
    "nom": "Loumagne",
-   "naissance": "vers 1735",
+   "naissance": "juin 1732",
    "deces": "26 janvier 1811",
    "preuve": "acte",
    "bref": "",
@@ -6690,10 +6704,20 @@
     {
      "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 157",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
-   "note": "Ce couple est deux fois ancêtre de Paul-Henri."
+   "note": "Ce couple est deux fois ancêtre de Paul-Henri.",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "15 novembre 1757 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 390,
@@ -6760,10 +6784,16 @@
     {
      "nom": "Mariage d'Antoine Montolieu et Jeanne Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 98",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
    "note": "Les actes écrivent son nom Chabanette ou Chabannéte. Son mariage, en 1762, la dit fille de Pierre Chabanette et de Marguerite Pla.",
-   "mariage": "23 novembre 1762 à Duilhac"
+   "mariage": "23 novembre 1762 à Duilhac",
+   "naissance": "3 juin 1728",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude"
   },
   {
    "sosa": 414,
@@ -8171,14 +8201,24 @@
   {
    "sosa": 778,
    "nom": "Loumagne",
-   "preuve": "arbre",
+   "preuve": "acte",
    "bref": "",
    "sources": [
     {
      "nom": "Arbre de pinkie11 (Geneanet)",
      "url": "https://gw.geneanet.org/pinkie11?lang=fr&n=pla&p=francois+felix+sadi+paulin&m=A&t=N&v=15"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 157",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "prenoms": "Jean",
+   "note": "Le mariage et le baptême de sa fille Marguerite le nomment. Un Jean Loumagne d'environ quatre-vingts ans meurt à Duilhac le 25 mars 1759 : c'est peut-être lui."
   },
   {
    "sosa": 828,
@@ -14462,29 +14502,45 @@
     {
      "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Burjade et Catherine Gau, Massac, Cote 100NUM/AC224/1E1, image 63",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 170",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "naissance": "14 février 1737",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "7 octobre 1758 à Massac, Aude"
   },
   {
    "sosa": 399,
    "prenoms": "Catherine",
-   "nom": "Gaure",
+   "nom": "Gau",
    "preuve": "acte",
    "bref": "",
    "naissance": "vers 1743",
-   "note": "Son nom est difficile à lire dans l'acte de 1796 : « Gaure » est la lecture la plus probable.",
+   "note": "Son nom est difficile à lire dans l'acte de 1796, où il avait été lu « Gaure ». Son mariage, en 1758, et le baptême de son fils Jean Paul, en 1761, écrivent clairement Gau.",
    "sources": [
     {
      "nom": "Mariage de Joseph Delprat et Paule Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/3, image 55 et 56",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710"
+    },
+    {
+     "nom": "Mariage de Joseph Burjade et Catherine Gau, Massac, Cote 100NUM/AC224/1E1, image 63",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710"
     }
-   ]
+   ],
+   "mariage": "7 octobre 1758 à Massac, Aude"
   },
   {
    "sosa": 396,
    "prenoms": "Pierre",
    "nom": "Delprat",
-   "naissance": "vers 1720",
+   "naissance": "18 juillet 1720",
    "deces": "19 août 1801",
    "preuve": "acte",
    "bref": "",
@@ -14504,17 +14560,31 @@
     {
      "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marie Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 176",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
    "metier": "Tisserand",
-   "note": "Les mariages de ses fils Pierre, en 1787, et Joseph, en 1796, le nomment comme père. Ce couple est deux fois ancêtre de Paul-Henri."
+   "note": "Les mariages de ses fils Pierre, en 1787, et Joseph, en 1796, le nomment comme père. Ce couple est deux fois ancêtre de Paul-Henri. Il épouse d'abord Marie Pla, en février 1739. Il est veuf quand il épouse Marguerite.",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "15 novembre 1757 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 397,
    "prenoms": "Marguerite",
    "nom": "Loumagne",
-   "naissance": "vers 1735",
+   "naissance": "juin 1732",
    "deces": "26 janvier 1811",
    "preuve": "acte",
    "bref": "",
@@ -14534,10 +14604,20 @@
     {
      "nom": "Mariage de Pierre Delprat et Marie Montolieu, Duilhac-sous-Peyrepertuse, 3 février 1787, Cote 100NUM/5E123/2, image 190",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 157",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
    ],
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
-   "note": "Ce couple est deux fois ancêtre de Paul-Henri."
+   "note": "Ce couple est deux fois ancêtre de Paul-Henri.",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "15 novembre 1757 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 662,
@@ -15651,7 +15731,7 @@
    "nom": "Sabouraud",
    "preuve": "acte",
    "bref": "",
-   "naissance": "vers 1735",
+   "naissance": "11 janvier 1735",
    "deces": "25 janvier 1805",
    "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
    "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
@@ -15678,6 +15758,10 @@
     {
      "nom": "Sépulture de Marie Loumagne, première femme de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/2, image 202",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Sabouraud, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 164",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ]
   },
@@ -15935,8 +16019,17 @@
     {
      "nom": "Décès de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/4, image 56",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Sabouraud et Anne Cartade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Sabouraud, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 164",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "septembre 1722 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 409,
@@ -15953,8 +16046,18 @@
     {
      "nom": "Décès de Jean Sabouraud, Duilhac, Cote 100NUM/5E123/4, image 56",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503882/504933:541298:541303:541304:503882/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Sabouraud et Anne Cartade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Sabouraud, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 164",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "septembre 1722 à Duilhac-sous-Peyrepertuse",
+   "note": "Son mariage, en 1722, dit son père mort."
   },
   {
    "sosa": 410,
@@ -15967,8 +16070,19 @@
     {
      "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 144",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Loumagne et Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 74",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
-   ]
+   ],
+   "naissance": "27 mai 1728",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "22 juin 1756 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 411,
@@ -15981,8 +16095,20 @@
     {
      "nom": "Mariage de Jean Sabouraud et Anne Loumagne, Duilhac, Cote 100NUM/5E123/2, image 206",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 176",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Loumagne et Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 74",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
     }
-   ]
+   ],
+   "naissance": "février 1739",
+   "lieu_naissance": "Duilhac-sous-Peyrepertuse, Aude",
+   "mariage": "22 juin 1756 à Duilhac-sous-Peyrepertuse",
+   "note": "Son baptême et son mariage l'appellent Isabeau, une forme d'Élisabeth."
   },
   {
    "sosa": 412,
@@ -18392,7 +18518,7 @@
    "nom": "Pla",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque. Le couple fait baptiser un fils, Jean, en janvier 1697.",
+   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque. Le couple fait baptiser un fils, Jean, en janvier 1697. Le mariage de sa fille Marguerite, en 1725, le nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
@@ -18400,6 +18526,10 @@
     },
     {
      "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Chabanette et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 135",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
@@ -18412,7 +18542,7 @@
    "preuve": "acte",
    "bref": "",
    "deces": "avant février 1729",
-   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari. Le couple fait baptiser un fils, Jean, en janvier 1697.",
+   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari. Le couple fait baptiser un fils, Jean, en janvier 1697. Le mariage de sa fille Marguerite, en 1725, la nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri.",
    "sources": [
     {
      "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
@@ -18420,6 +18550,10 @@
     },
     {
      "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Chabanette et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 135",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
    ],
@@ -19168,13 +19302,26 @@
    "preuve": "acte",
    "bref": "",
    "deces": "avant novembre 1762",
-   "note": "Le mariage de sa fille Jeanne, en 1762, le nomme et le dit mort.",
+   "note": "Le mariage de sa fille Jeanne, en 1762, le nomme et le dit mort. Son propre mariage, en 1725, le dit veuf et ne nomme pas ses parents. Sa première femme, Marie Sentoux, est morte en octobre 1724.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Montolieu et Jeanne Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 98",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Chabanette et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 135",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Sépulture de Marie Sentoux, femme de Pierre Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 134",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "fin janvier 1725 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 783,
@@ -19182,13 +19329,22 @@
    "nom": "Pla",
    "preuve": "acte",
    "bref": "",
-   "note": "Le mariage de sa fille Jeanne, en 1762, la nomme. Une Marguerite Chavanette, veuve d'un Pierre Chavanette, est enterrée à Duilhac en juin 1775, à environ quatre-vingts ans. C'est peut-être elle.",
+   "note": "Le mariage de sa fille Jeanne, en 1762, la nomme. Une Marguerite Chavanette, veuve d'un Pierre Chavanette, est enterrée à Duilhac en juin 1775, à environ quatre-vingts ans. C'est peut-être elle. Son mariage, en 1725, nomme ses parents.",
    "sources": [
     {
      "nom": "Mariage d'Antoine Montolieu et Jeanne Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 98",
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Chabanette et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 135",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jeanne Chabanette, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 145",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
     }
-   ]
+   ],
+   "mariage": "fin janvier 1725 à Duilhac-sous-Peyrepertuse"
   },
   {
    "sosa": 788,
@@ -19684,6 +19840,658 @@
      "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/505150/504933:539521:539522:539523:505150/1107/1710"
     }
    ]
+  },
+  {
+   "sosa": 816,
+   "prenoms": "Jean",
+   "nom": "Sabouraud",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant septembre 1722",
+   "note": "Le mariage de son fils Pierre, en 1722, le nomme et le dit mort.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sabouraud et Anne Cartade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 817,
+   "prenoms": "Marie",
+   "nom": "Chabanette",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Pierre, en 1722, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sabouraud et Anne Cartade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 818,
+   "prenoms": "Antoine",
+   "nom": "Cartade",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1674",
+   "deces": "12 septembre 1719",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "note": "Le mariage de sa fille Anne, en 1722, le nomme et le dit mort. L'acte de sépulture ne nomme pas sa femme.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sabouraud et Anne Cartade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Antoine Cartade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 121",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 819,
+   "prenoms": "Catherine",
+   "nom": "Gousi",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Anne, en 1722, la nomme. Veuve, elle se remarie à Duilhac le 25 juin 1722 avec Barthélemy Montolieu. Elle y meurt en janvier 1738, à environ soixante-cinq ans.",
+   "deces": "janvier 1738",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Sabouraud et Anne Cartade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 129",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 820,
+   "prenoms": "Guillaume",
+   "nom": "Loumagne",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant mai 1741",
+   "mariage": "26 novembre 1720 à Duilhac-sous-Peyrepertuse",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Loumagne et Marie Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 144",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Loumagne et Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 74",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ],
+   "note": "Sa veuve se remarie le 2 mai 1741."
+  },
+  {
+   "sosa": 821,
+   "prenoms": "Marie",
+   "nom": "Delprat",
+   "preuve": "acte",
+   "bref": "",
+   "mariage": "26 novembre 1720 à Duilhac-sous-Peyrepertuse",
+   "note": "Veuve, elle se remarie à Duilhac le 2 mai 1741 avec Jean Belinguier.",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Loumagne et Marie Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 144",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage d'Antoine Loumagne et Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 74",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 822,
+   "prenoms": "Antoine",
+   "nom": "Seguy",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage et le baptême de sa fille Isabeau le nomment. Le couple a deux autres enfants à Duilhac : Jean, en 1734, et André, en 1736.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Loumagne et Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 74",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 176",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 823,
+   "prenoms": "Marie",
+   "nom": "Cartade",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage et le baptême de sa fille Isabeau la nomment. Le parrain de Jean, en 1734, est un Jean Cartade de Padern. Celui d'Isabeau est un Jean Cartade de Rouffiac.",
+   "sources": [
+    {
+     "nom": "Mariage d'Antoine Loumagne et Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 74",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême d'Isabeau Seguy, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 176",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1640,
+   "prenoms": "Antoine",
+   "nom": "Loumagne",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1730",
+   "note": "Le mariage de son fils Guillaume, en 1720, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Loumagne et Marie Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Anne Pla, veuve d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1641,
+   "prenoms": "Anne",
+   "nom": "Pla",
+   "preuve": "acte",
+   "bref": "",
+   "naissance": "vers 1660",
+   "deces": "24 février 1730",
+   "lieu_deces": "Duilhac-sous-Peyrepertuse, Aude",
+   "note": "Le mariage de son fils Guillaume, en 1720, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Loumagne et Marie Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'Anne Pla, veuve d'Antoine Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1642,
+   "prenoms": "Jean",
+   "nom": "Delprat",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant novembre 1720",
+   "note": "Le mariage de sa fille Marie, en 1720, le nomme et le dit mort. Un Jean Delprat d'environ soixante-cinq ans meurt à Duilhac en octobre 1714 : c'est peut-être lui.",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Loumagne et Marie Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1643,
+   "prenoms": "Cécile",
+   "nom": "Chabanette",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Marie, en 1720, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Guillaume Loumagne et Marie Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 123",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1566,
+   "prenoms": "Antoine",
+   "nom": "Pla",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Pierre, en 1729, le nomme. Plusieurs Antoine Pla vivent à Duilhac à la même époque. Le couple fait baptiser un fils, Jean, en janvier 1697. Le mariage de sa fille Marguerite, en 1725, le nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri.",
+   "mariage": "avant 1697",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Chabanette et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 135",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1567,
+   "prenoms": "Antoinette",
+   "nom": "Montolieu",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1729",
+   "note": "Le mariage de son fils Pierre, en 1729, la dit morte. Une Antoinette Montolieu d'environ quarante ans est enterrée à Duilhac en juillet 1722, mais l'acte ne nomme pas son mari. Le couple fait baptiser un fils, Jean, en janvier 1697. Le mariage de sa fille Marguerite, en 1725, la nomme aussi. Ce couple est deux fois ancêtre de Paul-Henri.",
+   "mariage": "avant 1697",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Pla et Françoise Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 146",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Jean Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 77",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Chabanette et Marguerite Pla, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 135",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 776,
+   "prenoms": "Bertrand",
+   "nom": "Delprat",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant novembre 1757",
+   "mariage": "fin septembre 1715 à Duilhac-sous-Peyrepertuse",
+   "note": "Le second mariage de son fils Pierre, en 1757, le dit mort. Un Bertrand Delprat d'environ soixante ans meurt à Duilhac le 12 juillet 1753 : c'est probablement lui.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 777,
+   "prenoms": "Jeanne",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "mariage": "fin septembre 1715 à Duilhac-sous-Peyrepertuse",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1552,
+   "prenoms": "Guillaume",
+   "nom": "Delprat",
+   "preuve": "acte",
+   "bref": "",
+   "mariage": "6 février 1690 à Duilhac-sous-Peyrepertuse",
+   "note": "Le mariage de son fils Bertrand, en 1715, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Guillaume Delprat et Marthe Denior, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 111",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1553,
+   "prenoms": "Marthe",
+   "nom": "Denior",
+   "preuve": "acte",
+   "bref": "",
+   "mariage": "6 février 1690 à Duilhac-sous-Peyrepertuse",
+   "note": "Le mariage de son fils Bertrand, en 1715, la nomme. Un cachet couvre une partie de son nom. Son propre mariage se lit Denior ou Deniort.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Guillaume Delprat et Marthe Denior, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 111",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1554,
+   "prenoms": "Jean",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Jeanne, en 1715, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1555,
+   "prenoms": "Marguerite",
+   "nom": "Montolieu",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Jeanne, en 1715, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 792,
+   "prenoms": "Bertrand",
+   "nom": "Delprat",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant novembre 1757",
+   "mariage": "fin septembre 1715 à Duilhac-sous-Peyrepertuse",
+   "note": "Le second mariage de son fils Pierre, en 1757, le dit mort. Un Bertrand Delprat d'environ soixante ans meurt à Duilhac le 12 juillet 1753 : c'est probablement lui.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 793,
+   "prenoms": "Jeanne",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "mariage": "fin septembre 1715 à Duilhac-sous-Peyrepertuse",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Baptême de Pierre Delprat, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 122",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1584,
+   "prenoms": "Guillaume",
+   "nom": "Delprat",
+   "preuve": "acte",
+   "bref": "",
+   "mariage": "6 février 1690 à Duilhac-sous-Peyrepertuse",
+   "note": "Le mariage de son fils Bertrand, en 1715, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Guillaume Delprat et Marthe Denior, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 111",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1585,
+   "prenoms": "Marthe",
+   "nom": "Denior",
+   "preuve": "acte",
+   "bref": "",
+   "mariage": "6 février 1690 à Duilhac-sous-Peyrepertuse",
+   "note": "Le mariage de son fils Bertrand, en 1715, la nomme. Un cachet couvre une partie de son nom. Son propre mariage se lit Denior ou Deniort.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Guillaume Delprat et Marthe Denior, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 111",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1586,
+   "prenoms": "Jean",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Jeanne, en 1715, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1587,
+   "prenoms": "Marguerite",
+   "nom": "Montolieu",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Jeanne, en 1715, la nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Bertrand Delprat et Jeanne Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 107",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 794,
+   "prenoms": "Jean",
+   "nom": "Loumagne",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage et le baptême de sa fille Marguerite le nomment. Un Jean Loumagne d'environ quatre-vingts ans meurt à Duilhac le 25 mars 1759 : c'est peut-être lui.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 157",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 779,
+   "prenoms": "Isabeau",
+   "nom": "Isard",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage et le baptême de sa fille Marguerite la nomment. Une Isabeau Isard d'environ soixante-dix ans meurt à Duilhac le 15 septembre 1759 : c'est probablement elle.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 157",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 795,
+   "prenoms": "Isabeau",
+   "nom": "Isard",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage et le baptême de sa fille Marguerite la nomment. Une Isabeau Isard d'environ soixante-dix ans meurt à Duilhac le 15 septembre 1759 : c'est probablement elle.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Delprat et Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/5E123/2, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710"
+    },
+    {
+     "nom": "Baptême de Marguerite Loumagne, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 157",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 796,
+   "prenoms": "Pierre",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant octobre 1758",
+   "mariage": "15 février 1730 à Duilhac-sous-Peyrepertuse",
+   "note": "Le mariage de son fils Joseph, en 1758, le nomme et le dit mort.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Burjade et Catherine Gau, Massac, Cote 100NUM/AC224/1E1, image 63",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 170",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Burjade et Antoinette Foulquier, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 797,
+   "prenoms": "Antoinette",
+   "nom": "Foulquier",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant octobre 1758",
+   "mariage": "15 février 1730 à Duilhac-sous-Peyrepertuse",
+   "note": "Le mariage de son fils Joseph, en 1758, la nomme et la dit morte. Elle est veuve quand elle épouse Pierre.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Burjade et Catherine Gau, Massac, Cote 100NUM/AC224/1E1, image 63",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710"
+    },
+    {
+     "nom": "Baptême de Joseph Burjade, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 170",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    },
+    {
+     "nom": "Mariage de Pierre Burjade et Antoinette Foulquier, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 798,
+   "prenoms": "André",
+   "nom": "Gau",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Catherine, en 1758, le nomme. Un André Gau d'environ cinquante-cinq ans est enterré à Massac le 19 juillet 1765 : c'est probablement lui.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Burjade et Catherine Gau, Massac, Cote 100NUM/AC224/1E1, image 63",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710"
+    },
+    {
+     "nom": "Sépulture d'André Gau, Massac, Cote 100NUM/AC224/1E1, image 79",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 799,
+   "prenoms": "Gabrielle",
+   "nom": "Durand",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de sa fille Catherine, en 1758, la nomme. Une autre fille, Anne, meurt en octobre 1760 à environ quinze ans.",
+   "sources": [
+    {
+     "nom": "Mariage de Joseph Burjade et Catherine Gau, Massac, Cote 100NUM/AC224/1E1, image 63",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1592,
+   "prenoms": "Jean",
+   "nom": "Burjade",
+   "preuve": "acte",
+   "bref": "",
+   "note": "Le mariage de son fils Pierre, en 1730, le nomme.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Burjade et Antoinette Foulquier, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
+  },
+  {
+   "sosa": 1593,
+   "prenoms": "Antoinette",
+   "nom": "Gaysset",
+   "preuve": "acte",
+   "bref": "",
+   "deces": "avant février 1730",
+   "note": "Le mariage de son fils Pierre, en 1730, la nomme et la dit morte. Son nom se lit mal.",
+   "sources": [
+    {
+     "nom": "Mariage de Pierre Burjade et Antoinette Foulquier, Duilhac-sous-Peyrepertuse, Cote 100NUM/AC123/1E1, image 151",
+     "url": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710"
+    }
+   ]
   }
  ],
  "pistes": [
@@ -19859,8 +20667,8 @@
   },
   {
    "sosa": 782,
-   "titre": "Le mariage de Pierre Chabanette et Marguerite Pla",
-   "texte": "Leurs enfants Jean, Marie, Jeanne et Anne se marient à Duilhac entre 1762 et 1767. Leur mariage à eux reste à trouver, sans doute avant 1740. Il donnerait leurs parents. Pierre meurt avant novembre 1762."
+   "titre": "Les parents de Pierre Chabanette",
+   "texte": "Leur mariage est trouvé, à Duilhac, fin janvier 1725 (cote 100NUM/AC123/1E1, image 135). Il nomme les parents de Marguerite, mais pas ceux de Pierre, qui est veuf. Son premier mariage, avec Marie Sentoux, avant octobre 1724, les donnerait. Pierre et Marguerite sont parents au quatrième degré : ils ont donc des arrière-arrière-grands-parents communs, par le sang ou par la première femme."
   },
   {
    "sosa": 950,
@@ -25930,6 +26738,195 @@
    "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503881/504933:541298:541303:541304:503881/1107/1710",
    "fichier": "actes/aude-100num-5e123-3-image-15.webp",
    "credit": "Archives départementales de l'Aude, 100NUM/5E123/3, image 15. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "septembre 1722",
+   "titre": "Mariage de Pierre Sabouraud et Anne Cartade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Pierre est fils de feu Jean Sabouraud et de Marie Chabanette. Anne est fille de feu Antoine Cartade et de Catherine Gousi. Le jour se lit mal. Cote 100NUM/AC123/1E1, image 129.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-129.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 129. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "12 janvier 1735",
+   "titre": "Baptême de Jean Sabouraud",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né la veille, fils de Pierre Sabouraud et d'Anne Cartade. Son parrain est Pierre Chabanette, sa marraine Marianne Cartade. Le curé écrit par erreur « Chabanette » après son prénom. L'année est surchargée : la place dans le registre donne 1735. Cote 100NUM/AC123/1E1, image 164.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-164.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 164. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "12 septembre 1719",
+   "titre": "Sépulture d'Antoine Cartade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est mort à environ quarante-cinq ans. Cote 100NUM/AC123/1E1, image 121.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-121.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 121. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "26 novembre 1720",
+   "titre": "Mariage de Guillaume Loumagne et Marie Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Guillaume est fils d'Antoine Loumagne et d'Anne Pla. Marie est fille de feu Jean Delprat et de Cécile Chabanette. Cote 100NUM/AC123/1E1, image 123.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-123.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 123. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "30 mai 1728",
+   "titre": "Baptême d'Antoine Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né le 27 mai, fils de Guillaume Loumagne et de Marie Delprat. Son parrain est Antoine Loumagne, sa marraine Raymonde Blanchard. Cote 100NUM/AC123/1E1, image 144.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-144.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 144. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "24 février 1730",
+   "titre": "Sépulture d'Anne Pla, veuve d'Antoine Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est morte à environ soixante-dix ans. Cote 100NUM/AC123/1E1, image 151.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-151.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 151. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "15 février 1739",
+   "titre": "Baptême d'Isabeau Seguy",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est fille d'Antoine Segui et de Marie Cartade. Son parrain est Jean Cartade, de Rouffiac, sa marraine Isabeau Cros. Cote 100NUM/AC123/1E1, image 176.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-176.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 176. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "22 juin 1756",
+   "titre": "Mariage d'Antoine Loumagne et Isabeau Seguy",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Antoine est fils de feu Guillaume Loumagne et de Marie Delprat. Isabeau est fille d'Antoine Segui et de Marie Cartade. Cote 100NUM/5E123/2, image 74.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-74.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 74. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "fin janvier 1725",
+   "titre": "Mariage de Pierre Chabanette et Marguerite Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Pierre est veuf. L'acte ne nomme pas ses parents. Marguerite est fille d'Antoine Pla et de feue Antoinette Montolieu. Ils sont parents au quatrième degré et l'archevêque leur donne une dispense. Cote 100NUM/AC123/1E1, image 135.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-135.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 135. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "6 juin 1728",
+   "titre": "Baptême de Jeanne Chabanette",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est née le 3 juin, fille de Pierre Chabanette et de Marguerite Pla. Son parrain est Jean Chabanette, sa marraine Jeanne Belinguier. Cote 100NUM/AC123/1E1, image 145.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-145.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 145. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "19 octobre 1724",
+   "titre": "Sépulture de Marie Sentoux, femme de Pierre Chabanette",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est morte à environ trente ans. C'est la première femme de Pierre. L'acte est en bas de la page de droite. Cote 100NUM/AC123/1E1, image 134.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-134-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 134. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "15 novembre 1757",
+   "titre": "Mariage de Pierre Delprat et Marguerite Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Pierre est veuf, fils de feu Bertrand Delprat et de Jeanne Burjade. Marguerite est fille de Jean Loumagne et d'Isabeau Isard. Cote 100NUM/5E123/2, image 79.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/503880/504933:541298:541303:541304:503880/1107/1710",
+   "fichier": "actes/aude-100num-5e123-2-image-79.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/5E123/2, image 79. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "21 juillet 1720",
+   "titre": "Baptême de Pierre Delprat",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né le 18 juillet, fils de Bertrand Delprat et de Jeanne Burjade. Son parrain est Pierre Delprat, sa marraine Françoise Burjade. L'acte finit sur l'image 123. Cote 100NUM/AC123/1E1, image 122.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-122.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 122. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "3 février 1739",
+   "titre": "Mariage de Pierre Delprat et Marie Pla",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "C'est le premier mariage de Pierre, fils de Bertrand Delprat et de Jeanne Burjade. Marie Pla est fille de Gaspard Pla et d'Isabeau Coudié. L'acte commence en bas de l'image 175. Cote 100NUM/AC123/1E1, image 176.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-176-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 176. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "12 juin 1732",
+   "titre": "Baptême de Marguerite Loumagne",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Elle est fille de Jean Loumagne et d'Isabeau Isard. Son parrain est Jean Segui, sa marraine Marguerite Burgat, de Saint-Paul. Cote 100NUM/AC123/1E1, image 157.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-157.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 157. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "fin septembre 1715",
+   "titre": "Mariage de Bertrand Delprat et Jeanne Burjade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Bertrand est fils de Guillaume Delprat et de Marthe Denior. Jeanne est fille de Jean Burjade et de Marguerite Montolieu. Le curé a laissé le jour en blanc. Le dernier ban est du 22 septembre. Cote 100NUM/AC123/1E1, image 107.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-107.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 107. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "6 février 1690",
+   "titre": "Mariage de Guillaume Delprat et Marthe Denior",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "L'acte est court et ne nomme pas leurs parents. Cote 100NUM/AC123/1E1, image 111.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-111.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 111. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "7 octobre 1758",
+   "titre": "Mariage de Joseph Burjade et Catherine Gau",
+   "commune": "Massac",
+   "dit": "Joseph est fils de feus Pierre Burjade et Antoinette Foulquier, de Duilhac. Catherine est fille d'André Gau et de Gabrielle Durand, de Massac. Cote 100NUM/AC224/1E1, image 63.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710",
+   "fichier": "actes/aude-100num-ac224-1e1-image-63.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC224/1E1, image 63. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "19 juillet 1765",
+   "titre": "Sépulture d'André Gau",
+   "commune": "Massac",
+   "dit": "Il est marié et a environ cinquante-cinq ans. Cote 100NUM/AC224/1E1, image 79.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506800/504933:541535:542779:542780:506800/1107/1710",
+   "fichier": "actes/aude-100num-ac224-1e1-image-79.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC224/1E1, image 79. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "17 février 1737",
+   "titre": "Baptême de Joseph Burjade",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Il est né le 14 février, fils de Pierre Burjade et d'Antoinette Foulquier. Son parrain est Pierre Delprat, sa marraine Marie Tisseyre. Cote 100NUM/AC123/1E1, image 170.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-170.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 170. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
+  },
+  {
+   "date": "15 février 1730",
+   "titre": "Mariage de Pierre Burjade et Antoinette Foulquier",
+   "commune": "Duilhac-sous-Peyrepertuse",
+   "dit": "Pierre est fils de Jean Burjade et de feue Antoinette Gaysset. Antoinette est veuve. L'acte ne nomme pas ses parents. Cote 100NUM/AC123/1E1, image 151.",
+   "lien": "https://mdr.aude.fr/mdr_aude/index.php/docnumViewer/calculHierarchieDocNum/506208/504933:541298:541299:541302:506208/1107/1710",
+   "fichier": "actes/aude-100num-ac123-1e1-image-151-2.webp",
+   "credit": "Archives départementales de l'Aude, 100NUM/AC123/1E1, image 151. Licence ouverte 2.0. Image consultée le 31 décembre 2026."
   }
  ],
  "faits": [
